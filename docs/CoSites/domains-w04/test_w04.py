@@ -36,16 +36,20 @@ def test_classification_enum():
         assert r["classification"] in ENUM, (r["domain"], r["classification"])
 
 
+POINTER = re.compile(r"^(github:\S+@[0-9a-f]{7,40}|steward_report:\S+|directive:\S+|x2:\S+|registrar_export:\S+|dns_probe:\S+)")
+FIELD_TERMS = {"registrar_evidence": ("registrar", "godaddy", "whois", "x2:"),
+               "dns_authority": ("cloudflare", "dns", "nameserver", " ns", "dns_probe:")}
+
+
 def test_no_unbacked_registrar_or_dns():
+    """A non-'unknown' value needs a pointer whose own text is about that field;
+    an unrelated pointer (e.g. the MasterPlan row) does not qualify."""
     for r in ROWS:
-        for key in ("registrar_evidence", "dns_authority"):
-            v = r[key]
-            if v != "unknown":
-                assert r["evidence"], (r["domain"], key)
-                if key == "dns_authority" and v.startswith("cloudflare"):
-                    assert _cited(r, "steward_report") or _cited(r, "github:"), r["domain"]
-                else:
-                    assert any(re.search(r"(github:|steward_report:|directive:|x2:)", e) for e in r["evidence"]), (r["domain"], key)
+        for key, terms in FIELD_TERMS.items():
+            if r[key] == "unknown":
+                continue
+            ok = [e for e in r["evidence"] if POINTER.match(e) and any(t in e.lower() for t in terms)]
+            assert ok, (r["domain"], key, r[key])
 
 
 def test_all_masterplan_domains_present():
@@ -76,6 +80,35 @@ def test_count_gap_stated():
     assert g["named_total"] == len(ROWS)
     assert g["unnamed_gap"] == 40 - len(ROWS)
     assert "40" in g["statement"] and str(g["unnamed_gap"]) in g["statement"]
+
+
+def test_repository_and_hosting_claims_cited():
+    for r in ROWS:
+        if not r["repository"].startswith("unknown"):
+            repo = r["repository"].split(" ")[0]
+            assert _cited(r, f"github:{repo}@"), (r["domain"], repo)
+        if not r["hosting"].startswith("unknown") or r["public_status"] != "unknown" or r["expiry_risk"] != "unknown":
+            raise AssertionError(f"{r['domain']}: live-state claim without observation")
+
+
+def test_no_delegation_overclaim():
+    for r in ROWS:
+        assert "implies delegated" not in r["dns_authority"], r["domain"]
+        if r["dns_authority"] != "unknown":
+            assert "unverified" in r["dns_authority"], r["domain"]
+
+
+def test_flagships_and_primary_present():
+    by = {r["domain"]: r for r in ROWS}
+    for d in ("cocivium.org", "inseed.com", "copolitic.org", "coall.org"):
+        assert d in by, d
+    assert [r["domain"] for r in ROWS if r["classification"] == "PRIMARY"] == ["coall.org"]
+    assert any("coall.org" in c for c in INV["collisions"])
+
+
+def test_revision_metadata():
+    assert INV["revision"] == "R1" and INV["as_of_utc"].endswith("Z")
+    assert INV["competing_artifacts_checked"]
 
 
 def test_hold_inputs_not_claimed():

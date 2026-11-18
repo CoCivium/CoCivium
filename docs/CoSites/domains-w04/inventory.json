@@ -1,7 +1,10 @@
 {
   "schema": "CoSites.domains-w04.inventory/v1",
   "worker_id": "W04",
-  "generated_utc": "2026-11-18T17:32:37Z",
+  "revision": "R1",
+  "supersedes": "R0 commit 9d1c568e495a406d2653c8136a831fff295752b2 (local only)",
+  "as_of_utc": "2026-11-18T20:20:00Z",
+  "determinism": "Bytes depend only on pinned sources and as_of_utc; rerun with the same as_of_utc is byte-identical.",
   "sources": {
     "masterplan": {
       "uri": "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb)",
@@ -59,6 +62,26 @@
     "cocivium.org is 'Canonical public spine' in MasterPlan while directive CoSites261118 names coall.org PRIMARY; steward must state the relationship.",
     "ballardassociates.com redirect target unresolved (rickpublic.com or inseed.com).",
     "groupfold.org (InSeed) vs groupbuild.org (MasterPlan): not reconciled."
+  ],
+  "observations": [
+    "coall.org is PRIMARY but has no registrar, zone, repository or hosting evidence in any accessible source.",
+    "Flagship copolitic.org and Phase1/2 ACTIVE groupbuild.org, cogibber.org, coscendence.org, rickpublic.com are not among the 6 reported Active Cloudflare zones.",
+    "entment.org is PARK/RESERVED in MasterPlan yet is a reported Active Cloudflare zone.",
+    "No planned site-*/aura-* repo was publicly visible (sampled site-cocivium-org, aura-cocivium-org, site-inseed-com, site-copolitic-org); private repos cannot be excluded."
+  ],
+  "competing_artifacts_checked": [
+    {
+      "ref": "github:CoCivium/CoCivium@9fb184922a29c829c905747f2add793d2cf69f64 (evolution/expand-domain-routing-r0-1-20260923)",
+      "result": "edits ai/evolution-lanes.json repo lanes only; no domain rows; not a collision"
+    },
+    {
+      "ref": "github:CoCivium/CoCivium refs/heads/*w04*",
+      "result": "none found at inspection"
+    },
+    {
+      "ref": "repo-wide domain mention scan of CoCivium@090c532, @a07f154, InSeed@1d09646",
+      "result": "no additional project-owned domain found; gap stays unidentified"
+    }
   ],
   "domains": [
     {
@@ -144,7 +167,7 @@
     {
       "domain": "civium.cc",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "unknown (planned, existence unverified: site-civium-cc, aura-civium-cc)",
       "hosting": "unknown",
@@ -161,7 +184,7 @@
     {
       "domain": "cocivia.org",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "unknown (planned, existence unverified: site-cocivia-org, aura-cocivia-org)",
       "hosting": "unknown",
@@ -210,7 +233,7 @@
     {
       "domain": "cocivium.org",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "unknown (planned, existence unverified: site-cocivium-org, aura-cocivium-org)",
       "hosting": "unknown",
@@ -259,7 +282,7 @@
     {
       "domain": "cogbx.org",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "unknown (planned, existence unverified: site-cogbx-org, aura-cogbx-org)",
       "hosting": "unknown",
@@ -326,14 +349,15 @@
       "registrar_evidence": "unknown",
       "dns_authority": "unknown",
       "cloudflare_zone": "unknown",
-      "repository": "unknown (planned, existence unverified: site-copolitic-com, aura-copolitic-com)",
+      "repository": "CoCivium/CoPolitic-site (placeholder; README disclaims domain binding; no CNAME on any branch) ; unknown (planned, existence unverified: site-copolitic-com, aura-copolitic-com)",
       "hosting": "unknown",
       "intended_destination": "copolitic.org",
       "classification": "REDIRECT",
       "public_status": "unknown",
       "expiry_risk": "unknown",
       "evidence": [
-        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.com': bucket='defensive alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to copolitic.org'"
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.com': bucket='defensive alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to copolitic.org'",
+        "github:CoCivium/CoPolitic-site@0fb29d921fb95b1d2aad055dbac792d0139086a1:README.md (blob 9a8017ff175a3f6515a8d4ffd547780ea1a64455) L4,L23: connected domain under copolitic.org/.com 'not verified'"
       ],
       "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
     },
@@ -342,14 +366,15 @@
       "registrar_evidence": "unknown",
       "dns_authority": "unknown",
       "cloudflare_zone": "unknown",
-      "repository": "unknown (planned, existence unverified: site-copolitic-org, aura-copolitic-org)",
+      "repository": "CoCivium/CoPolitic-site (placeholder; README disclaims domain binding; no CNAME on any branch) ; unknown (planned, existence unverified: site-copolitic-org, aura-copolitic-org)",
       "hosting": "unknown",
       "intended_destination": "self",
       "classification": "INDEPENDENT",
       "public_status": "unknown",
       "expiry_risk": "unknown",
       "evidence": [
-        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.org': bucket='governance/policy front'; action='ACTIVE (selective)'; phase='Phase1/2'; note='“Adult table” narrative for sponsors/partners'"
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.org': bucket='governance/policy front'; action='ACTIVE (selective)'; phase='Phase1/2'; note='“Adult table” narrative for sponsors/partners'",
+        "github:CoCivium/CoPolitic-site@0fb29d921fb95b1d2aad055dbac792d0139086a1:README.md (blob 9a8017ff175a3f6515a8d4ffd547780ea1a64455) L4,L23: connected domain under copolitic.org/.com 'not verified'"
       ],
       "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
     },
@@ -404,7 +429,7 @@
     {
       "domain": "entment.org",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "unknown (planned, existence unverified: site-entment-org, aura-entment-org)",
       "hosting": "unknown",
@@ -485,7 +510,7 @@
     {
       "domain": "inseed.com",
       "registrar_evidence": "unknown",
-      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "dns_authority": "cloudflare (steward-reported Active zone; full NS delegation unverified: partial/CNAME-setup zones also show Active)",
       "cloudflare_zone": "active (steward-reported)",
       "repository": "CoCivium/InSeed (CNAME file) ; planned: site-inseed-com, aura-inseed-com",
       "hosting": "unknown (GitHub Pages CNAME file present; Pages enablement unverified)",
