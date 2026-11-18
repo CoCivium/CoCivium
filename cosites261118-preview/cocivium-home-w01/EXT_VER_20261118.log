@@ -1,31 +1,17 @@
-# EXT_VER link check 2026-11-18T17:39:12Z via curl -sIL (proxy egress)
-403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md
-403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md
-403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/index.html
-403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/README.md
-403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/index.html
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/CONTRIBUTING.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/README.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/SECURITY.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/START_HERE.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/docs/Onramp/COCIVIA_FIRST_USE_R0.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/examples/coprecursor/README.md
-403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/examples/coprecursor/index.html
-403 https://github.com/CoCivium/CoPolitic-site/blob/0fb29d921fb95b1d2aad055dbac792d0139086a1/README.md
-403 https://github.com/CoCivium/InSeed/blob/1d0964637c68b49ef4274c5e48d034e148f1897a/README.md
-# RESULT: HTTP_NOT_VERIFIED. Shell proxy returned 403 for all 14 github.com web URLs; WebFetch refused them (URL_NOT_ON_ALLOWLIST). The 403s mean the proxy blocked the requests. They say nothing about whether the links work.
-# Git-object verification (git cat-file -e) passed for all 14 commit:path pairs:
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:README.md
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:START_HERE.md
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:docs/Onramp/COCIVIA_FIRST_USE_R0.md
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:examples/coprecursor/README.md
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:examples/coprecursor/index.html
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:CONTRIBUTING.md
-OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:SECURITY.md
+# EXT_VER cycle 2 2026-11-18T17:57:39Z
+# HTTP: NOT VERIFIED (cycle-1 result stands: proxy 403 / WebFetch allowlist refusal; transport block, not link failure)
+# git cat-file -e on re-pinned refs:
+OK CoCivium@090c532 README.md blob=7941bc462136eb09321e15648fe36bac63a9424e
+OK CoCivium@090c532 START_HERE.md blob=bf9b8fa78aab3401b594d7fa5eb049b4586f0358
+OK CoCivium@090c532 docs/Onramp/COCIVIA_FIRST_USE_R0.md blob=f18aec48eaa02fc15cdfb66a1b025460d57e02ff
+OK CoCivium@090c532 examples/coprecursor/README.md blob=d4b32a57318800231882bc678f8ae8bef2d07aa2
+OK CoCivium@090c532 examples/coprecursor/index.html blob=773e9de7aa7c6b03bf0bc75eddb7ca0a0c8dd101
+OK CoCivium@090c532 CONTRIBUTING.md blob=1546f99b1858502fa5e72ac399a021ca8be196c1
+OK CoCivium@090c532 SECURITY.md blob=c5a301b8545df4c9a9b0b61aee5537347f27c0e1
 OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/relay/README.md
 OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/relay/index.html
 OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/index.html
 OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md
 OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md
 OK   CoPolitic-site.git 0fb29d921fb95b1d2aad055dbac792d0139086a1:README.md
-OK   InSeed.git 1d0964637c68b49ef4274c5e48d034e148f1897a:README.md
+# screenshots: 1200px and 320px, headless Chrome, JS off, network off, 22 anchors; 320px capture width 320 (no horizontal overflow)

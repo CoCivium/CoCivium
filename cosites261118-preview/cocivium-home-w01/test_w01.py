@@ -17,7 +17,7 @@ from pathlib import Path
 
 PAGE = Path(__file__).with_name("index.html")
 
-COCIVIUM = "a07f1544f83ccf13fad224328558fe77a176223b"
+COCIVIUM = "090c532627cd014e6c41355ddd70b90a56cc03ff"  # main; same blobs as candidate a07f154
 COACADEMY = "615b0e99ad4fb9ad2f126d71be0d57da82f98937"
 COPOLITIC = "0fb29d921fb95b1d2aad055dbac792d0139086a1"
 INSEED = "1d0964637c68b49ef4274c5e48d034e148f1897a"
@@ -122,6 +122,62 @@ class W01FrontDoor(unittest.TestCase):
         self.assertIn("NOT PUBLICLY DEPLOYED", self.html)
         self.assertIn("status", self.s.ids)
         self.assertIn("noindex", self.html)
+
+    def test_link_text_is_meaningful_and_unique(self):
+        seen = {}
+        for href, text in self.s.links:
+            t = " ".join(text.split())
+            with self.subTest(text=t):
+                self.assertTrue(t, "empty link text")
+                self.assertNotIn(t.lower(), {"here", "click here", "link", "more", "page source", "read more"})
+                if t in seen:
+                    self.assertEqual(seen[t], href, "same text, different destinations")
+                seen[t] = href
+
+    def test_nav_labels_match_headings(self):
+        # Each in-page nav link should carry the heading text of its target section.
+        html = self.html
+        for target, label in re.findall(r'<li><a href="#([a-z-]+)">([^<]+)</a></li>', html):
+            with self.subTest(target=target):
+                m = re.search(r'<section id="%s">\s*<h2>([^<]+)</h2>' % re.escape(target), html)
+                self.assertIsNotNone(m)
+                self.assertEqual(m.group(1).strip(), label.strip())
+
+    def test_document_basics(self):
+        self.assertRegex(self.html, r'<html lang="en">')
+        self.assertIn('name="viewport"', self.html)
+        self.assertIn("<title>", self.html)
+
+    def test_text_contrast_wcag_aa(self):
+        def lum(h):
+            c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+            c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+            return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+        def ratio(a, b):
+            x, y = sorted((lum(a), lum(b)), reverse=True)
+            return (x + 0.05) / (y + 0.05)
+
+        bg, aside = "#101b2b", "#1d3044"
+        for fg, back in (("#f0f5fb", bg), ("#9cdeef", bg), ("#c1d0dc", bg), ("#f0f5fb", aside), ("#e6c06e", bg)):
+            with self.subTest(fg=fg, bg=back):
+                self.assertIn(fg, self.html)
+                self.assertGreaterEqual(ratio(fg, back), 4.5)
+
+    def test_pins_on_default_branch_when_available(self):
+        # Falsifier found 2026-11-18: commit a07f154 exists only on a candidate branch,
+        # so links pinned to it would break if that branch were deleted. Pins must be
+        # reachable from the repository's default branch.
+        spec = os.environ.get("W01_GIT_DIRS", "")
+        dirs = dict(p.split("=", 1) for p in spec.split(",") if "=" in p)
+        defaults = dict(p.split("=", 1) for p in os.environ.get("W01_DEFAULT_REFS", "").split(",") if "=" in p)
+        if not (dirs and defaults):
+            self.skipTest("W01_GIT_DIRS / W01_DEFAULT_REFS not set")
+        for repo, sha in sorted({(r, s) for r, s, _ in VERIFIED}):
+            if repo in dirs and repo in defaults:
+                with self.subTest(repo=repo):
+                    r = subprocess.run(["git", "--git-dir", dirs[repo], "merge-base", "--is-ancestor", sha, defaults[repo]])
+                    self.assertEqual(r.returncode, 0, f"{sha} not reachable from {defaults[repo]}")
 
     def test_live_cat_file_when_available(self):
         spec = os.environ.get("W01_GIT_DIRS", "")

@@ -1,6 +1,6 @@
 {
  "worker_id": "W01",
- "utc": "2026-11-18T17:40:08Z",
+ "utc": "2026-11-18T17:58:03Z",
  "source": {
   "repo": "CoCivium/CoCivium",
   "commit": "a07f1544f83ccf13fad224328558fe77a176223b",
@@ -13,7 +13,7 @@
    "files": {
     "index.html": "c5b901523232275aeeaaaab63f78b6cc601f86e15c2a312b6a91679fe639c4dc"
    },
-   "status": "DONE"
+   "status": "SUPERSEDED by C2-J1 (was: DONE)"
   },
   {
    "job": "J2 unittest",
@@ -21,7 +21,7 @@
     "test_w01.py": "89239357228e032977dc06685d97ad1cd42d3bdac897cfabd74cf72cccff4a6b",
     "TEST_OUTPUT_20261118.txt": "87a50156d3fc579563c7af6be2ae2b55c797feac38ca06384cb66201052f7c60"
    },
-   "status": "PASS 8/8 (live cat-file)"
+   "status": "SUPERSEDED by C2-J1 (was: PASS 8/8 (live cat-file))"
   },
   {
    "job": "J3 EXT_VER url",
@@ -38,10 +38,45 @@
    "status": "DONE headless Chrome, JS off, network off, 22 anchors rendered"
   }
  ],
- "disposition": "HOLD_NO_WRITE_TRANSPORT",
+ "disposition": "LOCAL_ONLY / LANDING_HOLD",
  "next_gate": [
   "authenticated push of branch claude/w01-cocivium-front-20261118",
   "HTTP 200 check of 14 URLs from unrestricted egress",
   "3 independent reviews"
- ]
+ ],
+ "session_instance_id": "w01s-61dabd329c41",
+ "cycle_2": {
+  "jobs": [
+   {
+    "job": "C2-J1",
+    "kind": "falsification_fix",
+    "files": {
+     "index.html": "b9b59178a0366d1db3ea03982a9630e80281c4ee7c168ba013505793c105a7fe",
+     "test_w01.py": "88d69c64bf40ec42222d4626ddbd4d28b7d854576bd422766adbd670253a11ec",
+     "TEST_OUTPUT_20261118.txt": "1ae6fcc5abce99de8287cd856972afdbff7d5cc5ba30f3796cb87180abb2f8c4"
+    },
+    "status": "DONE"
+   },
+   {
+    "job": "C2-J2",
+    "kind": "ext_ver_evidence",
+    "files": {
+     "EXT_VER_20261118.log": "6502c0ace56775d66f88c2be0fcc049fbc819380fd7844c38fc3bcdc59a00174",
+     "w01_home_full_20261118.png": "90a28ba999a2aca56586dafc18d453c57f572803b16a344705352c37ba119e39",
+     "w01_home_320_20261118.png": "f5d0b8cbb33300a3248e7caa86492ec3c0ea161fa9b2120381cebdac0fd527cb"
+    },
+    "status": "DONE"
+   }
+  ],
+  "findings": [
+   "a07f154 not reachable from CoCivium main 090c532; candidate-only pins fragile -> fixed",
+   "GitHub blob page is not a direct download -> wording fixed",
+   "ambiguous link text 'Page source' -> fixed",
+   "nav label mismatch -> fixed",
+   "contrast min 10.98:1 body text; no 320px overflow"
+  ],
+  "namespace_note": "Work queue names W01 namespace 'cosites/cocivium'; the W01 brief restricts writes to cosites261118-preview/cocivium-home-w01/. Brief followed; queue is CANDIDATE_NOT_DISPATCHED. Mismatch unresolved.",
+  "candidate_tip_observed": "b1953f5e39990996d8f1a0bd47947294be7edc78 (3 commits after a07f154; none touch W01 path)"
+ },
+ "exstate": "LOCAL_ONLY"
 }
