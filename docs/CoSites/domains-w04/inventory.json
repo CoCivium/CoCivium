@@ -1,0 +1,634 @@
+{
+  "schema": "CoSites.domains-w04.inventory/v1",
+  "worker_id": "W04",
+  "generated_utc": "2026-11-18T17:32:37Z",
+  "sources": {
+    "masterplan": {
+      "uri": "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb)",
+      "commit": "090c532627cd014e6c41355ddd70b90a56cc03ff",
+      "blob": "88d402f6ebf9e060b244ec1f000ef32cf74fc8fb",
+      "rows": 33
+    },
+    "inseed": {
+      "uri": "github:CoCivium/InSeed@1d0964637c68b49ef4274c5e48d034e148f1897a",
+      "files": [
+        "CNAME",
+        "groupfold_CNAME.txt"
+      ]
+    },
+    "directive": "CoSites261118 (coall.org PRIMARY)",
+    "steward_report": {
+      "godaddy_domain_count": 40,
+      "cloudflare_active_zones": [
+        "civium.cc",
+        "cocivia.org",
+        "cocivium.org",
+        "cogbx.org",
+        "entment.org",
+        "inseed.com"
+      ],
+      "verified": false
+    },
+    "hold_inputs": [
+      {
+        "name": "X2 registry.json",
+        "sha256": "unknown",
+        "status": "HOLD: not machine-accessible"
+      },
+      {
+        "name": "CoDomainRegistryReconciliation_R0.json",
+        "sha256_prefix": "666a6b30",
+        "status": "HOLD: not machine-accessible"
+      }
+    ]
+  },
+  "classification_rule": "MasterPlan ACTIVE*->INDEPENDENT, REDIRECT*->REDIRECT, PARK->RESERVED; PRIMARY only where a directive names it (coall.org); off-plan/undecided->HOLD",
+  "observation_limits": "No registrar, WHOIS, DNS or HTTP probe was possible from the worker sandbox; all live-state fields are 'unknown' unless a cited pointer supports them. 'unknown' cloudflare_zone does not mean 'no zone'.",
+  "count_gap": {
+    "reported_godaddy": 40,
+    "named_total": 35,
+    "named_in_masterplan": 33,
+    "named_off_masterplan": [
+      "coall.org",
+      "groupfold.org"
+    ],
+    "unnamed_gap": 5,
+    "statement": "Steward reports 40 GoDaddy domains; 35 are named across all machine-accessible evidence (33 MasterPlan + coall.org + groupfold.org). At least 5 registered domains are unidentified, and it is unverified which named domains are actually in the GoDaddy account (any named domain held elsewhere would widen the gap). Resolution needs the HOLD X2 inputs or a registrar export."
+  },
+  "collisions": [
+    "cocivium.org is 'Canonical public spine' in MasterPlan while directive CoSites261118 names coall.org PRIMARY; steward must state the relationship.",
+    "ballardassociates.com redirect target unresolved (rickpublic.com or inseed.com).",
+    "groupfold.org (InSeed) vs groupbuild.org (MasterPlan): not reconciled."
+  ],
+  "domains": [
+    {
+      "domain": "ballardassociates.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-ballardassociates-com, aura-ballardassociates-com)",
+      "hosting": "unknown",
+      "intended_destination": "unresolved: rickpublic.com or inseed.com",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'ballardassociates.com': bucket='legacy/hold'; action='REDIRECT'; phase='Phase3+ (optional)'; note='Redirect to rickpublic.com or inseed.com (legacy credibility)'"
+      ],
+      "next_action": "steward: resolve ambiguous MasterPlan action/target; verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "beaxa.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-beaxa-com, aura-beaxa-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'beaxa.com': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Name reserve; hold for future product/brand split'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "beaxa.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-beaxa-org, aura-beaxa-org)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'beaxa.org': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Paired with beaxa.com; keep consistent story'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "blabex.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-blabex-com, aura-blabex-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'blabex.com': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Name reserve; avoid squatting risk'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "blabex.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-blabex-org, aura-blabex-org)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'blabex.org': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Paired with blabex.com'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "civium.cc",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "unknown (planned, existence unverified: site-civium-cc, aura-civium-cc)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'civium.cc': bucket='shortlink/QR hub'; action='ACTIVE'; phase='Phase1'; note='Short redirects/QRs into cocivium.org + groupbuild.org'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cocivia.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "unknown (planned, existence unverified: site-cocivia-org, aura-cocivia-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cocivia.org': bucket='CoCivia persona/hybrid framing'; action='ACTIVE'; phase='Phase1'; note='Narrative + concept hub; CoAura for machine-facing persona/spec index'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cocivium.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cocivium-com, aura-cocivium-com)",
+      "hosting": "unknown",
+      "intended_destination": "cocivium.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cocivium.com': bucket='defensive alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to cocivium.org (brand defense)'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cocivium.net",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cocivium-net, aura-cocivium-net)",
+      "hosting": "unknown",
+      "intended_destination": "cocivium.org docs section (provisional; may become ACTIVE docs)",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cocivium.net': bucket='tech/docs alias'; action='REDIRECT (or ACTIVE docs later)'; phase='Phase2'; note='Initially redirect to docs on cocivium.org; later can host infra/docs'"
+      ],
+      "next_action": "steward: resolve ambiguous MasterPlan action/target; verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cocivium.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "unknown (planned, existence unverified: site-cocivium-org, aura-cocivium-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cocivium.org': bucket='primary mission front door'; action='ACTIVE'; phase='Phase1'; note='Canonical public spine'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogbx.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cogbx-com, aura-cogbx-com)",
+      "hosting": "unknown",
+      "intended_destination": "cogbx.org (provisional: 'or chosen canonical')",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogbx.com': bucket='brand/defense for CoGbxNet'; action='REDIRECT'; phase='Phase1'; note='Redirect to cogbx.org (or chosen canonical)'"
+      ],
+      "next_action": "steward: resolve ambiguous MasterPlan action/target; verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogbx.net",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cogbx-net, aura-cogbx-net)",
+      "hosting": "unknown",
+      "intended_destination": "cogbx.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogbx.net': bucket='tech alias'; action='REDIRECT'; phase='Phase2'; note='Redirect to cogbx.org; later host tech endpoints/docs'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogbx.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "unknown (planned, existence unverified: site-cogbx-org, aura-cogbx-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogbx.org': bucket='CoGbxNet / exchange layer concept'; action='ACTIVE (light)'; phase='Phase1'; note='Specs hub; keep minimal but real'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogibber.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cogibber-com, aura-cogibber-com)",
+      "hosting": "unknown",
+      "intended_destination": "cogibber.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogibber.com': bucket='defensive alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to cogibber.org'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogibber.net",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cogibber-net, aura-cogibber-net)",
+      "hosting": "unknown",
+      "intended_destination": "cogibber.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogibber.net': bucket='tech alias'; action='REDIRECT'; phase='Phase2'; note='Redirect to cogibber.org; later can host tooling/docs'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "cogibber.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-cogibber-org, aura-cogibber-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'cogibber.org': bucket='CoGibber specs/indexing rails'; action='ACTIVE (light)'; phase='Phase1'; note='CoAura-first content makes sense here'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "copolitic.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-copolitic-com, aura-copolitic-com)",
+      "hosting": "unknown",
+      "intended_destination": "copolitic.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.com': bucket='defensive alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to copolitic.org'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "copolitic.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-copolitic-org, aura-copolitic-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'copolitic.org': bucket='governance/policy front'; action='ACTIVE (selective)'; phase='Phase1/2'; note='“Adult table” narrative for sponsors/partners'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "coscendence.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-coscendence-com, aura-coscendence-com)",
+      "hosting": "unknown",
+      "intended_destination": "coscendence.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'coscendence.com': bucket='concept alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to coscendence.org'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "coscendence.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-coscendence-org, aura-coscendence-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'coscendence.org': bucket='concept hub (CoScendence)'; action='ACTIVE (light)'; phase='Phase1'; note='Concept page + links into cocivium.org'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "entment.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-entment-com, aura-entment-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'entment.com': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Name reserve; future entertainment/XR-facing angle'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "entment.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "unknown (planned, existence unverified: site-entment-org, aura-entment-org)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'entment.org': bucket='reserved/experimental'; action='PARK'; phase='Phase3+ (optional)'; note='Paired with entment.com'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "godspawn.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-godspawn-com, aura-godspawn-com)",
+      "hosting": "unknown",
+      "intended_destination": "unresolved: godspawn.org or park",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'godspawn.com': bucket='mythos/narrative universe'; action='REDIRECT (or PARK)'; phase='Phase2+ (optional)'; note='Redirect to godspawn.org or park; keep separate from core ops'"
+      ],
+      "next_action": "steward: resolve ambiguous MasterPlan action/target; verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "godspawn.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-godspawn-org, aura-godspawn-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'godspawn.org': bucket='mythos/narrative universe'; action='ACTIVE (light)'; phase='Phase2+ (optional)'; note='Mythos, worldbuilding, recruitment gravity (optional)'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "groupbuild.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-groupbuild-com, aura-groupbuild-com)",
+      "hosting": "unknown",
+      "intended_destination": "groupbuild.org",
+      "classification": "REDIRECT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'groupbuild.com': bucket='product alias'; action='REDIRECT'; phase='Phase1'; note='Redirect to groupbuild.org'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "groupbuild.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-groupbuild-org, aura-groupbuild-org)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'groupbuild.org': bucket='XR community wedge front door'; action='ACTIVE'; phase='Phase1/2'; note='Core Phase2 soft-launch channel'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "inseed.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "cloudflare (steward-reported Active zone implies delegated NS; unverified)",
+      "cloudflare_zone": "active (steward-reported)",
+      "repository": "CoCivium/InSeed (CNAME file) ; planned: site-inseed-com, aura-inseed-com",
+      "hosting": "unknown (GitHub Pages CNAME file present; Pages enablement unverified)",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'inseed.com': bucket='enterprise/government delivery wrapper'; action='ACTIVE (keep ready)'; phase='Phase3+ (but ready earlier)'; note='Human site is sales/cred; CoAura can expose structured offerings'",
+        "steward_report:CoW04.261118:cloudflare_active_zones(unverified)",
+        "github:CoCivium/InSeed@1d0964637c68b49ef4274c5e48d034e148f1897a:CNAME (blob 747424ed2fa2010060c952ede68b7a80bc0deff8) = 'inseed.com'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "opename.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-opename-com, aura-opename-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'opename.com': bucket='identity/naming/reputation reserve'; action='PARK'; phase='Phase2+'; note='Candidate brand for identity/RepTag/CoHalo productization'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "opename.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-opename-org, aura-opename-org)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'opename.org': bucket='identity/naming/reputation reserve'; action='PARK'; phase='Phase2+'; note='Pair with opename.com; choose canonical later'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "rickpublic.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-rickpublic-com, aura-rickpublic-com)",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "INDEPENDENT",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'rickpublic.com': bucket='publishing/outreach'; action='ACTIVE (light)'; phase='Phase1/2'; note='Public writing, updates, recruitment funnel'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "startupsboard.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-startupsboard-com, aura-startupsboard-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'startupsboard.com': bucket='reserved (future)'; action='PARK'; phase='Phase3+'; note='Future product/community directory concept; hold name'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "whyhead.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-whyhead-com, aura-whyhead-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'whyhead.com': bucket='reserved/experimental'; action='PARK'; phase='Phase3+'; note='Name reserve; unclear scope (keep minimal)'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "wihead.com",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown (planned, existence unverified: site-wihead-com, aura-wihead-com)",
+      "hosting": "unknown",
+      "intended_destination": "self (holding page) per MP.CGT.0740 rule 4",
+      "classification": "RESERVED",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'wihead.com': bucket='reserved/experimental'; action='PARK'; phase='Phase3+'; note='Pair with whyhead.com; keep minimal'"
+      ],
+      "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "coall.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "unknown",
+      "hosting": "unknown",
+      "intended_destination": "self",
+      "classification": "PRIMARY",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "directive:CoSites261118 names coall.org PRIMARY",
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb): coall.org absent from 33-row table"
+      ],
+      "next_action": "MasterPlan change-control: add coall.org row (MP.CGT.0800 additive); verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    },
+    {
+      "domain": "groupfold.org",
+      "registrar_evidence": "unknown",
+      "dns_authority": "unknown",
+      "cloudflare_zone": "unknown",
+      "repository": "CoCivium/InSeed (declared in groupfold_CNAME.txt; not a Pages CNAME file)",
+      "hosting": "unknown",
+      "intended_destination": "unknown",
+      "classification": "HOLD",
+      "public_status": "unknown",
+      "expiry_risk": "unknown",
+      "evidence": [
+        "github:CoCivium/InSeed@1d0964637c68b49ef4274c5e48d034e148f1897a:groupfold_CNAME.txt (blob 940ccf7bb0ca8f46cfeeba8d93d8a0702f568799) = 'groupfold.org'",
+        "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb): groupfold.org absent from 33-row table"
+      ],
+      "next_action": "steward: decide purpose/classification; MasterPlan has groupbuild.org, not groupfold.org (possible rename or typo); verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
+    }
+  ]
+}
