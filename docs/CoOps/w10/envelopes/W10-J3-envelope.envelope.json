@@ -6,12 +6,12 @@
   "cycle_id": "c261118-2",
   "dependency_ids": [],
   "disposition": "PREPARED_LOCAL_ONLY",
-  "envelope_sha256": "d18379b0d8e4b30d9f957b825ea6a19321b85fa0b74fc2eeddcdecd045dd38a1",
+  "envelope_sha256": "6034e3acff589c11433426787b007b71e4aa62dca1bf3e863b5e2fcdbbb4c4e3",
   "evidence": [
     {
-      "hash": "13de5c49648f0e8880a53b2021eeb3eb3ea9318e",
+      "hash": "9a647878f683a39d568660f5a867ce610c83be85",
       "type": "git_commit",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e"
+      "uri": "https://github.com/CoCivium/CoCivium@9a647878f683a39d568660f5a867ce610c83be85"
     }
   ],
   "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
@@ -24,39 +24,15 @@
   ],
   "job_id": "W10-J3-envelope",
   "kind": "work",
-  "object_id": "commit:13de5c49648f0e8880a53b2021eeb3eb3ea9318e",
+  "object_id": "commit:9a647878f683a39d568660f5a867ce610c83be85",
   "output_refs": [
     {
-      "sha256_or_commit": "9cfbce89dc575fd0fbe435bf699463d66275933333754e6977ab7989a6daf2b0",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/envelope.cpython-313.pyc"
-    },
-    {
-      "sha256_or_commit": "2fbb8cc3a90c3b697cfbbe649db6242de2a463d1bbd6b0876f25ec4be5546233",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/fanin.cpython-313.pyc"
-    },
-    {
-      "sha256_or_commit": "9425f0fca1080b5193b44b5a8d477a56f09abf9e72c9d458e5a83140bc091f00",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/fixture_repo.cpython-313.pyc"
-    },
-    {
-      "sha256_or_commit": "a9997dcba54351c91b9f3645b05e7dd4ca52fde50194a0f401afea0f11080ad3",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/test_adversarial.cpython-313.pyc"
-    },
-    {
-      "sha256_or_commit": "60ec98e62ae420c9923511f6d039b94b76520f5a76d352d5631f6057343cd08a",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/test_envelope.cpython-313.pyc"
-    },
-    {
-      "sha256_or_commit": "743988ed3934f25b6b9ae7afb9cc10df556501f38537c2ee3a157249b96a5a61",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/__pycache__/test_fanin.cpython-313.pyc"
-    },
-    {
       "sha256_or_commit": "a72b063a880a7ae4ace1cad0cec8ce697c954865b8b97c0a601116488e4fc970",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/envelope.py"
+      "uri": "https://github.com/CoCivium/CoCivium@9a647878f683a39d568660f5a867ce610c83be85:tools/w10_fanin/envelope.py"
     },
     {
       "sha256_or_commit": "bf544cbff5140777f89743d973e8467c58bbc0d2a83fe0eb618e77950d20428b",
-      "uri": "https://github.com/CoCivium/CoCivium@13de5c49648f0e8880a53b2021eeb3eb3ea9318e:tools/w10_fanin/test_envelope.py"
+      "uri": "https://github.com/CoCivium/CoCivium@9a647878f683a39d568660f5a867ce610c83be85:tools/w10_fanin/test_envelope.py"
     }
   ],
   "privacy_class": "public",
@@ -65,7 +41,7 @@
   "schema_version": "CoLanding.Envelope.R0",
   "session_instance_id": "w10-ccr-01MeMzzx",
   "successor_job_ids": [
-    "W10-J5-directory-index"
+    "W10-J4-self-landing"
   ],
   "tests": [
     "41/41 OK across test_envelope, test_fanin, test_adversarial"

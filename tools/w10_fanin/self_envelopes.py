@@ -28,7 +28,13 @@ JOBS = [
      ["W10-J3-envelope"], [(BASE, "docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md")]),
     ("W10-J3-envelope", "c261118-2", "W10 J3", None,
      ["41/41 OK across test_envelope, test_fanin, test_adversarial"], "PREPARED_LOCAL_ONLY",
-     ["W10-J5-directory-index"], [QUEUE_REF]),
+     ["W10-J4-self-landing"], [QUEUE_REF]),
+    ("W10-J4-self-landing", "c261118-2", "W10 J4", None,
+     ["41/41 OK; self-envelopes valid/PREPARED; GitHub readback COMMIT_NOT_FOUND"],
+     "PREPARED_LOCAL_ONLY", ["W10-J5-directory-index"], [QUEUE_REF]),
+    ("W10-J5-directory-index", "c261118-2", "W10 J5", None,
+     ["48/48 OK; live read-only scan of 3 repos"], "PREPARED_LOCAL_ONLY",
+     ["W10-J6-independent-readback"], [QUEUE_REF]),
 ]
 
 
@@ -49,7 +55,7 @@ def main(out_dir):
     for job, cycle, prefix, utc, tests, disp, succ, inputs in JOBS:
         sha, iso = commit_for(prefix)
         parent = git("rev-parse", sha + "^").decode().strip()
-        files = git("diff", "--name-only", parent, sha).decode().split()
+        files = git("diff", "--name-only", "--diff-filter=AMR", parent, sha).decode().split()
         outs = [{"uri": "%s@%s:%s" % (REPO, sha, f),
                  "sha256_or_commit": fanin.sha256_hex(git("show", "%s:%s" % (sha, f)))}
                 for f in sorted(files)]

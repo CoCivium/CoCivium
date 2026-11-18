@@ -1,0 +1,58 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-2",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "f231f587b89f95830e574ea9f6fa81f9e5f4b2f331351e27140af7e38255a3a8",
+  "evidence": [
+    {
+      "hash": "973fffb5b43c08caaf037771592a966984f34b27",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@973fffb5b43c08caaf037771592a966984f34b27"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "ab5b8ab6052f2a9b170a4ba70a10a07da72260940104019a6ce371fcf972ca79",
+  "input_refs": [
+    {
+      "sha256_or_commit": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+      "uri": "https://github.com/CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    }
+  ],
+  "job_id": "W10-J5-directory-index",
+  "kind": "work",
+  "object_id": "commit:973fffb5b43c08caaf037771592a966984f34b27",
+  "output_refs": [
+    {
+      "sha256_or_commit": "3c8b7f9f5031290688f7fb9b6124cc8a79032cfeda5e6f41c9416d3e50d27b68",
+      "uri": "https://github.com/CoCivium/CoCivium@973fffb5b43c08caaf037771592a966984f34b27:docs/CoOps/w10/W10_DIRECTORY_R0.md"
+    },
+    {
+      "sha256_or_commit": "37785265961176e5c1f2de3997456b293cb8663055b92952d23d1bcf65f2c5fb",
+      "uri": "https://github.com/CoCivium/CoCivium@973fffb5b43c08caaf037771592a966984f34b27:docs/CoOps/w10/W10_DIRECTORY_SNAPSHOT_20261118.json"
+    },
+    {
+      "sha256_or_commit": "df539ab136e9edc03072f49ac3e558a06a7a6d8f4bcac26f71954b7b5409a927",
+      "uri": "https://github.com/CoCivium/CoCivium@973fffb5b43c08caaf037771592a966984f34b27:tools/w10_fanin/directory.py"
+    },
+    {
+      "sha256_or_commit": "2761eca3f6de88085a91fc3e5c85b7895b40c6aee39cd2bb2420dc9f63b7a935",
+      "uri": "https://github.com/CoCivium/CoCivium@973fffb5b43c08caaf037771592a966984f34b27:tools/w10_fanin/test_directory.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-18T20:15:48Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J6-independent-readback"
+  ],
+  "tests": [
+    "48/48 OK; live read-only scan of 3 repos"
+  ],
+  "worker_id": "W10"
+}

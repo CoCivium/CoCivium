@@ -1,0 +1,70 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-2",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "92a8ce61e2c995ef7a10043544b676cc41f1ccb524ea5a3ff649647ab451e3b0",
+  "evidence": [
+    {
+      "hash": "a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "cb6f18724f7c93e7bbea141083dfa8d1d3e387094262ad0df50e4c48cc7d5765",
+  "input_refs": [
+    {
+      "sha256_or_commit": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+      "uri": "https://github.com/CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    }
+  ],
+  "job_id": "W10-J4-self-landing",
+  "kind": "work",
+  "object_id": "commit:a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4",
+  "output_refs": [
+    {
+      "sha256_or_commit": "55527d43824eb6da6f84053d43d641ae1ad56728e4ab9b9164f751171b87f692",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/W10_ENVELOPE_R0.md"
+    },
+    {
+      "sha256_or_commit": "d6ee87c2a6fb656c5f79eceb150cf6bb9d8b2942b7a832dc6a1112a9f15f94d6",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/W10_FANIN_R0.md"
+    },
+    {
+      "sha256_or_commit": "c8caab79e82da7efc9de68fe4a31b2ab472102d1734df6172297310f03edf71f",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/W10_RESTART_MANIFEST_R0.json"
+    },
+    {
+      "sha256_or_commit": "c1c7523b8cb379f37e3d2369b20a137b92ef802b4f11c8e4e4a83e6341b9e512",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/envelopes/W10-J1-fanin-r0.envelope.json"
+    },
+    {
+      "sha256_or_commit": "76c27ae4304bca040e90e999a411a8275ce1e032bd9448889b60d4db99e7e4d7",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/envelopes/W10-J2-hardening.envelope.json"
+    },
+    {
+      "sha256_or_commit": "9d7d78f4c23cc3b158e1de97f4af825212980a1b9296767f93398d8bdb6490a7",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:docs/CoOps/w10/envelopes/W10-J3-envelope.envelope.json"
+    },
+    {
+      "sha256_or_commit": "58f80b4116fb70bfc76db251b2c0f540dbeef3f406188b3b357116d5d676ddf4",
+      "uri": "https://github.com/CoCivium/CoCivium@a8ded1f69f9fcc1fded10845f7f6c43ffc3111f4:tools/w10_fanin/self_envelopes.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-18T20:13:46Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J5-directory-index"
+  ],
+  "tests": [
+    "41/41 OK; self-envelopes valid/PREPARED; GitHub readback COMMIT_NOT_FOUND"
+  ],
+  "worker_id": "W10"
+}
