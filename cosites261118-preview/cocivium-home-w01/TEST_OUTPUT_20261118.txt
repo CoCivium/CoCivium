@@ -1,0 +1,14 @@
+# test_w01.py run 2026-11-18T17:37:14Z, Python 3.13.18, live cat-file against CoCivium@a07f154 CoAcademy@615b0e9 CoPolitic-site@0fb29d9 InSeed@1d09646
+test_every_href_resolves (__main__.W01FrontDoor.test_every_href_resolves) ... ok
+test_exactly_one_h1 (__main__.W01FrontDoor.test_exactly_one_h1) ... ok
+test_explore_the_idea_is_a_link (__main__.W01FrontDoor.test_explore_the_idea_is_a_link) ... ok
+test_has_links (__main__.W01FrontDoor.test_has_links) ... ok
+test_live_cat_file_when_available (__main__.W01FrontDoor.test_live_cat_file_when_available) ... ok
+test_no_script_form_or_analytics (__main__.W01FrontDoor.test_no_script_form_or_analytics) ... ok
+test_reaches_each_required_source (__main__.W01FrontDoor.test_reaches_each_required_source) ... ok
+test_status_note_present (__main__.W01FrontDoor.test_status_note_present) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.031s
+
+OK

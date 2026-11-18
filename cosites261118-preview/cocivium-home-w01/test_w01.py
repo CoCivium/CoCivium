@@ -1,0 +1,140 @@
+"""W01 front-door checks (stdlib unittest only).
+
+Run: python3 cosites261118-preview/cocivium-home-w01/test_w01.py
+
+Every external href must be a commit-pinned GitHub blob URL whose
+(repo, commit, path) appears in VERIFIED below. Each entry was checked
+with `git cat-file -e <commit>:<path>` on 2026-11-18. If the environment
+variable W01_GIT_DIRS is set (e.g. "CoCivium=/x/CoCivium/.git,CoAcademy=/x/CoAcademy.git"),
+the test re-runs `git cat-file -e` live for every repo listed there.
+"""
+import os
+import re
+import subprocess
+import unittest
+from html.parser import HTMLParser
+from pathlib import Path
+
+PAGE = Path(__file__).with_name("index.html")
+
+COCIVIUM = "a07f1544f83ccf13fad224328558fe77a176223b"
+COACADEMY = "615b0e99ad4fb9ad2f126d71be0d57da82f98937"
+COPOLITIC = "0fb29d921fb95b1d2aad055dbac792d0139086a1"
+INSEED = "1d0964637c68b49ef4274c5e48d034e148f1897a"
+
+VERIFIED = {
+    ("CoCivium", COCIVIUM, "README.md"),
+    ("CoCivium", COCIVIUM, "START_HERE.md"),
+    ("CoCivium", COCIVIUM, "docs/Onramp/COCIVIA_FIRST_USE_R0.md"),
+    ("CoCivium", COCIVIUM, "examples/coprecursor/README.md"),
+    ("CoCivium", COCIVIUM, "examples/coprecursor/index.html"),
+    ("CoCivium", COCIVIUM, "CONTRIBUTING.md"),
+    ("CoCivium", COCIVIUM, "SECURITY.md"),
+    ("CoAcademy", COACADEMY, "docs/relay/README.md"),
+    ("CoAcademy", COACADEMY, "docs/relay/index.html"),
+    ("CoAcademy", COACADEMY, "docs/civic-integrity/index.html"),
+    ("CoAcademy", COACADEMY, "docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md"),
+    ("CoAcademy", COACADEMY, "docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md"),
+    ("CoPolitic-site", COPOLITIC, "README.md"),
+    ("InSeed", INSEED, "README.md"),
+}
+
+BLOB = re.compile(r"^https://github\.com/CoCivium/([A-Za-z0-9_.-]+)/blob/([0-9a-f]{40})/(.+)$")
+
+
+class _Scan(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs, self.ids, self.tags, self.links = [], set(), [], []
+        self._a = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        self.tags.append(tag)
+        if a.get("id"):
+            self.ids.add(a["id"])
+        if "href" in a and tag == "a":
+            self.hrefs.append(a["href"])
+            self._a = [a["href"], ""]
+        elif "href" in a:
+            self.hrefs.append(a["href"])
+
+    def handle_data(self, data):
+        if self._a is not None:
+            self._a[1] += data
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._a is not None:
+            self.links.append(tuple(self._a))
+            self._a = None
+
+
+def scan():
+    s = _Scan()
+    s.feed(PAGE.read_text(encoding="utf-8"))
+    return s
+
+
+class W01FrontDoor(unittest.TestCase):
+    def setUp(self):
+        self.s = scan()
+        self.html = PAGE.read_text(encoding="utf-8")
+
+    def test_has_links(self):
+        self.assertGreaterEqual(len(self.s.hrefs), 10)
+
+    def test_every_href_resolves(self):
+        for href in self.s.hrefs:
+            with self.subTest(href=href):
+                if href.startswith("#"):
+                    self.assertIn(href[1:], self.s.ids, "in-page anchor target missing")
+                    continue
+                m = BLOB.match(href)
+                self.assertIsNotNone(m, "not a commit-pinned CoCivium blob URL")
+                self.assertIn(m.groups(), VERIFIED, "path not in verified set")
+
+    def test_explore_the_idea_is_a_link(self):
+        texts = {t.strip(): h for h, t in self.s.links}
+        self.assertIn("Explore the idea", texts)
+        self.assertEqual(texts["Explore the idea"], "#explore")
+
+    def test_reaches_each_required_source(self):
+        repos = {BLOB.match(h).group(1) for h in self.s.hrefs if BLOB.match(h)}
+        self.assertTrue({"CoCivium", "CoAcademy", "CoPolitic-site", "InSeed"} <= repos)
+        paths = {BLOB.match(h).group(3) for h in self.s.hrefs if BLOB.match(h)}
+        self.assertTrue(any(p.startswith("docs/relay/") for p in paths))
+        self.assertTrue(any(p.startswith("docs/civic-integrity/") for p in paths))
+
+    def test_no_script_form_or_analytics(self):
+        low = self.html.lower()
+        self.assertNotIn("script", self.s.tags)
+        self.assertNotIn("<script", low)
+        self.assertNotIn("form", self.s.tags)
+        self.assertNotIn("iframe", self.s.tags)
+        self.assertNotRegex(low, r"\bon[a-z]+\s*=")
+        for marker in ("google-analytics", "googletagmanager", "gtag(", "plausible", "matomo", "javascript:"):
+            self.assertNotIn(marker, low)
+
+    def test_exactly_one_h1(self):
+        self.assertEqual(self.s.tags.count("h1"), 1)
+
+    def test_status_note_present(self):
+        self.assertIn("NOT PUBLICLY DEPLOYED", self.html)
+        self.assertIn("status", self.s.ids)
+        self.assertIn("noindex", self.html)
+
+    def test_live_cat_file_when_available(self):
+        spec = os.environ.get("W01_GIT_DIRS", "")
+        dirs = dict(p.split("=", 1) for p in spec.split(",") if "=" in p)
+        if not dirs:
+            self.skipTest("W01_GIT_DIRS not set; VERIFIED manifest used")
+        for repo, sha, path in sorted(VERIFIED):
+            if repo not in dirs:
+                continue
+            with self.subTest(repo=repo, path=path):
+                r = subprocess.run(["git", "--git-dir", dirs[repo], "cat-file", "-e", f"{sha}:{path}"])
+                self.assertEqual(r.returncode, 0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
