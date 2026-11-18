@@ -1,0 +1,47 @@
+{
+ "worker_id": "W01",
+ "utc": "2026-11-18T17:40:08Z",
+ "source": {
+  "repo": "CoCivium/CoCivium",
+  "commit": "a07f1544f83ccf13fad224328558fe77a176223b",
+  "path": "cosites261118-preview/cocivium-home-r0/index.html",
+  "blob": "cc4d437f3680942fbf949e4a7d667d6daf16025e"
+ },
+ "jobs": [
+  {
+   "job": "J1 linked front door",
+   "files": {
+    "index.html": "c5b901523232275aeeaaaab63f78b6cc601f86e15c2a312b6a91679fe639c4dc"
+   },
+   "status": "DONE"
+  },
+  {
+   "job": "J2 unittest",
+   "files": {
+    "test_w01.py": "89239357228e032977dc06685d97ad1cd42d3bdac897cfabd74cf72cccff4a6b",
+    "TEST_OUTPUT_20261118.txt": "87a50156d3fc579563c7af6be2ae2b55c797feac38ca06384cb66201052f7c60"
+   },
+   "status": "PASS 8/8 (live cat-file)"
+  },
+  {
+   "job": "J3 EXT_VER url",
+   "files": {
+    "EXT_VER_20261118.log": "f2e2b00d9c81ec3d075b51ca5f0a5e622d9c8d52396714fb86b98c5dd784de52"
+   },
+   "status": "HOLD: HTTP_NOT_VERIFIED (egress blocked); git cat-file 14/14 OK"
+  },
+  {
+   "job": "J4 EXT_VER shot",
+   "files": {
+    "w01_home_full_20261118.png": "a4cda389a6f4bab9ca562d097c3078493537a9da1875912184ff8b3ed3ad17dd"
+   },
+   "status": "DONE headless Chrome, JS off, network off, 22 anchors rendered"
+  }
+ ],
+ "disposition": "HOLD_NO_WRITE_TRANSPORT",
+ "next_gate": [
+  "authenticated push of branch claude/w01-cocivium-front-20261118",
+  "HTTP 200 check of 14 URLs from unrestricted egress",
+  "3 independent reviews"
+ ]
+}

@@ -1,0 +1,31 @@
+# EXT_VER link check 2026-11-18T17:39:12Z via curl -sIL (proxy egress)
+403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md
+403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md
+403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/index.html
+403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/README.md
+403 https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/index.html
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/CONTRIBUTING.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/README.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/SECURITY.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/START_HERE.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/docs/Onramp/COCIVIA_FIRST_USE_R0.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/examples/coprecursor/README.md
+403 https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/examples/coprecursor/index.html
+403 https://github.com/CoCivium/CoPolitic-site/blob/0fb29d921fb95b1d2aad055dbac792d0139086a1/README.md
+403 https://github.com/CoCivium/InSeed/blob/1d0964637c68b49ef4274c5e48d034e148f1897a/README.md
+# RESULT: HTTP_NOT_VERIFIED. Shell proxy returned 403 for all 14 github.com web URLs; WebFetch refused them (URL_NOT_ON_ALLOWLIST). The 403s mean the proxy blocked the requests. They say nothing about whether the links work.
+# Git-object verification (git cat-file -e) passed for all 14 commit:path pairs:
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:README.md
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:START_HERE.md
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:docs/Onramp/COCIVIA_FIRST_USE_R0.md
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:examples/coprecursor/README.md
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:examples/coprecursor/index.html
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:CONTRIBUTING.md
+OK   CoCivium/.git a07f1544f83ccf13fad224328558fe77a176223b:SECURITY.md
+OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/relay/README.md
+OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/relay/index.html
+OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/index.html
+OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md
+OK   CoAcademy.git 615b0e99ad4fb9ad2f126d71be0d57da82f98937:docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md
+OK   CoPolitic-site.git 0fb29d921fb95b1d2aad055dbac792d0139086a1:README.md
+OK   InSeed.git 1d0964637c68b49ef4274c5e48d034e148f1897a:README.md
