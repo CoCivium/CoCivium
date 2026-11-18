@@ -403,19 +403,27 @@ def merge(items, resolver, min_independent=DEFAULT_MIN_INDEPENDENT):
     # 1. normalize and collapse exact duplicates
     unique = {}
     rejected = []
-    for label, raw in items:
+    for item in items:
+        # (label, raw) or (label, raw, meta); meta carries contract_gaps/extra_fields
+        # from an earlier ledger so a re-merge loses nothing (replay-safe).
+        label, raw = item[0], item[1]
+        meta = item[2] if len(item) > 2 and isinstance(item[2], dict) else {}
         if not isinstance(raw, dict):
             rejected.append(label)
             continue
         rec, gaps, extras = normalize_receipt(raw)
         rid = sha256_hex(canon(rec))
         u = unique.setdefault(rid, {"receipt_id": rid, "receipt": rec,
-                                    "contract_gaps": gaps, "extra_fields": extras,
-                                    "occurrences": []})
-        u["occurrences"].append(label)
+                                    "contract_gaps": set(), "extra_fields": set(),
+                                    "occurrences": set()})
+        u["contract_gaps"].update(gaps, meta.get("contract_gaps", ()))
+        u["extra_fields"].update(extras, meta.get("extra_fields", ()))
+        u["occurrences"].add(label)
     recs = [unique[k] for k in sorted(unique)]
     for r in recs:
-        r["occurrences"].sort()
+        r["occurrences"] = sorted(r["occurrences"])
+        r["contract_gaps"] = [f for f in FIELDS if f in r["contract_gaps"]]
+        r["extra_fields"] = sorted(r["extra_fields"])
         r["verification"] = verify(r["receipt"], resolver)
 
     # 2. stale/fork analysis per scope, verified receipts only
