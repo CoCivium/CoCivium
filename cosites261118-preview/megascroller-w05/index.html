@@ -21,8 +21,9 @@
   body {
     margin: 0; background: var(--paper); color: var(--ink);
     font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    overflow-wrap: anywhere;
+    overflow-wrap: break-word; hyphens: auto;
   }
+  code, .src { overflow-wrap: anywhere; }
   main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1rem; }
   h1 { font-size: 1.75rem; line-height: 1.25; margin: 1.25rem 0 .5rem; }
   h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
@@ -73,6 +74,13 @@
   figcaption { font-size: .9rem; color: var(--muted); }
   table { border-collapse: collapse; width: 100%; font-size: .9rem; }
   th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); padding: .35rem .25rem; }
+  /* Narrow or enlarged-text screens: stack table rows instead of overflowing. em-based, so it tracks the user's text size. */
+  @media (max-width: 34em) {
+    table, thead, tbody, tr, th, td, caption { display: block; width: auto; }
+    thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    tr { border-bottom: 1px solid var(--rule); padding: .35rem 0; }
+    th, td { border: 0; padding: .15rem 0; }
+  }
   footer { margin: 3rem auto 2rem; font-size: .9rem; color: var(--muted); }
 
   /* Motion only for people who have not asked for reduced motion. */
@@ -90,7 +98,7 @@
 <a class="skip" href="#content">Skip to content</a>
 
 <header>
-  <h1>Golden Braid and the CoF2B+ release rail: a MegaScroller prototype</h1>
+  <h1>Golden Braid and the CoF2B+ release rail: a Mega&shy;Scroller prototype</h1>
   <p class="status" role="note"><strong>Candidate prototype.</strong> Placeholder content quoted from two
     CoCivium source documents that are themselves marked candidate, not canon, not validated and not public.
     Nothing here is a release, an endorsement or evidence that any experiment has run.</p>

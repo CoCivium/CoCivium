@@ -39,12 +39,20 @@ blobs are unavailable). Ten negative fixtures confirm each checker fails on bad 
 disclosures closed and with all open. Keyboard: Tab reaches the first summary after the skip link and
 contents links; Enter and Space both toggle it.
 
+Cycle 2 (axe-core 4.14.1 injected by the harness only, all disclosures open, rule tags wcag2a/aa,
+wcag21a/aa, wcag22aa, best-practice): 0 violations and 0 incomplete in light, dark and emulated
+forced-colors at 320px and 1280px (45 rules passing in each). Root text at 200% at 320px: no
+horizontal overflow (scrollWidth 320). Fixes made in this cycle: headings and prose now hyphenate
+instead of breaking mid-word, and tables stack below 34em (em-based, so it tracks the user's text
+size). These are emulated checks; they do not replace the manual ones below.
+
 ## Manual checks not run
 
 - Screen readers: NVDA + Firefox, JAWS + Chrome, VoiceOver on macOS and iOS, TalkBack on Android
   (announcement of expanded/collapsed state, table and blockquote navigation, the SVG alt text).
-- Real mobile devices at 320px and with OS text size at 200%; browser zoom to 400% on desktop (WCAG 1.4.10).
-- Windows High Contrast / forced-colors mode, and dark mode contrast measured with a tool.
+- Real mobile devices at 320px and with OS text size at 200%; real browser zoom to 400% on desktop
+  (emulated only).
+- Windows High Contrast on real hardware and user-chosen themes (forced-colors only emulated).
 - Real OS reduced-motion setting toggled on a device (only emulated here).
 - Fragment links into closed `<details>` (auto-expand support varies by browser).
 - Print output (`::details-content` rule is progressive; older browsers may print closed sections closed).
