@@ -1,0 +1,40 @@
+{
+  "disposition": "DRAIN_SOURCE",
+  "drain_utc": "2026-11-18T17:40:00Z",
+  "expected": "HOLD:R1",
+  "nonclaims": [
+    "LANDED_NE_PICKED_UP",
+    "LANDED_NE_INTEGRATED",
+    "BRANCH_NE_MAIN"
+  ],
+  "note": "SYNTHETIC EXAMPLE; identities and refs are illustrative, not evidence of a landing",
+  "object": {
+    "bytes": 59,
+    "id": "sha256:560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
+    "path": "canary/w08-20261118T173000Z.txt",
+    "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
+  },
+  "readback": {
+    "read_utc": "2026-11-18T17:31:00Z",
+    "reader_identity": "claude-w08-reader",
+    "session_id": "S2-w08-readback",
+    "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
+  },
+  "receipt_id": "receipt:w08:reject_d_drain_no_authority",
+  "receiver": {
+    "attested_by": "covault-receiver",
+    "identity": "covault-receiver",
+    "landed_utc": "2026-11-18T17:30:05Z",
+    "landing_ref": "commit:EXAMPLE0000000000000000000000000000000000",
+    "path": "canary/w08-20261118T173000Z.txt",
+    "stored_sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
+    "vault": "CoCivium/CoVault",
+    "write_session_id": "RCV-1"
+  },
+  "schema": "CoVaultReadproof.R0",
+  "sender": {
+    "identity": "claude-w08-sender",
+    "sent_utc": "2026-11-18T17:30:00Z",
+    "session_id": "S1-w08"
+  }
+}
