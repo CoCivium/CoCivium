@@ -4,33 +4,47 @@
   "nonclaims": [
     "LANDED_NE_PICKED_UP",
     "LANDED_NE_INTEGRATED",
-    "BRANCH_NE_MAIN"
+    "BRANCH_NE_MAIN",
+    "SYNTHETIC_NE_EVIDENCE"
   ],
-  "note": "SYNTHETIC EXAMPLE; identities and refs are illustrative, not evidence of a landing",
+  "note": "SYNTHETIC EXAMPLE; identities, refs and attestation are illustrative, not evidence of a landing",
   "object": {
     "bytes": 59,
     "id": "sha256:560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
-    "path": "canary/w08-20261118T173000Z.txt",
+    "path": "canary/w08-20261118T173000Z-S1w08.txt",
     "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
   },
   "readback": {
+    "method": "git_fresh_clone",
     "read_utc": "2026-11-18T17:31:00Z",
-    "reader_identity": "claude-w08-reader",
+    "reader_identity": "covault-auditor",
     "session_id": "S2-w08-readback",
     "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
   },
   "receipt_id": "receipt:w08:reject_a_sender_only",
   "receiver": {
+    "attestation": {
+      "evidence_uri": "synthetic://not-real",
+      "method": "SYNTHETIC_signed_commit",
+      "verified": true,
+      "verifier_identity": "covault-key-registry-verifier"
+    },
     "attested_by": "claude-w08-sender",
     "identity": "claude-w08-sender",
     "landed_utc": "2026-11-18T17:30:05Z",
-    "landing_ref": "self-reported",
-    "path": "canary/w08-20261118T173000Z.txt",
+    "landing_ref": {
+      "blob": "291c0aba6d0c0cc2439247d441222604e13ca0da",
+      "commit": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "kind": "git",
+      "path": "canary/w08-20261118T173000Z-S1w08.txt",
+      "repo": "CoCivium/CoVault"
+    },
+    "path": "canary/w08-20261118T173000Z-S1w08.txt",
     "stored_sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
     "vault": "CoCivium/CoVault",
     "write_session_id": "S1-w08"
   },
-  "schema": "CoVaultReadproof.R0",
+  "schema": "CoVaultReadproof.R1",
   "sender": {
     "identity": "claude-w08-sender",
     "sent_utc": "2026-11-18T17:30:00Z",
