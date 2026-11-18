@@ -1,0 +1,64 @@
+# W01 C3 test run 2026-11-18T20:11:22Z, Python 3.13.18
+# env: W01_GIT_DIRS live clones of CoCivium, CoAcademy, CoPolitic-site, InSeed; W01_DEFAULT_REFS origin default branches fetched 2026-11-18T20:11:22Z
+## test_w01.py (stdlib)
+test_document_basics (__main__.W01FrontDoor.test_document_basics) ... ok
+test_every_href_resolves (__main__.W01FrontDoor.test_every_href_resolves) ... ok
+test_exactly_one_h1 (__main__.W01FrontDoor.test_exactly_one_h1) ... ok
+test_explore_the_idea_is_a_link (__main__.W01FrontDoor.test_explore_the_idea_is_a_link) ... ok
+test_has_links (__main__.W01FrontDoor.test_has_links) ... ok
+test_link_target_size_css (__main__.W01FrontDoor.test_link_target_size_css) ... ok
+test_link_text_is_meaningful_and_unique (__main__.W01FrontDoor.test_link_text_is_meaningful_and_unique) ... ok
+test_live_cat_file_when_available (__main__.W01FrontDoor.test_live_cat_file_when_available) ... ok
+test_nav_labels_match_headings (__main__.W01FrontDoor.test_nav_labels_match_headings) ... ok
+test_no_script_form_or_analytics (__main__.W01FrontDoor.test_no_script_form_or_analytics) ... ok
+test_pins_on_default_branch_when_available (__main__.W01FrontDoor.test_pins_on_default_branch_when_available) ... ok
+test_reaches_each_required_source (__main__.W01FrontDoor.test_reaches_each_required_source) ... ok
+test_status_note_present (__main__.W01FrontDoor.test_status_note_present) ... ok
+test_text_contrast_wcag_aa (__main__.W01FrontDoor.test_text_contrast_wcag_aa) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.049s
+
+OK
+## test_w01_render.py (Playwright 1.63.0, Google Chrome for Testing 153.0.8010.12 )
+test_anchors_and_names (__main__.W01Rendered.test_anchors_and_names) ... ok
+test_external_links_commit_pinned (__main__.W01Rendered.test_external_links_commit_pinned) ... ok
+test_heading_levels_do_not_skip (__main__.W01Rendered.test_heading_levels_do_not_skip) ... ok
+test_keyboard_reaches_every_link_with_visible_focus (__main__.W01Rendered.test_keyboard_reaches_every_link_with_visible_focus) ... ok
+test_mobile_link_targets_at_least_24px (__main__.W01Rendered.test_mobile_link_targets_at_least_24px) ... ok
+test_no_horizontal_overflow (__main__.W01Rendered.test_no_horizontal_overflow) ... ok
+test_rendered_contrast_aa (__main__.W01Rendered.test_rendered_contrast_aa) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.229s
+
+OK
+## falsifier discrimination (same render suite, W01_PAGE override)
+### W01-C2 blob 1fa217a6854e477f0f481bb624d005556fcd09ed
+FAIL: test_mobile_link_targets_at_least_24px (name='Explore the idea')
+FAIL: test_mobile_link_targets_at_least_24px (name='How the work evolves')
+FAIL: test_mobile_link_targets_at_least_24px (name='What we are testing')
+FAIL: test_mobile_link_targets_at_least_24px (name='Related work')
+FAIL: test_mobile_link_targets_at_least_24px (name='Read critically')
+FAIL: test_mobile_link_targets_at_least_24px (name='First-use guide')
+FAIL: test_mobile_link_targets_at_least_24px (name='CoPreCursor+ demonstration')
+FAIL: test_mobile_link_targets_at_least_24px (name='single HTML file')
+FAIL: test_mobile_link_targets_at_least_24px (name='CoRelay R0')
+FAIL: test_mobile_link_targets_at_least_24px (name='Civic Integrity Support R0')
+FAIL: test_mobile_link_targets_at_least_24px (name='reviewer brief')
+FAIL: test_mobile_link_targets_at_least_24px (name='evidence protocol')
+FAIL: test_mobile_link_targets_at_least_24px (name='InSeed')
+FAIL: test_mobile_link_targets_at_least_24px (name='CoPolitic')
+FAIL: test_mobile_link_targets_at_least_24px (name='contributing guide')
+FAIL: test_mobile_link_targets_at_least_24px (name='security policy')
+FAIL: test_mobile_link_targets_at_least_24px (name='Back to top')
+Ran 7 tests in 1.253s
+FAILED (failures=17)
+### R1 blob ce97f53e7c28791319f7bca369c26fcac3ba7f36
+FAIL: test_external_links_commit_pinned (href='https://github.com/CoCivium/CoCivium/blob/candidate/copre-cof2b-release-rail-20261118/docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md')
+FAIL: test_external_links_commit_pinned (href='https://github.com/CoCivium/CoCivium/blob/candidate/copre-cof2b-release-rail-20261118/docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json')
+FAIL: test_external_links_commit_pinned (href='https://github.com/CoCivium/CoCivium/blob/candidate/copre-cof2b-release-rail-20261118/docs/CoTheoryAll/GOLDEN_BRAID_COF2B_COB2F_R0.md')
+FAIL: test_mobile_link_targets_at_least_24px (name='Ten-worker candidate work queue')
+FAIL: test_mobile_link_targets_at_least_24px (name='CoF2B / CoB2F research candidate')
+Ran 7 tests in 0.987s
+FAILED (failures=5)

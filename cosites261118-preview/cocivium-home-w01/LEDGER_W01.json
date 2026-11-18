@@ -1,6 +1,6 @@
 {
  "worker_id": "W01",
- "utc": "2026-11-18T17:58:03Z",
+ "utc": "2026-11-18T20:12:24Z",
  "source": {
   "repo": "CoCivium/CoCivium",
   "commit": "a07f1544f83ccf13fad224328558fe77a176223b",
@@ -78,5 +78,52 @@
   "namespace_note": "Work queue names W01 namespace 'cosites/cocivium'; the W01 brief restricts writes to cosites261118-preview/cocivium-home-w01/. Brief followed; queue is CANDIDATE_NOT_DISPATCHED. Mismatch unresolved.",
   "candidate_tip_observed": "b1953f5e39990996d8f1a0bd47947294be7edc78 (3 commits after a07f154; none touch W01 path)"
  },
- "exstate": "LOCAL_ONLY"
+ "exstate": "LOCAL_ONLY",
+ "cycle_3": {
+  "jobs": [
+   {
+    "job": "C3-J1",
+    "kind": "falsification_audit",
+    "files": {
+     "test_w01_render.py": "e610e1a7877a1795686356b88987138e79c2a72b15a70c7d1108a9ec1b559583",
+     "FALSIFY_C3_R1_VS_W01.md": "ce7ab55b75833386add170371ffaac82eca012c1bedda30f3ee5019b5e52bf93",
+     "r1_home_375_audit_20261118.png": "6593fb84090fb3002ffc45f1f86d3b5a0b28b556e0b0ab4d0b3d038c51ebaa01"
+    },
+    "status": "DONE",
+    "envelope_sha256": "792b9d29b440cb9a7c9872fd31a5473dd64873b860fdba61454285a2206259d8"
+   },
+   {
+    "job": "C3-J2",
+    "kind": "falsification_fix",
+    "files": {
+     "index.html": "4c26b22c5ea6f19a04cf13a54a495a3b06108f76bb8e2372001da2afc9833137",
+     "test_w01.py": "a5f6f5031b8eae71cdfc8ed1a1b61cf4f916623e9398a3e6b7367fa25a5dc9ad",
+     "TEST_OUTPUT_C3_20261118.txt": "8fc4d52199128b3cfd21ec18157179d5546a652545ec6f732c7976a2f323d708",
+     "w01_home_375_c3_20261118.png": "b036fd84b80bc0cc5176d0160ee0ad2be31b1bbd27c2dc5cf648c599c189939e"
+    },
+    "status": "DONE",
+    "envelope_sha256": "821d16b32f8ed43d8501bff138b294ad54e2e0a703b8d68b323a406e8b4ec6c0"
+   },
+   {
+    "job": "C3-J3",
+    "kind": "restart_manifest",
+    "files": {
+     "RESTART_W01.md": "6eefbd271a8e7fa65954f852f9da377b4f361b5ec1ab57416c66826b0951b886"
+    },
+    "status": "DONE",
+    "envelope_sha256": "3f69d11b0dc655ff2895f53df0076c0c12387fc2e983949564cbab1f7b8858dd"
+   }
+  ],
+  "findings": [
+   "W01-C2: 17 mobile links <24px -> fixed",
+   "R1: 3/3 external links on mutable branch ref; 2 mobile links <24px; no paths to CoAcademy/InSeed/CoPolitic",
+   "R1 strengths to preserve: header nav, method list, unproven-claims list, role=note status"
+  ],
+  "backlog": [
+   "C4-J1 push+readback (blocked: auth)",
+   "C4-J2 R2 synthesis prototype (namespace confirm)",
+   "C4-J3 reusable render checker for InSeed/CoPolitic (offer only)",
+   "C4-J4 HTTP 200 check (blocked: egress)"
+  ]
+ }
 }

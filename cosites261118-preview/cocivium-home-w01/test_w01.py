@@ -164,6 +164,12 @@ class W01FrontDoor(unittest.TestCase):
                 self.assertIn(fg, self.html)
                 self.assertGreaterEqual(ratio(fg, back), 4.5)
 
+    def test_link_target_size_css(self):
+        # Falsifier C3-J1 (2026-11-18): at 375px, 17 links rendered under 24px tall (WCAG 2.5.8).
+        # Rendered check lives in test_w01_render.py; this guards the CSS fix with stdlib only.
+        self.assertIn("main a:not(.cta){padding:3px 0}", self.html)
+        self.assertIn("nav a{display:inline-block;min-height:24px;min-width:24px}", self.html)
+
     def test_pins_on_default_branch_when_available(self):
         # Falsifier found 2026-11-18: commit a07f154 exists only on a candidate branch,
         # so links pinned to it would break if that branch were deleted. Pins must be

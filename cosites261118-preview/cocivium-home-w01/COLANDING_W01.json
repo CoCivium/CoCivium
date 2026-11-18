@@ -288,5 +288,238 @@
   "privacy_class": "public_candidate",
   "note": "git-object + screenshot evidence; HTTP not verified",
   "envelope_sha256": "01657958c212b4481a17e42ca126183559db0c0a081f7e40a002a8293c169ee9"
+ },
+ {
+  "schema_version": "CoLanding.Envelope.R0",
+  "worker_id": "W01",
+  "session_instance_id": "w01s-61dabd329c41",
+  "cycle_id": "C3",
+  "job_id": "C3-J1",
+  "attempt_id": 1,
+  "object_id": "W01:C3-J1:30d2afc1306da6d2",
+  "kind": "falsification_audit",
+  "input_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/cosites261118-preview/cocivium-home-r0/index.html",
+    "sha256_or_commit": "git-blob:cc4d437f3680942fbf949e4a7d667d6daf16025e"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/tree/090c532627cd014e6c41355ddd70b90a56cc03ff",
+    "sha256_or_commit": "090c532627cd014e6c41355ddd70b90a56cc03ff"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoAcademy/tree/615b0e99ad4fb9ad2f126d71be0d57da82f98937",
+    "sha256_or_commit": "615b0e99ad4fb9ad2f126d71be0d57da82f98937"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoPolitic-site/tree/0fb29d921fb95b1d2aad055dbac792d0139086a1",
+    "sha256_or_commit": "0fb29d921fb95b1d2aad055dbac792d0139086a1"
+   },
+   {
+    "uri": "https://github.com/CoCivium/InSeed/tree/1d0964637c68b49ef4274c5e48d034e148f1897a",
+    "sha256_or_commit": "1d0964637c68b49ef4274c5e48d034e148f1897a"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/cosites261118-preview/cocivium-home-r1/index.html",
+    "sha256_or_commit": "git-blob:ce97f53e7c28791319f7bca369c26fcac3ba7f36"
+   }
+  ],
+  "output_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/test_w01_render.py",
+    "sha256_or_commit": "sha256:e610e1a7877a1795686356b88987138e79c2a72b15a70c7d1108a9ec1b559583"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/FALSIFY_C3_R1_VS_W01.md",
+    "sha256_or_commit": "sha256:ce7ab55b75833386add170371ffaac82eca012c1bedda30f3ee5019b5e52bf93"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/r1_home_375_audit_20261118.png",
+    "sha256_or_commit": "sha256:6593fb84090fb3002ffc45f1f86d3b5a0b28b556e0b0ab4d0b3d038c51ebaa01"
+   }
+  ],
+  "dependency_ids": [
+   "C2-J1"
+  ],
+  "produced_utc": "2026-11-18T20:12:24Z",
+  "claimed_actor": "Claude Opus 5.5 (claude-opus-5-5)",
+  "evidence": [
+   {
+    "type": "test_output",
+    "uri": "cosites261118-preview/cocivium-home-w01/TEST_OUTPUT_C3_20261118.txt",
+    "hash": "sha256:8fc4d52199128b3cfd21ec18157179d5546a652545ec6f732c7976a2f323d708"
+   }
+  ],
+  "tests": [
+   "test_w01.py 14/14 OK (live cat-file + default-branch ancestry)",
+   "test_w01_render.py 7/7 OK; discriminates: W01-C2 17 failures, R1 5 failures"
+  ],
+  "disposition": "PREPARED",
+  "authority_ref_or_null": "CoW01.261118 brief (chat); work queue entry W01 is CANDIDATE_NOT_DISPATCHED",
+  "reviewer_ids": [],
+  "collision_scope": "cosites261118-preview/cocivium-home-w01/",
+  "successor_job_ids": [
+   "C3-J2"
+  ],
+  "hold_reason_or_null": "LANDING_HOLD: authentication. add_repo: 'link your GitHub account'; gh: 'Failed to log in to github.com using token (GH_TOKEN)'. No alternative authorized transport. Re-checked 2026-11-18: gh reports 'The token in GH_TOKEN is invalid.' Narrowest fix: contents:write on CoCivium/CoCivium limited to claude/w01-*.",
+  "privacy_class": "public_candidate",
+  "note": "Rendered a11y/link falsifier run on R1, W01-C2, W01-C3; R1 preserved as an alternative, not judged",
+  "continuity": "C2 envelopes and files were found uncommitted in this workspace from a turn outside the C3 context; committed verbatim as 40c380be with hashes matching; authorship claimed, not observed.",
+  "envelope_sha256": "792b9d29b440cb9a7c9872fd31a5473dd64873b860fdba61454285a2206259d8"
+ },
+ {
+  "schema_version": "CoLanding.Envelope.R0",
+  "worker_id": "W01",
+  "session_instance_id": "w01s-61dabd329c41",
+  "cycle_id": "C3",
+  "job_id": "C3-J2",
+  "attempt_id": 1,
+  "object_id": "W01:C3-J2:40ad968a73787772",
+  "kind": "falsification_fix",
+  "input_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/cosites261118-preview/cocivium-home-r0/index.html",
+    "sha256_or_commit": "git-blob:cc4d437f3680942fbf949e4a7d667d6daf16025e"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/tree/090c532627cd014e6c41355ddd70b90a56cc03ff",
+    "sha256_or_commit": "090c532627cd014e6c41355ddd70b90a56cc03ff"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoAcademy/tree/615b0e99ad4fb9ad2f126d71be0d57da82f98937",
+    "sha256_or_commit": "615b0e99ad4fb9ad2f126d71be0d57da82f98937"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoPolitic-site/tree/0fb29d921fb95b1d2aad055dbac792d0139086a1",
+    "sha256_or_commit": "0fb29d921fb95b1d2aad055dbac792d0139086a1"
+   },
+   {
+    "uri": "https://github.com/CoCivium/InSeed/tree/1d0964637c68b49ef4274c5e48d034e148f1897a",
+    "sha256_or_commit": "1d0964637c68b49ef4274c5e48d034e148f1897a"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/cosites261118-preview/cocivium-home-r1/index.html",
+    "sha256_or_commit": "git-blob:ce97f53e7c28791319f7bca369c26fcac3ba7f36"
+   }
+  ],
+  "output_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/index.html",
+    "sha256_or_commit": "sha256:4c26b22c5ea6f19a04cf13a54a495a3b06108f76bb8e2372001da2afc9833137"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/test_w01.py",
+    "sha256_or_commit": "sha256:a5f6f5031b8eae71cdfc8ed1a1b61cf4f916623e9398a3e6b7367fa25a5dc9ad"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/TEST_OUTPUT_C3_20261118.txt",
+    "sha256_or_commit": "sha256:8fc4d52199128b3cfd21ec18157179d5546a652545ec6f732c7976a2f323d708"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/w01_home_375_c3_20261118.png",
+    "sha256_or_commit": "sha256:b036fd84b80bc0cc5176d0160ee0ad2be31b1bbd27c2dc5cf648c599c189939e"
+   }
+  ],
+  "dependency_ids": [
+   "C3-J1"
+  ],
+  "produced_utc": "2026-11-18T20:12:24Z",
+  "claimed_actor": "Claude Opus 5.5 (claude-opus-5-5)",
+  "evidence": [
+   {
+    "type": "test_output",
+    "uri": "cosites261118-preview/cocivium-home-w01/TEST_OUTPUT_C3_20261118.txt",
+    "hash": "sha256:8fc4d52199128b3cfd21ec18157179d5546a652545ec6f732c7976a2f323d708"
+   }
+  ],
+  "tests": [
+   "test_w01.py 14/14 OK (live cat-file + default-branch ancestry)",
+   "test_w01_render.py 7/7 OK; discriminates: W01-C2 17 failures, R1 5 failures"
+  ],
+  "disposition": "PREPARED",
+  "authority_ref_or_null": "CoW01.261118 brief (chat); work queue entry W01 is CANDIDATE_NOT_DISPATCHED",
+  "reviewer_ids": [],
+  "collision_scope": "cosites261118-preview/cocivium-home-w01/",
+  "successor_job_ids": [
+   "C3-J3"
+  ],
+  "hold_reason_or_null": "LANDING_HOLD: authentication. add_repo: 'link your GitHub account'; gh: 'Failed to log in to github.com using token (GH_TOKEN)'. No alternative authorized transport. Re-checked 2026-11-18: gh reports 'The token in GH_TOKEN is invalid.' Narrowest fix: contents:write on CoCivium/CoCivium limited to claude/w01-*.",
+  "privacy_class": "public_candidate",
+  "note": "Mobile link targets >=24px (17 failures to 0); CSS guarded by stdlib test",
+  "continuity": "C2 envelopes and files were found uncommitted in this workspace from a turn outside the C3 context; committed verbatim as 40c380be with hashes matching; authorship claimed, not observed.",
+  "envelope_sha256": "821d16b32f8ed43d8501bff138b294ad54e2e0a703b8d68b323a406e8b4ec6c0"
+ },
+ {
+  "schema_version": "CoLanding.Envelope.R0",
+  "worker_id": "W01",
+  "session_instance_id": "w01s-61dabd329c41",
+  "cycle_id": "C3",
+  "job_id": "C3-J3",
+  "attempt_id": 1,
+  "object_id": "W01:C3-J3:85ff2fa085bc4a34",
+  "kind": "restart_manifest",
+  "input_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/cosites261118-preview/cocivium-home-r0/index.html",
+    "sha256_or_commit": "git-blob:cc4d437f3680942fbf949e4a7d667d6daf16025e"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/tree/090c532627cd014e6c41355ddd70b90a56cc03ff",
+    "sha256_or_commit": "090c532627cd014e6c41355ddd70b90a56cc03ff"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoAcademy/tree/615b0e99ad4fb9ad2f126d71be0d57da82f98937",
+    "sha256_or_commit": "615b0e99ad4fb9ad2f126d71be0d57da82f98937"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoPolitic-site/tree/0fb29d921fb95b1d2aad055dbac792d0139086a1",
+    "sha256_or_commit": "0fb29d921fb95b1d2aad055dbac792d0139086a1"
+   },
+   {
+    "uri": "https://github.com/CoCivium/InSeed/tree/1d0964637c68b49ef4274c5e48d034e148f1897a",
+    "sha256_or_commit": "1d0964637c68b49ef4274c5e48d034e148f1897a"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/cosites261118-preview/cocivium-home-r1/index.html",
+    "sha256_or_commit": "git-blob:ce97f53e7c28791319f7bca369c26fcac3ba7f36"
+   }
+  ],
+  "output_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/RESTART_W01.md",
+    "sha256_or_commit": "sha256:6eefbd271a8e7fa65954f852f9da377b4f361b5ec1ab57416c66826b0951b886"
+   }
+  ],
+  "dependency_ids": [
+   "C3-J2"
+  ],
+  "produced_utc": "2026-11-18T20:12:24Z",
+  "claimed_actor": "Claude Opus 5.5 (claude-opus-5-5)",
+  "evidence": [
+   {
+    "type": "test_output",
+    "uri": "cosites261118-preview/cocivium-home-w01/TEST_OUTPUT_C3_20261118.txt",
+    "hash": "sha256:8fc4d52199128b3cfd21ec18157179d5546a652545ec6f732c7976a2f323d708"
+   }
+  ],
+  "tests": [
+   "test_w01.py 14/14 OK (live cat-file + default-branch ancestry)",
+   "test_w01_render.py 7/7 OK; discriminates: W01-C2 17 failures, R1 5 failures"
+  ],
+  "disposition": "PREPARED",
+  "authority_ref_or_null": "CoW01.261118 brief (chat); work queue entry W01 is CANDIDATE_NOT_DISPATCHED",
+  "reviewer_ids": [],
+  "collision_scope": "cosites261118-preview/cocivium-home-w01/",
+  "successor_job_ids": [
+   "C4-J1",
+   "C4-J2",
+   "C4-J3",
+   "C4-J4"
+  ],
+  "hold_reason_or_null": "LANDING_HOLD: authentication. add_repo: 'link your GitHub account'; gh: 'Failed to log in to github.com using token (GH_TOKEN)'. No alternative authorized transport. Re-checked 2026-11-18: gh reports 'The token in GH_TOKEN is invalid.' Narrowest fix: contents:write on CoCivium/CoCivium limited to claude/w01-*.",
+  "privacy_class": "public_candidate",
+  "note": "Recovery steps, exact blockers, narrowest permission, next jobs",
+  "continuity": "C2 envelopes and files were found uncommitted in this workspace from a turn outside the C3 context; committed verbatim as 40c380be with hashes matching; authorship claimed, not observed.",
+  "envelope_sha256": "3f69d11b0dc655ff2895f53df0076c0c12387fc2e983949564cbab1f7b8858dd"
  }
 ]
