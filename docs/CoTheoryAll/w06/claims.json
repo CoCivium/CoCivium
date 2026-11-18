@@ -1,0 +1,312 @@
+{
+  "schema": "CoTheoryAll.ClaimsTable.W06.R0",
+  "status": "CANDIDATE_DECOMPOSITION, NOT_CANON, NOT_VALIDATED",
+  "worker_id": "W06",
+  "source_uri": "CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoTheoryAll/GOLDEN_BRAID_COF2B_COB2F_R0.md",
+  "source_blob": "3c57cf584df3d3046f5d44956d035df225d58444",
+  "source_sha256": "12cbae178b828a7d2ea4d68e965c9a3478e3f81cd6ce850a853310cc2faa92cd",
+  "created_utc": "2026-11-18",
+  "type_legend": {
+    "definition": "Fixes the meaning of a term or operator; tested for operational adequacy (can independent coders apply it consistently?), not for truth.",
+    "empirical": "Asserts something about the world that observation could contradict; must carry a falsifier.",
+    "normative": "Asserts what ought or ought not to be done; not falsifiable by observation, so the falsifier field gives a violation/compliance test and any empirical premise it rests on.",
+    "design": "Asserts how the system is to be built or roles divided; the falsifier field gives the test that would show the design is not implemented or does not do its job."
+  },
+  "evidence_note": "No experimental, pilot or measurement results for any claim exist at a07f154 as far as W06 found. Earlier in-repo uses of the Golden Braid name (ai/continuity-golden-braid-bridge-r0-20261109.json, .github/workflows/cowisdom-golden-braid-r0.yml) are related lineage/design artifacts, not outcome evidence, and are listed under related where relevant.",
+  "claims": [
+    {
+      "id": "GB-C01",
+      "section": "Central hypothesis",
+      "anchor": "can converge through an evidence-mediated, cyclic Golden Braid",
+      "type": "empirical",
+      "claim": "Human-facing front-to-back exploration and synthetic back-to-front construction can be made to converge on one artifact via repeated evidence-bound intersections.",
+      "falsifier": "Across preregistered matched projects, braided runs do not reach an artifact that passes both the human comprehension/acceptance gate and the synthetic test/verification gate more often (or sooner) than the better of the two streams run alone; or contradictions between streams remain unresolved at a rate no lower than an unbraided baseline.",
+      "counterhypothesis": "Convergence, where it occurs, is produced by a single strong integrator (a human editor or lead) and the braid structure adds coordination cost without contributing; alternatively the streams systematically diverge because synthetic work optimizes for what is testable while human work optimizes for what is legible.",
+      "evidence": "none",
+      "related": ["ai/continuity-golden-braid-bridge-r0-20261109.json (earlier design use of the name; not outcome evidence)"]
+    },
+    {
+      "id": "GB-C02",
+      "section": "Central hypothesis",
+      "anchor": "Humans inspect readable prototypes, explore alternatives, and give consequential feedback.",
+      "type": "design",
+      "claim": "The human role is inspection, exploration of alternatives and feedback that actually changes outcomes.",
+      "falsifier": "Audit of receipts shows human feedback changes no downstream decision (consequential-feedback rate indistinguishable from zero), or humans are only shown non-readable artifacts.",
+      "counterhypothesis": "Humans in practice mostly rubber-stamp synthetic output (automation bias), so the human role collapses to approval rather than exploration.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C03",
+      "section": "Central hypothesis",
+      "anchor": "Synthetic agents conduct bounded architecture, evidence, testing and implementation work.",
+      "type": "design",
+      "claim": "Synthetic agents do architecture, evidence, testing and implementation within explicit bounds.",
+      "falsifier": "Synthetic agents are observed acting outside declared scope (writing outside assigned paths, taking unauthorized actions) at a non-trivial rate, or the bounds are not machine-checkable.",
+      "counterhypothesis": "Useful architecture work cannot be bounded in advance; tight bounds force agents to produce locally valid but globally incoherent pieces.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C04",
+      "section": "Central hypothesis",
+      "anchor": "Neither stream inherits authority from the other.",
+      "type": "normative",
+      "claim": "Human and synthetic streams each need their own authorization; endorsement by one does not authorize the other.",
+      "falsifier": "Compliance test: any recorded decision where a synthetic receipt was treated as human approval (or a human comment as a passed test) is a violation. Empirical premise: authority leakage occurs when not explicitly blocked.",
+      "counterhypothesis": "Strict non-inheritance doubles the review burden; in practice some delegated authority (e.g., a human approving a class of synthetic actions) is necessary and safe.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C05",
+      "section": "Ethical participation invariant",
+      "anchor": "Engagement must not be simulated merely to occupy humans.",
+      "type": "normative",
+      "claim": "Participation opportunities must be real, not engagement theater.",
+      "falsifier": "Violation test: any feedback channel whose input has no possible path to any decision or disposition record. Empirical premise: simulated engagement harms trust once detected.",
+      "counterhypothesis": "Low-stakes practice participation with no decision path still has learning and onboarding value, provided it is labeled as such.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C06",
+      "section": "Ethical participation invariant",
+      "anchor": "Show when feedback is received, evaluated, incorporated, declined, or awaiting review.",
+      "type": "design",
+      "claim": "Every feedback item carries a visible disposition state from a fixed set.",
+      "falsifier": "Sampled feedback items lack a visible state, or states are not updated within a declared latency.",
+      "counterhypothesis": "Visible 'declined' states discourage contributors more than silence does, reducing participation (see GB-H1).",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C07",
+      "section": "Ethical participation invariant",
+      "anchor": "Never promise every contribution will be acted upon.",
+      "type": "normative",
+      "claim": "Communications must not imply guaranteed uptake of contributions.",
+      "falsifier": "Violation test: any public copy or reply implying all contributions will be implemented.",
+      "counterhypothesis": "Without some uptake commitment (e.g., every item gets a response), honest non-promising reads as dismissive and suppresses participation.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C08",
+      "section": "Ethical participation invariant",
+      "anchor": "Feedback quality informs exploration priorities",
+      "type": "design",
+      "claim": "Assessed feedback quality is an input to what gets explored next.",
+      "falsifier": "Exploration priorities show no measurable dependence on assessed feedback quality; or inter-rater reliability of 'feedback quality' is too low to be an input.",
+      "counterhypothesis": "Quality weighting privileges articulate, expert or majority-culture contributors and narrows exploration, the opposite of the minority-retention aim in GB-C12 / GB-H3.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C09",
+      "section": "Ethical participation invariant",
+      "anchor": "avoid opaque behavioral manipulation and cross-domain profiling",
+      "type": "normative",
+      "claim": "No hidden nudging and no linking of participant behavior across domains.",
+      "falsifier": "Violation test: any undisclosed treatment assignment designed to change behavior, or any join of participant identifiers across domains without consent receipt.",
+      "counterhypothesis": "The experiments in the Experiments section are themselves behavioral interventions; any A/B design sits in tension with this unless consent and disclosure are explicit.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C10",
+      "section": "Relational operators",
+      "anchor": "CoF2B+: front-to-back human reading, discovery, challenge, feedback and UX learning.",
+      "type": "definition",
+      "claim": "CoF2B+ names the human-facing exploratory stream.",
+      "falsifier": "Operational adequacy: independent coders cannot reliably classify logged activities as CoF2B+ vs CoB2F+ (e.g., Cohen's kappa below a preregistered threshold).",
+      "counterhypothesis": "The human/synthetic split is not the real axis; the meaningful axis is exploratory vs confirmatory work, done by both humans and agents.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C11",
+      "section": "Relational operators",
+      "anchor": "CoB2F+: back-to-front synthetic infrastructure, tests, proofs and bounded release candidates.",
+      "type": "definition",
+      "claim": "CoB2F+ names the synthetic construction stream.",
+      "falsifier": "Operational adequacy: same coder-agreement test as GB-C10.",
+      "counterhypothesis": "As in GB-C10: the stream boundary is better drawn by work mode than by actor type.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C12",
+      "section": "Relational operators",
+      "anchor": "many independent receipts and alternatives to one reviewable decision",
+      "type": "definition",
+      "claim": "CoFanIn+ aggregates many independent receipts into one decision while keeping minority objections and provenance.",
+      "falsifier": "Operational adequacy: a fan-in output cannot be traced back to every input receipt, or minority objections are not recoverable from it.",
+      "counterhypothesis": "Inputs labeled independent are often correlated (same model, same prompt, same source), so fan-in overstates confidence.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C13",
+      "section": "Relational operators",
+      "anchor": "authorized expansion of selected candidates to bounded parallel experiments",
+      "type": "definition",
+      "claim": "CoFanOut+ is authorized, bounded parallel expansion with no uncontrolled forks.",
+      "falsifier": "Operational adequacy: any fan-out branch exists without an authorization receipt or declared bound.",
+      "counterhypothesis": "Productive divergence often arrives as unplanned forks; forbidding them loses discovery value.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C14",
+      "section": "Relational operators",
+      "anchor": "explicit zero, cancellation, unresolved, or no-signal state",
+      "type": "definition",
+      "claim": "CoNull+ is a first-class state for absence of signal, and absence is not consensus.",
+      "falsifier": "Operational adequacy: null states are conflated with agreement in decision records. Related empirical premise: silence does not predict later assent better than chance.",
+      "counterhypothesis": "In some settings (well-informed, low-cost-to-object groups) silence does carry information about assent; treating all nulls as uninformative discards signal.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C15",
+      "section": "Relational operators",
+      "anchor": "correction, evaluation, hypothesis revision, experiment and measured iteration",
+      "type": "definition",
+      "claim": "CoLoop+/CoEv+ names the measured correction-and-revision cycle.",
+      "falsifier": "Operational adequacy: iterations cannot be distinguished from untracked rework because no measurement is attached.",
+      "counterhypothesis": "Measured iteration loops converge on easily measured proxies (Goodhart) rather than on the target property.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C16",
+      "section": "Relational operators",
+      "anchor": "impact propagation when evidence, assumptions, or dependencies change",
+      "type": "definition",
+      "claim": "CoRelShock+ names how a changed premise propagates to dependents.",
+      "falsifier": "Operational adequacy: when a premise is changed, the dependents flagged by CoRelShock+ miss known dependents (low recall) in a seeded test.",
+      "counterhypothesis": "Dependency graphs of this kind are too incomplete to propagate impact usefully; ad hoc expert review finds more affected items.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C17",
+      "section": "Relational operators",
+      "anchor": "repeated intersections with source-bound receipts, contradiction handling, human agency",
+      "type": "definition",
+      "claim": "Golden Braid names repeated, receipted intersections of the two streams under CoGuardian gates.",
+      "falsifier": "Operational adequacy: observers cannot identify where an intersection occurred, or intersections lack source-bound receipts.",
+      "counterhypothesis": "The braid is a metaphor relabeling ordinary iterative review (e.g., PR review cycles) with no distinct mechanism.",
+      "evidence": "none",
+      "related": [".github/workflows/cowisdom-golden-braid-r0.yml (earlier CoWisdom use of the name)"]
+    },
+    {
+      "id": "GB-C18",
+      "section": "Relational operators",
+      "anchor": "progressive-disclosure reading surface with linked claims, evidence, demos",
+      "type": "definition",
+      "claim": "CoMegaScroller+ is a progressive-disclosure surface linking claims to evidence, demos, alternatives, corrections and machine-readable detail.",
+      "falsifier": "Operational adequacy: sampled claims on the surface lack a working link to evidence or alternatives.",
+      "counterhypothesis": "A single surface trying to serve skim readers and deep auditors serves neither; separate artifacts work better.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C19",
+      "section": "Relational operators",
+      "anchor": "Relational operators (proposed, not proven)",
+      "type": "normative",
+      "claim": "The operator set carries candidate status only.",
+      "falsifier": "Violation test: any downstream doc citing these operators as established or validated.",
+      "counterhypothesis": "n/a (status statement).",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-H1",
+      "section": "Falsifiable predictions",
+      "anchor": "Visible feedback disposition increases meaningful return participation compared with unacknowledged feedback.",
+      "type": "empirical",
+      "claim": "Showing disposition states raises meaningful return participation versus no acknowledgment.",
+      "falsifier": "In a consented randomized comparison with preregistered definition of 'meaningful return participation' and window, the treatment arm shows no increase (CI includes zero or favors control), or the effect appears only in low-quality returns.",
+      "counterhypothesis": "Visible 'declined' dispositions reduce return participation, so net effect is zero or negative; any gain is a novelty/Hawthorne effect that decays.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-H2",
+      "section": "Falsifiable predictions",
+      "anchor": "Progressive disclosure increases comprehension at equal reading time compared with undifferentiated mega-scroll.",
+      "type": "empirical",
+      "claim": "At matched reading time, progressive disclosure yields higher comprehension than a flat long scroll.",
+      "falsifier": "With reading time controlled and a preregistered comprehension instrument, comprehension is not higher under progressive disclosure; or gains vanish for screen-reader and low-bandwidth users.",
+      "counterhypothesis": "Collapsed content hides key material many readers never expand, lowering comprehension of anything below the first layer; any gain comes from shorter visible text, not the disclosure structure.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-H3",
+      "section": "Falsifiable predictions",
+      "anchor": "Fan-in retaining minority challenges yields fewer overlooked material objections than majority-only summarization.",
+      "type": "empirical",
+      "claim": "Keeping minority challenges in fan-in reduces overlooked material objections relative to majority-only summaries.",
+      "falsifier": "Using a seeded set of known material objections (ground truth fixed before the run), minority-retaining fan-in does not miss fewer of them than majority-only summarization.",
+      "counterhypothesis": "Retained minority objections are mostly noise; reviewers facing more objections overlook material ones at an equal or higher rate (attention dilution).",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-H4",
+      "section": "Falsifiable predictions",
+      "anchor": "Parallel CoF2B/CoB2F reduces time to a verified, understandable artifact compared with sequential construction",
+      "type": "empirical",
+      "claim": "Running the two streams in parallel shortens time to a verified, understandable artifact versus sequential construction, under quality gates.",
+      "falsifier": "With equal quality gates and comparable tasks, parallel runs take as long or longer to pass both verification and understandability gates; or parallel runs pass faster only by failing gates more often first.",
+      "counterhypothesis": "Integration and rework costs from parallel streams outweigh time saved (Brooks-style coordination overhead); sequential design-then-build is faster for well-specified tasks.",
+      "evidence": "none",
+      "testability_note": "The qualifier 'subject to quality gates' must be fixed before the trial; otherwise gates can be tuned after the fact."
+    },
+    {
+      "id": "GB-H5",
+      "section": "Falsifiable predictions",
+      "anchor": "Wider fan-out increases candidate diversity until cognitive and review load erodes decision quality.",
+      "type": "empirical",
+      "claim": "Fan-out width has an inverted-U relation to decision quality: diversity grows with width until review load degrades decisions.",
+      "falsifier": "Across a preregistered range of fan-out widths, either candidate diversity does not increase with width, or decision quality shows no decline anywhere in the range (monotonic), or it declines from the smallest width (no rising phase).",
+      "counterhypothesis": "Diversity saturates early (candidates from similar agents converge), so wider fan-out adds load without diversity; or good triage tooling removes the review-load ceiling.",
+      "evidence": "none",
+      "testability_note": "As written, 'until' has no stated threshold; unless the tested width range is preregistered, any curve shape can be read as consistent."
+    },
+    {
+      "id": "GB-C20",
+      "section": "Experiments",
+      "anchor": "report null/negative outcomes and confounders",
+      "type": "normative",
+      "claim": "Null and negative results and confounders must be reported.",
+      "falsifier": "Violation test: a preregistered outcome with no reported result.",
+      "counterhypothesis": "n/a (research-conduct norm).",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C21",
+      "section": "Experiments",
+      "anchor": "Three independent challenges or HOLD before strong external claims.",
+      "type": "normative",
+      "claim": "Strong external claims require three independent challenges first, else HOLD.",
+      "falsifier": "Violation test: a strong external claim published with fewer than three recorded independent challenges.",
+      "counterhypothesis": "Three challenges from correlated sources (same model family or team) give false assurance; independence must be defined, not counted.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C22",
+      "section": "Publication decomposition",
+      "anchor": "InSeed: institutional pilot protocol and outcomes, not unverified success claims.",
+      "type": "normative",
+      "claim": "InSeed publishes protocols and measured outcomes only, not unverified success claims.",
+      "falsifier": "Violation test: InSeed copy asserting success without linked outcome data.",
+      "counterhypothesis": "Institutional pilots need some forward-looking value claim to recruit partners; strict outcome-only copy may block pilots from starting.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C23",
+      "section": "Authority / custody",
+      "anchor": "Local != Vault != CoEx.",
+      "type": "definition",
+      "claim": "Local, Vault and CoEx are distinct custody tiers; presence in one does not imply presence or status in another.",
+      "falsifier": "Operational adequacy: records exist that cannot be assigned to exactly one tier.",
+      "counterhypothesis": "n/a (custody definition).",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C24",
+      "section": "Authority / custody",
+      "anchor": "This file is a proposal, not proof of runtime, experiment, acceptance or public release.",
+      "type": "normative",
+      "claim": "The source document carries no evidential or release status.",
+      "falsifier": "Violation test: any artifact citing the source as evidence of runtime, experiment, acceptance or release.",
+      "counterhypothesis": "n/a (status statement).",
+      "evidence": "none"
+    }
+  ]
+}
