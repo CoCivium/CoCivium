@@ -20,18 +20,31 @@ smooth scrolling) is inside `@media (prefers-reduced-motion: no-preference)`.
 
 Summaries and explanations are W05 paraphrase, not source text.
 
-## Tests
+## Tests and reusable checker
 
 ```
 python3 -I cosites261118-preview/megascroller-w05/tests/test_megascroller.py
+python3 -I cosites261118-preview/megascroller-w05/a11y_check.py any/page.html [more.html ...]
 ```
 
-Stdlib only. Checks: one h1 and no skipped heading levels; every `<details>` starts with a non-empty
-`<summary>` and labels are unique; no autoplay, marquee, animated image or CSS animation/transition/
-smooth-scroll outside a reduced-motion guard; every `<img>` has alt (empty alt only with a decorative
-role); SVG images carry `<title>`; no scripts or inline handlers; viewport, lang and no fixed width over
-320px; noindex; every quote is a verbatim substring of its pinned blob (via `git cat-file`, skipped if the
-blobs are unavailable). Ten negative fixtures confirm each checker fails on bad markup.
+`a11y_check.py` is stdlib-only and reusable on any static page (exit 1 on any problem). It checks:
+- headings: one h1 first, no skipped levels, including `role="heading"`;
+- disclosures: every `<details>` starts with a non-empty, unique `<summary>`;
+- motion: no autoplay, marquee, meta refresh, SVG SMIL or animated images; CSS animation, transition
+  and smooth scrolling only inside a no-preference guard, or neutralised by a real reduce block,
+  including vendor-prefixed and longhand properties and local SVG files;
+- images: alt present; empty alt only when decorative.
+
+The page tests add: three depths per section, no scripts or handlers, viewport/lang/320px widths,
+noindex, and verbatim quotes against the pinned blobs. The checker is itself tested: 22 must-fail
+snippets, 7 must-pass snippets and 4 mutations of the real page.
+
+Cycle 3 falsification: the cycle 1 checker missed 9 of 16 attack cases (most seriously, any
+reduced-motion block, even an empty one, excused all motion). All are fixed and pinned as regressions.
+A browser check confirmed the CSS claim: with reduced motion the marker transition is 0s and scrolling
+is `auto`; with no preference it is 0.15s and `smooth`; `document.getAnimations()` is empty in both.
+
+`advisory/` holds read-only findings from running these checks on other candidate pages.
 
 ## Automated render check (run by W05, headless Chrome via Playwright, not part of the test file)
 
