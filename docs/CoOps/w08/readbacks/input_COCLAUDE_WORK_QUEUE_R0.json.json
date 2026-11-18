@@ -1,0 +1,26 @@
+{
+  "blob": "861b527cc6b7a9a4d88cb45afe8bd556c3ec9f16",
+  "blob_recomputed": "861b527cc6b7a9a4d88cb45afe8bd556c3ec9f16",
+  "bytes": 8092,
+  "checks": {
+    "blob_self_consistent": true
+  },
+  "commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+  "error": null,
+  "found": true,
+  "method": "git_fresh_single_commit_fetch",
+  "nonclaims": [
+    "READBACK_NE_CUSTODY",
+    "HASH_NE_AUTHORSHIP",
+    "HASH_NE_AUTHORITY",
+    "VISIBLE_NE_PUBLIC"
+  ],
+  "path": "docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json",
+  "read_utc": "2026-11-18T20:11:32Z",
+  "reader_identity": "claude-w08",
+  "repo": "https://github.com/CoCivium/CoCivium.git",
+  "schema": "CoGitReadback.R0",
+  "session_id": "w08-s1-c2",
+  "sha256": "a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d",
+  "verdict": "HASH_VERIFIED"
+}

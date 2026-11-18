@@ -1,0 +1,26 @@
+{
+  "blob": "1f8ccc15a07616e8b136bab7d7098e22a50fb6f3",
+  "blob_recomputed": "1f8ccc15a07616e8b136bab7d7098e22a50fb6f3",
+  "bytes": 3166,
+  "checks": {
+    "blob_self_consistent": true
+  },
+  "commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+  "error": null,
+  "found": true,
+  "method": "git_fresh_single_commit_fetch",
+  "nonclaims": [
+    "READBACK_NE_CUSTODY",
+    "HASH_NE_AUTHORSHIP",
+    "HASH_NE_AUTHORITY",
+    "VISIBLE_NE_PUBLIC"
+  ],
+  "path": "docs/CoOps/COWALKAWAY261118_RECOVERY_BOOTCARD_R0.md",
+  "read_utc": "2026-11-18T20:11:34Z",
+  "reader_identity": "claude-w08",
+  "repo": "https://github.com/CoCivium/CoCivium.git",
+  "schema": "CoGitReadback.R0",
+  "session_id": "w08-s1-c2",
+  "sha256": "e397c0c5f22afe6cfa6cfc302fc1c11f330a68f8fa25f371871bc61f33e38fad",
+  "verdict": "HASH_VERIFIED"
+}

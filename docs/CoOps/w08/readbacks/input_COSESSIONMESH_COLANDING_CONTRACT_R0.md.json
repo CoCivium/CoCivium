@@ -1,0 +1,26 @@
+{
+  "blob": "bccd5debf09de0559a277e7ecf17f7b145224bdb",
+  "blob_recomputed": "bccd5debf09de0559a277e7ecf17f7b145224bdb",
+  "bytes": 3932,
+  "checks": {
+    "blob_self_consistent": true
+  },
+  "commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+  "error": null,
+  "found": true,
+  "method": "git_fresh_single_commit_fetch",
+  "nonclaims": [
+    "READBACK_NE_CUSTODY",
+    "HASH_NE_AUTHORSHIP",
+    "HASH_NE_AUTHORITY",
+    "VISIBLE_NE_PUBLIC"
+  ],
+  "path": "docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md",
+  "read_utc": "2026-11-18T20:11:30Z",
+  "reader_identity": "claude-w08",
+  "repo": "https://github.com/CoCivium/CoCivium.git",
+  "schema": "CoGitReadback.R0",
+  "session_id": "w08-s1-c2",
+  "sha256": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+  "verdict": "HASH_VERIFIED"
+}

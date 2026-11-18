@@ -1,0 +1,27 @@
+{
+  "blob": "ce97f53e7c28791319f7bca369c26fcac3ba7f36",
+  "blob_recomputed": "ce97f53e7c28791319f7bca369c26fcac3ba7f36",
+  "bytes": 4311,
+  "checks": {
+    "blob_matches_expected": true,
+    "blob_self_consistent": true
+  },
+  "commit": "946d766735a3aba3295242493aab3dd660ab59ed",
+  "error": null,
+  "found": true,
+  "method": "git_fresh_single_commit_fetch",
+  "nonclaims": [
+    "READBACK_NE_CUSTODY",
+    "HASH_NE_AUTHORSHIP",
+    "HASH_NE_AUTHORITY",
+    "VISIBLE_NE_PUBLIC"
+  ],
+  "path": "cosites261118-preview/cocivium-home-r1/index.html",
+  "read_utc": "2026-11-18T20:11:16Z",
+  "reader_identity": "claude-w08",
+  "repo": "https://github.com/CoCivium/CoCivium.git",
+  "schema": "CoGitReadback.R0",
+  "session_id": "w08-s1-c2",
+  "sha256": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+  "verdict": "HASH_VERIFIED"
+}
