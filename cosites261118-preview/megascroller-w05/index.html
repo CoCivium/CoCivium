@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MegaScroller prototype W05 (candidate, placeholder content)</title>
+<style>
+  :root {
+    --ink: #1b1b1b; --muted: #4a4a4a; --paper: #fdfcf8; --rule: #d8d3c4;
+    --accent: #1d4f91; --warm: #7a5200; --panel: #f3f0e6; --focus: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ecebe6; --muted: #c2c0b8; --paper: #16171a; --rule: #3a3b40;
+      --accent: #9cc2ff; --warm: #f0c070; --panel: #202226; --focus: #ff8a80;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    overflow-wrap: anywhere;
+  }
+  main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1rem; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 1.25rem 0 .5rem; }
+  h2 { font-size: 1.3rem; line-height: 1.3; margin: 2.5rem 0 .5rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+  a { color: var(--accent); text-underline-offset: .15em; }
+  a:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px;
+  }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--paper); padding: .5rem 1rem; }
+  .skip:focus { left: .5rem; }
+  .status {
+    border: 2px solid var(--warm); background: var(--panel); padding: .6rem .9rem;
+    border-radius: 6px; font-size: .95rem;
+  }
+  .status strong { color: var(--warm); }
+  .depth-key { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+  .depth-key li { border: 1px solid var(--rule); border-radius: 4px; padding: .25rem .6rem; font-size: .95rem; }
+  .summary { font-size: 1.1rem; }
+  .depth-label {
+    display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .04em;
+    text-transform: uppercase; color: var(--muted); margin-right: .35rem;
+  }
+  details {
+    margin: .6rem 0; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel);
+  }
+  details > summary {
+    cursor: pointer; padding: .7rem .9rem; min-height: 44px; font-weight: 600;
+    list-style: none; display: flex; align-items: center; gap: .5rem;
+  }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::before {
+    content: "\25B8"; display: inline-block; flex: none; width: 1em; text-align: center;
+  }
+  details[open] > summary::before { transform: rotate(90deg); }
+  details > :not(summary) { margin-left: .9rem; margin-right: .9rem; }
+  details > :last-child { margin-bottom: .9rem; }
+  details.evidence { border-style: dashed; }
+  details ol, details ul { padding-left: 1.25rem; }
+  details li > blockquote { margin-left: 0; }
+  blockquote {
+    margin: .5rem 0; padding: .25rem .9rem; border-left: 4px solid var(--accent);
+    background: var(--paper);
+  }
+  .src { font-size: .85rem; color: var(--muted); }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .85em; }
+  pre { white-space: pre-wrap; word-break: break-word; background: var(--paper); padding: .5rem; border: 1px solid var(--rule); }
+  figure { margin: 1rem 0; }
+  figure img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 6px; }
+  figcaption { font-size: .9rem; color: var(--muted); }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); padding: .35rem .25rem; }
+  footer { margin: 3rem auto 2rem; font-size: .9rem; color: var(--muted); }
+
+  /* Motion only for people who have not asked for reduced motion. */
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+    details > summary::before { transition: transform 150ms ease-out; }
+  }
+  @media print {
+    .skip, nav { display: none; }
+    details::details-content { content-visibility: visible; display: block; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header>
+  <h1>Golden Braid and the CoF2B+ release rail: a MegaScroller prototype</h1>
+  <p class="status" role="note"><strong>Candidate prototype.</strong> Placeholder content quoted from two
+    CoCivium source documents that are themselves marked candidate, not canon, not validated and not public.
+    Nothing here is a release, an endorsement or evidence that any experiment has run.</p>
+
+  <h2 id="how-to-read">How to read this page</h2>
+  <p>Every section is written at three depths. Read only the summaries for a quick pass, open
+    an explanation when you want the reasoning, and open the evidence to see the exact source wording and where it came from.</p>
+  <ul class="depth-key" aria-label="Reading depths">
+    <li><span class="depth-label">1</span>Summary: always visible</li>
+    <li><span class="depth-label">2</span>Explanation: open to read</li>
+    <li><span class="depth-label">3</span>Evidence: quoted source</li>
+  </ul>
+  <p>Each disclosure opens with Enter or Space. The page works without JavaScript; it has none.</p>
+
+  <nav aria-labelledby="toc-h">
+    <h2 id="toc-h">Contents</h2>
+    <ol>
+      <li><a href="#hypothesis">The central hypothesis</a></li>
+      <li><a href="#participation">Ethical participation</a></li>
+      <li><a href="#operators">Relational operators</a></li>
+      <li><a href="#predictions">Falsifiable predictions</a></li>
+      <li><a href="#release-states">Site release states</a></li>
+      <li><a href="#invariants">Release invariants</a></li>
+      <li><a href="#custody">Authority and next safe deed</a></li>
+      <li><a href="#sources">Sources and provenance</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main id="content">
+
+<section aria-labelledby="hypothesis">
+  <h2 id="hypothesis">1. The central hypothesis</h2>
+  <p class="summary"><span class="depth-label">Summary</span>Human exploration and synthetic construction
+    may converge by repeatedly crossing at evidence checkpoints, without either side borrowing the other's authority.</p>
+  <figure>
+    <img src="braid.svg" width="600" height="180"
+         alt="Placeholder diagram: a human strand labelled CoF2B+ and a synthetic strand labelled CoB2F+ cross three times; each crossing is marked as a receipt gate.">
+    <figcaption>Placeholder sketch of the Golden Braid. Not a validated model.</figcaption>
+  </figure>
+  <details class="explain" id="hypothesis-explain">
+    <summary>Explanation: the central hypothesis</summary>
+    <p>Two streams of work run in parallel. People read prototypes, try alternatives and push back.
+      Synthetic agents build the bounded parts: architecture, tests, evidence. The "braid" is the idea
+      that these streams meet over and over, and that each meeting is checked against source-bound
+      receipts. The document is explicit that this is a hypothesis to be tested, not a finding.</p>
+  </details>
+  <details class="evidence" id="hypothesis-evidence">
+    <summary>Evidence: the central hypothesis</summary>
+    <blockquote data-src="golden-braid"><p>CoF2B+ human-facing exploration and CoB2F+ synthetic back-to-front construction can converge through an evidence-mediated, cyclic Golden Braid.</p></blockquote>
+    <blockquote data-src="golden-braid"><p>Neither stream inherits authority from the other.</p></blockquote>
+    <p class="src">Source: GOLDEN_BRAID_COF2B_COB2F_R0.md, section "Central hypothesis", line 6. Status line 3:
+      CANDIDATE_HYPOTHESIS, NOT_CANON, NOT_VALIDATED, NOT_PUBLIC.</p>
+  </details>
+</section>
+
+<section aria-labelledby="participation">
+  <h2 id="participation">2. Ethical participation</h2>
+  <p class="summary"><span class="depth-label">Summary</span>Feedback should never be fake busywork: readers should
+    see what happened to what they said, and no one should be promised that every suggestion will be used.</p>
+  <details class="explain" id="participation-explain">
+    <summary>Explanation: ethical participation</summary>
+    <p>The invariant treats a reader's time as something that must not be harvested. It asks for a visible
+      status on each piece of feedback (received, evaluated, incorporated, declined or waiting) and rules out
+      opaque behavioural manipulation and profiling across domains. This prototype has no feedback form, so it
+      cannot yet show those states; that is a gap, not a feature.</p>
+  </details>
+  <details class="evidence" id="participation-evidence">
+    <summary>Evidence: ethical participation</summary>
+    <blockquote data-src="golden-braid"><p>Engagement must not be simulated merely to occupy humans.</p></blockquote>
+    <blockquote data-src="golden-braid"><p>Never promise every contribution will be acted upon.</p></blockquote>
+    <p class="src">Source: GOLDEN_BRAID_COF2B_COB2F_R0.md, section "Ethical participation invariant", line 9.</p>
+  </details>
+</section>
+
+<section aria-labelledby="operators">
+  <h2 id="operators">3. Relational operators</h2>
+  <p class="summary"><span class="depth-label">Summary</span>The theory names a small vocabulary for how work moves:
+    reading, building, gathering many inputs into one decision, branching out, and recording "no signal".
+    All of these are proposed, not proven.</p>
+  <details class="explain" id="operators-explain">
+    <summary>Explanation: relational operators</summary>
+    <p>Fan-in gathers independent receipts into one reviewable decision while keeping minority objections.
+      Fan-out expands a chosen candidate into bounded parallel experiments. CoNull+ makes "nothing yet" an
+      explicit state, so silence is never read as agreement. CoMegaScroller+, the pattern this page
+      prototypes, is a reading surface that links claims to their evidence at increasing depth.</p>
+  </details>
+  <details class="evidence" id="operators-evidence">
+    <summary>Evidence: relational operators</summary>
+    <table>
+      <caption class="src">Quoted from section "Relational operators (proposed, not proven)", lines 12 to 20.</caption>
+      <thead><tr><th scope="col">Operator</th><th scope="col">Source definition</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">CoF2B+</th><td><blockquote data-src="golden-braid"><p>front-to-back human reading, discovery, challenge, feedback and UX learning.</p></blockquote></td></tr>
+        <tr><th scope="row">CoB2F+</th><td><blockquote data-src="golden-braid"><p>back-to-front synthetic infrastructure, tests, proofs and bounded release candidates.</p></blockquote></td></tr>
+        <tr><th scope="row">CoFanIn+</th><td><blockquote data-src="golden-braid"><p>many independent receipts and alternatives to one reviewable decision, retaining minority objections and provenance.</p></blockquote></td></tr>
+        <tr><th scope="row">CoNull+</th><td><blockquote data-src="golden-braid"><p>explicit zero, cancellation, unresolved, or no-signal state; not evidence of semantic consensus.</p></blockquote></td></tr>
+        <tr><th scope="row">CoMegaScroller+</th><td><blockquote data-src="golden-braid"><p>progressive-disclosure reading surface with linked claims, evidence, demos, alternatives, corrections and machine-readable deep dives.</p></blockquote></td></tr>
+      </tbody>
+    </table>
+  </details>
+</section>
+
+<section aria-labelledby="predictions">
+  <h2 id="predictions">4. Falsifiable predictions</h2>
+  <p class="summary"><span class="depth-label">Summary</span>The theory makes five testable predictions. One of them,
+    H2, is about pages like this one: layered reading should beat one long undifferentiated scroll.</p>
+  <details class="explain" id="predictions-explain">
+    <summary>Explanation: falsifiable predictions</summary>
+    <p>Each prediction compares a treatment with a baseline, so each can fail. The experiment plan asks for
+      pre-registered outcomes, consent, and honest reporting of null or negative results. This prototype could
+      serve as the treatment arm for H2, but no such study has been run and nothing here is a result.</p>
+  </details>
+  <details class="evidence" id="predictions-evidence">
+    <summary>Evidence: falsifiable predictions</summary>
+    <blockquote data-src="golden-braid"><p>H2: Progressive disclosure increases comprehension at equal reading time compared with undifferentiated mega-scroll.</p></blockquote>
+    <blockquote data-src="golden-braid"><p>Compare baseline and treatment with consent; report null/negative outcomes and confounders.</p></blockquote>
+    <p class="src">Source: GOLDEN_BRAID_COF2B_COB2F_R0.md, line 24 ("Falsifiable predictions") and line 30 ("Experiments").</p>
+  </details>
+</section>
+
+<section aria-labelledby="release-states">
+  <h2 id="release-states">5. Site release states</h2>
+  <p class="summary"><span class="depth-label">Summary</span>A site moves through five states, from content candidate
+    to verified publication and a feedback loop. If any piece of release evidence is missing, it stays on hold.</p>
+  <details class="explain" id="release-states-explain">
+    <summary>Explanation: site release states</summary>
+    <p>The rail separates "readable" from "released". A page can be shared for review as static HTML, marked
+      noindex, long before it is eligible for release. Publication only counts as verified when there is an
+      external URL, a deployment log, a screenshot and a functional readback. This prototype sits at the
+      reviewable-source stage at most, and carries a noindex tag for that reason.</p>
+  </details>
+  <details class="evidence" id="release-states-evidence">
+    <summary>Evidence: site release states</summary>
+    <ol>
+      <li><blockquote data-src="release-rail"><p>CONTENT_CANDIDATE: domain-specific promise, source-backed blocks, relevant CoGlyph relationships, and provenance.</p></blockquote></li>
+      <li><blockquote data-src="release-rail"><p>REVIEWABLE_SOURCE: static HTML and machine-readable contract; noindex if not authorized for indexing; no forms or mail links claiming verified delivery.</p></blockquote></li>
+      <li><blockquote data-src="release-rail"><p>RELEASE_ELIGIBLE: verified domain identity and ownership, approved content, privacy/accessibility, CoGuardian authority and recorded rollback.</p></blockquote></li>
+      <li><blockquote data-src="release-rail"><p>PUBLISHED_VERIFIED: external URL + deployment log + screenshot + functional readback. If any missing, PUBLIC_HOLD.</p></blockquote></li>
+      <li><blockquote data-src="release-rail"><p>FEEDBACK_LOOP: feedback captured with consent and delivery receipt; editorial triage, correction history, revalidation before release.</p></blockquote></li>
+    </ol>
+    <p class="src">Source: COF2B_RELEASE_RAIL_R0.md, section "Site release states", lines 11 to 15.</p>
+  </details>
+</section>
+
+<section aria-labelledby="invariants">
+  <h2 id="invariants">6. Release invariants</h2>
+  <p class="summary"><span class="depth-label">Summary</span>Sites may share methods but never authority or visitor
+    data, corrections must be traceable, and one person reading a page is a signal, not a validation.</p>
+  <details class="explain" id="invariants-explain">
+    <summary>Explanation: release invariants</summary>
+    <p>These rules guard against quiet drift: duplicate thin pages across many domains, silent overwrites,
+      offers presented as real before anyone has authorised them, and "autonomous" loops that have no actual
+      scheduler or receiver. The compact CoPre delta string below encodes the same contract in one line.</p>
+  </details>
+  <details class="evidence" id="invariants-evidence">
+    <summary>Evidence: release invariants</summary>
+    <blockquote data-src="release-rail"><p>One human reading a page is a useful review signal, not independent validation.</p></blockquote>
+    <blockquote data-src="release-rail"><p>Site corrections trace to claim IDs and affected pages; no silent overwrite.</p></blockquote>
+    <p>CoPre delta, as written in the source:</p>
+    <pre data-src="release-rail"><code>CoF2B+|Capture&gt;Regroup&gt;Present|40 fronts/1 graph/distinct authorities|ReadEarly+CorrectOften|Proof&gt;votes|1job=1receipt|3ind✓/HOLD|No merge/DNS/publication without CoGuardian+ledger authority|EXT_VER=URL+log+screenshot+functional|Local≠Vault≠CoEx|No invented inbox, rates, clients or capabilities|Reader feedback=proposal, not automatic canon|FanIn by receipt, FanOut HOLD|Rick=optional HIL</code></pre>
+    <p class="src">Source: COF2B_RELEASE_RAIL_R0.md, lines 5, 21 and 22.</p>
+  </details>
+</section>
+
+<section aria-labelledby="custody">
+  <h2 id="custody">7. Authority and next safe deed</h2>
+  <p class="summary"><span class="depth-label">Summary</span>Nothing is published, merged or tracked without the
+    relevant authority and receipts. The next step is to reconcile which domains are canonical before staging
+    a few truthful static candidates.</p>
+  <details class="explain" id="custody-explain">
+    <summary>Explanation: authority and next safe deed</summary>
+    <p>Both documents describe themselves as proposals. They do not prove that anything is running, accepted or
+      public. The release rail's next step is reconciliation against authoritative domain ownership, followed by
+      a small set of static candidates with screenshots and functional tests, with production changes kept behind
+      CoGuardian.</p>
+  </details>
+  <details class="evidence" id="custody-evidence">
+    <summary>Evidence: authority and next safe deed</summary>
+    <blockquote data-src="golden-braid"><p>This file is a proposal, not proof of runtime, experiment, acceptance or public release.</p></blockquote>
+    <blockquote data-src="release-rail"><p>Keep production changes behind CoGuardian and preserve prior receipts.</p></blockquote>
+    <p class="src">Sources: GOLDEN_BRAID_COF2B_COB2F_R0.md line 41; COF2B_RELEASE_RAIL_R0.md line 30.</p>
+  </details>
+</section>
+
+<section aria-labelledby="sources">
+  <h2 id="sources">8. Sources and provenance</h2>
+  <p class="summary"><span class="depth-label">Summary</span>All quoted text comes from two files at one commit of
+    CoCivium/CoCivium. Explanations and summaries are placeholder paraphrase by worker W05.</p>
+  <table>
+    <caption class="src">Source files, pinned by commit and git blob hash.</caption>
+    <thead><tr><th scope="col">Key</th><th scope="col">Path</th><th scope="col">Git blob</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">golden-braid</th><td><code>docs/CoTheoryAll/GOLDEN_BRAID_COF2B_COB2F_R0.md</code></td><td><code>3c57cf584df3d3046f5d44956d035df225d58444</code></td></tr>
+      <tr><th scope="row">release-rail</th><td><code>docs/CoPre/COF2B_RELEASE_RAIL_R0.md</code></td><td><code>484963e0833578f910cc9c07f95f9caf002d04ca</code></td></tr>
+    </tbody>
+  </table>
+  <p class="src">Commit <code>a07f1544f83ccf13fad224328558fe77a176223b</code>. Prototype by worker W05, 2026-11-18.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>MegaScroller prototype W05. Candidate only: noindex, no scripts, no tracking, no forms.
+    <a href="#content">Back to top</a></p>
+</footer>
+</body>
+</html>

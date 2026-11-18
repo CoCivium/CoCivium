@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" role="img" aria-labelledby="t d">
+  <title id="t">Golden Braid placeholder diagram</title>
+  <desc id="d">Two strands, CoF2B+ (human, front to back) and CoB2F+ (synthetic, back to front), cross repeatedly. Each crossing is a gate with a source-bound receipt. Placeholder, not a validated model.</desc>
+  <path d="M10 50 C 110 50, 110 130, 210 130 S 310 50, 410 50 S 510 130, 590 130" fill="none" stroke="#7a5200" stroke-width="6"/>
+  <path d="M10 130 C 110 130, 110 50, 210 50 S 310 130, 410 130 S 510 50, 590 50" fill="none" stroke="#1d4f91" stroke-width="6" stroke-dasharray="14 6"/>
+  <g fill="#ffffff" stroke="#222222" stroke-width="2">
+    <circle cx="110" cy="90" r="11"/><circle cx="310" cy="90" r="11"/><circle cx="510" cy="90" r="11"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#222222">
+    <text x="12" y="32">CoF2B+ (human)</text>
+    <text x="12" y="168">CoB2F+ (synthetic)</text>
+    <text x="430" y="22" font-size="13">○ = receipt gate</text>
+  </g>
+</svg>
