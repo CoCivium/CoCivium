@@ -23,7 +23,10 @@
       "falsifier": "Across preregistered matched projects, braided runs do not reach an artifact that passes both the human comprehension/acceptance gate and the synthetic test/verification gate more often (or sooner) than the better of the two streams run alone; or contradictions between streams remain unresolved at a rate no lower than an unbraided baseline.",
       "counterhypothesis": "Convergence, where it occurs, is produced by a single strong integrator (a human editor or lead) and the braid structure adds coordination cost without contributing; alternatively the streams systematically diverge because synthetic work optimizes for what is testable while human work optimizes for what is legible.",
       "evidence": "none",
-      "related": ["ai/continuity-golden-braid-bridge-r0-20261109.json (earlier design use of the name; not outcome evidence)"]
+      "related": [
+        "ai/continuity-golden-braid-bridge-r0-20261109.json (earlier design use of the name; not outcome evidence)"
+      ],
+      "testability_note": "As written ('can converge') this is an existence claim: one documented convergence verifies it and no finite failure set refutes it. The falsifier above tests the stronger comparative reading (braided beats either stream alone), which is the version worth testing; W06 job 3 self-check."
     },
     {
       "id": "GB-C02",
@@ -184,7 +187,9 @@
       "falsifier": "Operational adequacy: observers cannot identify where an intersection occurred, or intersections lack source-bound receipts.",
       "counterhypothesis": "The braid is a metaphor relabeling ordinary iterative review (e.g., PR review cycles) with no distinct mechanism.",
       "evidence": "none",
-      "related": [".github/workflows/cowisdom-golden-braid-r0.yml (earlier CoWisdom use of the name)"]
+      "related": [
+        ".github/workflows/cowisdom-golden-braid-r0.yml (earlier CoWisdom use of the name)"
+      ]
     },
     {
       "id": "GB-C18",
@@ -307,6 +312,57 @@
       "falsifier": "Violation test: any artifact citing the source as evidence of runtime, experiment, acceptance or release.",
       "counterhypothesis": "n/a (status statement).",
       "evidence": "none"
+    },
+    {
+      "id": "GB-C25",
+      "section": "Experiments",
+      "anchor": "Preregister outcomes: comprehension, task completion, cognitive load, feedback quality",
+      "type": "normative",
+      "claim": "Outcome measures for the experiments must be fixed before data collection.",
+      "falsifier": "Violation test: any reported outcome whose definition or threshold post-dates data collection, or a preregistered outcome left unreported (see GB-C20).",
+      "counterhypothesis": "Nine-plus preregistered outcomes without a declared primary outcome or multiplicity correction invite garden-of-forking-paths reporting despite preregistration.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C26",
+      "section": "Experiments",
+      "anchor": "Compare baseline and treatment with consent",
+      "type": "normative",
+      "claim": "Baseline/treatment comparisons require participant consent.",
+      "falsifier": "Violation test: any participant assigned to an arm without a consent receipt.",
+      "counterhypothesis": "Informed consent that discloses the treatment (e.g., 'you will see feedback dispositions') can itself change behavior and confound H1/H2; blinded or deferred-disclosure designs may be needed, which sits in tension with GB-C09.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C27",
+      "section": "Authority / custody",
+      "anchor": "No publication, merge, pricing, visitor tracking, consent transfer or automated cross-domain feedback sharing",
+      "type": "normative",
+      "claim": "These transitions require relevant authority and receipts.",
+      "falsifier": "Violation test: any such transition without an authority reference and receipt.",
+      "counterhypothesis": "Measuring H1 (return participation) needs some visitor tracking; without a defined consented tracking path the experiments cannot run, so this gate and the Experiments section need an explicit reconciling protocol.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C28",
+      "section": "Publication decomposition",
+      "anchor": "CoTheoryAll: full hypothesis, counterarguments, experiments, uncertainty and lineage.",
+      "type": "design",
+      "claim": "One theory is split into six audience-specific outputs (CoTheoryAll, CC, InSeed, CoPolitic, CoAll, CoMegaScroller), with CoTheoryAll as the full version.",
+      "falsifier": "After any revision of the source, one or more of the six outputs still states the superseded version beyond a declared sync latency (version skew), or lacks a link back to CoTheoryAll.",
+      "counterhypothesis": "Six hand-maintained outputs drift apart; a single layered source with generated audience views (the CoMegaScroller idea applied upstream) would keep them consistent at lower cost.",
+      "evidence": "none"
+    },
+    {
+      "id": "GB-C29",
+      "section": "Publication decomposition",
+      "anchor": "CoMegaScroller: an accessible progressive-disclosure presentation with HTML fallback.",
+      "type": "design",
+      "claim": "The MegaScroller presentation is accessible and degrades to plain HTML.",
+      "falsifier": "With scripts disabled the content is not fully readable, or automated and manual accessibility audits (e.g., WCAG 2.2 AA, screen-reader walkthrough) find blocking failures.",
+      "counterhypothesis": "Collapsed disclosure widgets are a known accessibility hazard; a plain, well-headed long page may beat the progressive surface for assistive-technology users (bears on GB-H2).",
+      "evidence": "none"
     }
-  ]
+  ],
+  "revision": "R0.1 (W06 job 3: coverage gaps GB-C25..C29 added; GB-C01 testability note)"
 }
