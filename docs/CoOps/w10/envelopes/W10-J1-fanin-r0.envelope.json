@@ -1,0 +1,87 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-1",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "5542029237cdafcba91cf02b1cb52f8a0520174d1edef92169a359d7e9d1cf1a",
+  "evidence": [
+    {
+      "hash": "d15085972370ca1270d71176f28eb76c2b5d3f7d",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "6c2910be54fe4153c8be84247cb0e4c3cada6e1cd9e338f650c4310465a05bc0",
+  "input_refs": [
+    {
+      "sha256_or_commit": "ec169cffeba65e5d1bc5c4a84b3efd4d20ad03868d2e74898e7395fed33673e7",
+      "uri": "https://github.com/CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md"
+    }
+  ],
+  "job_id": "W10-J1-fanin-r0",
+  "kind": "work",
+  "object_id": "commit:d15085972370ca1270d71176f28eb76c2b5d3f7d",
+  "output_refs": [
+    {
+      "sha256_or_commit": "b9966ee05cd6ac4737be06cc19f989921e19142b8d396b53f1943665b69a8307",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:docs/CoOps/w10/W10_FANIN_R0.md"
+    },
+    {
+      "sha256_or_commit": "3dd82508775fcb90b241fb29ad73f7e1bf4246cb0f625c06773973c1a2b99d59",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:docs/CoOps/w10/W10_FIXTURE_LEDGER_R0.json"
+    },
+    {
+      "sha256_or_commit": "0f600ade94d1d316266ca026bbed51d35563e93b389914ed9336b9bb69d8419d",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fanin.py"
+    },
+    {
+      "sha256_or_commit": "0f335e9b8da2e62676ebc3ea9383c083efe45da14cab5e2de950c939c018ae07",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixture_repo.py"
+    },
+    {
+      "sha256_or_commit": "d3be0069b6088c0633ea25b6cf7088f51e7cc69f823cf8451ceaab39e1469ae3",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/expected.json"
+    },
+    {
+      "sha256_or_commit": "6c7cde57766c1f86469be0095f51247b8e5f8b7006d0f92e0b3c99e4a18fe62c",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/receipts/duplicate_job.json"
+    },
+    {
+      "sha256_or_commit": "e78537a4c80de9cb7c1eb5bcb1f09114c8685b7ad62152ad6bb949ca2f4290c5",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/receipts/false_receipt.json"
+    },
+    {
+      "sha256_or_commit": "c29cd95ce99a177b1cec9c3c1dd1137c10626a7f0b7c636d972b9ab86cb9732f",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/receipts/minority_objection.json"
+    },
+    {
+      "sha256_or_commit": "a2612171b3a5b0bd205b473e5c66ce697d5fd5b96ba3875dc6d16ccff2236562",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/receipts/same_reviewer.json"
+    },
+    {
+      "sha256_or_commit": "1ff835bf2858e332d053b87097f6ff26cc7475074f6f04faf806eea4040d6e74",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/fixtures/receipts/stale_write.json"
+    },
+    {
+      "sha256_or_commit": "6ac5c4103a7977aba955a3ab9bafe55619e6bb5a906f521b3af10e78237a56c5",
+      "uri": "https://github.com/CoCivium/CoCivium@d15085972370ca1270d71176f28eb76c2b5d3f7d:tools/w10_fanin/test_fanin.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-18T17:40:28Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J2-hardening"
+  ],
+  "tests": [
+    "test_fanin.py 10/10 OK",
+    "live GitHub resolution 3/3"
+  ],
+  "worker_id": "W10"
+}

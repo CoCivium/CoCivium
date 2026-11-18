@@ -1,0 +1,54 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-2",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "618f6a9a768e3b782593a283de6751f0bc7ca6b9c3a93067717a057d8b4c925d",
+  "evidence": [
+    {
+      "hash": "ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "20f70a7e9d1eedb953a73591fbc2479bb96cc63ceaef950c25507bf35fd9f813",
+  "input_refs": [
+    {
+      "sha256_or_commit": "ec169cffeba65e5d1bc5c4a84b3efd4d20ad03868d2e74898e7395fed33673e7",
+      "uri": "https://github.com/CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md"
+    }
+  ],
+  "job_id": "W10-J2-hardening",
+  "kind": "work",
+  "object_id": "commit:ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853",
+  "output_refs": [
+    {
+      "sha256_or_commit": "c282870969f67329652963580c332d535440a4ba7ba889c27e6ebd7fbaa51d7e",
+      "uri": "https://github.com/CoCivium/CoCivium@ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853:docs/CoOps/w10/W10_FIXTURE_LEDGER_R0.json"
+    },
+    {
+      "sha256_or_commit": "6f4e99976ae4b891a414dde24904917c452b294d0f79f98754e7d22ad3e8dc92",
+      "uri": "https://github.com/CoCivium/CoCivium@ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853:tools/w10_fanin/fanin.py"
+    },
+    {
+      "sha256_or_commit": "c32502426200d243775d472db068242969eecf7709156dbba1e85fd2d29edc97",
+      "uri": "https://github.com/CoCivium/CoCivium@ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853:tools/w10_fanin/test_adversarial.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-18T20:09:19Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J3-envelope"
+  ],
+  "tests": [
+    "test_fanin.py+test_adversarial.py 18/18 OK"
+  ],
+  "worker_id": "W10"
+}

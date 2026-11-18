@@ -47,5 +47,9 @@ Example output: `docs/CoOps/w10/W10_FIXTURE_LEDGER_R0.json`.
 - The set of validating dispositions is a guess at vocabulary. The contract does not enumerate dispositions.
 - `source_hash_or_unknown` is not checked against source content. Staleness needs a pinned `source_uri` for ancestry.
 
+## Later jobs
+- J2 hardening: `--`-guarded git calls, https-only remotes, local paths opt-in, lineage fields. See commit message for provenance.
+- J3 envelope validator: `W10_ENVELOPE_R0.md`. Restart: `W10_RESTART_MANIFEST_R0.json`.
+
 ## Nonclaims
 No other worker's receipts were read or judged. Nothing was merged, deployed or pushed to any existing branch or ledger. Nothing was learned about DNS, Pages, credentials or payments.

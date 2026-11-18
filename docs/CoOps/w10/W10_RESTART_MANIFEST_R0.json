@@ -1,0 +1,80 @@
+{
+  "backlog": [
+    {
+      "job": "W10-J5-directory-index",
+      "needs": "read access only",
+      "what": "CoSessionDirectory read-only indexer: list claude/w* and candidate/* branches via git ls-remote across CoCivium, InSeed, CoPolitic-site; collect *.envelope.json / receipts at pinned commits; run envelope fanin; UNKNOWN=unobserved"
+    },
+    {
+      "job": "W10-J6-independent-readback",
+      "needs": "J1-J4 visible on GitHub + a non-W10 reader",
+      "what": "another worker runs envelope.py validate against GitHub; three independent reviews or HOLD"
+    },
+    {
+      "job": "W10-J7-owner-ruling",
+      "needs": "human/elected owner decision",
+      "what": "'shares one source' = source_uri/evidence (current) vs source_hash; validating disposition vocabulary"
+    },
+    {
+      "job": "W10-J8-key-registry-hook",
+      "needs": "W09 CoGuardian key registry design",
+      "what": "replace UNAUTHENTICATED independence with signature verification against a verified registry"
+    }
+  ],
+  "base_commit": "a07f1544f83ccf13fad224328558fe77a176223b",
+  "blockers": [
+    {
+      "class": "authentication",
+      "evidence": "add_repo: link your GitHub account; gh auth: Failed to log in to github.com using token (GH_TOKEN)",
+      "gate": "GitHub write",
+      "narrowest_fix": "contents:write on CoCivium/CoCivium limited to refs/heads/claude/w10-* (fine-grained token or GitHub App rule); no main, no settings"
+    }
+  ],
+  "branch": "claude/w10-fanin-20261118",
+  "cycle_id": "c261118-2",
+  "ex_state": "LOCAL_ONLY / LANDING_HOLD",
+  "jobs": {
+    "W10-J1-fanin-r0": {
+      "commit": "d15085972370ca1270d71176f28eb76c2b5d3f7d",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J2-hardening": {
+      "commit": "ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853",
+      "note": "adopted unattributed workspace changes after review; provenance UNKNOWN",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J3-envelope": {
+      "commit": "13de5c49648f0e8880a53b2021eeb3eb3ea9318e",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J4-self-landing": {
+      "commit": "this commit (see git log)",
+      "status": "DONE_LOCAL"
+    }
+  },
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_REVIEWED_INDEPENDENTLY",
+    "NO_OTHER_WORKER_STATE_OBSERVED",
+    "NOT_SCHEDULER",
+    "NO_CUSTODY_OR_VAULT"
+  ],
+  "objective": "CoFanIn worker envelope validator, dedup and minority objections (queue W10)",
+  "restart": [
+    "git clone https://github.com/CoCivium/CoCivium && cd CoCivium",
+    "git fetch <bundle> claude/w10-fanin-20261118:claude/w10-fanin-20261118  (or: git checkout -b claude/w10-fanin-20261118 a07f154 && git am 000*.patch)",
+    "git checkout claude/w10-fanin-20261118 && run tests",
+    "verify bundle sha256 against the receipt before use",
+    "push only with the scoped credential above; then independent reader runs: envelope.py validate docs/CoOps/w10/envelopes --reader <not-W10>"
+  ],
+  "schema": "cocivium.w10.restart_manifest/R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "source_refs": {
+    "copre": "CoPre v8.1 (chat attachment; pointer only, not repo evidence)",
+    "dispatch": "CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md",
+    "landing_contract": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md sha256 9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+    "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
+  },
+  "tests": "python3 -m unittest tools/w10_fanin/test_fanin.py tools/w10_fanin/test_adversarial.py tools/w10_fanin/test_envelope.py  (expect 41 OK)",
+  "worker_id": "W10"
+}
