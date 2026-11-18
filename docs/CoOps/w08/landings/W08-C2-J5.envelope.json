@@ -1,0 +1,55 @@
+{
+  "attempt_id": "W08-C2-J5-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C2",
+  "dependency_ids": [
+    "W08-C2-J2",
+    "W08-C2-J3",
+    "W08-C2-J4"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "514d25f78c199b710108fcaec70e47f465e1d5fcf135ff6ceb1eaff1723edc88",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+  "idempotency_key": "2de818139a59ae026e91c98116e2f1f80ebd662dc2af81149304b6c0c312e3f1",
+  "input_refs": [],
+  "job_id": "W08-C2-J5",
+  "kind": "landing-package",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:2cc11b6f548038ecc58233ba54d4aaa72e4a26c3bcb2b00049d026db41df57c6",
+  "output_refs": [
+    {
+      "sha256_or_commit": "5c3eeae03444a69cd7ae416306ef02f09bf056ab7edd5dc9354236b7762e569b",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/RESTART.md"
+    },
+    {
+      "sha256_or_commit": "8bbe43fd299890bcdefe40262c60ae50064ff9e4d4ff30efbe683fc56ff14628",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/landings/make_envelopes.py"
+    },
+    {
+      "sha256_or_commit": "59a6d3382d9d86dafb6364f373fac50c88f82810257ca636a9b6a70d19c053d3",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/COVAULT_READPROOF_PROTOCOL_R0.md"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-18T20:14:47Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C3-J6"
+  ],
+  "tests": [
+    "fresh-clone-from-bundle rerun of all tests"
+  ],
+  "title": "CoLanding envelopes, restart manifest, SHA256SUMS, bundle",
+  "worker_id": "W08"
+}

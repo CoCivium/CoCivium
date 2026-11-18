@@ -1,0 +1,63 @@
+{
+  "attempt_id": "W08-C2-J3-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C2",
+  "dependency_ids": [],
+  "disposition": "PREPARED",
+  "envelope_sha256": "ac3699c507cbc67e661e8f44850a7fa01e93b8584d3a814be846adc91bd9fc11",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+  "idempotency_key": "c7e95201cccd2291528fadf4e41536ffd9f30557d7d74d7d0b3efd6b4ccfeedb",
+  "input_refs": [
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    },
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json"
+    },
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COWALKAWAY261118_RECOVERY_BOOTCARD_R0.md"
+    }
+  ],
+  "job_id": "W08-C2-J3",
+  "kind": "tool+evidence",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:e90578bf518244640992b5888ae1d392aa740e0c6eb4b7030c077c56b38ab74a",
+  "output_refs": [
+    {
+      "sha256_or_commit": "6eae4cb421322898c8712bd701c178c346883bcee2be6597848fab9da1e62bb1",
+      "uri": "local:claude/w08-custody-20261118@47950d46:docs/CoOps/w08/readback_git.py"
+    },
+    {
+      "sha256_or_commit": "cbc33b5536f683d1ab2e092073cce3383312ae4b5e4940324221c0f369b57bbe",
+      "uri": "local:claude/w08-custody-20261118@47950d46:docs/CoOps/w08/readbacks/bootcard_cocivium_home_r1.json"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-18T20:14:47Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C3-J6"
+  ],
+  "tests": [
+    "bootcard blob ce97f53e at 946d7667 HASH_VERIFIED",
+    "wrong blob/absent path/absent commit -> exit 1",
+    "unknown repo -> exit 2",
+    "branch name refused"
+  ],
+  "title": "Independent git exact-object readback; real readback of 4 objects",
+  "worker_id": "W08"
+}

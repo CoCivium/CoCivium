@@ -1,0 +1,67 @@
+{
+  "attempt_id": "W08-C2-J2-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C2",
+  "dependency_ids": [
+    "W08-C1-J1"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "24e226b7e78a9b78e1021df9cd02045f4ac17b46029b9025f6b17cf8b7f78ce8",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+  "idempotency_key": "3adb620ed905abecf632c5f7572503e1ea0644a966d4ab50578eec7f887f4932",
+  "input_refs": [
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    },
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json"
+    },
+    {
+      "sha256_or_commit": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/2f8b5d2cb0d3dccc13651344315de52b0fe7e06c/docs/CoOps/COWALKAWAY261118_RECOVERY_BOOTCARD_R0.md"
+    }
+  ],
+  "job_id": "W08-C2-J2",
+  "kind": "validator",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:13bf04d8b4ef626365bc194d71f293a6cbc078f6c6f16deadf9253628093c71c",
+  "output_refs": [
+    {
+      "sha256_or_commit": "f249b2a5fc04dff144c1758bb9cf4020d8a32dc35af2e9f367703584f0139ed1",
+      "uri": "local:claude/w08-custody-20261118@aa920ed1:docs/CoOps/w08/covault_readproof_validator.py"
+    },
+    {
+      "sha256_or_commit": "494538abb53c6f45c4e42fdc519548371f4404b0d4bac84b25eeaf45ad342eec",
+      "uri": "local:claude/w08-custody-20261118@aa920ed1:docs/CoOps/w08/test_covault_readproof.py"
+    },
+    {
+      "sha256_or_commit": "d634b7cd4253a64fbaef03ef1365e1c8b303338e7b9be643c073d92589be94cc",
+      "uri": "local:claude/w08-custody-20261118@aa920ed1:docs/CoOps/w08/examples/make_examples.py"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-18T20:14:47Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C2-J4",
+    "W08-C2-J5"
+  ],
+  "tests": [
+    "python3 -I -B test_covault_readproof.py: 26 OK"
+  ],
+  "title": "Readproof R1: structured landing_ref, dup-key reject, A1 identity caps",
+  "worker_id": "W08"
+}

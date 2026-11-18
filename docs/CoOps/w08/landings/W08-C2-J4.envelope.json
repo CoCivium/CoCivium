@@ -1,0 +1,51 @@
+{
+  "attempt_id": "W08-C2-J4-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C2",
+  "dependency_ids": [
+    "W08-C2-J2",
+    "W08-C2-J3"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "f6ad7bf6c16d5c70d1fe371abc913e7fe59aafc0734ffc668b6a330636a55489",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+  "idempotency_key": "56a55f5c4cb50d5c43390eaed058207e52b6e9e851494c90af3304239f0b6bb0",
+  "input_refs": [],
+  "job_id": "W08-C2-J4",
+  "kind": "tool+tests",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:2c8e0630d1bc486660df36b98a644bbde719a3e4e899fd438730170c5913600b",
+  "output_refs": [
+    {
+      "sha256_or_commit": "317326ce271f810fcedc4b7c03a56e4223ee1bf74c8e3e59497732a6d80284ee",
+      "uri": "local:claude/w08-custody-20261118@502a2686:docs/CoOps/w08/canary_writer.py"
+    },
+    {
+      "sha256_or_commit": "87957ae30906529a0438f49ad82ffcc86c90bba45675fa4cbe6052205030e198",
+      "uri": "local:claude/w08-custody-20261118@502a2686:docs/CoOps/w08/test_canary_sim.py"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-18T20:14:47Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C3-J7"
+  ],
+  "tests": [
+    "python3 -I -B test_canary_sim.py: 8 OK x5",
+    "contention 10 rounds: 59/60 distinct landed, <=1 winner/path"
+  ],
+  "title": "Create-only idempotent canary writer; simulated vault tests",
+  "worker_id": "W08"
+}

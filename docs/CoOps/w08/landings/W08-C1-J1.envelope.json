@@ -1,0 +1,48 @@
+{
+  "attempt_id": "W08-C1-J1-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C1",
+  "dependency_ids": [],
+  "disposition": "PREPARED",
+  "envelope_sha256": "5c75d989d44ab39b6e5c3fbd5dcadbf74402444b495f56853ba5468078a93454",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+  "idempotency_key": "57d76293262468b995647b951e8485f2f3d7cbeed4850e7812401ae875824055",
+  "input_refs": [
+    {
+      "sha256_or_commit": "a07f1544f83ccf13fad224328558fe77a176223b",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/a07f1544f83ccf13fad224328558fe77a176223b/docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md"
+    }
+  ],
+  "job_id": "W08-C1-J1",
+  "kind": "protocol",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:1467e25f0b9c2a19854c2b26e5e970ceacb03667f305f8c27190544d910cc918",
+  "output_refs": [
+    {
+      "sha256_or_commit": "659f55cabf5aad91d8d5be131cf29fdd1247bc320c89c7825ac87dd8b8547515",
+      "uri": "local:claude/w08-custody-20261118@034da416:docs/CoOps/w08/COVAULT_READPROOF_PROTOCOL_R0.md"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-18T17:36:21Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C2-J2"
+  ],
+  "tests": [
+    "R0 superseded by R1 (J2); R0 retained in commit 034da416"
+  ],
+  "title": "Readproof protocol R0, four reject receipts, stdlib validator",
+  "worker_id": "W08"
+}

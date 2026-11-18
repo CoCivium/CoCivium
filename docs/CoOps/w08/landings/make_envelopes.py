@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Emit (or --verify) CoLanding envelopes for W08 jobs, per COSESSIONMESH_COLANDING_CONTRACT_R0.
+
+envelope_sha256 = sha256 of canonical UTF-8 JSON (sort_keys, separators (',',':'), ensure_ascii=False)
+excluding envelope_sha256 and signature. A digest is content identity, not authorship,
+authority or custody. Every envelope here is PREPARED at most: the worker's own assertion.
+
+Usage: python3 -I -B make_envelopes.py [--verify]   (run from anywhere)
+"""
+import hashlib
+import json
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+W08 = os.path.dirname(HERE)
+SI = "w08si-e20663833bac46c2"
+BASE = "a07f1544f83ccf13fad224328558fe77a176223b"
+SHARED = "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c"
+BRANCH = "claude/w08-custody-20261118"
+REPO = "https://github.com/CoCivium/CoCivium"
+SRC = REPO + "/blob/" + BASE + "/docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md"
+SHARED_IN = [{"uri": "%s/blob/%s/docs/CoOps/%s" % (REPO, SHARED, f), "sha256_or_commit": SHARED}
+             for f in ("COSESSIONMESH_COLANDING_CONTRACT_R0.md", "COCLAUDE_WORK_QUEUE_R0.json",
+                       "COWALKAWAY261118_RECOVERY_BOOTCARD_R0.md")]
+
+JOBS = [
+    ("C1", "J1", "protocol", "Readproof protocol R0, four reject receipts, stdlib validator", "034da416",
+     ["COVAULT_READPROOF_PROTOCOL_R0.md"], [{"uri": SRC, "sha256_or_commit": BASE}], [],
+     ["R0 superseded by R1 (J2); R0 retained in commit 034da416"], ["W08-C2-J2"]),
+    ("C2", "J2", "validator", "Readproof R1: structured landing_ref, dup-key reject, A1 identity caps",
+     "aa920ed1", ["covault_readproof_validator.py", "test_covault_readproof.py", "examples/make_examples.py"],
+     SHARED_IN, ["W08-C1-J1"], ["python3 -I -B test_covault_readproof.py: 26 OK"], ["W08-C2-J4", "W08-C2-J5"]),
+    ("C2", "J3", "tool+evidence", "Independent git exact-object readback; real readback of 4 objects",
+     "47950d46", ["readback_git.py", "readbacks/bootcard_cocivium_home_r1.json"], SHARED_IN, [],
+     ["bootcard blob ce97f53e at 946d7667 HASH_VERIFIED", "wrong blob/absent path/absent commit -> exit 1",
+      "unknown repo -> exit 2", "branch name refused"], ["W08-C3-J6"]),
+    ("C2", "J4", "tool+tests", "Create-only idempotent canary writer; simulated vault tests", "502a2686",
+     ["canary_writer.py", "test_canary_sim.py"], [], ["W08-C2-J2", "W08-C2-J3"],
+     ["python3 -I -B test_canary_sim.py: 8 OK x5", "contention 10 rounds: 59/60 distinct landed, <=1 winner/path"],
+     ["W08-C3-J7"]),
+    ("C2", "J5", "landing-package", "CoLanding envelopes, restart manifest, SHA256SUMS, bundle", "HEAD",
+     ["RESTART.md", "landings/make_envelopes.py", "COVAULT_READPROOF_PROTOCOL_R0.md"], [],
+     ["W08-C2-J2", "W08-C2-J3", "W08-C2-J4"], ["fresh-clone-from-bundle rerun of all tests"], ["W08-C3-J6"]),
+]
+
+
+def canon(o):
+    return json.dumps(o, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+
+
+def digest(env):
+    return hashlib.sha256(canon({k: v for k, v in env.items()
+                                 if k not in ("envelope_sha256", "signature")})).hexdigest()
+
+
+def fsha(rel, commit):
+    """sha256 of the file as it was at `commit` (working tree for HEAD/the current job)."""
+    if commit == "HEAD":
+        with open(os.path.join(W08, rel), "rb") as fh:
+            return hashlib.sha256(fh.read()).hexdigest()
+    data = subprocess.run(["git", "-C", W08, "show", "%s:./%s" % (commit, rel)],
+                          capture_output=True, check=True).stdout
+    return hashlib.sha256(data).hexdigest()
+
+
+def build(job):
+    cyc, jid, kind, title, commit, outs, ins, deps, tests, succ = job
+    job_id = "W08-%s-%s" % (cyc, jid)
+    env = {
+        "schema_version": "CoLanding.Envelope.R0",
+        "worker_id": "W08", "session_instance_id": SI, "cycle_id": "W08-" + cyc, "job_id": job_id,
+        "attempt_id": job_id + "-a1",
+        "idempotency_key": hashlib.sha256(("W08|%s|%s" % (job_id, BASE)).encode()).hexdigest(),
+        "object_id": None, "kind": kind, "title": title,
+        "input_refs": ins,
+        "output_refs": [{"uri": "local:%s@%s:docs/CoOps/w08/%s" % (BRANCH, commit, p),
+                         "sha256_or_commit": fsha(p, commit)} for p in outs],
+        "dependency_ids": deps, "produced_utc": "2026-11-18T20:14:47Z" if cyc == "C2" else "2026-11-18T17:36:21Z",
+        "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+        "evidence": [], "tests": tests,
+        "disposition": "PREPARED", "lifecycle_state": "PREPARED",
+        "authority_ref_or_null": None, "reviewer_ids": [],
+        "collision_scope": "docs/CoOps/w08/** on %s; CoVault canary/** only" % BRANCH,
+        "successor_job_ids": succ,
+        "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+        "privacy_class": "public-candidate; no secrets, tokens or personal data",
+        "nonclaims": ["NOT_PUSHED", "NOT_RECEIVER_READBACK", "NOT_INDEPENDENTLY_REVIEWED", "NOT_INTEGRATED"],
+    }
+    env["object_id"] = "sha256:" + hashlib.sha256(canon(env["output_refs"])).hexdigest()
+    env["envelope_sha256"] = digest(env)
+    return env
+
+
+def main(argv):
+    verify = "--verify" in argv
+    bad = 0
+    for job in JOBS:
+        env = build(job)
+        p = os.path.join(HERE, env["job_id"] + ".envelope.json")
+        if verify:
+            with open(p, encoding="utf-8") as fh:
+                got = json.load(fh)
+            ok = got == env and digest(got) == got["envelope_sha256"]
+            print(("OK  " if ok else "BAD ") + os.path.basename(p))
+            bad += not ok
+        else:
+            with open(p, "w", encoding="utf-8") as fh:
+                fh.write(json.dumps(env, indent=2, sort_keys=True, ensure_ascii=False) + "\n")
+            print(env["envelope_sha256"], os.path.basename(p))
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
