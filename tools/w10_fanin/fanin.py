@@ -42,12 +42,20 @@ VALIDATING = frozenset({
     "APPROVE", "APPROVED", "CONFIRM", "CONFIRMED",
 })
 DEFAULT_MIN_INDEPENDENT = 3
+# Optional fields beyond the 13-field contract that link reviews into one lineage
+# (CoLanding R0: "three reviews from one provider/session lineage are not three").
+LINEAGE_FIELDS = ("reviewer_lineage", "session_instance_id")
 
 GH_BLOB = re.compile(
     r"^https://github\.com/(?P<owner>[^/]+)/(?P<repo>[^/]+)/(?:blob|tree)/"
     r"(?P<rev>[0-9a-fA-F]{7,64})/(?P<path>.+)$")
 PINNED = re.compile(r"^(?P<repo>.+)@(?P<rev>[0-9a-fA-F]{7,64}):(?P<path>.+)$")
 HEX = re.compile(r"^[0-9a-f]+$")
+# Remote repos must be plain https URLs; anything else (leading "-", ext::, file://,
+# ssh, local paths) is refused unless explicitly mapped with --repo-map.
+SAFE_REMOTE = re.compile(r"^https://[A-Za-z0-9.-]+(?::[0-9]+)?/[A-Za-z0-9._~/-]+$")
+GIT_SAFE_CONFIG = ["-c", "protocol.allow=never", "-c", "protocol.https.allow=always",
+                   "-c", "core.fsmonitor=false", "-c", "core.hooksPath=/dev/null"]
 
 
 # ---------------------------------------------------------------- helpers
@@ -111,11 +119,14 @@ def parse_pinned_uri(uri):
 def normalize_receipt(raw):
     gaps = [f for f in FIELDS if f not in raw]
     r = {f: norm_text(raw.get(f)) for f in FIELDS}
+    for f in LINEAGE_FIELDS:
+        if f in raw:
+            r[f] = norm_text(raw.get(f))
     r["source_hash_or_unknown"] = norm_hash(raw.get("source_hash_or_unknown"))
     r["output_sha256"] = norm_hash(raw.get("output_sha256"))
     if isinstance(r["disposition"], str):
         r["disposition"] = r["disposition"].upper()
-    extras = sorted(k for k in raw if k not in FIELDS)
+    extras = sorted(k for k in raw if k not in FIELDS and k not in LINEAGE_FIELDS)
     return r, gaps, extras
 
 
@@ -123,8 +134,10 @@ def normalize_receipt(raw):
 class Resolver:
     """Read-only resolution of pinned git URIs."""
 
-    def __init__(self, repo_map=None, cache_dir=None, offline=False, timeout=90):
+    def __init__(self, repo_map=None, cache_dir=None, offline=False, timeout=90,
+                 allow_local_paths=False):
         self.repo_map = dict(repo_map or {})
+        self.allow_local_paths = allow_local_paths
         self.cache_dir = cache_dir or os.path.join(tempfile.gettempdir(), "w10_fanin_cache")
         self.offline = offline
         self.timeout = timeout
@@ -134,7 +147,7 @@ class Resolver:
 
     def _git(self, args, cwd=None):
         try:
-            p = subprocess.run(["git"] + args, cwd=cwd, capture_output=True,
+            p = subprocess.run(["git"] + GIT_SAFE_CONFIG + args, cwd=cwd, capture_output=True,
                                timeout=self.timeout, env=self.env)
             return p.returncode, p.stdout, p.stderr.decode("utf-8", "replace")
         except (OSError, subprocess.TimeoutExpired) as exc:
@@ -142,7 +155,8 @@ class Resolver:
 
     def _local_dir(self, repo):
         path = self.repo_map.get(repo)
-        if path is None and os.path.isdir(repo):
+        if path is None and self.allow_local_paths and os.path.isabs(repo) \
+                and os.path.isdir(repo):
             path = repo
         if path is None:
             return None
@@ -166,9 +180,14 @@ class Resolver:
             if rc != 0:
                 return (local, None, "FALSE_RECEIPT", "COMMIT_NOT_FOUND")
             return (local, out.decode().strip(), "OK", None)
+        if not SAFE_REMOTE.match(repo):
+            if os.path.isabs(repo) and not repo.startswith("-") and "::" not in repo:
+                # a path on someone's machine is not independently checkable here
+                return (None, None, "UNVERIFIED", "LOCAL_PATH_NOT_ALLOWED")
+            return (None, None, "FALSE_RECEIPT", "REPO_URI_REJECTED")
         if self.offline:
             return (None, None, "UNVERIFIED", "OFFLINE_REMOTE_NOT_CHECKED")
-        rc, out, err = self._git(["ls-remote", repo])
+        rc, out, err = self._git(["ls-remote", "--", repo])
         if rc != 0:
             return (None, None, "UNVERIFIED", "TRANSPORT_UNAVAILABLE")
         full = rev
@@ -185,7 +204,7 @@ class Resolver:
         rc, _, _ = self._git(["--git-dir", cache, "cat-file", "-e", full + "^{commit}"])
         if rc != 0:
             rc, _, _ = self._git(["--git-dir", cache, "fetch", "-q", "--no-tags",
-                                  "--depth=50", repo, full])
+                                  "--depth=50", "--", repo, full])
             if rc != 0:
                 # remote answered ls-remote but would not serve the commit
                 return (None, None, "FALSE_RECEIPT", "COMMIT_NOT_FOUND")
@@ -283,8 +302,10 @@ def independent_groups(recs):
     uf = _UF(len(recs))
     seen = {}
     for i, r in enumerate(recs):
-        for tag in (("reviewer", r["receipt"]["reviewer_identity"]),
-                    ("source", r["receipt"]["source_uri"])):
+        rc = r["receipt"]
+        tags = [("reviewer", rc["reviewer_identity"]), ("source", rc["source_uri"])]
+        tags += [(f, rc[f]) for f in LINEAGE_FIELDS if f in rc]
+        for tag in tags:
             if tag[1] == UNKNOWN:
                 continue
             if tag in seen:
@@ -381,8 +402,10 @@ def verify(receipt, resolver):
 def merge(items, resolver, min_independent=DEFAULT_MIN_INDEPENDENT):
     # 1. normalize and collapse exact duplicates
     unique = {}
+    rejected = []
     for label, raw in items:
         if not isinstance(raw, dict):
+            rejected.append(label)
             continue
         rec, gaps, extras = normalize_receipt(raw)
         rid = sha256_hex(canon(rec))
@@ -508,12 +531,14 @@ def merge(items, resolver, min_independent=DEFAULT_MIN_INDEPENDENT):
         "policy": {
             "dedup_key": ["scope", "source_hash_or_unknown", "output_sha256"],
             "conflict_resolution": "none; all positions retained side by side",
-            "independence": "components linked by shared reviewer_identity or source_uri",
+            "independence": "components linked by shared reviewer_identity, source_uri, "
+                            "or optional reviewer_lineage / session_instance_id",
             "min_independent_validations": min_independent,
             "validating_dispositions": sorted(VALIDATING),
         },
         "input_occurrences": sum(len(r["occurrences"]) for r in recs),
         "unique_receipts": len(recs),
+        "rejected_inputs": sorted(rejected),
         "inputs_digest": sha256_hex(canon(sorted(unique))),
         "scopes": scope_info,
         "false_receipts": sorted(r["receipt_id"] for r in recs
@@ -533,6 +558,8 @@ def main(argv=None):
     ap.add_argument("--cache-dir", default=None)
     ap.add_argument("--offline", action="store_true",
                     help="do not contact remotes; remote outputs become UNVERIFIED")
+    ap.add_argument("--allow-local-paths", action="store_true",
+                    help="let receipts name absolute local repo paths (off by default)")
     ap.add_argument("--min-independent", type=int, default=DEFAULT_MIN_INDEPENDENT)
     ap.add_argument("--out", default="-")
     a = ap.parse_args(argv)
@@ -540,7 +567,8 @@ def main(argv=None):
     for m in a.repo_map:
         uri, _, path = m.partition("=")
         repo_map[uri] = path
-    resolver = Resolver(repo_map, a.cache_dir, a.offline)
+    resolver = Resolver(repo_map, a.cache_dir, a.offline,
+                        allow_local_paths=a.allow_local_paths)
     ledger = merge(load_inputs(a.inputs), resolver, a.min_independent)
     text = json.dumps(ledger, sort_keys=True, indent=2, ensure_ascii=False) + "\n"
     if a.out == "-":

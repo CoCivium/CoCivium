@@ -1126,7 +1126,7 @@
   ],
   "input_occurrences": 22,
   "inputs_digest": "3cbb17f03faf43b41db7777bb580e8b9acaecc76ef1c7368f4f5b2347bed0681",
-  "ledger_sha256": "a41986c3de2a19c65d75733cd8e11914d59ebfc100722fccba0108ec05157de5",
+  "ledger_sha256": "edf50dd1e2dc2e3a557e23e8009d66c31c0f883ef4a6c53cc1ee0852b01834b4",
   "policy": {
     "conflict_resolution": "none; all positions retained side by side",
     "dedup_key": [
@@ -1134,7 +1134,7 @@
       "source_hash_or_unknown",
       "output_sha256"
     ],
-    "independence": "components linked by shared reviewer_identity or source_uri",
+    "independence": "components linked by shared reviewer_identity, source_uri, or optional reviewer_lineage / session_instance_id",
     "min_independent_validations": 3,
     "validating_dispositions": [
       "ACCEPT",
@@ -1150,6 +1150,7 @@
     ]
   },
   "producer": "W10 FANIN tools/w10_fanin/fanin.py",
+  "rejected_inputs": [],
   "schema": "cocivium.w10.fanin.ledger/R0",
   "scopes": {
     "fx/duplicate": {
