@@ -1,0 +1,64 @@
+{
+  "receipts": [
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "ffa63583dfa6706b87d284b86b0d693a161e4840aad2c5cf6b5d27c3b9621f7d",
+      "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/missing.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/false",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W06"
+    },
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+      "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/false",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W07"
+    },
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "ead6ef03d61ee60c533d6d450c50a1e559a8a37f6b796a4094cd0dac6b744428",
+      "output_uri": "fixture://w10@dededededededededededededededededededede:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/false",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W08"
+    },
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "a838443ef6b7be750bb08ca61a3d6ef13a3a54833012b52accd312dd5947fd49",
+      "output_uri": "fixture://w10@main:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/false",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W09"
+    }
+  ]
+}

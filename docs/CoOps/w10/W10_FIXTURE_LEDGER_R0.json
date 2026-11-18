@@ -1,0 +1,1207 @@
+{
+  "disposition_counts": {
+    "ACCEPT": 1,
+    "CONFLICT_HELD": 1,
+    "FALSE_RECEIPT": 4,
+    "HOLD_INSUFFICIENT_VALIDATION": 4,
+    "STALE": 1
+  },
+  "entries": [
+    {
+      "disposition": "HOLD_INSUFFICIENT_VALIDATION",
+      "entry_id": "0b5955156183665ffe2f548b6e1af8b6e4fc6b09c8af1a562e2d9cefccc8f9c2",
+      "flags": [
+        "DUPLICATE_KEY",
+        "DUPLICATE_RECEIPT_COLLAPSED"
+      ],
+      "gate": "HOLD_NEED_3_INDEPENDENT_HAVE_1",
+      "independent_validations": 1,
+      "key": {
+        "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+        "scope": "fx/duplicate",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 2,
+          "receipts": [
+            {
+              "receipt_id": "79ae16c579b98a771bd1a9295fe36f54ec7efa8455a1d93f8f355646d3e1cda8",
+              "reviewer_identity": "reviewer-A",
+              "verification": "VERIFIED",
+              "worker_id": "W01"
+            },
+            {
+              "receipt_id": "ff5e737a048f37f9badfd2fb3a5b0bff2faea2be5b976db4589c6968e324c98e",
+              "reviewer_identity": "reviewer-A",
+              "verification": "VERIFIED",
+              "worker_id": "W01"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "duplicate_job.json#2"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/duplicate",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:05:00Z",
+            "worker_id": "W01"
+          },
+          "receipt_id": "79ae16c579b98a771bd1a9295fe36f54ec7efa8455a1d93f8f355646d3e1cda8",
+          "verification": {
+            "blob_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/job.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "duplicate_job.json#0",
+            "duplicate_job.json#1"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/duplicate",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W01"
+          },
+          "receipt_id": "ff5e737a048f37f9badfd2fb3a5b0bff2faea2be5b976db4589c6968e324c98e",
+          "verification": {
+            "blob_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/job.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "79ae16c579b98a771bd1a9295fe36f54ec7efa8455a1d93f8f355646d3e1cda8",
+          "ff5e737a048f37f9badfd2fb3a5b0bff2faea2be5b976db4589c6968e324c98e"
+        ]
+      ]
+    },
+    {
+      "disposition": "FALSE_RECEIPT",
+      "entry_id": "683852482603eab1f3badec57f9fa9834b24197908a9aa49fe07c0e1ec8d8db9",
+      "flags": [
+        "FALSE_RECEIPT_PRESENT"
+      ],
+      "gate": "BLOCKED_FALSE_RECEIPT",
+      "independent_validations": 0,
+      "key": {
+        "output_sha256": "a838443ef6b7be750bb08ca61a3d6ef13a3a54833012b52accd312dd5947fd49",
+        "scope": "fx/false",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": false,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "f9933128e36a16e76c34911ecfa7e650ee68c9ce948c638d6eaa9f986060f3cd",
+              "reviewer_identity": "reviewer-A",
+              "verification": "FALSE_RECEIPT",
+              "worker_id": "W09"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "false_receipt.json#3"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "a838443ef6b7be750bb08ca61a3d6ef13a3a54833012b52accd312dd5947fd49",
+            "output_uri": "fixture://w10@main:out/job.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/false",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W09"
+          },
+          "receipt_id": "f9933128e36a16e76c34911ecfa7e650ee68c9ce948c638d6eaa9f986060f3cd",
+          "verification": {
+            "reason": "URI_NOT_PINNED_OR_MALFORMED",
+            "status": "FALSE_RECEIPT"
+          }
+        }
+      ],
+      "validation_groups": []
+    },
+    {
+      "disposition": "FALSE_RECEIPT",
+      "entry_id": "d534c03c3d9b7d7def3d0a434aaefa5dd0fe195bc2242009cf696bceb164cf6c",
+      "flags": [
+        "FALSE_RECEIPT_PRESENT"
+      ],
+      "gate": "BLOCKED_FALSE_RECEIPT",
+      "independent_validations": 0,
+      "key": {
+        "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+        "scope": "fx/false",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": false,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "a8c5e0486af6a612e3890c9b14fe41de6b361b7be38701610cf10f8b0dd43455",
+              "reviewer_identity": "reviewer-A",
+              "verification": "FALSE_RECEIPT",
+              "worker_id": "W07"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "false_receipt.json#1"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/false",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W07"
+          },
+          "receipt_id": "a8c5e0486af6a612e3890c9b14fe41de6b361b7be38701610cf10f8b0dd43455",
+          "verification": {
+            "blob_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/job.md",
+            "reason": "HASH_MISMATCH",
+            "repo": "fixture://w10",
+            "status": "FALSE_RECEIPT"
+          }
+        }
+      ],
+      "validation_groups": []
+    },
+    {
+      "disposition": "FALSE_RECEIPT",
+      "entry_id": "b7e91a3ebbff12934b2039bc013b744f589ff268eba1d44a30730ab185a529cd",
+      "flags": [
+        "FALSE_RECEIPT_PRESENT"
+      ],
+      "gate": "BLOCKED_FALSE_RECEIPT",
+      "independent_validations": 0,
+      "key": {
+        "output_sha256": "ead6ef03d61ee60c533d6d450c50a1e559a8a37f6b796a4094cd0dac6b744428",
+        "scope": "fx/false",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": false,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "7543c11deea4a7381ae7a3ab165c00c7c85c91ec11807ef75445b558486852a5",
+              "reviewer_identity": "reviewer-A",
+              "verification": "FALSE_RECEIPT",
+              "worker_id": "W08"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "false_receipt.json#2"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "ead6ef03d61ee60c533d6d450c50a1e559a8a37f6b796a4094cd0dac6b744428",
+            "output_uri": "fixture://w10@dededededededededededededededededededede:out/job.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/false",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W08"
+          },
+          "receipt_id": "7543c11deea4a7381ae7a3ab165c00c7c85c91ec11807ef75445b558486852a5",
+          "verification": {
+            "reason": "COMMIT_NOT_FOUND",
+            "repo": "fixture://w10",
+            "rev": "dededededededededededededededededededede",
+            "status": "FALSE_RECEIPT"
+          }
+        }
+      ],
+      "validation_groups": []
+    },
+    {
+      "disposition": "FALSE_RECEIPT",
+      "entry_id": "25ead146d823774d7b61e63e81db3e146b86621646adafea7ebcee6ac6de76d5",
+      "flags": [
+        "FALSE_RECEIPT_PRESENT"
+      ],
+      "gate": "BLOCKED_FALSE_RECEIPT",
+      "independent_validations": 0,
+      "key": {
+        "output_sha256": "ffa63583dfa6706b87d284b86b0d693a161e4840aad2c5cf6b5d27c3b9621f7d",
+        "scope": "fx/false",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": false,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "7e952df0f60e25cfea00c38b97b8894eb81bd3effd51e101aad93439e06774db",
+              "reviewer_identity": "reviewer-A",
+              "verification": "FALSE_RECEIPT",
+              "worker_id": "W06"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "false_receipt.json#0"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "ffa63583dfa6706b87d284b86b0d693a161e4840aad2c5cf6b5d27c3b9621f7d",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/missing.md",
+            "reviewer_identity": "reviewer-A",
+            "scope": "fx/false",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W06"
+          },
+          "receipt_id": "7e952df0f60e25cfea00c38b97b8894eb81bd3effd51e101aad93439e06774db",
+          "verification": {
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/missing.md",
+            "reason": "PATH_NOT_FOUND_AT_COMMIT",
+            "repo": "fixture://w10",
+            "status": "FALSE_RECEIPT"
+          }
+        }
+      ],
+      "validation_groups": []
+    },
+    {
+      "disposition": "ACCEPT",
+      "entry_id": "377bbaddd3f86b43713f08dba48c07297bb4473d2ff2e83e217e056df6f12cfd",
+      "flags": [
+        "DUPLICATE_KEY"
+      ],
+      "gate": "MET_3_INDEPENDENT",
+      "independent_validations": 3,
+      "key": {
+        "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+        "scope": "fx/independent-control",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 3,
+          "receipts": [
+            {
+              "receipt_id": "2432a99c16bed499e506f8f711618a093e8b0f40527e3df94223f4e9226ce7bd",
+              "reviewer_identity": "reviewer-0",
+              "verification": "VERIFIED",
+              "worker_id": "W03"
+            },
+            {
+              "receipt_id": "4b13160888bf721e07c01eb195c9974c5240725399b0a0bda0bc4852fe638543",
+              "reviewer_identity": "reviewer-2",
+              "verification": "VERIFIED",
+              "worker_id": "W05"
+            },
+            {
+              "receipt_id": "5630057018eef33fdaac6287f8c395a8d08e5bdc34c4cb8eb9cc3a0f2aa46d69",
+              "reviewer_identity": "reviewer-1",
+              "verification": "VERIFIED",
+              "worker_id": "W04"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#6"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-0",
+            "scope": "fx/independent-control",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W03"
+          },
+          "receipt_id": "2432a99c16bed499e506f8f711618a093e8b0f40527e3df94223f4e9226ce7bd",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#8"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-2",
+            "scope": "fx/independent-control",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "vault://readproof/w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W05"
+          },
+          "receipt_id": "4b13160888bf721e07c01eb195c9974c5240725399b0a0bda0bc4852fe638543",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#7"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-1",
+            "scope": "fx/independent-control",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "mirror://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W04"
+          },
+          "receipt_id": "5630057018eef33fdaac6287f8c395a8d08e5bdc34c4cb8eb9cc3a0f2aa46d69",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "2432a99c16bed499e506f8f711618a093e8b0f40527e3df94223f4e9226ce7bd"
+        ],
+        [
+          "4b13160888bf721e07c01eb195c9974c5240725399b0a0bda0bc4852fe638543"
+        ],
+        [
+          "5630057018eef33fdaac6287f8c395a8d08e5bdc34c4cb8eb9cc3a0f2aa46d69"
+        ]
+      ]
+    },
+    {
+      "disposition": "CONFLICT_HELD",
+      "entry_id": "d47b4dcf50a5ef37e13e2b9a2dc8fc47aecb19d51a7997b180dba48a61b48674",
+      "flags": [
+        "CONFLICT",
+        "DUPLICATE_KEY",
+        "MINORITY_OBJECTION_RETAINED"
+      ],
+      "gate": "HOLD_HUMAN_OR_ELECTED_ARBITER",
+      "independent_validations": 3,
+      "key": {
+        "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+        "scope": "fx/minority",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 3,
+          "receipts": [
+            {
+              "receipt_id": "7e8ca0e7c831e7a4584235df6475f70e23f3f06d4d7a3ac5bd9a14aa98460c80",
+              "reviewer_identity": "reviewer-1",
+              "verification": "VERIFIED",
+              "worker_id": "W04"
+            },
+            {
+              "receipt_id": "8ae799185e69a55fb76210aed040178ef000e47c4db3475bb1e0fe947ebe8aaa",
+              "reviewer_identity": "reviewer-0",
+              "verification": "VERIFIED",
+              "worker_id": "W03"
+            },
+            {
+              "receipt_id": "c7f45a4ff4dc280169f381e27c7fe9085701c969d3fd5e6cafabfc626a6f6359",
+              "reviewer_identity": "reviewer-2",
+              "verification": "VERIFIED",
+              "worker_id": "W05"
+            }
+          ]
+        },
+        {
+          "counted": true,
+          "disposition": "OBJECT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "558cb5f090e95dda2297c09f334ee249d7cd6058e1252519c19e98c035c02eb5",
+              "reviewer_identity": "reviewer-OBJ",
+              "verification": "VERIFIED",
+              "worker_id": "W09"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "minority_objection.json#3"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "claims unverified premise in section 2",
+            "disposition": "OBJECT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-OBJ",
+            "scope": "fx/minority",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W09"
+          },
+          "receipt_id": "558cb5f090e95dda2297c09f334ee249d7cd6058e1252519c19e98c035c02eb5",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "minority_objection.json#1"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-1",
+            "scope": "fx/minority",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "mirror://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W04"
+          },
+          "receipt_id": "7e8ca0e7c831e7a4584235df6475f70e23f3f06d4d7a3ac5bd9a14aa98460c80",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "minority_objection.json#0"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-0",
+            "scope": "fx/minority",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W03"
+          },
+          "receipt_id": "8ae799185e69a55fb76210aed040178ef000e47c4db3475bb1e0fe947ebe8aaa",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "minority_objection.json#2"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-2",
+            "scope": "fx/minority",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "vault://readproof/w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W05"
+          },
+          "receipt_id": "c7f45a4ff4dc280169f381e27c7fe9085701c969d3fd5e6cafabfc626a6f6359",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "7e8ca0e7c831e7a4584235df6475f70e23f3f06d4d7a3ac5bd9a14aa98460c80"
+        ],
+        [
+          "8ae799185e69a55fb76210aed040178ef000e47c4db3475bb1e0fe947ebe8aaa"
+        ],
+        [
+          "c7f45a4ff4dc280169f381e27c7fe9085701c969d3fd5e6cafabfc626a6f6359"
+        ]
+      ]
+    },
+    {
+      "disposition": "HOLD_INSUFFICIENT_VALIDATION",
+      "entry_id": "8e32b4d64790dfb6e1115605ba44c148d9d2c2891e7f158f8f19d878df1b27b5",
+      "flags": [
+        "DUPLICATE_KEY"
+      ],
+      "gate": "HOLD_NEED_3_INDEPENDENT_HAVE_1",
+      "independent_validations": 1,
+      "key": {
+        "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+        "scope": "fx/same-reviewer",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 3,
+          "receipts": [
+            {
+              "receipt_id": "313ce0172f29d3da8f94633117438e25db6870d3e9fad2953a736f9f69a4733e",
+              "reviewer_identity": "reviewer-SAME",
+              "verification": "VERIFIED",
+              "worker_id": "W05"
+            },
+            {
+              "receipt_id": "986cdb98f375e083512104375673375a58aee73ed551abb5bdc9fccecd598ef8",
+              "reviewer_identity": "reviewer-SAME",
+              "verification": "VERIFIED",
+              "worker_id": "W03"
+            },
+            {
+              "receipt_id": "9e7e3890f0aec47b65907492bcfec2052196f81b82f44a7fffa534e339117d49",
+              "reviewer_identity": "reviewer-SAME",
+              "verification": "VERIFIED",
+              "worker_id": "W04"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#2"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-SAME",
+            "scope": "fx/same-reviewer",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "vault://readproof/w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W05"
+          },
+          "receipt_id": "313ce0172f29d3da8f94633117438e25db6870d3e9fad2953a736f9f69a4733e",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#0"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-SAME",
+            "scope": "fx/same-reviewer",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W03"
+          },
+          "receipt_id": "986cdb98f375e083512104375673375a58aee73ed551abb5bdc9fccecd598ef8",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#1"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-SAME",
+            "scope": "fx/same-reviewer",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "mirror://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W04"
+          },
+          "receipt_id": "9e7e3890f0aec47b65907492bcfec2052196f81b82f44a7fffa534e339117d49",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "313ce0172f29d3da8f94633117438e25db6870d3e9fad2953a736f9f69a4733e",
+          "986cdb98f375e083512104375673375a58aee73ed551abb5bdc9fccecd598ef8",
+          "9e7e3890f0aec47b65907492bcfec2052196f81b82f44a7fffa534e339117d49"
+        ]
+      ]
+    },
+    {
+      "disposition": "HOLD_INSUFFICIENT_VALIDATION",
+      "entry_id": "7645bfc0eca6a355aca9a20e1eb2638ea423fd05d5dc5b2e007a5a30fa65b36f",
+      "flags": [
+        "DUPLICATE_KEY"
+      ],
+      "gate": "HOLD_NEED_3_INDEPENDENT_HAVE_1",
+      "independent_validations": 1,
+      "key": {
+        "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+        "scope": "fx/same-source",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 3,
+          "receipts": [
+            {
+              "receipt_id": "34d478a05c2e4cbfa7ef3c51eaf7f03f2f1f8e846dd6c78bae33e18abb67bb9e",
+              "reviewer_identity": "reviewer-0",
+              "verification": "VERIFIED",
+              "worker_id": "W03"
+            },
+            {
+              "receipt_id": "373cea90cdc86d65ec0b473d48b90ef676a29df84a242cce727fee6c14cbdd05",
+              "reviewer_identity": "reviewer-1",
+              "verification": "VERIFIED",
+              "worker_id": "W04"
+            },
+            {
+              "receipt_id": "ab5c67db7b0867b382374e2b57ffe6a918a651880d870f57149a7206000239ca",
+              "reviewer_identity": "reviewer-2",
+              "verification": "VERIFIED",
+              "worker_id": "W05"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#3"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-0",
+            "scope": "fx/same-source",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W03"
+          },
+          "receipt_id": "34d478a05c2e4cbfa7ef3c51eaf7f03f2f1f8e846dd6c78bae33e18abb67bb9e",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#4"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-1",
+            "scope": "fx/same-source",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W04"
+          },
+          "receipt_id": "373cea90cdc86d65ec0b473d48b90ef676a29df84a242cce727fee6c14cbdd05",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        },
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "same_reviewer.json#5"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/review.md",
+            "reviewer_identity": "reviewer-2",
+            "scope": "fx/same-source",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:00:00Z",
+            "worker_id": "W05"
+          },
+          "receipt_id": "ab5c67db7b0867b382374e2b57ffe6a918a651880d870f57149a7206000239ca",
+          "verification": {
+            "blob_sha256": "aba8021ba22307dd9f79829eab30d21551152fed8ca29bc65fc9e649ac3dc6c1",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/review.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "34d478a05c2e4cbfa7ef3c51eaf7f03f2f1f8e846dd6c78bae33e18abb67bb9e",
+          "373cea90cdc86d65ec0b473d48b90ef676a29df84a242cce727fee6c14cbdd05",
+          "ab5c67db7b0867b382374e2b57ffe6a918a651880d870f57149a7206000239ca"
+        ]
+      ]
+    },
+    {
+      "disposition": "STALE",
+      "entry_id": "5b0b99bd2a6abc2709f9eaa76afed46dc53c216864aaa8bbc1b5dc160cd81626",
+      "flags": [
+        "STALE_SOURCE"
+      ],
+      "gate": "SUPERSEDED_BY_NEWER_SOURCE",
+      "independent_validations": 1,
+      "key": {
+        "output_sha256": "3d4a4564d439c112d390b15d1b4827c1d4320234a0f32dd452e3e8a0cf0edd8f",
+        "scope": "fx/stale",
+        "source_hash": "44fc442cecef66699fa16b789a869733a978c60e"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "3eba09f9f47445e75200e270bfaca3c39c32126494120ee05da09407c24aafcb",
+              "reviewer_identity": "reviewer-C",
+              "verification": "VERIFIED",
+              "worker_id": "W02b"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "stale_write.json#1"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "3d4a4564d439c112d390b15d1b4827c1d4320234a0f32dd452e3e8a0cf0edd8f",
+            "output_uri": "fixture://w10@44fc442cecef66699fa16b789a869733a978c60e:out/s2-old.md",
+            "reviewer_identity": "reviewer-C",
+            "scope": "fx/stale",
+            "source_hash_or_unknown": "44fc442cecef66699fa16b789a869733a978c60e",
+            "source_uri": "fixture://w10@44fc442cecef66699fa16b789a869733a978c60e:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T12:30:00Z",
+            "worker_id": "W02b"
+          },
+          "receipt_id": "3eba09f9f47445e75200e270bfaca3c39c32126494120ee05da09407c24aafcb",
+          "verification": {
+            "blob_sha256": "3d4a4564d439c112d390b15d1b4827c1d4320234a0f32dd452e3e8a0cf0edd8f",
+            "commit": "44fc442cecef66699fa16b789a869733a978c60e",
+            "path": "out/s2-old.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "3eba09f9f47445e75200e270bfaca3c39c32126494120ee05da09407c24aafcb"
+        ]
+      ]
+    },
+    {
+      "disposition": "HOLD_INSUFFICIENT_VALIDATION",
+      "entry_id": "071bdd83d2ad2033b3aa62f1cde40b073ecbc20509fbe05ec24841bc9b7fa156",
+      "flags": [],
+      "gate": "HOLD_NEED_3_INDEPENDENT_HAVE_1",
+      "independent_validations": 1,
+      "key": {
+        "output_sha256": "05f232ca0415e07db554f461cb02a190886ca533a17625927ac322d80c13fe55",
+        "scope": "fx/stale",
+        "source_hash": "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      },
+      "positions": [
+        {
+          "counted": true,
+          "disposition": "ACCEPT",
+          "receipt_count": 1,
+          "receipts": [
+            {
+              "receipt_id": "058481b5bb96332f122f827813cb171b688fe42ebd82cd430e6fc95a5f4e012d",
+              "reviewer_identity": "reviewer-B",
+              "verification": "VERIFIED",
+              "worker_id": "W02"
+            }
+          ]
+        }
+      ],
+      "receipts": [
+        {
+          "contract_gaps": [],
+          "extra_fields": [],
+          "occurrences": [
+            "stale_write.json#0"
+          ],
+          "receipt": {
+            "authority": "candidate-only",
+            "collisions": "unknown",
+            "disposition": "ACCEPT",
+            "next_gate": "w10-fanin",
+            "output_sha256": "05f232ca0415e07db554f461cb02a190886ca533a17625927ac322d80c13fe55",
+            "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/s2-new.md",
+            "reviewer_identity": "reviewer-B",
+            "scope": "fx/stale",
+            "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+            "tests": "fixture",
+            "utc": "2026-11-18T11:30:00Z",
+            "worker_id": "W02"
+          },
+          "receipt_id": "058481b5bb96332f122f827813cb171b688fe42ebd82cd430e6fc95a5f4e012d",
+          "verification": {
+            "blob_sha256": "05f232ca0415e07db554f461cb02a190886ca533a17625927ac322d80c13fe55",
+            "commit": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+            "path": "out/s2-new.md",
+            "reason": null,
+            "repo": "fixture://w10",
+            "status": "VERIFIED"
+          }
+        }
+      ],
+      "validation_groups": [
+        [
+          "058481b5bb96332f122f827813cb171b688fe42ebd82cd430e6fc95a5f4e012d"
+        ]
+      ]
+    }
+  ],
+  "false_receipts": [
+    "7543c11deea4a7381ae7a3ab165c00c7c85c91ec11807ef75445b558486852a5",
+    "7e952df0f60e25cfea00c38b97b8894eb81bd3effd51e101aad93439e06774db",
+    "a8c5e0486af6a612e3890c9b14fe41de6b361b7be38701610cf10f8b0dd43455",
+    "f9933128e36a16e76c34911ecfa7e650ee68c9ce948c638d6eaa9f986060f3cd"
+  ],
+  "input_occurrences": 22,
+  "inputs_digest": "3cbb17f03faf43b41db7777bb580e8b9acaecc76ef1c7368f4f5b2347bed0681",
+  "ledger_sha256": "a41986c3de2a19c65d75733cd8e11914d59ebfc100722fccba0108ec05157de5",
+  "policy": {
+    "conflict_resolution": "none; all positions retained side by side",
+    "dedup_key": [
+      "scope",
+      "source_hash_or_unknown",
+      "output_sha256"
+    ],
+    "independence": "components linked by shared reviewer_identity or source_uri",
+    "min_independent_validations": 3,
+    "validating_dispositions": [
+      "ACCEPT",
+      "ACCEPTED",
+      "APPROVE",
+      "APPROVED",
+      "CONFIRM",
+      "CONFIRMED",
+      "PASS",
+      "PASSED",
+      "VALIDATE",
+      "VALIDATED"
+    ]
+  },
+  "producer": "W10 FANIN tools/w10_fanin/fanin.py",
+  "schema": "cocivium.w10.fanin.ledger/R0",
+  "scopes": {
+    "fx/duplicate": {
+      "basis": "single_source",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": []
+    },
+    "fx/independent-control": {
+      "basis": "single_source",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": []
+    },
+    "fx/minority": {
+      "basis": "single_source",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": []
+    },
+    "fx/same-reviewer": {
+      "basis": "single_source",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": []
+    },
+    "fx/same-source": {
+      "basis": "single_source",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": []
+    },
+    "fx/stale": {
+      "basis": "git_ancestry_of_source_commit",
+      "current": [
+        "fcc430573e71c96ee9bd404693d56801dea2b39b"
+      ],
+      "fork": false,
+      "stale": [
+        "44fc442cecef66699fa16b789a869733a978c60e"
+      ]
+    }
+  },
+  "unique_receipts": 21
+}

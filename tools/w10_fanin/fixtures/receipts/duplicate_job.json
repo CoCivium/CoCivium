@@ -1,0 +1,49 @@
+{
+  "receipts": [
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+      "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/duplicate",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W01"
+    },
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+      "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/duplicate",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:00:00Z",
+      "worker_id": "W01"
+    },
+    {
+      "authority": "candidate-only",
+      "collisions": "none",
+      "disposition": "ACCEPT",
+      "next_gate": "w10-fanin",
+      "output_sha256": "8004ee6bf8ea1c0bd97e35c263ff788808e080fc8f8a50864d823291f7f88676",
+      "output_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:out/job.md",
+      "reviewer_identity": "reviewer-A",
+      "scope": "fx/duplicate",
+      "source_hash_or_unknown": "fcc430573e71c96ee9bd404693d56801dea2b39b",
+      "source_uri": "fixture://w10@fcc430573e71c96ee9bd404693d56801dea2b39b:src/input.md",
+      "tests": "fixture",
+      "utc": "2026-11-18T12:05:00Z",
+      "worker_id": "W01"
+    }
+  ]
+}
