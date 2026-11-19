@@ -125,6 +125,11 @@ def index(repos, resolver, branch_regex=DEFAULT_BRANCH_REGEX, reader="W10-direct
         "branch_regex": branch_regex,
         "reader": reader,
         "note": "UNKNOWN means unobserved, not inactive; unpushed work is invisible here",
+        # A bounded scan of named repos/branches can never prove completeness.
+        "global_completeness": "UNKNOWN",
+        "coverage": {"repos_requested": len(set(repos)),
+                     "repos_scanned": sum(1 for r in out_repos if r["error"] is None),
+                     "branches_matched": sum(len(r["branches"]) for r in out_repos)},
         "repos": out_repos,
         "workers": workers,
         "fanin": fan,
