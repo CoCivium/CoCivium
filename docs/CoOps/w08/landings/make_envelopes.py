@@ -25,6 +25,11 @@ SHARED_IN = [{"uri": "%s/blob/%s/docs/CoOps/%s" % (REPO, SHARED, f), "sha256_or_
              for f in ("COSESSIONMESH_COLANDING_CONTRACT_R0.md", "COCLAUDE_WORK_QUEUE_R0.json",
                        "COWALKAWAY261118_RECOVERY_BOOTCARD_R0.md")]
 
+MASTERPLAN = {"uri": REPO + "/blob/main/plans/MasterPlan.md",
+              "sha256_or_commit": "blob:88d402f6ebf9e060b244ec1f000ef32cf74fc8fb"}
+CUSTODY_R1 = {"uri": REPO + "/tree/ops/downloads-custody-r1-20260923",
+              "sha256_or_commit": "be15dc650d602943594d9c4babaaf357c9795271"}
+
 JOBS = [
     ("C1", "J1", "protocol", "Readproof protocol R0, four reject receipts, stdlib validator", "034da416",
      ["COVAULT_READPROOF_PROTOCOL_R0.md"], [{"uri": SRC, "sha256_or_commit": BASE}], [],
@@ -40,9 +45,20 @@ JOBS = [
      ["canary_writer.py", "test_canary_sim.py"], [], ["W08-C2-J2", "W08-C2-J3"],
      ["python3 -I -B test_canary_sim.py: 8 OK x5", "contention 10 rounds: 59/60 distinct landed, <=1 winner/path"],
      ["W08-C3-J7"]),
-    ("C2", "J5", "landing-package", "CoLanding envelopes, restart manifest, SHA256SUMS, bundle", "HEAD",
+    ("C2", "J5", "landing-package", "CoLanding envelopes, restart manifest, SHA256SUMS, bundle", "4f6b0084",
      ["RESTART.md", "landings/make_envelopes.py", "COVAULT_READPROOF_PROTOCOL_R0.md"], [],
      ["W08-C2-J2", "W08-C2-J3", "W08-C2-J4"], ["fresh-clone-from-bundle rerun of all tests"], ["W08-C3-J6"]),
+    ("C3", "J6", "validator", "Readproof R2: fs/NAS landing kind, P1 pointer-only privacy rule", "b3cb44af",
+     ["covault_readproof_validator.py", "test_covault_readproof.py", "examples/make_examples.py"],
+     [MASTERPLAN], ["W08-C2-J2"], ["python3 -I -B test_covault_readproof.py: 34 OK (R1 cases unchanged)"],
+     ["W08-C3-J7"]),
+    ("C3", "J7", "tool+tests", "Local CoVault/server fs canary kit: atomic create-only, readback, assemble",
+     "a5b3997a", ["covault_fs_canary.py", "test_fs_canary.py"], [MASTERPLAN], ["W08-C3-J6"],
+     ["python3 -I -B test_fs_canary.py: 11 OK x3; 8-process races exactly 1 winner"], ["W08-C4-J10", "W08-C4-J11"]),
+    ("C3", "J8", "finding+package", "CoVault topology correction, protocol R2 doc, restart, envelopes, bundle",
+     "HEAD", ["FINDING_COVAULT_TOPOLOGY_R0.md", "COVAULT_READPROOF_PROTOCOL_R0.md", "RESTART.md",
+              "landings/make_envelopes.py"], [MASTERPLAN, CUSTODY_R1], ["W08-C3-J6", "W08-C3-J7"],
+     ["fresh-clone-from-bundle rerun of all tests"], ["W08-C4-J9"]),
 ]
 
 
@@ -77,14 +93,15 @@ def build(job):
         "input_refs": ins,
         "output_refs": [{"uri": "local:%s@%s:docs/CoOps/w08/%s" % (BRANCH, commit, p),
                          "sha256_or_commit": fsha(p, commit)} for p in outs],
-        "dependency_ids": deps, "produced_utc": "2026-11-18T20:14:47Z" if cyc == "C2" else "2026-11-18T17:36:21Z",
+        "dependency_ids": deps, "produced_utc": {"C1": "2026-11-18T17:36:21Z", "C2": "2026-11-18T20:14:47Z",
+                         "C3": "2026-11-19T21:55:00Z"}[cyc],
         "claimed_actor": "claude-w08 (self-asserted, unsigned)",
         "evidence": [], "tests": tests,
         "disposition": "PREPARED", "lifecycle_state": "PREPARED",
         "authority_ref_or_null": None, "reviewer_ids": [],
         "collision_scope": "docs/CoOps/w08/** on %s; CoVault canary/** only" % BRANCH,
         "successor_job_ids": succ,
-        "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault unreachable",
+        "hold_reason_or_null": ("LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); " + ("CoVault unreachable" if cyc != "C3" else "CoVault is LAN/NAS, needs elected local actuator")),
         "privacy_class": "public-candidate; no secrets, tokens or personal data",
         "nonclaims": ["NOT_PUSHED", "NOT_RECEIVER_READBACK", "NOT_INDEPENDENTLY_REVIEWED", "NOT_INTEGRATED"],
     }

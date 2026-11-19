@@ -1,0 +1,55 @@
+{
+  "attempt_id": "W08-C3-J7-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C3",
+  "dependency_ids": [
+    "W08-C3-J6"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "56c088922cb95296824a39a6e7b733354837ccf32d41cd9bc3a6cb7d5a897cf3",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault is LAN/NAS, needs elected local actuator",
+  "idempotency_key": "5d757a795dc66cdac577b1458d63daaad5069b54fc2504b5a3faf7769149ef84",
+  "input_refs": [
+    {
+      "sha256_or_commit": "blob:88d402f6ebf9e060b244ec1f000ef32cf74fc8fb",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/main/plans/MasterPlan.md"
+    }
+  ],
+  "job_id": "W08-C3-J7",
+  "kind": "tool+tests",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:fb97fa4f8fa33f2b706a79349f2472d3099c44b0526485eac458a076891fe264",
+  "output_refs": [
+    {
+      "sha256_or_commit": "1c91674e64bb3f8ddb8c9047a28f58b131d0d59bdc18fd861a75a349856401fd",
+      "uri": "local:claude/w08-custody-20261118@a5b3997a:docs/CoOps/w08/covault_fs_canary.py"
+    },
+    {
+      "sha256_or_commit": "953e26be4b835bd6eb1a61d05ad3983bc879e1ae0cecec81e4e19c05fc75da88",
+      "uri": "local:claude/w08-custody-20261118@a5b3997a:docs/CoOps/w08/test_fs_canary.py"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-19T21:55:00Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C4-J10",
+    "W08-C4-J11"
+  ],
+  "tests": [
+    "python3 -I -B test_fs_canary.py: 11 OK x3; 8-process races exactly 1 winner"
+  ],
+  "title": "Local CoVault/server fs canary kit: atomic create-only, readback, assemble",
+  "worker_id": "W08"
+}

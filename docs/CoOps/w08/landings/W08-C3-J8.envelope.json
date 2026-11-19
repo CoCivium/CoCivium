@@ -1,0 +1,67 @@
+{
+  "attempt_id": "W08-C3-J8-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C3",
+  "dependency_ids": [
+    "W08-C3-J6",
+    "W08-C3-J7"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "60cff6ceadba37a2ed2c5df54e76f6378269c048ce74de34b1323b9e404b15ce",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault is LAN/NAS, needs elected local actuator",
+  "idempotency_key": "588f0371c67accf8583a8e2c3db8ea107c4b38b24455755aa13700b8ea58f7fb",
+  "input_refs": [
+    {
+      "sha256_or_commit": "blob:88d402f6ebf9e060b244ec1f000ef32cf74fc8fb",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/main/plans/MasterPlan.md"
+    },
+    {
+      "sha256_or_commit": "be15dc650d602943594d9c4babaaf357c9795271",
+      "uri": "https://github.com/CoCivium/CoCivium/tree/ops/downloads-custody-r1-20260923"
+    }
+  ],
+  "job_id": "W08-C3-J8",
+  "kind": "finding+package",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:37bb725fa067c3ce62f892434d57d507e3359973740696308234b53abbcc4021",
+  "output_refs": [
+    {
+      "sha256_or_commit": "d7a23116bfae0fe1f4d60f430a87f5ace3cc3725ca396cfdb14d303b2e994885",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/FINDING_COVAULT_TOPOLOGY_R0.md"
+    },
+    {
+      "sha256_or_commit": "5bd588468683f91c923cf4f3bbf4dd41b03d6e0a1c81961fba802bd93d431ce6",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/COVAULT_READPROOF_PROTOCOL_R0.md"
+    },
+    {
+      "sha256_or_commit": "24f9bf8d5735cc19bcdac11aafafedd919ed6a07ccadef0de351e1d0a9e3bc04",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/RESTART.md"
+    },
+    {
+      "sha256_or_commit": "2c3af5d141529963aa526f4b4a3620008ac441c659115342af4affddef598e58",
+      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/landings/make_envelopes.py"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-19T21:55:00Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C4-J9"
+  ],
+  "tests": [
+    "fresh-clone-from-bundle rerun of all tests"
+  ],
+  "title": "CoVault topology correction, protocol R2 doc, restart, envelopes, bundle",
+  "worker_id": "W08"
+}

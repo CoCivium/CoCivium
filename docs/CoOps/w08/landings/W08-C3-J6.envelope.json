@@ -1,0 +1,58 @@
+{
+  "attempt_id": "W08-C3-J6-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C3",
+  "dependency_ids": [
+    "W08-C2-J2"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "8788dc124e4c90b34c4a62d39decd0a7a30b59d21c110b0562dba68013d626a3",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault is LAN/NAS, needs elected local actuator",
+  "idempotency_key": "87accae4e723884d715f55805c8292f745ab539da7504e2d681fd6b271b3daf3",
+  "input_refs": [
+    {
+      "sha256_or_commit": "blob:88d402f6ebf9e060b244ec1f000ef32cf74fc8fb",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/main/plans/MasterPlan.md"
+    }
+  ],
+  "job_id": "W08-C3-J6",
+  "kind": "validator",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:bb2a55fd5fa0c6e365a6980fb1e84ad83302a226328389d2e57e1c1eefae6a44",
+  "output_refs": [
+    {
+      "sha256_or_commit": "8d486b462bc3c736a08dda05793e49911b41b2aca3b497bbbbfc60cd4098c430",
+      "uri": "local:claude/w08-custody-20261118@b3cb44af:docs/CoOps/w08/covault_readproof_validator.py"
+    },
+    {
+      "sha256_or_commit": "91736c57c5318a81382929cb6e40f2345f2790354dbe05901bc0d49dde1edf0c",
+      "uri": "local:claude/w08-custody-20261118@b3cb44af:docs/CoOps/w08/test_covault_readproof.py"
+    },
+    {
+      "sha256_or_commit": "703bda37be5bc212da8df4c14d94b31a809d5d1882ab38543fdcf7966d88d12c",
+      "uri": "local:claude/w08-custody-20261118@b3cb44af:docs/CoOps/w08/examples/make_examples.py"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-19T21:55:00Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "W08-C3-J7"
+  ],
+  "tests": [
+    "python3 -I -B test_covault_readproof.py: 34 OK (R1 cases unchanged)"
+  ],
+  "title": "Readproof R2: fs/NAS landing kind, P1 pointer-only privacy rule",
+  "worker_id": "W08"
+}
