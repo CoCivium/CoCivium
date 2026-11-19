@@ -34,7 +34,17 @@ JOBS = [
      "PREPARED_LOCAL_ONLY", ["W10-J5-directory-index"], [QUEUE_REF]),
     ("W10-J5-directory-index", "c261118-2", "W10 J5", None,
      ["48/48 OK; live read-only scan of 3 repos"], "PREPARED_LOCAL_ONLY",
-     ["W10-J6-independent-readback"], [QUEUE_REF]),
+     ["W10-J10-ledger-union"], [QUEUE_REF]),
+    ("W10-J10-ledger-union", "c261118-3", "W10 J10", None,
+     ["58/58 OK; golden ledger byte-identical after merge() change"], "PREPARED_LOCAL_ONLY",
+     ["W10-J11-snapshot-diff"], [QUEUE_REF]),
+    ("W10-J11-snapshot-diff", "c261118-3", "W10 J11", None,
+     ["66/66 OK; live diff 20261118T2015Z->20261119T2136Z: 1 informational event"],
+     "PREPARED_LOCAL_ONLY", ["W10-J12-conformance"], [QUEUE_REF]),
+    ("W10-J12-conformance", "c261118-3", "W10 J12", None,
+     ["73/73 OK"], "PREPARED_LOCAL_ONLY", ["W10-J6-independent-readback"],
+     [QUEUE_REF, ("2dab4f443221934f050ee070f1accf5acf0a09d9",
+                  "ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py")]),
 ]
 
 

@@ -1,0 +1,20 @@
+{
+  "actionable": false,
+  "ancestry_checked": true,
+  "diff_sha256": "636f2c94b06009d0d44ed6c358332ccf5583ce294edcd69078957a0db69058af",
+  "event_count": 1,
+  "events": [
+    {
+      "event_id": "a325cbdd86a9926466c1c180b8d465333deaaf20e380a6576accec1793ad22c0",
+      "kind": "HEADS_TOTAL_CHANGED",
+      "new": 7,
+      "old": 6,
+      "repo": "https://github.com/CoCivium/InSeed"
+    }
+  ],
+  "new_index_sha256": "d9b2b9b3d76ca3a8f1942c9d5d119c9b9b91fe7b39bbacdb8836f740d4948d9d",
+  "new_scan_utc": "2026-11-19T21:38:08Z",
+  "old_index_sha256": "7f5626dd226be991a4798e2d0d4e150af40f996fa2efcae29f1ef65714d8e3a4",
+  "old_scan_utc": "2026-11-18T20:15:16Z",
+  "schema": "cocivium.w10.snapshot_diff/R0"
+}

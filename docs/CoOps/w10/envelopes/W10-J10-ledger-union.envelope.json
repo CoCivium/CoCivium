@@ -1,0 +1,54 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-3",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "aa0ea42d7b9c3eb9b36672257f41040f7679339576ff961d8ddb027609a1c55a",
+  "evidence": [
+    {
+      "hash": "c9b6827481863f90bfa21a9ab6574f8eb74ad6f4",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@c9b6827481863f90bfa21a9ab6574f8eb74ad6f4"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "85ef9d0ff6da5473093f03acedd6f3d43b04d9122cd4b2aeaf061b1036619e15",
+  "input_refs": [
+    {
+      "sha256_or_commit": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+      "uri": "https://github.com/CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    }
+  ],
+  "job_id": "W10-J10-ledger-union",
+  "kind": "work",
+  "object_id": "commit:c9b6827481863f90bfa21a9ab6574f8eb74ad6f4",
+  "output_refs": [
+    {
+      "sha256_or_commit": "5501c418edb4549a4035387ddebf005a5af9f75f747acf88e67e7e22c69da5b2",
+      "uri": "https://github.com/CoCivium/CoCivium@c9b6827481863f90bfa21a9ab6574f8eb74ad6f4:tools/w10_fanin/fanin.py"
+    },
+    {
+      "sha256_or_commit": "7905a6a524bb34c30c8d4fa3c9408be65c41d0d0d700ba5acd75e2687096e438",
+      "uri": "https://github.com/CoCivium/CoCivium@c9b6827481863f90bfa21a9ab6574f8eb74ad6f4:tools/w10_fanin/ledger_merge.py"
+    },
+    {
+      "sha256_or_commit": "64203cd33067cad5b07f92bcdde0c0cf73b8dc50c911dddb1105fbd12eabe08c",
+      "uri": "https://github.com/CoCivium/CoCivium@c9b6827481863f90bfa21a9ab6574f8eb74ad6f4:tools/w10_fanin/test_ledger_merge.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-18T20:48:54Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J11-snapshot-diff"
+  ],
+  "tests": [
+    "58/58 OK; golden ledger byte-identical after merge() change"
+  ],
+  "worker_id": "W10"
+}

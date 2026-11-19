@@ -1,0 +1,50 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-3",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "50d04fd54d66f3a3b8349bdc9d2320e1fdd35c0119f4d82cdeb7f0576eaa1724",
+  "evidence": [
+    {
+      "hash": "bddf03f5647829ad62e1565f053638dae87a80d1",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@bddf03f5647829ad62e1565f053638dae87a80d1"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "f7977f409e75685573843963d6e01484627654816cac140ff4e0b899a6b06014",
+  "input_refs": [
+    {
+      "sha256_or_commit": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+      "uri": "https://github.com/CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    }
+  ],
+  "job_id": "W10-J11-snapshot-diff",
+  "kind": "work",
+  "object_id": "commit:bddf03f5647829ad62e1565f053638dae87a80d1",
+  "output_refs": [
+    {
+      "sha256_or_commit": "e69bcb0fbe57fdfd4fe2b1bf6ba4dd47646c1d5a15671408d0139d08c9c46b8f",
+      "uri": "https://github.com/CoCivium/CoCivium@bddf03f5647829ad62e1565f053638dae87a80d1:tools/w10_fanin/snapshot_diff.py"
+    },
+    {
+      "sha256_or_commit": "8f2b2a239e66aec2ed90f11067e7a2e1fa4926cc5f562ca923fbe9d4a81c1054",
+      "uri": "https://github.com/CoCivium/CoCivium@bddf03f5647829ad62e1565f053638dae87a80d1:tools/w10_fanin/test_snapshot_diff.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-19T21:37:30Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J12-conformance"
+  ],
+  "tests": [
+    "66/66 OK; live diff 20261118T2015Z->20261119T2136Z: 1 informational event"
+  ],
+  "worker_id": "W10"
+}

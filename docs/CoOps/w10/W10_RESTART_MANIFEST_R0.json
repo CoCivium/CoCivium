@@ -8,7 +8,7 @@
     {
       "job": "W10-J9-scheduled-directory-scan",
       "needs": "a real scheduler (W07 loop) or scheduled task; read-only",
-      "what": "re-run directory.py periodically and diff snapshots to detect newly landed workers; no claim of persistence until demonstrated"
+      "what": "scheduler runs directory.py then snapshot_diff.py and acts only on actionable events (dedupe by event_id); tools exist (J5, J11), the scheduler does not"
     },
     {
       "job": "W10-J7-owner-ruling",
@@ -19,6 +19,11 @@
       "job": "W10-J8-key-registry-hook",
       "needs": "W09 CoGuardian key registry design",
       "what": "replace UNAUTHENTICATED independence with signature verification against a verified registry"
+    },
+    {
+      "job": "W10-J13-reconcile-with-coall-fanin",
+      "needs": "owner of candidate/coall-session-fanin-negative-r0-20261109 (#317)",
+      "what": "agree whether session-source records (#317 schema) should be adapted into CoLanding envelopes or kept separate; no edit to that branch by W10"
     }
   ],
   "base_commit": "a07f1544f83ccf13fad224328558fe77a176223b",
@@ -31,12 +36,24 @@
     }
   ],
   "branch": "claude/w10-fanin-20261118",
-  "cycle_id": "c261118-2",
+  "cycle_id": "c261118-3",
   "ex_state": "LOCAL_ONLY / LANDING_HOLD",
   "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's.",
   "jobs": {
     "W10-J1-fanin-r0": {
       "commit": "d15085972370ca1270d71176f28eb76c2b5d3f7d",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J10-ledger-union": {
+      "commit": "c9b6827481863f90bfa21a9ab6574f8eb74ad6f4",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J11-snapshot-diff": {
+      "commit": "bddf03f5647829ad62e1565f053638dae87a80d1",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J12-conformance": {
+      "commit": "0ceee591bfe72fb71e28b3f23af3822ec5e6180f",
       "status": "DONE_LOCAL"
     },
     "W10-J2-hardening": {
@@ -57,6 +74,10 @@
       "status": "DONE_LOCAL"
     },
     "W10-checkpoint-c261118-2": {
+      "commit": "5cb4535a6e64726ffce4f038140d8d04a0c7cfd9",
+      "status": "DONE_LOCAL"
+    },
+    "W10-checkpoint-c261118-3": {
       "commit": "this commit (HEAD of bundle)",
       "status": "DONE_LOCAL"
     }
@@ -69,6 +90,23 @@
     "NO_CUSTODY_OR_VAULT"
   ],
   "objective": "CoFanIn worker envelope validator, dedup and minority objections (queue W10)",
+  "observations": [
+    {
+      "file": "docs/CoOps/w10/W10_DIRECTORY_SNAPSHOT_20261118.json",
+      "result": "no W01-W10 envelopes on GitHub",
+      "utc": "2026-11-18T20:15:16Z"
+    },
+    {
+      "file": "docs/CoOps/w10/W10_DIRECTORY_SNAPSHOT_20261119.json",
+      "result": "no W01-W10 envelopes; diff = InSeed heads 6->7 only (informational)",
+      "utc": "2026-11-19T21:38:08Z"
+    },
+    {
+      "ref": "CoCivium/CoCivium@2dab4f44 candidate/coall-session-fanin-negative-r0-20261109",
+      "result": "parallel fan-in candidate, different schema/paths, no collision; invariants adopted as tests (J12)",
+      "utc": "2026-11-19"
+    }
+  ],
   "restart": [
     "git clone https://github.com/CoCivium/CoCivium && cd CoCivium",
     "git fetch <bundle> claude/w10-fanin-20261118:claude/w10-fanin-20261118  (or: git checkout -b claude/w10-fanin-20261118 a07f154 && git am 000*.patch)",
@@ -82,8 +120,9 @@
     "copre": "CoPre v8.1 (chat attachment; pointer only, not repo evidence)",
     "dispatch": "CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md",
     "landing_contract": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md sha256 9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+    "parallel_fanin_candidate": "CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py",
     "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
   },
-  "tests": "python3 -m unittest tools/w10_fanin/test_fanin.py tools/w10_fanin/test_adversarial.py tools/w10_fanin/test_envelope.py tools/w10_fanin/test_directory.py  (expect 48 OK)",
+  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py'  (expect 73 OK)",
   "worker_id": "W10"
 }

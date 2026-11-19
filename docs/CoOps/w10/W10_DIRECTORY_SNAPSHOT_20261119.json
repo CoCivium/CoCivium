@@ -1,0 +1,126 @@
+{
+  "branch_regex": "^(claude/w(0[1-9]|10)\\b|.*(^|[-/_])w(0[1-9]|10)([-/_]|$)|candidate/copre-cof2b-release-rail-20261118$)",
+  "coverage": {
+    "branches_matched": 1,
+    "repos_requested": 3,
+    "repos_scanned": 3
+  },
+  "fanin": {
+    "envelope_reports": [],
+    "independence_basis": "self-declared worker_id/claimed_actor/session/lineage; UNAUTHENTICATED until a verified key registry exists",
+    "ledger": {
+      "disposition_counts": {},
+      "entries": [],
+      "false_receipts": [],
+      "input_occurrences": 0,
+      "inputs_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "ledger_sha256": "3c88d2d9cdb797a3d4ed2bf6a187059da6f0386607bab49ff751daf1d0c459af",
+      "policy": {
+        "conflict_resolution": "none; all positions retained side by side",
+        "dedup_key": [
+          "scope",
+          "source_hash_or_unknown",
+          "output_sha256"
+        ],
+        "independence": "components linked by shared reviewer_identity, source_uri, or optional reviewer_lineage / session_instance_id",
+        "min_independent_validations": 3,
+        "validating_dispositions": [
+          "ACCEPT",
+          "ACCEPTED",
+          "APPROVE",
+          "APPROVED",
+          "CONFIRM",
+          "CONFIRMED",
+          "PASS",
+          "PASSED",
+          "VALIDATE",
+          "VALIDATED"
+        ]
+      },
+      "producer": "W10 FANIN tools/w10_fanin/fanin.py",
+      "rejected_inputs": [],
+      "schema": "cocivium.w10.fanin.ledger/R0",
+      "scopes": {},
+      "unique_receipts": 0
+    },
+    "output_sha256": "f92d2c95197246e61f22c344049d9e41f2f3c5458b222907e4709af62b874323",
+    "rejected_envelopes": [],
+    "schema": "cocivium.w10.envelope_fanin/R0"
+  },
+  "global_completeness": "UNKNOWN",
+  "index_sha256": "d9b2b9b3d76ca3a8f1942c9d5d119c9b9b91fe7b39bbacdb8836f740d4948d9d",
+  "note": "UNKNOWN means unobserved, not inactive; unpushed work is invisible here",
+  "reader": "W10-directory",
+  "repos": [
+    {
+      "branches": [
+        {
+          "branch": "candidate/copre-cof2b-release-rail-20261118",
+          "envelopes": [],
+          "reason": null,
+          "status": "OK",
+          "tip": "2f8b5d2cb0d3dccc13651344315de52b0fe7e06c"
+        }
+      ],
+      "error": null,
+      "heads_total": 549,
+      "repo": "https://github.com/CoCivium/CoCivium"
+    },
+    {
+      "branches": [],
+      "error": null,
+      "heads_total": 7,
+      "repo": "https://github.com/CoCivium/CoPolitic-site"
+    },
+    {
+      "branches": [],
+      "error": null,
+      "heads_total": 7,
+      "repo": "https://github.com/CoCivium/InSeed"
+    }
+  ],
+  "scan_utc": "2026-11-19T21:38:08Z",
+  "schema": "cocivium.w10.session_directory/R0",
+  "workers": {
+    "W01": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W02": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W03": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W04": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W05": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W06": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W07": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W08": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W09": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    },
+    "W10": {
+      "identities": [],
+      "state": "UNKNOWN_UNOBSERVED"
+    }
+  }
+}

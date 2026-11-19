@@ -6,7 +6,7 @@
   "cycle_id": "c261118-2",
   "dependency_ids": [],
   "disposition": "PREPARED_LOCAL_ONLY",
-  "envelope_sha256": "f231f587b89f95830e574ea9f6fa81f9e5f4b2f331351e27140af7e38255a3a8",
+  "envelope_sha256": "b4f454ae8c0d635e89a32fff7648b5df23dabfee14c6682341145d82b2b322f8",
   "evidence": [
     {
       "hash": "973fffb5b43c08caaf037771592a966984f34b27",
@@ -49,7 +49,7 @@
   "schema_version": "CoLanding.Envelope.R0",
   "session_instance_id": "w10-ccr-01MeMzzx",
   "successor_job_ids": [
-    "W10-J6-independent-readback"
+    "W10-J10-ledger-union"
   ],
   "tests": [
     "48/48 OK; live read-only scan of 3 repos"

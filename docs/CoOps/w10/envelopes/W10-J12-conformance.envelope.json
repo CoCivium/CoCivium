@@ -1,0 +1,54 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261118-3",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "233f983af123d548cb4b55832a14b378772258d94f8dd7f3741f52472e399083",
+  "evidence": [
+    {
+      "hash": "0ceee591bfe72fb71e28b3f23af3822ec5e6180f",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@0ceee591bfe72fb71e28b3f23af3822ec5e6180f"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "2ae8109df8c4641f3d481276f5ddaf7bfc0830e44ea0435460932f3a01fbb3ef",
+  "input_refs": [
+    {
+      "sha256_or_commit": "9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
+      "uri": "https://github.com/CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md"
+    },
+    {
+      "sha256_or_commit": "ceb2687ae5ae654064d4a5208389f0628bb78537f638a4768e7ed0220c9f2956",
+      "uri": "https://github.com/CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py"
+    }
+  ],
+  "job_id": "W10-J12-conformance",
+  "kind": "work",
+  "object_id": "commit:0ceee591bfe72fb71e28b3f23af3822ec5e6180f",
+  "output_refs": [
+    {
+      "sha256_or_commit": "be31a9e985c56a0c20e05ddf2ef8c99fd8f8b6ce8dfed6aa66568bbd100a4000",
+      "uri": "https://github.com/CoCivium/CoCivium@0ceee591bfe72fb71e28b3f23af3822ec5e6180f:tools/w10_fanin/directory.py"
+    },
+    {
+      "sha256_or_commit": "e946b18623ff2ca95281d5403af37abf5014fff34addb2bf4d1b894a9a396c27",
+      "uri": "https://github.com/CoCivium/CoCivium@0ceee591bfe72fb71e28b3f23af3822ec5e6180f:tools/w10_fanin/test_conformance.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-19T21:38:08Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J6-independent-readback"
+  ],
+  "tests": [
+    "73/73 OK"
+  ],
+  "worker_id": "W10"
+}
