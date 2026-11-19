@@ -9,7 +9,7 @@
     "W08-C3-J7"
   ],
   "disposition": "PREPARED",
-  "envelope_sha256": "60cff6ceadba37a2ed2c5df54e76f6378269c048ce74de34b1323b9e404b15ce",
+  "envelope_sha256": "cf53b58e89392096fd5fd0c8dd45651d9a9ec2bedcb7504218a516c67f368347",
   "evidence": [],
   "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); CoVault is LAN/NAS, needs elected local actuator",
   "idempotency_key": "588f0371c67accf8583a8e2c3db8ea107c4b38b24455755aa13700b8ea58f7fb",
@@ -32,23 +32,23 @@
     "NOT_INDEPENDENTLY_REVIEWED",
     "NOT_INTEGRATED"
   ],
-  "object_id": "sha256:37bb725fa067c3ce62f892434d57d507e3359973740696308234b53abbcc4021",
+  "object_id": "sha256:88df382fffd81978800525e585ef38c25a7369df27b9808bed6771a74db01bef",
   "output_refs": [
     {
       "sha256_or_commit": "d7a23116bfae0fe1f4d60f430a87f5ace3cc3725ca396cfdb14d303b2e994885",
-      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/FINDING_COVAULT_TOPOLOGY_R0.md"
+      "uri": "local:claude/w08-custody-20261118@bf9c91c1:docs/CoOps/w08/FINDING_COVAULT_TOPOLOGY_R0.md"
     },
     {
       "sha256_or_commit": "5bd588468683f91c923cf4f3bbf4dd41b03d6e0a1c81961fba802bd93d431ce6",
-      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/COVAULT_READPROOF_PROTOCOL_R0.md"
+      "uri": "local:claude/w08-custody-20261118@bf9c91c1:docs/CoOps/w08/COVAULT_READPROOF_PROTOCOL_R0.md"
     },
     {
-      "sha256_or_commit": "24f9bf8d5735cc19bcdac11aafafedd919ed6a07ccadef0de351e1d0a9e3bc04",
-      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/RESTART.md"
+      "sha256_or_commit": "3c481b749a66bbf0047a0a36e42c5374ea0418e3723f86f70c59c897fea55b77",
+      "uri": "local:claude/w08-custody-20261118@bf9c91c1:docs/CoOps/w08/RESTART.md"
     },
     {
       "sha256_or_commit": "2c3af5d141529963aa526f4b4a3620008ac441c659115342af4affddef598e58",
-      "uri": "local:claude/w08-custody-20261118@HEAD:docs/CoOps/w08/landings/make_envelopes.py"
+      "uri": "local:claude/w08-custody-20261118@bf9c91c1:docs/CoOps/w08/landings/make_envelopes.py"
     }
   ],
   "privacy_class": "public-candidate; no secrets, tokens or personal data",

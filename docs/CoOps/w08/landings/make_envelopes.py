@@ -56,7 +56,7 @@ JOBS = [
      "a5b3997a", ["covault_fs_canary.py", "test_fs_canary.py"], [MASTERPLAN], ["W08-C3-J6"],
      ["python3 -I -B test_fs_canary.py: 11 OK x3; 8-process races exactly 1 winner"], ["W08-C4-J10", "W08-C4-J11"]),
     ("C3", "J8", "finding+package", "CoVault topology correction, protocol R2 doc, restart, envelopes, bundle",
-     "HEAD", ["FINDING_COVAULT_TOPOLOGY_R0.md", "COVAULT_READPROOF_PROTOCOL_R0.md", "RESTART.md",
+     "bf9c91c1", ["FINDING_COVAULT_TOPOLOGY_R0.md", "COVAULT_READPROOF_PROTOCOL_R0.md", "RESTART.md",
               "landings/make_envelopes.py"], [MASTERPLAN, CUSTODY_R1], ["W08-C3-J6", "W08-C3-J7"],
      ["fresh-clone-from-bundle rerun of all tests"], ["W08-C4-J9"]),
 ]
