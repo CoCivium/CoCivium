@@ -72,3 +72,24 @@ txt = json.dumps(base, indent=2, sort_keys=True)
 txt = txt.replace('"read_utc"', '"sha256": "%s",\n    "read_utc"' % ("0" * 64), 1)
 with open("%s/reject_dup_keys.json.txt" % out, "w", encoding="utf-8") as fh:
     fh.write(txt + "\n")
+
+# ---- R2: LAN/NAS (fs) receiver, pointer-only (MasterPlan MP.CGT.0350: CoVault/server) ----
+rel = "canary/w08-20261119T213000Z-S1w08.txt"
+ptr = "ptr:sha256:" + hashlib.sha256(("covault-server\n" + rel).encode()).hexdigest()
+fs = copy.deepcopy(base)
+fs["schema"] = "CoVaultReadproof.R2"
+fs["object"]["path"] = ptr
+fs["receiver"].update(vault="covault-server", path=ptr,
+                      landing_ref={"kind": "fs", "vault_id": "covault-server", "pointer": ptr, "bytes": len(body)})
+fs["receiver"]["attestation"] = dict(base["receiver"]["attestation"], method="SYNTHETIC_local_receiver_signature")
+fs["readback"]["method"] = "fs_separate_process_read"
+w("accept_fs_keep_master", fs, "PASS:RECEIVER_READBACK")
+
+leak = copy.deepcopy(fs)
+leak["receiver"]["vault"] = "\\\\nas01\\CoVault"
+leak["object"]["path"] = "D:\\CoCivium\\CoVault\\" + rel
+w("reject_fs_raw_path_leak", leak, "HOLD:P1")
+
+wrongptr = copy.deepcopy(fs)
+wrongptr["receiver"]["landing_ref"]["pointer"] = "ptr:sha256:" + "0" * 64
+w("reject_fs_pointer_mismatch", wrongptr, "HOLD:L4")

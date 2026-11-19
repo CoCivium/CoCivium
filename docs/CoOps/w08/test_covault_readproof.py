@@ -98,6 +98,50 @@ class R0Weaknesses(unittest.TestCase):
         self.assertEqual(evaluate(r)[0], "HASH_VERIFIED")
 
 
+class R2FsReceiver(unittest.TestCase):
+    """LAN/NAS receiver (MasterPlan: CoVault/server), pointer-only public receipts."""
+
+    def setUp(self):
+        self.fs = load("accept_fs_keep_master")
+
+    def test_fs_accept(self):
+        self.assertEqual(validate(self.fs), [])
+        self.assertEqual(evaluate(self.fs)[0], "RECEIVER_READBACK")
+
+    def test_raw_path_and_unc_leak_rejected(self):
+        self.assertEqual(rules(load("reject_fs_raw_path_leak")), {"P1"})
+
+    def test_each_leak_form_rejected_anywhere_in_receipt(self):
+        for leak in ("D:\\CoCivium\\CoVault\\x", "\\\\nas01\\CoVault", "/volume1/CoVault/x",
+                     "smb://nas01/covault", "file:///mnt/covault/x"):
+            r = copy.deepcopy(self.fs)
+            r["readback"]["method"] = leak
+            self.assertEqual(rules(r), {"P1"}, leak)
+
+    def test_public_https_evidence_not_a_leak(self):
+        r = copy.deepcopy(self.fs)
+        r["receiver"]["attestation"]["evidence_uri"] = "https://example.org/attest/1"
+        self.assertEqual(validate(r), [])
+
+    def test_pointer_mismatch(self):
+        self.assertEqual(rules(load("reject_fs_pointer_mismatch")), {"L4"})
+
+    def test_fs_bytes_mismatch(self):
+        r = copy.deepcopy(self.fs)
+        r["receiver"]["landing_ref"]["bytes"] += 1
+        self.assertEqual(rules(r), {"L4"})
+
+    def test_fs_kind_refused_under_r1_schema(self):
+        r = copy.deepcopy(self.fs)
+        r["schema"] = "CoVaultReadproof.R1"
+        self.assertEqual(rules(r), {"L4"})
+
+    def test_r1_receipts_not_subject_to_p1(self):
+        r = load("accept_keep_master")
+        r["readback"]["method"] = "file:///tmp/x"
+        self.assertEqual(validate(r), [])
+
+
 class Adversarial(unittest.TestCase):
     def setUp(self):
         self.ok = load("accept_keep_master")

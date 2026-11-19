@@ -1,0 +1,52 @@
+{
+  "disposition": "KEEP_MASTER",
+  "expected": "PASS:RECEIVER_READBACK",
+  "nonclaims": [
+    "LANDED_NE_PICKED_UP",
+    "LANDED_NE_INTEGRATED",
+    "BRANCH_NE_MAIN",
+    "SYNTHETIC_NE_EVIDENCE"
+  ],
+  "note": "SYNTHETIC EXAMPLE; identities, refs and attestation are illustrative, not evidence of a landing",
+  "object": {
+    "bytes": 59,
+    "id": "sha256:560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
+    "path": "ptr:sha256:3f7aefc9bc8cb6d209f1fde89fe5de4cbebd82efdc4c902ea7cc44eee8c587f3",
+    "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
+  },
+  "readback": {
+    "method": "fs_separate_process_read",
+    "read_utc": "2026-11-18T17:31:00Z",
+    "reader_identity": "covault-auditor",
+    "session_id": "S2-w08-readback",
+    "sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83"
+  },
+  "receipt_id": "receipt:w08:accept_fs_keep_master",
+  "receiver": {
+    "attestation": {
+      "evidence_uri": "synthetic://not-real",
+      "method": "SYNTHETIC_local_receiver_signature",
+      "verified": true,
+      "verifier_identity": "covault-key-registry-verifier"
+    },
+    "attested_by": "covault-receiver",
+    "identity": "covault-receiver",
+    "landed_utc": "2026-11-18T17:30:05Z",
+    "landing_ref": {
+      "bytes": 59,
+      "kind": "fs",
+      "pointer": "ptr:sha256:3f7aefc9bc8cb6d209f1fde89fe5de4cbebd82efdc4c902ea7cc44eee8c587f3",
+      "vault_id": "covault-server"
+    },
+    "path": "ptr:sha256:3f7aefc9bc8cb6d209f1fde89fe5de4cbebd82efdc4c902ea7cc44eee8c587f3",
+    "stored_sha256": "560ce043d3179f423abfb1785779b51866adebe8c9f99e3b4616ff1f6a31ec83",
+    "vault": "covault-server",
+    "write_session_id": "RCV-1"
+  },
+  "schema": "CoVaultReadproof.R2",
+  "sender": {
+    "identity": "claude-w08-sender",
+    "sent_utc": "2026-11-18T17:30:00Z",
+    "session_id": "S1-w08"
+  }
+}

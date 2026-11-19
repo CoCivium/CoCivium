@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CoVaultReadproof.R1 validator (stdlib only).
+"""CoVaultReadproof validator, R1 + R2 (stdlib only).
 
 Usage: python3 -I covault_readproof_validator.py RECEIPT.json [--object FILE] [--json]
 
@@ -16,6 +16,10 @@ only evaluates the state.
 Exit: 0 = no structural failure and requested disposition permitted;
       1 = HOLD (structural failure, or disposition not permitted at this state);
       2 = bad input (unreadable, not JSON, duplicate keys).
+R1 -> R2 changes: landing_ref kind "fs" for a LAN/NAS receiver (CoVault/server per
+MasterPlan MP.CGT.0350) addressed by an opaque pointer, and privacy rule P1: a receipt
+must not carry raw filesystem paths, drive letters or UNC shares (pointer-only).
+R1 receipts (git kind only) still validate unchanged.
 R0 -> R1 changes: structured landing_ref (L4), duplicate JSON keys rejected,
 self-asserted identities and self-readback cap the state at HASH_VERIFIED (A1),
 optional git blob sha check against supplied bytes (L2).
@@ -28,7 +32,10 @@ from datetime import datetime
 
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 HEX40 = re.compile(r"^[0-9a-f]{40}$")
-SCHEMA = "CoVaultReadproof.R1"
+SCHEMAS = ("CoVaultReadproof.R1", "CoVaultReadproof.R2")
+SCHEMA = SCHEMAS[-1]
+PTR = re.compile(r"^ptr:sha256:[0-9a-f]{64}$")
+RAW_PATH = re.compile(r"(^[A-Za-z]:[\\/])|(^\\\\)|(^/)|(^~[/\\]?)|(\\)|(^(file|smb|nfs|afp|cifs)://)", re.I)
 DISPOSITIONS = {"NONE", "KEEP_MASTER", "DRAIN_SOURCE"}
 
 
@@ -72,8 +79,9 @@ def evaluate(r, object_bytes=None):
     f, caps = [], []
     if not isinstance(r, dict):
         return "HOLD", [("SCHEMA", "receipt must be a JSON object")], caps
-    if r.get("schema") != SCHEMA:
-        f.append(("SCHEMA", "schema must be %s" % SCHEMA))
+    schema = r.get("schema")
+    if schema not in SCHEMAS:
+        f.append(("SCHEMA", "schema must be one of %s" % (SCHEMAS,)))
 
     # L1/L2 object identity and sender hash
     sha = _g(r, "object", "sha256")
@@ -104,8 +112,19 @@ def evaluate(r, object_bytes=None):
             if not rcv.get(k):
                 f.append(("L4", "receiver.%s missing" % k))
         lr = rcv.get("landing_ref")
-        if not isinstance(lr, dict) or lr.get("kind") != "git":
-            f.append(("L4", "receiver.landing_ref must be {kind:'git',repo,commit,path,blob}"))
+        kinds = ("git", "fs") if schema == "CoVaultReadproof.R2" else ("git",)
+        if not isinstance(lr, dict) or lr.get("kind") not in kinds:
+            f.append(("L4", "receiver.landing_ref.kind must be one of %s" % (kinds,)))
+        elif lr["kind"] == "fs":
+            # LAN/NAS receiver: opaque pointer, never a raw path (see P1)
+            if not (isinstance(lr.get("pointer"), str) and PTR.match(lr["pointer"])):
+                f.append(("L4", "fs landing_ref.pointer must be ptr:sha256:<64hex>"))
+            if lr.get("pointer") != rcv.get("path"):
+                f.append(("L4", "fs landing_ref.pointer != receiver.path"))
+            if not lr.get("vault_id"):
+                f.append(("L4", "fs landing_ref.vault_id missing"))
+            if lr.get("bytes") != nbytes:
+                f.append(("L4", "fs landing_ref.bytes != object.bytes"))
         else:
             if not lr.get("repo"):
                 f.append(("L4", "landing_ref.repo missing"))
@@ -152,6 +171,20 @@ def evaluate(r, object_bytes=None):
             f.append(("L7", "read_utc precedes landed_utc"))
     except (ValueError, TypeError) as e:
         f.append(("L7", str(e)))
+
+    # P1 privacy: public receipts carry pointers, not filesystem topology
+    if schema == "CoVaultReadproof.R2":
+        def walk(o, where):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    walk(v, where + "." + k)
+            elif isinstance(o, list):
+                for i, v in enumerate(o):
+                    walk(v, "%s[%d]" % (where, i))
+            elif isinstance(o, str) and RAW_PATH.search(o) and not o.startswith("ptr:"):
+                f.append(("P1", "raw path or share in %s" % where))
+        for top in ("object", "receiver", "readback"):
+            walk(r.get(top), top)
 
     # A1 identity assurance (caps state, not a structural failure)
     if rb and rb.get("reader_identity") == s_id:
