@@ -1,0 +1,727 @@
+[
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1742,
+  "page": "cosites261118-preview/cocivium-home-r0/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 506,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1895,
+  "page": "cosites261118-preview/cocivium-home-r1/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 468,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 13497,
+  "page": "docs/Books/CoCivia_Field_Guide_to_Thinking_Public_Preview_R0.html",
+  "scrollW320": 355,
+  "scrollW320_text200": 708,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "color-contrast(serious,48)"
+  ],
+  "axe320": [
+   "color-contrast(serious,46)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 5186,
+  "page": "docs/CoTheoryAll/costrawbe-r0/index.html",
+  "scrollW320": 490,
+  "scrollW320_text200": 964,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded transition: opacity .35s ease,filter .35s ease"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 941,
+  "page": "docs/Evolution/cotermforge-constellation.html",
+  "scrollW320": 346,
+  "scrollW320_text200": 677,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 807,
+  "page": "docs/Evolution/cowet-hero-experiment.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 2,
+  "blocked_external": [
+   "https://raw.githubusercontent.com/CoCivium/CoCivium/main/docs/Evolution/FRONTIER"
+  ],
+  "nojs_text_chars": 456,
+  "page": "docs/Evolution/frontier-atlas.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 422,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 871,
+  "page": "examples/coandrewfirst/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 326,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1011,
+  "page": "examples/coattractorpull/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2244,
+  "page": "examples/codemow/truth-gate-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 459,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded transition: width .3s"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2319,
+  "page": "examples/codemow/truth-gate-r1.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 459,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded transition: width .3s"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [
+   "target-size(serious,4)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1407,
+  "page": "examples/coevseed/living-continuity-connected-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "scrollable-region-focusable(serious,1)"
+  ],
+  "axe320": [
+   "scrollable-region-focusable(serious,1)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1215,
+  "page": "examples/cogbx_ux_exemplar_r0/index.html",
+  "scrollW320": 327,
+  "scrollW320_text200": 327,
+  "static": {
+   "disclosures": 0,
+   "headings": 1,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {
+   "headings": [
+    "first heading is level 2, expected 1"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1917,
+  "page": "examples/cohuman/living-continuity-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 409,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 970,
+  "page": "examples/colatch/colatch-proof-gauge-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "axe_note": "page CSP blocked injected axe; re-run with bypass_csp in harness: 0 violations",
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 798,
+  "page": "examples/colensmedia/conav_navigator_r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 530,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "label-content-name-mismatch(serious,4)",
+   "nested-interactive(serious,1)"
+  ],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 745,
+  "page": "examples/colensmedia/index.html",
+  "scrollW320": 367,
+  "scrollW320_text200": 898,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 745,
+  "page": "examples/colensmedia/template.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "label-content-name-mismatch(serious,7)",
+   "nested-interactive(serious,1)"
+  ],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 840,
+  "page": "examples/colensmedia/visual_prior_bridge.html",
+  "scrollW320": 373,
+  "scrollW320_text200": 716,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2192,
+  "page": "examples/comail_r0/index.html",
+  "scrollW320": 351,
+  "scrollW320_text200": 679,
+  "static": {
+   "disclosures": 0,
+   "headings": 1,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {
+   "headings": [
+    "empty h3"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2192,
+  "page": "examples/comail_r0/template.html",
+  "scrollW320": 351,
+  "scrollW320_text200": 679,
+  "static": {
+   "disclosures": 0,
+   "headings": 1,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {
+   "headings": [
+    "empty h3"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1162,
+  "page": "examples/comap/colocal-source-lens-r1.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 416,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "axe_note": "page CSP blocked injected axe; re-run with bypass_csp in harness: 0 violations",
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 11568,
+  "page": "examples/comap/megascroller-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 356,
+  "static": {
+   "disclosures": 6,
+   "headings": 1,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {
+   "disclosures": [
+    "duplicate summary label 'Relations (0)'",
+    "duplicate summary label 'Relations (1)'",
+    "duplicate summary label 'Relations (2)'"
+   ],
+   "headings": [
+    "skip h2 -> h4 at 'CoMap+ projection'"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "nested-interactive(serious,1)"
+  ],
+  "axe320": [
+   "nested-interactive(serious,1)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1776,
+  "page": "examples/comap/source-weave-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 322,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded transition: r .2s"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2647,
+  "page": "examples/conodcothumb/context_rail_r1/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [
+   "aria-prohibited-attr(serious,2)"
+  ],
+  "axe320": [
+   "aria-prohibited-attr(serious,2)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2647,
+  "page": "examples/conodcothumb/context_rail_r1/template.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2400,
+  "page": "examples/conodcothumb/interstice_r0/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 377,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1364,
+  "page": "examples/conotspace/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2000,
+  "page": "examples/coprecursor/index.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 1,
+  "axe1280": [
+   "scrollable-region-focusable(serious,1)"
+  ],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1727,
+  "page": "examples/copredictiveinput/index.html",
+  "scrollW320": 704,
+  "scrollW320_text200": 704,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded animation: blink 1s step-end infinite"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2406,
+  "page": "examples/cospeedo/needle-trails-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [
+   "scrollable-region-focusable(serious,1)"
+  ],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 7001,
+  "page": "examples/cospeedo/needle-trails-r1.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 350,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 1
+  },
+  "static_detail": {
+   "motion": [
+    "style: unguarded transition: width .12s linear"
+   ]
+  }
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1221,
+  "page": "examples/cosysall/reader-challenge-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2506,
+  "page": "examples/cosysall/semantic-zoom-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 2436,
+  "page": "examples/covisual_finder_r1/index.html",
+  "scrollW320": 322,
+  "scrollW320_text200": 612,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ },
+ {
+  "anims_under_reduce": 0,
+  "axe1280": [],
+  "axe320": [],
+  "blocked_count": 0,
+  "blocked_external": [],
+  "nojs_text_chars": 1706,
+  "page": "examples/cowet/hero-audio-r0.html",
+  "scrollW320": 320,
+  "scrollW320_text200": 320,
+  "static": {
+   "disclosures": 0,
+   "headings": 0,
+   "images": 0,
+   "motion": 0
+  },
+  "static_detail": {}
+ }
+]
