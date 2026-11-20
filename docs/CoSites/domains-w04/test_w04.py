@@ -37,18 +37,18 @@ def test_classification_enum():
 
 
 POINTER = re.compile(r"^(github:\S+@[0-9a-f]{7,40}|steward_report:\S+|directive:\S+|x2:\S+|registrar_export:\S+|dns_probe:\S+)")
-FIELD_TERMS = {"registrar_evidence": ("registrar", "godaddy", "whois", "x2:"),
-               "dns_authority": ("cloudflare", "dns", "nameserver", " ns", "dns_probe:")}
+FIELD_TAGS = {"registrar_evidence": "[registrar] ", "dns_authority": "[dns] "}
 
 
 def test_no_unbacked_registrar_or_dns():
-    """A non-'unknown' value needs a pointer whose own text is about that field;
-    an unrelated pointer (e.g. the MasterPlan row) does not qualify."""
+    """A non-'unknown' value needs an evidence entry explicitly tagged for that field
+    and followed by a resolvable pointer. Untagged mentions (including negations such as
+    'registrar not named') never qualify; R1 keyword matching was fooled by exactly that."""
     for r in ROWS:
-        for key, terms in FIELD_TERMS.items():
+        for key, tag in FIELD_TAGS.items():
             if r[key] == "unknown":
                 continue
-            ok = [e for e in r["evidence"] if POINTER.match(e) and any(t in e.lower() for t in terms)]
+            ok = [e for e in r["evidence"] if e.startswith(tag) and POINTER.match(e[len(tag):])]
             assert ok, (r["domain"], key, r[key])
 
 
@@ -76,10 +76,33 @@ def test_pinned_list_matches_masterplan_if_available():
 
 def test_count_gap_stated():
     g = INV["count_gap"]
-    assert g["reported_godaddy"] == 40
+    assert g["reported_godaddy"] == 40 and g["transcription_count"] == 40
     assert g["named_total"] == len(ROWS)
-    assert g["unnamed_gap"] == 40 - len(ROWS)
-    assert "40" in g["statement"] and str(g["unnamed_gap"]) in g["statement"]
+    n = len(g["in_both"]) + len(g["spelling_conflicts"]) + len(g["transcription_only"])
+    assert n == g["transcription_count"], n
+    assert g["unnamed_gap"] == g["reported_godaddy"] - n
+    assert "40" in g["statement"] and "unverified" in g["statement"]
+
+
+TR_PREFIX = "github:CoCivium/CoCivium@d32b34a928df0ed2ec7a568c82878132a9a3a82d:"
+
+
+def test_transcription_reconciliation():
+    g = INV["count_gap"]; names = {r["domain"] for r in ROWS}
+    tr = set(g["in_both"]) | {p["transcription"] for p in g["spelling_conflicts"]} | set(g["transcription_only"])
+    assert len(tr) == 40 and tr <= names
+    assert set(g["in_both"]) <= set(MP_DOMAINS)
+    assert not (set(g["transcription_only"]) & set(MP_DOMAINS))
+    for p in g["spelling_conflicts"]:
+        assert p["masterplan"] in MP_DOMAINS and p["transcription"] not in MP_DOMAINS
+        row = next(r for r in ROWS if r["domain"] == p["transcription"])
+        assert row["classification"] == "HOLD" and p["masterplan"] in row["intended_destination"]
+        assert any(p["transcription"] in c and p["masterplan"] in c for c in INV["collisions"])
+    for d in g["transcription_only"]:
+        if d != "coall.org":
+            assert next(r for r in ROWS if r["domain"] == d)["classification"] == "HOLD", d
+    for r in ROWS:
+        assert any(e.startswith(TR_PREFIX) for e in r["evidence"]), r["domain"]
 
 
 def test_repository_and_hosting_claims_cited():
@@ -107,7 +130,7 @@ def test_flagships_and_primary_present():
 
 
 def test_revision_metadata():
-    assert INV["revision"] == "R1" and INV["as_of_utc"].endswith("Z")
+    assert INV["revision"] == "R2" and INV["as_of_utc"].endswith("Z")
     assert INV["competing_artifacts_checked"]
 
 
