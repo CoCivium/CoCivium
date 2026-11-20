@@ -110,8 +110,12 @@ def test_repository_and_hosting_claims_cited():
         if not r["repository"].startswith("unknown"):
             repo = r["repository"].split(" ")[0]
             assert _cited(r, f"github:{repo}@"), (r["domain"], repo)
-        if not r["hosting"].startswith("unknown") or r["public_status"] != "unknown" or r["expiry_risk"] != "unknown":
+        if not r["hosting"].startswith("unknown") or r["expiry_risk"] != "unknown":
             raise AssertionError(f"{r['domain']}: live-state claim without observation")
+        if r["public_status"] != "unknown":
+            tagged = [e for e in r["evidence"] if e.startswith("[public] ") and POINTER.match(e[9:])]
+            assert tagged, (r["domain"], "public_status without [public]-tagged pointer")
+            assert "not observed by W04" in r["public_status"], r["domain"]
 
 
 def test_no_delegation_overclaim():
@@ -130,7 +134,7 @@ def test_flagships_and_primary_present():
 
 
 def test_revision_metadata():
-    assert INV["revision"] == "R2" and INV["as_of_utc"].endswith("Z")
+    assert INV["revision"] == "R3" and INV["as_of_utc"].endswith("Z")
     assert INV["competing_artifacts_checked"]
 
 
