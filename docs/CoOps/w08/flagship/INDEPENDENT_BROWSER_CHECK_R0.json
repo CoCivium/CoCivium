@@ -1,0 +1,784 @@
+{
+  "schema": "CoW08.IndependentBrowserCheck.R0",
+  "chrome": "Chrome/153.0.8010.12",
+  "viewports": [
+    320,
+    390,
+    1365
+  ],
+  "sites": {
+    "cocivium": {
+      "entry": "cosites261118-preview/cocivium-home-r1/index.html",
+      "entry_sha256": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+      "sourceLeaks": [],
+      "runs": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "lang": "en",
+          "title": "CoCivium | Cooperative intelligence, open to challenge",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 33,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [],
+          "smallTargetCount": 0,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoCivium · candidate R1 Start Method Evidence Limits EDITORIAL CANDIDATE · NOT PUBLICLY DEPLOYED Better decisions through cooperative intelligence. CoCivium explores how people, institutions and synthetic systems can cooperate without surrendering evidence, accountability, disagreement or human agency. Current state: This page is a testable site candidate, not an operational civic platform. No public intake, independ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 9,
+            "tabbed": 9,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "lang": "en",
+          "title": "CoCivium | Cooperative intelligence, open to challenge",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 33,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 261,
+              "h": 20,
+              "text": "Ten-worker candidate work queu",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 267,
+              "h": 20,
+              "text": "CoF2B / CoB2F research candida",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 2,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoCivium · candidate R1 Start Method Evidence Limits EDITORIAL CANDIDATE · NOT PUBLICLY DEPLOYED Better decisions through cooperative intelligence. CoCivium explores how people, institutions and synthetic systems can cooperate without surrendering evidence, accountability, disagreement or human agency. Current state: This page is a testable site candidate, not an operational civic platform. No public intake, independ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 9,
+            "tabbed": 9,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/cocivium-390.png",
+            "sha256": "312beedd2c91e6c5e0de3ef37f27d8101b4bb12c5e5b79204f15b1d8f0b8cd63"
+          }
+        },
+        "1365": {
+          "innerWidth": 1365,
+          "scrollWidth": 1365,
+          "lang": "en",
+          "title": "CoCivium | Cooperative intelligence, open to challenge",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 33,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 349,
+              "h": 20,
+              "text": "Worker identity and verifiable",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 261,
+              "h": 20,
+              "text": "Ten-worker candidate work queu",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 267,
+              "h": 20,
+              "text": "CoF2B / CoB2F research candida",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 3,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoCivium · candidate R1 Start Method Evidence Limits EDITORIAL CANDIDATE · NOT PUBLICLY DEPLOYED Better decisions through cooperative intelligence. CoCivium explores how people, institutions and synthetic systems can cooperate without surrendering evidence, accountability, disagreement or human agency. Current state: This page is a testable site candidate, not an operational civic platform. No public intake, independ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 9,
+            "tabbed": 9,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/cocivium-1365.png",
+            "sha256": "dc19a1fbd70b23591ae1ffecd4d1f8e98c26057662d41cfc84a028fba465f0ff"
+          }
+        }
+      },
+      "missingLocalResources": [
+        "/favicon.ico"
+      ]
+    },
+    "inseed": {
+      "entry": "index.html",
+      "entry_sha256": "7c24920437ff76698c1c5423c017a6a17baeaf415813d32344d4139eec39e82a",
+      "sourceLeaks": [],
+      "runs": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "lang": "en",
+          "title": "InSeed | Useful systems. Clear evidence.",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 74,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 75,
+              "h": 23,
+              "text": "Back to top",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 1,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "✳ InSeed What we explore Approach Open research Contact InSeed · Practical systems, accountable results Useful systems. Clear evidence. Complex systems should make life easier, not demand blind trust. InSeed explores practical ways to improve community operations, governance and digital tools through scoped, measurable work. Start with an actual problem. Make the assumptions visible. Test a bounded improvement. Keep ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 15,
+            "tabbed": 15,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "lang": "en",
+          "title": "InSeed | Useful systems. Clear evidence.",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 74,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 75,
+              "h": 23,
+              "text": "Back to top",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 1,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "✳ InSeed What we explore Approach Open research Contact InSeed · Practical systems, accountable results Useful systems. Clear evidence. Complex systems should make life easier, not demand blind trust. InSeed explores practical ways to improve community operations, governance and digital tools through scoped, measurable work. Start with an actual problem. Make the assumptions visible. Test a bounded improvement. Keep ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 15,
+            "tabbed": 15,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/inseed-390.png",
+            "sha256": "5a9c6eabac2ca14bbd6e86ce055e10ab6c8d29f0c1b97052d8041147eb7409f3"
+          }
+        },
+        "1365": {
+          "innerWidth": 1365,
+          "scrollWidth": 1365,
+          "lang": "en",
+          "title": "InSeed | Useful systems. Clear evidence.",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 74,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 75,
+              "h": 23,
+              "text": "Back to top",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 1,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "✳ InSeed What we explore Approach Open research Contact InSeed · Practical systems, accountable results Useful systems. Clear evidence. Complex systems should make life easier, not demand blind trust. InSeed explores practical ways to improve community operations, governance and digital tools through scoped, measurable work. Start with an actual problem. Make the assumptions visible. Test a bounded improvement. Keep ",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 15,
+            "tabbed": 15,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/inseed-1365.png",
+            "sha256": "01ea88cbe201a4c232520f8ca4531aa9a0f7fbf7174e2d848aee8fa9cbaa6e7d"
+          }
+        }
+      },
+      "missingLocalResources": [
+        "/favicon.ico"
+      ]
+    },
+    "copolitic": {
+      "entry": "index.html",
+      "entry_sha256": "3a70e58a64d2c1d2fbad31f219c0988510784c695125db2d48a0c64cecfdc2f9",
+      "sourceLeaks": [],
+      "runs": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "lang": "en",
+          "title": "CoPolitic | From claims to accountable choices",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 65,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 39,
+              "h": 23,
+              "text": "Begin",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 168,
+              "h": 23,
+              "text": "From meme to institution",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 131,
+              "h": 23,
+              "text": "Evidence and limits",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 3,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [
+            "ai/index.json",
+            "llms.txt"
+          ],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoPolitic Begin From meme to institution Evidence and limits Nonpartisan civic learning · Source-first candidate Better public choices begin with checkable claims. How can an idea become a rule that people can understand, challenge, refuse where appropriate, and correct? Start with one claim, follow its evidence, and compare alternatives. Explore one civic question Prototype, not a deployed civic service. This reposi",
+          "httpStatus": 200,
+          "relativeLinkStatus": {
+            "ai/index.json": 200,
+            "llms.txt": 200
+          },
+          "focus": {
+            "base": 16,
+            "tabbed": 14,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [
+            "Failed to load resource: the server responded with a status of 404 (Not Found)"
+          ]
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "lang": "en",
+          "title": "CoPolitic | From claims to accountable choices",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 65,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 39,
+              "h": 23,
+              "text": "Begin",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 168,
+              "h": 23,
+              "text": "From meme to institution",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 131,
+              "h": 23,
+              "text": "Evidence and limits",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 3,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [
+            "ai/index.json",
+            "llms.txt"
+          ],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoPolitic Begin From meme to institution Evidence and limits Nonpartisan civic learning · Source-first candidate Better public choices begin with checkable claims. How can an idea become a rule that people can understand, challenge, refuse where appropriate, and correct? Start with one claim, follow its evidence, and compare alternatives. Explore one civic question Prototype, not a deployed civic service. This reposi",
+          "httpStatus": 200,
+          "relativeLinkStatus": {
+            "ai/index.json": 200,
+            "llms.txt": 200
+          },
+          "focus": {
+            "base": 16,
+            "tabbed": 14,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/copolitic-390.png",
+            "sha256": "ca794426c82f6da75f4e2c73cfd1d14cf6ce500c14ee16114c39d79f03ca5dc7"
+          }
+        },
+        "1365": {
+          "innerWidth": 1365,
+          "scrollWidth": 1365,
+          "lang": "en",
+          "title": "CoPolitic | From claims to accountable choices",
+          "viewportMeta": true,
+          "noindex": false,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 65,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [
+            {
+              "el": "a",
+              "w": 39,
+              "h": 23,
+              "text": "Begin",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 168,
+              "h": 23,
+              "text": "From meme to institution",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            },
+            {
+              "el": "a",
+              "w": 131,
+              "h": 23,
+              "text": "Evidence and limits",
+              "sc258": "PASS_SPACING_EXCEPTION"
+            }
+          ],
+          "smallTargetCount": 3,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [
+            "ai/index.json",
+            "llms.txt"
+          ],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "CoPolitic Begin From meme to institution Evidence and limits Nonpartisan civic learning · Source-first candidate Better public choices begin with checkable claims. How can an idea become a rule that people can understand, challenge, refuse where appropriate, and correct? Start with one claim, follow its evidence, and compare alternatives. Explore one civic question Prototype, not a deployed civic service. This reposi",
+          "httpStatus": 200,
+          "relativeLinkStatus": {
+            "ai/index.json": 200,
+            "llms.txt": 200
+          },
+          "focus": {
+            "base": 16,
+            "tabbed": 14,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/copolitic-1365.png",
+            "sha256": "6ea1086cb33c166fc3ea0402d2f3fd988e66d701b1338d957efc31b9c5f7fcb7"
+          }
+        }
+      },
+      "missingLocalResources": [
+        "/favicon.ico"
+      ]
+    },
+    "copolitic-pr2": {
+      "entry": "index.html",
+      "entry_sha256": "f6af17d06a144b3fb239ec2c5c162731410fa9440376db1982ae273bbb0b7ccf",
+      "sourceLeaks": [],
+      "runs": {
+        "320": {
+          "innerWidth": 320,
+          "scrollWidth": 320,
+          "lang": "en",
+          "title": "CoPolitic | Evidence before allegiance",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 73,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [],
+          "smallTargetCount": 0,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "PRELAUNCH POLICY RESEARCH POINTER · NOT AN ELECTION AUTHORITY, CAMPAIGN OR OFFICIAL AUDIT CoPolitic . Method Explore sources Worked example Trust and limits Civic questions · Public evidence · Informed choice Evidence before allegiance. When every issue seems connected, it is easy to confuse a compelling story with a documented fact. CoPolitic is a proposed research entry point for checking claims, comparing explanat",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 20,
+            "tabbed": 20,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": []
+        },
+        "390": {
+          "innerWidth": 390,
+          "scrollWidth": 390,
+          "lang": "en",
+          "title": "CoPolitic | Evidence before allegiance",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 73,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [],
+          "smallTargetCount": 0,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "PRELAUNCH POLICY RESEARCH POINTER · NOT AN ELECTION AUTHORITY, CAMPAIGN OR OFFICIAL AUDIT CoPolitic . Method Explore sources Worked example Trust and limits Civic questions · Public evidence · Informed choice Evidence before allegiance. When every issue seems connected, it is easy to confuse a compelling story with a documented fact. CoPolitic is a proposed research entry point for checking claims, comparing explanat",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 20,
+            "tabbed": 20,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/copolitic-pr2-390.png",
+            "sha256": "8914728d23b841b171d82676219baf58b1b1eeb88408ce95cc15cc1c03ee29c2"
+          }
+        },
+        "1365": {
+          "innerWidth": 1365,
+          "scrollWidth": 1365,
+          "lang": "en",
+          "title": "CoPolitic | Evidence before allegiance",
+          "viewportMeta": true,
+          "noindex": true,
+          "h1": 1,
+          "headingSkips": [],
+          "landmarks": {
+            "main": 1,
+            "nav": 1,
+            "header": 1,
+            "footer": 1
+          },
+          "skipLink": true,
+          "overflowing": [],
+          "imgNoAlt": [],
+          "contrast": {
+            "checked": 73,
+            "fails": [],
+            "inconclusive": [],
+            "inconclusiveCount": 0
+          },
+          "smallTargets": [],
+          "smallTargetCount": 0,
+          "targetSize258Fails": [],
+          "brokenAnchors": [],
+          "relativeLinks": [],
+          "externalHosts": [
+            "github.com"
+          ],
+          "insecureLinks": [],
+          "animations": 0,
+          "aboveFoldText": "PRELAUNCH POLICY RESEARCH POINTER · NOT AN ELECTION AUTHORITY, CAMPAIGN OR OFFICIAL AUDIT CoPolitic . Method Explore sources Worked example Trust and limits Civic questions · Public evidence · Informed choice Evidence before allegiance. When every issue seems connected, it is easy to confuse a compelling story with a documented fact. CoPolitic is a proposed research entry point for checking claims, comparing explanat",
+          "httpStatus": 200,
+          "relativeLinkStatus": {},
+          "focus": {
+            "base": 20,
+            "tabbed": 20,
+            "invisibleFocus": [],
+            "offscreenAfterFocus": 0
+          },
+          "blockedOffHostRequests": [],
+          "consoleErrors": [],
+          "screenshot": {
+            "file": "shots/copolitic-pr2-1365.png",
+            "sha256": "8f20ce5f58d752d6af91c2753d7a94706823f48097d70527af051e9c12e9c282"
+          }
+        }
+      },
+      "missingLocalResources": []
+    }
+  }
+}
