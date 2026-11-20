@@ -1,0 +1,140 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261120-4",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "fca1acfde6e3e0fd6a2e75fbaa3375ad714d6e343235db7d0a3b09b5f788eabd",
+  "evidence": [
+    {
+      "hash": "3f54dd8725f26df3563a324fc8adce1dc54a55bf",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "a6ebded6c12abc7ae27d0ef44d7ee59f8b20f2b94976d6edd14ca38dae80155a",
+  "input_refs": [
+    {
+      "sha256_or_commit": "749443d8e2163a73138e999547ee2f19036f756cba6d3bd987b055c1e6736ff5",
+      "uri": "https://github.com/CoCivium/CoCivium@37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0:docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json"
+    },
+    {
+      "sha256_or_commit": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+      "uri": "https://github.com/CoCivium/CoCivium@37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0:cosites261118-preview/cocivium-home-r1/index.html"
+    }
+  ],
+  "job_id": "W10-J14-visitor-review-20261120",
+  "kind": "work",
+  "object_id": "commit:3f54dd8725f26df3563a324fc8adce1dc54a55bf",
+  "output_refs": [
+    {
+      "sha256_or_commit": "e0eda670e57590d0ea61e29e541ca0d607d5fd1604f6e86ffe9b79ed8329b9ce",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/README.md"
+    },
+    {
+      "sha256_or_commit": "23bd59424a60656def11f9708dfa2c467159f34716be3eb64df806b7d17f3511",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/W10_VISITOR_REVIEW_RECEIPT_R0.json"
+    },
+    {
+      "sha256_or_commit": "8a1db8809bf6a7688f46ae841de6bf5e2b353c59b1d49f6cb6fc7414e6ddd6c3",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/patches/CoPolitic-site-0001-forced-colors-primary-cta.patch"
+    },
+    {
+      "sha256_or_commit": "c71ccbb3c030cb171606d724837662f0cba4a69d327c89c92f4bd16c8c864ccf",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/patches/InSeed-0001-forced-colors-primary-cta.patch"
+    },
+    {
+      "sha256_or_commit": "889c1167d42377c1105780a95eb74322e1a377209ca434d89ba6c9ee8ad44553",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/results/cocivium.before.json"
+    },
+    {
+      "sha256_or_commit": "a96c49c5005624f55a2e3bb0c6f79b1ffe4a48d1ca859000bd0ee39f8a73794d",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/results/copolitic.after-patch.json"
+    },
+    {
+      "sha256_or_commit": "a44b4b6899a61720dc169a36d54a8da4678f8b97158ad40ad73338a64e4a37bb",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/results/copolitic.before.json"
+    },
+    {
+      "sha256_or_commit": "dea957810c243d674dff1c80f57539149e2898d8ed87d2d866bbd49125228acc",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/results/inseed.after-patch.json"
+    },
+    {
+      "sha256_or_commit": "aa74d5440ca25c2fbc635ce4bea6d4c11cbbe186d066ce67e3d3a4723a5cfbcd",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/results/inseed.before.json"
+    },
+    {
+      "sha256_or_commit": "a3af41c8ba2c500f78a031ca5184cb54efbbb9c5d54380765563025f78b209d6",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/screens/cocivium-r1-focus-ring-1365.png"
+    },
+    {
+      "sha256_or_commit": "805b49198ecdef6d180fb9e5210e7b9bcfe30d06591692686af5e25587343845",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/screens/forced-colors-cta-before-after.png"
+    },
+    {
+      "sha256_or_commit": "ad6fdf49015a0735d1a51f46368edcaedc323eadae06440d5f666043e806487d",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:docs/CoOps/w10/visitor_review_20261120/screens/three-sites-390-normal-vs-forced-colors.png"
+    },
+    {
+      "sha256_or_commit": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/.gitignore"
+    },
+    {
+      "sha256_or_commit": "88d79e906944f470f8f4b2dea265cc2db1e675597bc5327e47aac382ba1b8063",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/axe_run.cjs"
+    },
+    {
+      "sha256_or_commit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/control/a.html"
+    },
+    {
+      "sha256_or_commit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/control/b.html"
+    },
+    {
+      "sha256_or_commit": "9db2fd1d4aec8ffccb143898f98ae988470592da29caba151dcc31e7147921cc",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/control/index.html"
+    },
+    {
+      "sha256_or_commit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/control/notes.md"
+    },
+    {
+      "sha256_or_commit": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/control/x.html"
+    },
+    {
+      "sha256_or_commit": "8554067e1fa97d31e8fa2907e7e7d89ab9ef46d5192618a5d81ac4c34eb5c913",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/package-lock.json"
+    },
+    {
+      "sha256_or_commit": "2abe2f55419b41281f03e904664330af1b718750ea627f907b0b2d57156bd68c",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/package.json"
+    },
+    {
+      "sha256_or_commit": "cec0ef629a9b8e5fe73f252131e7b8352aa63645cfbdd0a67a94f6d45a80b1e4",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/test_control.cjs"
+    },
+    {
+      "sha256_or_commit": "0ddfb190f7e3cd7941e586e30d800022ee1e4a51a5f0cc83b92b949222732a8e",
+      "uri": "https://github.com/CoCivium/CoCivium@3f54dd8725f26df3563a324fc8adce1dc54a55bf:tools/w10_fanin/visitor/visitor_check.cjs"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-20T21:00:31Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J6-independent-readback"
+  ],
+  "tests": [
+    "visitor control 16/16",
+    "axe-core 0/0 x3 sites before and after patch",
+    "patches apply on remote tips"
+  ],
+  "worker_id": "W10"
+}

@@ -45,6 +45,13 @@ JOBS = [
      ["73/73 OK"], "PREPARED_LOCAL_ONLY", ["W10-J6-independent-readback"],
      [QUEUE_REF, ("2dab4f443221934f050ee070f1accf5acf0a09d9",
                   "ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py")]),
+    ("W10-J14-visitor-review-20261120", "c261120-4", "W10 J14", None,
+     ["visitor control 16/16", "axe-core 0/0 x3 sites before and after patch", "patches apply on remote tips"],
+     "PREPARED_LOCAL_ONLY", ["W10-J6-independent-readback"],
+     [("37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0",
+       "docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json"),
+      ("37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0",
+       "cosites261118-preview/cocivium-home-r1/index.html")]),
 ]
 
 

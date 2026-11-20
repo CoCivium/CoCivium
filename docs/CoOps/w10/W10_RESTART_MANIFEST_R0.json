@@ -1,6 +1,11 @@
 {
   "backlog": [
     {
+      "job": "W10-J15-patch-pickup",
+      "needs": "W10 branch on GitHub + site-branch writer decision",
+      "what": "site writers apply or reject F1 patches (InSeed, CoPolitic); W10 re-runs visitor_check + axe on the resulting blobs as readback"
+    },
+    {
       "job": "W10-J6-independent-readback",
       "needs": "J1-J4 visible on GitHub + a non-W10 reader",
       "what": "another worker runs envelope.py validate against GitHub; three independent reviews or HOLD"
@@ -30,15 +35,15 @@
   "blockers": [
     {
       "class": "authentication",
-      "evidence": "add_repo: link your GitHub account; gh auth: Failed to log in to github.com using token (GH_TOKEN)",
+      "evidence": "add_repo: link your GitHub account; gh auth: Failed to log in to github.com using token (GH_TOKEN) (rechecked 2026-11-19 and 2026-11-20: unchanged)",
       "gate": "GitHub write",
       "narrowest_fix": "contents:write on CoCivium/CoCivium limited to refs/heads/claude/w10-* (fine-grained token or GitHub App rule); no main, no settings"
     }
   ],
   "branch": "claude/w10-fanin-20261118",
-  "cycle_id": "c261118-3",
+  "cycle_id": "c261120-4",
   "ex_state": "LOCAL_ONLY / LANDING_HOLD",
-  "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's.",
+  "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's. Second local-only correction 2026-11-20: J14 receipt observed_utc was set in the future (21:20Z) and was corrected to the J14 commit time before any delivery; pre-fix tip kept locally as backup/w10-pre-utcfix-2c6df6e6 (not in bundle).",
   "jobs": {
     "W10-J1-fanin-r0": {
       "commit": "d15085972370ca1270d71176f28eb76c2b5d3f7d",
@@ -54,6 +59,11 @@
     },
     "W10-J12-conformance": {
       "commit": "0ceee591bfe72fb71e28b3f23af3822ec5e6180f",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J14-visitor-review-20261120": {
+      "commit": "3f54dd8725f26df3563a324fc8adce1dc54a55bf",
+      "receipt": "docs/CoOps/w10/visitor_review_20261120/W10_VISITOR_REVIEW_RECEIPT_R0.json",
       "status": "DONE_LOCAL"
     },
     "W10-J2-hardening": {
@@ -78,6 +88,10 @@
       "status": "DONE_LOCAL"
     },
     "W10-checkpoint-c261118-3": {
+      "commit": "03cea8a1dc754ed0ab75f6a8696f2ca07ff4b850",
+      "status": "DONE_LOCAL"
+    },
+    "W10-checkpoint-c261120-4": {
       "commit": "this commit (HEAD of bundle)",
       "status": "DONE_LOCAL"
     }
@@ -89,7 +103,7 @@
     "NOT_SCHEDULER",
     "NO_CUSTODY_OR_VAULT"
   ],
-  "objective": "CoFanIn worker envelope validator, dedup and minority objections (queue W10)",
+  "objective": "W10 fan-in tooling (queue) + CoPre9.3 priority: independent visitor-readiness review of the three flagship candidates",
   "observations": [
     {
       "file": "docs/CoOps/w10/W10_DIRECTORY_SNAPSHOT_20261118.json",
@@ -105,6 +119,11 @@
       "ref": "CoCivium/CoCivium@2dab4f44 candidate/coall-session-fanin-negative-r0-20261109",
       "result": "parallel fan-in candidate, different schema/paths, no collision; invariants adopted as tests (J12)",
       "utc": "2026-11-19"
+    },
+    {
+      "ref": "incumbent CoSites receipts at 37ef1317",
+      "result": "automated a11y/contrast/browser/release-HOLD already covered by incumbent; W10 took the open manual-keyboard/screen-reader gate (J14), no duplicate branch",
+      "utc": "2026-11-20"
     }
   ],
   "restart": [
@@ -117,12 +136,14 @@
   "schema": "cocivium.w10.restart_manifest/R0",
   "session_instance_id": "w10-ccr-01MeMzzx",
   "source_refs": {
+    "bootstrap": "CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:SESSION_BOOTSTRAP.md + CoPre.md (main)",
     "copre": "CoPre v8.1 (chat attachment; pointer only, not repo evidence)",
+    "copre_branch_at_review": "CoCivium/CoCivium@37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0 (candidate/copre-cof2b-release-rail-20261118)",
     "dispatch": "CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md",
     "landing_contract": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COSESSIONMESH_COLANDING_CONTRACT_R0.md sha256 9a52bfc262cd1b94c30b551f6db7f8a5c5b5ddff41ef5e93053cf24110d2325a",
     "parallel_fanin_candidate": "CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py",
     "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
   },
-  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py'  (expect 73 OK)",
+  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73 OK); cd tools/w10_fanin/visitor && npm ci && npm test (16/16; needs /usr/bin/google-chrome)",
   "worker_id": "W10"
 }
