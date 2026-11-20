@@ -1,0 +1,68 @@
+{
+  "attempt_id": "W08-C4-J13-a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "claude-w08 (self-asserted, unsigned)",
+  "collision_scope": "docs/CoOps/w08/** on claude/w08-custody-20261118; CoVault canary/** only",
+  "cycle_id": "W08-C4",
+  "dependency_ids": [
+    "W08-C4-J12"
+  ],
+  "disposition": "PREPARED",
+  "envelope_sha256": "05aa70ed113a8241bb9728ee687794fa6f5d58eb890a7129cd94d78ee4ca43d8",
+  "evidence": [],
+  "hold_reason_or_null": "LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); site release gates owned elsewhere; this is evidence only",
+  "idempotency_key": "e3a791cf0a0c561f6bb95ee0c4c78dc9fdaca721342af6c1604944ad555f4e23",
+  "input_refs": [
+    {
+      "sha256_or_commit": "37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0",
+      "uri": "https://github.com/CoCivium/CoCivium/blob/candidate/copre-cof2b-release-rail-20261118/docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json"
+    }
+  ],
+  "job_id": "W08-C4-J13",
+  "kind": "independent-validation",
+  "lifecycle_state": "PREPARED",
+  "nonclaims": [
+    "NOT_PUSHED",
+    "NOT_RECEIVER_READBACK",
+    "NOT_INDEPENDENTLY_REVIEWED",
+    "NOT_INTEGRATED"
+  ],
+  "object_id": "sha256:f7ea73989e16efab12425a13fe16c3c9225167c68ceede6b68a84b22cae2e8f7",
+  "output_refs": [
+    {
+      "sha256_or_commit": "2422ac662b1ec0e802b68b661d423cbd38ee371498ae199841c20643e61c4b82",
+      "uri": "local:claude/w08-custody-20261118@8b53527c:docs/CoOps/w08/flagship/independent_browser_check.cjs"
+    },
+    {
+      "sha256_or_commit": "7844bf9a0ec35c9128eaeec26be663370012f907e91af8ed0c9354523ced6e63",
+      "uri": "local:claude/w08-custody-20261118@8b53527c:docs/CoOps/w08/flagship/test_independent_browser_check.py"
+    },
+    {
+      "sha256_or_commit": "3da9b1d8640c001be928658d24d05b9e9f4e9ea79d02a49d13ae159b91a0a15f",
+      "uri": "local:claude/w08-custody-20261118@8b53527c:docs/CoOps/w08/flagship/negative_control/index.html"
+    },
+    {
+      "sha256_or_commit": "8b5ab281ea9033c45c4e3f4bfb54745abd153062d0befe85b0e0971a91406a93",
+      "uri": "local:claude/w08-custody-20261118@8b53527c:docs/CoOps/w08/flagship/INDEPENDENT_BROWSER_CHECK_R0.json"
+    },
+    {
+      "sha256_or_commit": "888b05fa723cb21982a526057660ed81c189c169a8d1af6c11fd37206b643844",
+      "uri": "local:claude/w08-custody-20261118@8b53527c:docs/CoOps/w08/flagship/FLAGSHIP_INDEPENDENT_REVIEW_R0.md"
+    }
+  ],
+  "privacy_class": "public-candidate; no secrets, tokens or personal data",
+  "produced_utc": "2026-11-20T20:54:55Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w08si-e20663833bac46c2",
+  "successor_job_ids": [
+    "owner decisions; human/AT review; third independent root"
+  ],
+  "tests": [
+    "negative controls 5/5 OK",
+    "0 contrast/overflow/focus/anchor/third-party failures x4 sites x3 viewports",
+    "4 owner findings: release-state copy, branch-bound evidence links, noindex divergence, favicon 404"
+  ],
+  "title": "Non-axe headless-Chrome falsification of 3 pinned candidates + PR2",
+  "worker_id": "W08"
+}

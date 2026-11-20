@@ -30,6 +30,9 @@ MASTERPLAN = {"uri": REPO + "/blob/main/plans/MasterPlan.md",
 CUSTODY_R1 = {"uri": REPO + "/tree/ops/downloads-custody-r1-20260923",
               "sha256_or_commit": "be15dc650d602943594d9c4babaaf357c9795271"}
 
+SITES_FANIN = {"uri": REPO + "/blob/candidate/copre-cof2b-release-rail-20261118/docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json",
+               "sha256_or_commit": "37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0"}
+
 JOBS = [
     ("C1", "J1", "protocol", "Readproof protocol R0, four reject receipts, stdlib validator", "034da416",
      ["COVAULT_READPROOF_PROTOCOL_R0.md"], [{"uri": SRC, "sha256_or_commit": BASE}], [],
@@ -59,6 +62,16 @@ JOBS = [
      "bf9c91c1", ["FINDING_COVAULT_TOPOLOGY_R0.md", "COVAULT_READPROOF_PROTOCOL_R0.md", "RESTART.md",
               "landings/make_envelopes.py"], [MASTERPLAN, CUSTODY_R1], ["W08-C3-J6", "W08-C3-J7"],
      ["fresh-clone-from-bundle rerun of all tests"], ["W08-C4-J9"]),
+    ("C4", "J12", "readproof", "Second-root readproof of pinned three-flagship sources and receipts", "8b53527c",
+     ["flagship_readproof.py", "flagship/FLAGSHIP_READPROOF_R0.json"], [SITES_FANIN], ["W08-C2-J3"],
+     ["10/11 PINNED_AT_HEAD; CoPolitic PR2 DRIFTED f9033cde->351a070e"], ["W08-C4-J13"]),
+    ("C4", "J13", "independent-validation", "Non-axe headless-Chrome falsification of 3 pinned candidates + PR2",
+     "8b53527c", ["flagship/independent_browser_check.cjs", "flagship/test_independent_browser_check.py",
+                  "flagship/negative_control/index.html", "flagship/INDEPENDENT_BROWSER_CHECK_R0.json",
+                  "flagship/FLAGSHIP_INDEPENDENT_REVIEW_R0.md"], [SITES_FANIN], ["W08-C4-J12"],
+     ["negative controls 5/5 OK", "0 contrast/overflow/focus/anchor/third-party failures x4 sites x3 viewports",
+      "4 owner findings: release-state copy, branch-bound evidence links, noindex divergence, favicon 404"],
+     ["owner decisions; human/AT review; third independent root"]),
 ]
 
 
@@ -94,14 +107,14 @@ def build(job):
         "output_refs": [{"uri": "local:%s@%s:docs/CoOps/w08/%s" % (BRANCH, commit, p),
                          "sha256_or_commit": fsha(p, commit)} for p in outs],
         "dependency_ids": deps, "produced_utc": {"C1": "2026-11-18T17:36:21Z", "C2": "2026-11-18T20:14:47Z",
-                         "C3": "2026-11-19T21:55:00Z"}[cyc],
+                         "C3": "2026-11-19T21:55:00Z", "C4": "2026-11-20T20:54:55Z"}[cyc],
         "claimed_actor": "claude-w08 (self-asserted, unsigned)",
         "evidence": [], "tests": tests,
         "disposition": "PREPARED", "lifecycle_state": "PREPARED",
         "authority_ref_or_null": None, "reviewer_ids": [],
         "collision_scope": "docs/CoOps/w08/** on %s; CoVault canary/** only" % BRANCH,
         "successor_job_ids": succ,
-        "hold_reason_or_null": ("LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); " + ("CoVault unreachable" if cyc != "C3" else "CoVault is LAN/NAS, needs elected local actuator")),
+        "hold_reason_or_null": ("LOCAL_ONLY/LANDING_HOLD: no linked GitHub account (auth); " + {"C3": "CoVault is LAN/NAS, needs elected local actuator", "C4": "site release gates owned elsewhere; this is evidence only"}.get(cyc, "CoVault unreachable")),
         "privacy_class": "public-candidate; no secrets, tokens or personal data",
         "nonclaims": ["NOT_PUSHED", "NOT_RECEIVER_READBACK", "NOT_INDEPENDENTLY_REVIEWED", "NOT_INTEGRATED"],
     }
