@@ -6,7 +6,8 @@ Run: python3 cosites261118-preview/cocivium-home-w01/test_w01_render.py
 Renders the page offline (network aborted, file:// only) at 1200px and 375px and checks:
 no horizontal overflow; every in-page anchor has a target; every link has a name;
 keyboard Tab reaches every link with a visible focus outline; heading levels never skip;
-text contrast >= WCAG AA; link targets >= 24px tall at 375px (WCAG 2.5.8);
+text contrast >= WCAG AA; every link box >= 24px tall at 375px (stricter than WCAG 2.5.8, which allows
+spacing/inline exceptions; axe target-size is the conformance check, see c4j5/);
 external links are commit-pinned (40-hex), never mutable branch refs.
 """
 import os

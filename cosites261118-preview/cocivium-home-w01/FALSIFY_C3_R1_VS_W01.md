@@ -39,3 +39,6 @@ The same seven rendered checks ran against each page in headless Chrome, offline
 
 ## Recommendation for CoFanIn (not a decision)
 Keep both candidates. A combined R2 would take R1's header nav, method list and unproven-claims list, and W01's commit-pinned visitor paths into CoAcademy, InSeed and CoPolitic, plus its target-size fix and tests. Promotion stays behind CoGuardian and three independent reviews.
+
+## Correction (C4-J5, 2026-11-20T20:49:27Z), keeping the original text above
+The pinned project scanner (`three_flagship_a11y_r0.cjs`, blob `c453e2ed`, axe-core 4.10.3) gives R1, W01-C2 and W01-C3 **0 violations and 0 incomplete** at 390 and 1365 widths. The R1 control reproduces CI run 44647186047. With `wcag22aa` added, axe's `target-size` rule (WCAG 2.5.8, including its spacing and inline exceptions) **passes all three**. So the "17 failures" for W01-C2 and "2 failures" for R1 under "Mobile targets ≥24px" above came from a stricter heuristic that ignores those exceptions. They are not WCAG violations. The C3 change is a usability improvement for tapping, not a conformance fix. The pinning finding (R1's links follow a branch) and the reach finding stand. Evidence is in `c4j5/`.

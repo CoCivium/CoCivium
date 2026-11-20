@@ -1,0 +1,69 @@
+{
+ "axe_version": "4.10.3",
+ "r1": {
+  "mobile390": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  },
+  "desktop1365": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  }
+ },
+ "w01c2": {
+  "mobile390": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  },
+  "desktop1365": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  }
+ },
+ "w01c3": {
+  "mobile390": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  },
+  "desktop1365": {
+   "wcag22aa_rules": [
+    "target-size"
+   ],
+   "violations": [],
+   "incomplete": [],
+   "passes": [
+    "target-size"
+   ]
+  }
+ }
+}

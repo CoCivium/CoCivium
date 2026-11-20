@@ -1,0 +1,61 @@
+{
+  "schema": "CoSites.ThreeFlagship.PinnedSourceAccessibility.R0",
+  "state": "PASS_AUTOMATED_A11Y_NO_DETECTED_VIOLATIONS_NOT_HUMAN_ACCEPTED",
+  "site": "cocivium",
+  "source_repo": "CoCivium/CoCivium",
+  "expected_blob": "ce97f53e7c28791319f7bca369c26fcac3ba7f36",
+  "run_commit": "LOCAL_UNATTESTED",
+  "observed_utc": "2026-11-20T20:48:31.493Z",
+  "scan_tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "viewports": [
+    {
+      "viewport": "mobile390",
+      "width": 390,
+      "height": 844,
+      "violations": [],
+      "rule_violation_count": 0,
+      "incomplete_rule_count": 0,
+      "incomplete_rules": [],
+      "rules_passed": 18,
+      "blocked_http_requests": 0,
+      "javascript_page_errors": 0
+    },
+    {
+      "viewport": "desktop1365",
+      "width": 1365,
+      "height": 900,
+      "violations": [],
+      "rule_violation_count": 0,
+      "incomplete_rule_count": 0,
+      "incomplete_rules": [],
+      "rules_passed": 18,
+      "blocked_http_requests": 0,
+      "javascript_page_errors": 0
+    }
+  ],
+  "bounds": {
+    "chrome_headless": true,
+    "browser_http_requests_permitted": 0,
+    "public_site_mutations": 0,
+    "no_raw_page_html_export": true,
+    "no_dom_node_text_or_full_selector_export": true,
+    "css_class_and_tag_hints_for_color_contrast_only": true,
+    "no_credentials_or_storage_access": true,
+    "synthetic_not_user_acceptance": true
+  },
+  "nonclaims": [
+    "AUTOMATED_A11Y_SCAN_IS_NOT_HUMAN_ACCEPTANCE",
+    "CANDIDATE_NE_PUBLIC_SITE",
+    "SINGLE_CI_PROVIDER_NE_3IND",
+    "NO_PUBLIC_DEPLOYMENT",
+    "NO_COEX",
+    "NO_PHANTOM_ACK"
+  ],
+  "source_sha256": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+  "source_blob_sha1": "ce97f53e7c28791319f7bca369c26fcac3ba7f36"
+}

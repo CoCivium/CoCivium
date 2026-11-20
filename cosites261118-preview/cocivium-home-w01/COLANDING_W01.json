@@ -521,5 +521,101 @@
   "note": "Recovery steps, exact blockers, narrowest permission, next jobs",
   "continuity": "C2 envelopes and files were found uncommitted in this workspace from a turn outside the C3 context; committed verbatim as 40c380be with hashes matching; authorship claimed, not observed.",
   "envelope_sha256": "3f69d11b0dc655ff2895f53df0076c0c12387fc2e983949564cbab1f7b8858dd"
+ },
+ {
+  "schema_version": "CoLanding.Envelope.R0",
+  "worker_id": "W01",
+  "session_instance_id": "w01s-61dabd329c41",
+  "claimed_actor": "Claude Opus 5.5 (claude-opus-5-5)",
+  "authority_ref_or_null": "CoW01.261118 brief (chat); work queue entry W01 is CANDIDATE_NOT_DISPATCHED",
+  "collision_scope": "cosites261118-preview/cocivium-home-w01/",
+  "privacy_class": "public_candidate",
+  "cycle_id": "C4",
+  "job_id": "C4-J5",
+  "attempt_id": 1,
+  "kind": "shared_scanner_parity_and_self_correction",
+  "object_id": "W01:C4-J5:251d947b23071019",
+  "input_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/37ef131713b1dbd40e3cc1a2f4bc65a6ac5dbcd1/cosites261118-preview/three_flagship_a11y_r0.cjs",
+    "sha256_or_commit": "git-blob:c453e2ed311d2674e82932bf50f4269900f9ffc7"
+   },
+   {
+    "uri": "cosites261118-preview/cocivium-home-r1/index.html@candidate",
+    "sha256_or_commit": "git-blob:ce97f53e7c28791319f7bca369c26fcac3ba7f36"
+   },
+   {
+    "uri": "W01-C3 local ca3f0dc",
+    "sha256_or_commit": "git-blob:c49e024f3f48525c110f89d2b37d345082876698"
+   },
+   {
+    "uri": "W01-C2 local 40c380b",
+    "sha256_or_commit": "git-blob:1fa217a6854e477f0f481bb624d005556fcd09ed"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/actions/runs/44647186047",
+    "sha256_or_commit": "ci-control R1 0/0"
+   }
+  ],
+  "output_refs": [
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/audit_cocivium.json",
+    "sha256_or_commit": "sha256:284e308843d4ab7b777d321ba2d95700be5e5a3cba84d1af324d5396c1fc59c0"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/audit_w01c3.json",
+    "sha256_or_commit": "sha256:0e77a22b3e8776f19cac28b65bcaee2f2ad0c947e29e8ecb51b19a0e2a5a29a0"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/audit_w01c2.json",
+    "sha256_or_commit": "sha256:86c377d6694c17c4f2413c42c8be8fadff630dfb6dc7f885e9d634be951c0123"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/axe_wcag22aa_probe.json",
+    "sha256_or_commit": "sha256:9966bd2190f51d7e9dd229713d8d78a7dce0bb48add44dd106ca7c1749e4ba73"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/scanner_override.diff",
+    "sha256_or_commit": "sha256:60559c9dd0666634870ebf3003ebebf668605d10457cd881d09096fe0147ab0a"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/c4j5/axe22.cjs",
+    "sha256_or_commit": "sha256:0b45f04d18102c1a5010675bcbec5ba2dd27e69899a3b03adc183b38441590b0"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/FALSIFY_C3_R1_VS_W01.md",
+    "sha256_or_commit": "sha256:6d5b8dcb7d4b12fd37d71ff60eec27c8c727a10457e09fd6f513ab6870d55652"
+   },
+   {
+    "uri": "https://github.com/CoCivium/CoCivium/blob/claude/w01-cocivium-front-20261118/cosites261118-preview/cocivium-home-w01/test_w01_render.py",
+    "sha256_or_commit": "sha256:b2b9a1e1bd119c8b8a97cb001ce8c94a5c96e1c0caddb37a3bd8b99f3fe6158c"
+   }
+  ],
+  "dependency_ids": [
+   "C3-J1",
+   "C3-J2"
+  ],
+  "produced_utc": "2026-11-20T20:49:27Z",
+  "evidence": [
+   {
+    "type": "scanner_receipt",
+    "uri": "cosites261118-preview/cocivium-home-w01/c4j5/audit_w01c3.json",
+    "hash": "sha256:0e77a22b3e8776f19cac28b65bcaee2f2ad0c947e29e8ecb51b19a0e2a5a29a0"
+   }
+  ],
+  "tests": [
+   "pinned scanner (one additive SPECS diff): R1 control 0/0 reproduces CI; W01-C3 0/0; W01-C2 0/0",
+   "axe 4.10.3 wcag22aa target-size: pass x3 pages x2 viewports",
+   "test_w01.py OK; test_w01_render.py OK"
+  ],
+  "disposition": "PREPARED",
+  "reviewer_ids": [],
+  "successor_job_ids": [
+   "C4-J1",
+   "C4-J6"
+  ],
+  "hold_reason_or_null": "LANDING_HOLD: authentication (GH_TOKEN invalid, re-checked 2026-11-20; add_repo: no linked GitHub account). W01 C1 only is SOURCE_VISIBLE via operator intake branch claude/w01-intake-r0-20261119@90d7db45.",
+  "note": "Shared CI scanner parity for W01; self-correction: C3 '<24px' was stricter than WCAG 2.5.8, not violations. Local scan is LOCAL_UNATTESTED, not CI.",
+  "envelope_sha256": "eb5eeb4083358544640b21ea23317165b1b5719ad328db2311b0b9a3913c51a0"
  }
 ]
