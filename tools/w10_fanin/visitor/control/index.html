@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W10 control page</title>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.5 sans-serif}
+header{position:sticky;top:0;height:60px;background:#eee}
+.banner{position:fixed;bottom:0;left:0;right:0;height:120px;background:#333;color:#fff}
+.nofocus:focus{outline:none}
+.offset:focus-visible{outline:3px solid #c80;outline-offset:6px}
+.spacer{height:1500px}
+.deco{position:relative;height:60px;overflow:hidden}.deco:before{content:"";position:absolute;width:200px;height:200px;border:1px solid #888;border-radius:50%}
+.clip{width:120px;height:24px;overflow:hidden;white-space:nowrap}
+</style></head><body>
+<header><nav aria-label="Primary"><a href="#main" id="visible">Visible focus</a></nav></header>
+<main id="main"><h1>Control</h1><h3>Skipped level</h3>
+<p><a class="nofocus" href="#main">No focus ring</a> <a class="offset" href="#main">Offset ring</a></p>
+<p><a href="a.html">read more</a> <a href="b.html">read more</a></p>
+<p><a href="#nowhere">Missing fragment</a> <a href="missing.html">Missing file</a> <a href="notes.md">Markdown file</a></p>
+<p><a href="x.html"><img src="x.png"></a></p>
+<div class="deco"><span>Decorative overflow only</span></div>
+<div class="clip">A sentence that is long enough to be clipped when spaced out</div>
+<div class="spacer"></div>
+<p><a href="#main" id="underbanner">Lands under fixed banner</a></p>
+</main>
+<div class="banner">Fixed bottom banner</div>
+</body></html>

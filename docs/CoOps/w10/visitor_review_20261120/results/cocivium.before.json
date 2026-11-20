@@ -1,0 +1,157 @@
+{
+  "site": "cocivium",
+  "file_sha256": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+  "viewports": {
+    "320": {
+      "reflow_overflow_px": 0,
+      "keyboard": {
+        "viewport": "320",
+        "focusable_count": 9,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": false
+        },
+        "order": [
+          "a:Start",
+          "a:Method",
+          "a:Evidence",
+          "a:Limits",
+          "a:See how it works",
+          "a:Inspect source evidence",
+          "a:Worker identity and verifiable landing contract",
+          "a:Ten-worker candidate work queue",
+          "a:CoF2B / CoB2F research candidate"
+        ]
+      }
+    },
+    "390": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "312beedd2c91e6c5e0de3ef37f27d8101b4bb12c5e5b79204f15b1d8f0b8cd63",
+      "keyboard": {
+        "viewport": "390",
+        "focusable_count": 9,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": false
+        },
+        "order": [
+          "a:Start",
+          "a:Method",
+          "a:Evidence",
+          "a:Limits",
+          "a:See how it works",
+          "a:Inspect source evidence",
+          "a:Worker identity and verifiable landing contract",
+          "a:Ten-worker candidate work queue",
+          "a:CoF2B / CoB2F research candidate"
+        ]
+      }
+    },
+    "1365": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "dc19a1fbd70b23591ae1ffecd4d1f8e98c26057662d41cfc84a028fba465f0ff",
+      "keyboard": {
+        "viewport": "1365",
+        "focusable_count": 9,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": false
+        },
+        "order": [
+          "a:Start",
+          "a:Method",
+          "a:Evidence",
+          "a:Limits",
+          "a:See how it works",
+          "a:Inspect source evidence",
+          "a:Worker identity and verifiable landing contract",
+          "a:Ten-worker candidate work queue",
+          "a:CoF2B / CoB2F research candidate"
+        ]
+      }
+    }
+  },
+  "screen_reader": {
+    "title": "CoCivium | Cooperative intelligence, open to challenge",
+    "lang": "en",
+    "imgs_without_alt": 0,
+    "svgs_without_name": 0,
+    "landmarks": [
+      {
+        "role": "banner",
+        "name": ""
+      },
+      {
+        "role": "main",
+        "name": ""
+      },
+      {
+        "role": "contentinfo",
+        "name": ""
+      },
+      {
+        "role": "navigation",
+        "name": "Primary navigation"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "name": "Better decisions through cooperative intelligence."
+      },
+      {
+        "level": 2,
+        "name": "Begin with a question, not a verdict"
+      },
+      {
+        "level": 2,
+        "name": "Inspect the work"
+      },
+      {
+        "level": 2,
+        "name": "What remains unproven?"
+      }
+    ],
+    "heading_level_skips": [],
+    "link_count": 9,
+    "empty_link_names": 0,
+    "ambiguous_link_text": []
+  },
+  "links": {
+    "fragment_missing": [],
+    "relative_missing": [],
+    "relative_markdown": [],
+    "relative_ok": 0,
+    "external_domains": {
+      "github.com": 3
+    },
+    "mailto_tel": 0
+  },
+  "motion": {
+    "animations_default": 0,
+    "animations_reduced": 0
+  },
+  "forced_colors_screenshot_sha256": "bafb4951ed7ec1d768eb7a2e45f3cbd714113f26799d3f36d9e357d572d5ef98",
+  "text_spacing_390": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "text": {
+    "main_words": 228,
+    "flesch_reading_ease": 22
+  },
+  "text_spacing_1365": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "blocked_network_requests": []
+}

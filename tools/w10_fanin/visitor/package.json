@@ -1,0 +1,13 @@
+{
+  "name": "w10-visitor-check",
+  "version": "0.1.0",
+  "description": "W10 independent visitor-readiness check (keyboard, AX tree, WCAG 1.4.10/1.4.12, forced-colors, links)",
+  "scripts": {
+    "test": "node test_control.cjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^23.11.1"
+  },
+  "private": true
+}

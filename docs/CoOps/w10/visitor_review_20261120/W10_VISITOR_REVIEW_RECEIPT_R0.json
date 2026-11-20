@@ -1,0 +1,303 @@
+{
+  "cycle_id": "c261120-4",
+  "delivery_blocker": {
+    "after_landing": "site-branch writers fetch the two patches from the W10 branch and apply or reject them; W10 does not write to site branches",
+    "host_state": "the three repos are healthy and actively written by the incumbent session; the block is this session's credential, not GitHub",
+    "narrowest_permission": "contents:write on CoCivium/CoCivium limited to refs/heads/claude/w10-*",
+    "route": "this session has no authenticated GitHub write (gh token login fails; add_repo reports no linked account)"
+  },
+  "findings": [
+    {
+      "finding": "Primary call-to-action has no border; in forced-colors (Windows high contrast) it renders as bare text while secondary buttons keep an outline.",
+      "id": "F1",
+      "patch_verification": "applies cleanly on fresh clones of the remote tips; axe 0/0 before and after at 390+1365; all visitor_check results identical before/after; normal render differs only by the 1-2px border; forced-colors now outlined (screens/forced-colors-cta-before-after.png)",
+      "patches": [
+        {
+          "base_commit": "d732424e8c784fd106d3cefbe6e8ddf7af205013",
+          "file": "patches/InSeed-0001-forced-colors-primary-cta.patch",
+          "repo": "CoCivium/InSeed",
+          "result_index_blob": "4c7fee14c2107b52fd34c9095d6d91292454a97d",
+          "sha256": "c71ccbb3c030cb171606d724837662f0cba4a69d327c89c92f4bd16c8c864ccf"
+        },
+        {
+          "base_commit": "6e7efc0726a940e44e8c2538bff23be765b382a7",
+          "file": "patches/CoPolitic-site-0001-forced-colors-primary-cta.patch",
+          "repo": "CoCivium/CoPolitic-site",
+          "result_index_blob": "2c38dbb64fd1b8619ab04d3628c5af3c18b23681",
+          "sha256": "8a1db8809bf6a7688f46ae841de6bf5e2b353c59b1d49f6cb6fc7414e6ddd6c3"
+        }
+      ],
+      "severity": "usability_high_contrast",
+      "sites": [
+        "InSeed",
+        "CoPolitic"
+      ],
+      "wcag_automated_failure": false
+    },
+    {
+      "finding": "No skip link; 4 nav links precede main. WCAG 2.4.1 is satisfiable via the present landmarks; a skip link would match the other two flagships. No patch: CoCivium R1 vs R12 owner election is pending.",
+      "id": "F2",
+      "severity": "advisory",
+      "sites": [
+        "CoCivium R1"
+      ],
+      "wcag_automated_failure": false
+    },
+    {
+      "finding": "Flesch reading ease of main text 22/25/29 (difficult; graduate-level prose) for civic front doors. Heuristic only; plain-language review by content owners and real readers is the real test.",
+      "id": "F3",
+      "severity": "content_advisory",
+      "sites": [
+        "CoCivium",
+        "InSeed",
+        "CoPolitic"
+      ],
+      "wcag_automated_failure": false
+    }
+  ],
+  "independence": {
+    "counts_as": "ONE additional automated validation; not human, not 3ind",
+    "different_session_and_runner_from_incumbent": true,
+    "incumbent_provider_lineage": "UNKNOWN",
+    "runner": "Anthropic-hosted Linux workspace, Google Chrome for Testing 153.0.8010.12 headless, puppeteer-core 23.11.1, axe-core 4.14.1, all page network blocked"
+  },
+  "inputs": {
+    "reason": "newest pinned three-site set; incumbent named manual keyboard/screen-reader review as an open gate",
+    "selected_from": "CoCivium/CoCivium@37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0:docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json"
+  },
+  "lifecycle": {
+    "github": "NOT_LANDED_NO_WRITE_TRANSPORT",
+    "patches": "PREPARED_NOT_APPLIED",
+    "review": "VERIFIED_LOCAL"
+  },
+  "method": {
+    "axe_runner_sha256": "88d79e906944f470f8f4b2dea265cc2db1e675597bc5327e47aac382ba1b8063",
+    "checks": [
+      "Tab traversal to cycle end with trap detection",
+      "focus indicator by focused-vs-blurred pixel diff incl. outline offset",
+      "focused element obscured by fixed/sticky content",
+      "skip link target is main",
+      "full accessibility tree: landmarks, heading outline, link names, ambiguity",
+      "WCAG 1.4.10 reflow at 320px",
+      "WCAG 1.4.12 text spacing (only overflow growth)",
+      "forced-colors and reduced-motion rendering",
+      "fragment/relative/markdown link resolution in the pinned tree",
+      "Flesch reading ease of main (heuristic)",
+      "axe-core WCAG 2.0/2.1 A+AA replication"
+    ],
+    "control_test": "tools/w10_fanin/visitor/test_control.cjs 16/16 PASS (planted defects + known-good cases)",
+    "tool": "tools/w10_fanin/visitor/visitor_check.cjs",
+    "tool_sha256": "0ddfb190f7e3cd7941e586e30d800022ee1e4a51a5f0cc83b92b949222732a8e",
+    "viewports": [
+      320,
+      390,
+      1365
+    ],
+    "visual_inspection": "screens/*.png reviewed by W10 (model vision, not a human)"
+  },
+  "next": "Elected writer of each site candidate reviews and applies or rejects F1; human keyboard + NVDA/VoiceOver pass and real-reader comprehension remain open gates owned by the incumbent.",
+  "nonclaims": [
+    "NOT_HUMAN_ACCESSIBILITY_ACCEPTANCE",
+    "NOT_REAL_SCREEN_READER_TEST",
+    "NOT_HOSTED_OR_PUBLIC",
+    "NOT_3IND",
+    "PATCHES_NOT_APPLIED",
+    "NO_SITE_BRANCH_WRITES",
+    "NO_LIVE_HOST_REQUESTS",
+    "LOCAL_IS_NOT_LANDED",
+    "NO_PHANTOM_ACK"
+  ],
+  "observed_utc": "2026-11-20T20:58:11Z",
+  "observed_utc_basis": "commit time of the J14 commit; review runs completed shortly before it",
+  "replication_of": "docs/CoOps/COSITES261120_A11Y_ACCESSIBILITY_CI_RECEIPT_R0.json (axe 0 violations) - reproduced; incomplete-rule counts there (1) were 0 here for the newer contrast-stable blobs",
+  "schema": "CoSites.W10.IndependentVisitorReadinessReview.R0",
+  "self_corrections_before_report": [
+    "landmarks missed by puppeteer interestingOnly snapshot -> full CDP AX tree",
+    "smooth scroll measured mid-animation -> wait for 3 stable frames",
+    "screenshot clip used viewport coords and 4px pad -> page coords + outline width+offset pad (CoCivium 4px-offset ring was a false 'no focus')",
+    "decorative overflow counted as 1.4.12 clipping -> flag only overflow growth (InSeed signal motif was a false positive)"
+  ],
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "sites": [
+    {
+      "animations": {
+        "animations_default": 0,
+        "animations_reduced": 0
+      },
+      "axe_core_4_14_1_wcag2a_aa_21a_aa": {
+        "incomplete": 0,
+        "viewports": [
+          390
+        ],
+        "violations": 0
+      },
+      "branch": "candidate/copre-cof2b-release-rail-20261118",
+      "git_blob_sha1": "ce97f53e7c28791319f7bca369c26fcac3ba7f36",
+      "html_sha256": "3233859425b0c7afbc91ede519ef098635573c9942d07e2a64bd16d794cc807e",
+      "keyboard": {
+        "focusable_stops": 9,
+        "skip_link_to_main": false,
+        "stops_obscured": 0,
+        "stops_without_visible_focus": 0,
+        "traps": false
+      },
+      "links": {
+        "broken_fragments": 0,
+        "broken_relative": 0,
+        "external_domains": {
+          "github.com": 3
+        },
+        "raw_markdown_targets": 0
+      },
+      "main_words": 228,
+      "network_requests_attempted": 0,
+      "path": "cosites261118-preview/cocivium-home-r1/index.html",
+      "pinned_blob_matches_contrast_fanin_receipt": true,
+      "readability_flesch_main": 22,
+      "repo": "CoCivium/CoCivium",
+      "results_file": "results/cocivium.before.json",
+      "results_sha256": "889c1167d42377c1105780a95eb74322e1a377209ca434d89ba6c9ee8ad44553",
+      "screen_reader_view": {
+        "ambiguous_link_text": 0,
+        "empty_link_names": 0,
+        "heading_level_skips": 0,
+        "headings": 4,
+        "imgs_without_alt": 0,
+        "landmarks": [
+          "banner",
+          "main",
+          "contentinfo",
+          "navigation"
+        ],
+        "lang": "en"
+      },
+      "site": "cocivium",
+      "tip_commit": "37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0",
+      "wcag_1_4_10_reflow_320_overflow_px": 0,
+      "wcag_1_4_12_text_spacing_clipped": []
+    },
+    {
+      "animations": {
+        "animations_default": 0,
+        "animations_reduced": 0
+      },
+      "axe_core_4_14_1_wcag2a_aa_21a_aa": {
+        "incomplete": 0,
+        "viewports": [
+          390,
+          1365
+        ],
+        "violations": 0
+      },
+      "branch": "candidate/inseed-contrast-stable-r0-20261120",
+      "git_blob_sha1": "94df1e4233ff9093d5044d723ae833b4885d8c7a",
+      "html_sha256": "7c24920437ff76698c1c5423c017a6a17baeaf415813d32344d4139eec39e82a",
+      "keyboard": {
+        "focusable_stops": 15,
+        "skip_link_to_main": true,
+        "stops_obscured": 0,
+        "stops_without_visible_focus": 0,
+        "traps": false
+      },
+      "links": {
+        "broken_fragments": 0,
+        "broken_relative": 0,
+        "external_domains": {
+          "github.com": 5
+        },
+        "raw_markdown_targets": 0
+      },
+      "main_words": 591,
+      "network_requests_attempted": 0,
+      "path": "index.html",
+      "pinned_blob_matches_contrast_fanin_receipt": true,
+      "readability_flesch_main": 25,
+      "repo": "CoCivium/InSeed",
+      "results_file": "results/inseed.before.json",
+      "results_sha256": "aa74d5440ca25c2fbc635ce4bea6d4c11cbbe186d066ce67e3d3a4723a5cfbcd",
+      "screen_reader_view": {
+        "ambiguous_link_text": 0,
+        "empty_link_names": 0,
+        "heading_level_skips": 0,
+        "headings": 16,
+        "imgs_without_alt": 0,
+        "landmarks": [
+          "banner",
+          "main",
+          "contentinfo",
+          "navigation"
+        ],
+        "lang": "en"
+      },
+      "site": "inseed",
+      "tip_commit": "d732424e8c784fd106d3cefbe6e8ddf7af205013",
+      "wcag_1_4_10_reflow_320_overflow_px": 0,
+      "wcag_1_4_12_text_spacing_clipped": []
+    },
+    {
+      "animations": {
+        "animations_default": 0,
+        "animations_reduced": 0
+      },
+      "axe_core_4_14_1_wcag2a_aa_21a_aa": {
+        "incomplete": 0,
+        "viewports": [
+          390,
+          1365
+        ],
+        "violations": 0
+      },
+      "branch": "candidate/copolitic-contrast-stable-r0-20261120",
+      "git_blob_sha1": "a6ef70f8bd8413175e0bf5af334ba2c725c6acbb",
+      "html_sha256": "3a70e58a64d2c1d2fbad31f219c0988510784c695125db2d48a0c64cecfdc2f9",
+      "keyboard": {
+        "focusable_stops": 14,
+        "skip_link_to_main": true,
+        "stops_obscured": 0,
+        "stops_without_visible_focus": 0,
+        "traps": false
+      },
+      "links": {
+        "broken_fragments": 0,
+        "broken_relative": 0,
+        "external_domains": {
+          "github.com": 7
+        },
+        "raw_markdown_targets": 0
+      },
+      "main_words": 555,
+      "network_requests_attempted": 0,
+      "path": "index.html",
+      "pinned_blob_matches_contrast_fanin_receipt": true,
+      "readability_flesch_main": 29,
+      "repo": "CoCivium/CoPolitic-site",
+      "results_file": "results/copolitic.before.json",
+      "results_sha256": "a44b4b6899a61720dc169a36d54a8da4678f8b97158ad40ad73338a64e4a37bb",
+      "screen_reader_view": {
+        "ambiguous_link_text": 0,
+        "empty_link_names": 0,
+        "heading_level_skips": 0,
+        "headings": 12,
+        "imgs_without_alt": 0,
+        "landmarks": [
+          "banner",
+          "main",
+          "contentinfo",
+          "navigation",
+          "region",
+          "region",
+          "region",
+          "region"
+        ],
+        "lang": "en"
+      },
+      "site": "copolitic",
+      "tip_commit": "6e7efc0726a940e44e8c2538bff23be765b382a7",
+      "wcag_1_4_10_reflow_320_overflow_px": 0,
+      "wcag_1_4_12_text_spacing_clipped": []
+    }
+  ],
+  "state": "PASS_WITH_ONE_PATCHED_FINDING__SOURCE_ONLY__NOT_HUMAN_OR_HOSTED_ACCEPTANCE",
+  "work_id": "W10-J14-visitor-review-20261120",
+  "worker_id": "W10"
+}

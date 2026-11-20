@@ -1,0 +1,36 @@
+From e417cb928e38d7949dc326e6537c94d04526319e Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Fri, 20 Nov 2026 15:55:03 -0500
+Subject: [PATCH] a11y: keep primary call-to-action outlined in forced-colors
+ (high-contrast) mode
+
+The primary CTA is shaped only by its background colour, which forced-colors
+mode removes, leaving it indistinguishable from body text while secondary
+buttons keep their border. A transparent border renders as a visible system-
+colour outline there and is invisible otherwise. No content change.
+
+Found by W10 independent visitor-readiness review (keyboard, AX tree, WCAG
+1.4.10/1.4.12, forced-colors) of pinned blob from the 2026-11-20 contrast fan-in.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.html b/index.html
+index 94df1e4..4c7fee1 100644
+--- a/index.html
++++ b/index.html
+@@ -34,7 +34,7 @@
+     p { margin:0 0 16px; }
+     .lead { color:var(--quiet); font-size:1.14rem; max-width:650px; }
+     .actions { display:flex; flex-wrap:wrap; gap:13px; margin:26px 0 0; }
+-    .button { border-radius:12px; padding:12px 19px; font-weight:750; text-decoration:none; display:inline-flex; align-items:center; min-height:48px; }
++    .button { border-radius:12px; padding:12px 19px; font-weight:750; text-decoration:none; display:inline-flex; align-items:center; min-height:48px; border:1px solid transparent; /* transparent border becomes visible in forced-colors (high-contrast) mode */ }
+     .button.primary { background:var(--mint); color:#0d2525; }
+     .button.secondary { border:1px solid #86c2b8; color:var(--ink); background:#173237; }
+     .button.primary:hover { background:#def9ec; color:#0d2525; }
+-- 
+2.43.0
+

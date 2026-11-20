@@ -1,0 +1,229 @@
+{
+  "site": "copolitic",
+  "file_sha256": "fb21723f2c4057349c00770ba744fc70078013d696d0282e47b6e4a1bcd1269b",
+  "viewports": {
+    "320": {
+      "reflow_overflow_px": 0,
+      "keyboard": {
+        "viewport": "320",
+        "focusable_count": 14,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:CoPolitic",
+          "a:Begin",
+          "a:From meme to institution",
+          "a:Evidence and limits",
+          "a:Explore one civic question",
+          "a:Read the civic source guide",
+          "a:Inspect the example and its assumptions",
+          "a:Try it. Challenge it. Improve it.",
+          "a:Read the typed CoPolitic AI index",
+          "a:Read the lightweight language-model navigation aid",
+          "summary:Show source lineage and correction routes",
+          "summary:What this page does not establish",
+          "a:Back to start"
+        ]
+      }
+    },
+    "390": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "10b8637f9b8b573a8bcb95ecadf3e19886b49c5434af8ddf96555b10ff5e4e06",
+      "keyboard": {
+        "viewport": "390",
+        "focusable_count": 14,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:CoPolitic",
+          "a:Begin",
+          "a:From meme to institution",
+          "a:Evidence and limits",
+          "a:Explore one civic question",
+          "a:Read the civic source guide",
+          "a:Inspect the example and its assumptions",
+          "a:Try it. Challenge it. Improve it.",
+          "a:Read the typed CoPolitic AI index",
+          "a:Read the lightweight language-model navigation aid",
+          "summary:Show source lineage and correction routes",
+          "summary:What this page does not establish",
+          "a:Back to start"
+        ]
+      }
+    },
+    "1365": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "5f89cb9f82937dadc460cbbb86b3ebe1808ae7c1d653c3b7568559f1f32dce60",
+      "keyboard": {
+        "viewport": "1365",
+        "focusable_count": 14,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:CoPolitic",
+          "a:Begin",
+          "a:From meme to institution",
+          "a:Evidence and limits",
+          "a:Explore one civic question",
+          "a:Read the civic source guide",
+          "a:Inspect the example and its assumptions",
+          "a:Try it. Challenge it. Improve it.",
+          "a:Read the typed CoPolitic AI index",
+          "a:Read the lightweight language-model navigation aid",
+          "summary:Show source lineage and correction routes",
+          "summary:What this page does not establish",
+          "a:Back to start"
+        ]
+      }
+    }
+  },
+  "screen_reader": {
+    "title": "CoPolitic | From claims to accountable choices",
+    "lang": "en",
+    "imgs_without_alt": 0,
+    "svgs_without_name": 0,
+    "landmarks": [
+      {
+        "role": "banner",
+        "name": ""
+      },
+      {
+        "role": "main",
+        "name": ""
+      },
+      {
+        "role": "contentinfo",
+        "name": ""
+      },
+      {
+        "role": "navigation",
+        "name": "Page sections"
+      },
+      {
+        "role": "region",
+        "name": "Choose one useful starting point"
+      },
+      {
+        "role": "region",
+        "name": "From meme to accountable institution"
+      },
+      {
+        "role": "region",
+        "name": "For AI readers, builders and future learners"
+      },
+      {
+        "role": "region",
+        "name": "Sources, limits and corrections"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "name": "Better public choices begin with checkable claims."
+      },
+      {
+        "level": 2,
+        "name": "Choose one useful starting point"
+      },
+      {
+        "level": 2,
+        "name": "From meme to accountable institution"
+      },
+      {
+        "level": 3,
+        "name": "Evidence has weight"
+      },
+      {
+        "level": 3,
+        "name": "Rights have standing"
+      },
+      {
+        "level": 2,
+        "name": "For AI readers, builders and future learners"
+      },
+      {
+        "level": 3,
+        "name": "Machine-readable discovery"
+      },
+      {
+        "level": 3,
+        "name": "Plain-language navigation"
+      },
+      {
+        "level": 2,
+        "name": "Sources, limits and corrections"
+      },
+      {
+        "level": 3,
+        "name": "How do I check a civic claim?"
+      },
+      {
+        "level": 3,
+        "name": "What does election money measure?"
+      },
+      {
+        "level": 3,
+        "name": "How can I improve an explanation?"
+      }
+    ],
+    "heading_level_skips": [],
+    "link_count": 12,
+    "empty_link_names": 0,
+    "ambiguous_link_text": []
+  },
+  "links": {
+    "fragment_missing": [],
+    "relative_missing": [],
+    "relative_markdown": [],
+    "relative_ok": 2,
+    "external_domains": {
+      "github.com": 7
+    },
+    "mailto_tel": 0
+  },
+  "motion": {
+    "animations_default": 0,
+    "animations_reduced": 0
+  },
+  "forced_colors_screenshot_sha256": "4a4717419dcbe5ec0ac2108abdabceb777ce9f8d09dbc71f029bf7b49574dcef",
+  "text_spacing_390": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "text": {
+    "main_words": 555,
+    "flesch_reading_ease": 29
+  },
+  "text_spacing_1365": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "blocked_network_requests": []
+}
