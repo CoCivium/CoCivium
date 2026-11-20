@@ -1,0 +1,57 @@
+[
+ {
+  "site": "inseed",
+  "repo": "CoCivium/InSeed",
+  "commit": "d732424e8c784fd106d3cefbe6e8ddf7af205013",
+  "root": "sites/inseed",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "copol-review",
+  "repo": "CoCivium/CoPolitic-site",
+  "commit": "df8756e5871e200e8ddb206cdb009f685b9097ba",
+  "root": "sites/copol-review",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "copol-contrast",
+  "repo": "CoCivium/CoPolitic-site",
+  "commit": "6e7efc0726a940e44e8c2538bff23be765b382a7",
+  "root": "sites/copol-contrast",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "cocivium-const",
+  "repo": "CoCivium/CoCivium",
+  "commit": "d32b34a928df0ed2ec7a568c82878132a9a3a82d",
+  "root": "sites/cocivium-const",
+  "pages": [
+   "cosites261118-preview/index.html"
+  ]
+ },
+ {
+  "site": "cocivium-w01",
+  "repo": "CoCivium/CoCivium",
+  "commit": "90d7db45d1eae9d2e7fed67c5e4b5604dc6852f8",
+  "root": "sites/cocivium-w01",
+  "pages": [
+   "cosites261118-preview/cocivium-home-r0/index.html",
+   "cosites261118-preview/cocivium-home-w01/index.html"
+  ]
+ },
+ {
+  "site": "inseed-main",
+  "repo": "CoCivium/InSeed",
+  "commit": "1d0964637c68b49ef4274c5e48d034e148f1897a",
+  "root": "sites/inseed-main",
+  "pages": [
+   "index.html"
+  ]
+ }
+]

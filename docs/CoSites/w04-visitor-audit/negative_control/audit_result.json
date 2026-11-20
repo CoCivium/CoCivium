@@ -1,0 +1,239 @@
+[
+  {
+    "site": "negctl",
+    "repo": "local",
+    "commit": "n/a",
+    "page": "index.html",
+    "page_sha256": "7663f2a8266f7357a0de354f612e4ae2261795863681231ec955ce14d33c2f64",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": null,
+        "title": "bad",
+        "h1": 0,
+        "main": 0,
+        "viewport_meta": false,
+        "csp_meta": "default-src 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 1,
+        "words": 9,
+        "first_tab_focus": "a broken",
+        "axe_violations": [
+          {
+            "id": "button-name",
+            "impact": "critical",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag412"
+            ],
+            "sample": [
+              "button :: Element does not have inner text that is visible to screen readers"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "sample": [
+              "div:nth-child(1) :: Element has insufficient color contrast of 1.91 (foreground color: #bbbbbb, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected "
+            ]
+          },
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag311"
+            ],
+            "sample": [
+              "html :: The <html> element does not have a lang attribute"
+            ]
+          },
+          {
+            "id": "image-alt",
+            "impact": "critical",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag111"
+            ],
+            "sample": [
+              "img :: Element does not have an alt attribute"
+            ]
+          },
+          {
+            "id": "landmark-one-main",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Document does not have a main landmark"
+            ]
+          },
+          {
+            "id": "page-has-heading-one",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Page must have a level-one heading"
+            ]
+          },
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 5,
+            "wcag": [],
+            "sample": [
+              "div:nth-child(1) :: Some page content is not contained by landmarks",
+              "img :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "internal_links": 2,
+        "external_links": 0,
+        "broken_internal_links": [
+          "missing.html"
+        ],
+        "broken_fragments": [
+          "#nope"
+        ],
+        "blocked_external_requests": [],
+        "console_errors": [
+          "Failed to load resource: the server responded with a status of 404 (File not found)"
+        ],
+        "failed_local_requests": [],
+        "screenshot": "negctl__index.html__desktop.png",
+        "screenshot_sha256": "e8988910cb760d5d9191c9c1cda4653e1d5a8bc7102e443d744a057f2aa521f2"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": null,
+        "title": "bad",
+        "h1": 0,
+        "main": 0,
+        "viewport_meta": false,
+        "csp_meta": "default-src 'none'",
+        "overflow_px": 588,
+        "overflowing": [
+          "div"
+        ],
+        "imgs_no_alt": 1,
+        "words": 9,
+        "first_tab_focus": "a broken",
+        "axe_violations": [
+          {
+            "id": "button-name",
+            "impact": "critical",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag412"
+            ],
+            "sample": [
+              "button :: Element does not have inner text that is visible to screen readers"
+            ]
+          },
+          {
+            "id": "color-contrast",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2aa",
+              "wcag143"
+            ],
+            "sample": [
+              "div:nth-child(1) :: Element has insufficient color contrast of 1.91 (foreground color: #bbbbbb, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected "
+            ]
+          },
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag311"
+            ],
+            "sample": [
+              "html :: The <html> element does not have a lang attribute"
+            ]
+          },
+          {
+            "id": "image-alt",
+            "impact": "critical",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag111"
+            ],
+            "sample": [
+              "img :: Element does not have an alt attribute"
+            ]
+          },
+          {
+            "id": "landmark-one-main",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Document does not have a main landmark"
+            ]
+          },
+          {
+            "id": "page-has-heading-one",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Page must have a level-one heading"
+            ]
+          },
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 5,
+            "wcag": [],
+            "sample": [
+              "div:nth-child(1) :: Some page content is not contained by landmarks",
+              "img :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "console_errors": [
+          "Failed to load resource: the server responded with a status of 404 (File not found)"
+        ],
+        "failed_local_requests": [],
+        "screenshot": "negctl__index.html__mobile320.png",
+        "screenshot_sha256": "98be03aec5d0e1960631f69d18ced064b6c3295f803b59ae787c19ad045d5920"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [
+        "button-name",
+        "color-contrast",
+        "html-has-lang",
+        "image-alt"
+      ],
+      "axe_total_rule_ids": [
+        "button-name",
+        "color-contrast",
+        "html-has-lang",
+        "image-alt",
+        "landmark-one-main",
+        "page-has-heading-one",
+        "region"
+      ],
+      "mobile320_overflow_px": 588,
+      "broken_internal_links": 2,
+      "console_errors": 2,
+      "visitor_ready_gate": "FAIL"
+    }
+  }
+]

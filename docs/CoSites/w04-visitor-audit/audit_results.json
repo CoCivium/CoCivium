@@ -1,0 +1,492 @@
+[
+  {
+    "site": "inseed",
+    "repo": "CoCivium/InSeed",
+    "commit": "d732424e8c784fd106d3cefbe6e8ddf7af205013",
+    "page": "index.html",
+    "page_sha256": "7c24920437ff76698c1c5423c017a6a17baeaf415813d32344d4139eec39e82a",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 643,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "internal_links": 9,
+        "external_links": 6,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed__index.html__desktop.png",
+        "screenshot_sha256": "7e13da287e3f4490a9eb4613f80312d8545ccb4943e68b4fdbdd35ecaca7b75d"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 643,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed__index.html__mobile320.png",
+        "screenshot_sha256": "e288daa53862c1481f8115cfba879f9a8a1aeaf6ac1b25f83013ba16a5f75cd7"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "copol-review",
+    "repo": "CoCivium/CoPolitic-site",
+    "commit": "df8756e5871e200e8ddb206cdb009f685b9097ba",
+    "page": "index.html",
+    "page_sha256": "f6af17d06a144b3fb239ec2c5c162731410fa9440376db1982ae273bbb0b7ccf",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Evidence before allegiance",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 717,
+        "first_tab_focus": "a Skip to content",
+        "axe_violations": [],
+        "internal_links": 11,
+        "external_links": 9,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-review__index.html__desktop.png",
+        "screenshot_sha256": "e9fad77bfac3c183c9a27b15d7c1f2847d38fc4571377ebd6aa7cd1f4b986a98"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Evidence before allegiance",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 717,
+        "first_tab_focus": "a Skip to content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-review__index.html__mobile320.png",
+        "screenshot_sha256": "66f22c500df4ed964e31d5b674ced5fd44301ca086ae2560dccde8569d3ab1d6"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "copol-contrast",
+    "repo": "CoCivium/CoPolitic-site",
+    "commit": "6e7efc0726a940e44e8c2538bff23be765b382a7",
+    "page": "index.html",
+    "page_sha256": "3a70e58a64d2c1d2fbad31f219c0988510784c695125db2d48a0c64cecfdc2f9",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | From claims to accountable choices",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 601,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "internal_links": 9,
+        "external_links": 7,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-contrast__index.html__desktop.png",
+        "screenshot_sha256": "17878aac485758dd5f938f7f9397d0acaffeee08d3f402be0f2d30f48b0c0e0f"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | From claims to accountable choices",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 601,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-contrast__index.html__mobile320.png",
+        "screenshot_sha256": "5c2fea4d5de8d1724d9bd565bb4a0433d209cd05b4c0c81a8ecfff5a2b583ce0"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "cocivium-const",
+    "repo": "CoCivium/CoCivium",
+    "commit": "d32b34a928df0ed2ec7a568c82878132a9a3a82d",
+    "page": "cosites261118-preview/index.html",
+    "page_sha256": "eaa625c41c7c74655057d0b9951cf035eae9b91e80254a357b1e590d6d22dacd",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium constellation | Candidate preview",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 242,
+        "first_tab_focus": "a ballardassociates.com",
+        "axe_violations": [],
+        "internal_links": 0,
+        "external_links": 40,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-const__cosites261118-preview_index.html__desktop.png",
+        "screenshot_sha256": "b6a813a3d5fcdfa42745c56a2254ac09ccc916a8923e0424a7088c1c874508b8"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium constellation | Candidate preview",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 242,
+        "first_tab_focus": "a ballardassociates.com",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-const__cosites261118-preview_index.html__mobile320.png",
+        "screenshot_sha256": "f50bf869429d3655a695fb231ff868d2907e21074a1d6bb981565cc0ed9d22bb"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "cocivium-w01",
+    "repo": "CoCivium/CoCivium",
+    "commit": "90d7db45d1eae9d2e7fed67c5e4b5604dc6852f8",
+    "page": "cosites261118-preview/cocivium-home-r0/index.html",
+    "page_sha256": "c358651c3951c1263c2aafec3597bd920422a61f3d87d3da2b17191b2abda0c0",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium | A civic experiment in cooperative intelligence",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 232,
+        "first_tab_focus": "body COCIVIUM \u00b7 EARLY SITE CANDIDATE \u00b7 NOT PU",
+        "axe_violations": [],
+        "internal_links": 0,
+        "external_links": 0,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-w01__cosites261118-preview_cocivium-home-r0_index.html__desktop.png",
+        "screenshot_sha256": "2597e4c8e3babf8e1aa489e4f7afbbba252f53ebba44c71ce2b652eb6b09ecd8"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium | A civic experiment in cooperative intelligence",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 232,
+        "first_tab_focus": "body COCIVIUM \u00b7 EARLY SITE CANDIDATE \u00b7 NOT PU",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-w01__cosites261118-preview_cocivium-home-r0_index.html__mobile320.png",
+        "screenshot_sha256": "8aa380511679ceffe7ed1395ce2c2104007bd42fd181e00cbc0fc6d0381a80b1"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "cocivium-w01",
+    "repo": "CoCivium/CoCivium",
+    "commit": "90d7db45d1eae9d2e7fed67c5e4b5604dc6852f8",
+    "page": "cosites261118-preview/cocivium-home-w01/index.html",
+    "page_sha256": "c5b901523232275aeeaaaab63f78b6cc601f86e15c2a312b6a91679fe639c4dc",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium | A civic experiment in cooperative intelligence",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 414,
+        "first_tab_focus": "a Skip to where to start",
+        "axe_violations": [],
+        "internal_links": 8,
+        "external_links": 14,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-w01__cosites261118-preview_cocivium-home-w01_index.html__desktop.png",
+        "screenshot_sha256": "a870735f4e2ca3c6e2c8752a74fef0018e6dc371248097cb7509bd997f0adbe6"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoCivium | A civic experiment in cooperative intelligence",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 414,
+        "first_tab_focus": "a Skip to where to start",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "cocivium-w01__cosites261118-preview_cocivium-home-w01_index.html__mobile320.png",
+        "screenshot_sha256": "9a4e37746bdc832774491c62c52f237abb5a0e25caddb71f51856c44f7b9f969"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "inseed-main",
+    "repo": "CoCivium/InSeed",
+    "commit": "1d0964637c68b49ef4274c5e48d034e148f1897a",
+    "page": "index.html",
+    "page_sha256": "9f2f0f7dd4629089c48ddf264aa4c8347b64e72ea2d0155c4266fdf11b11e954",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": null,
+        "title": "We are now alive to all share \u2014 \u2282EvoAll+",
+        "h1": 1,
+        "main": 0,
+        "viewport_meta": false,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 46,
+        "first_tab_focus": "button [ I AM IN \u2014 a+++ > all etc ]",
+        "axe_violations": [
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag311"
+            ],
+            "sample": [
+              "html :: The <html> element does not have a lang attribute"
+            ]
+          },
+          {
+            "id": "landmark-one-main",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Document does not have a main landmark"
+            ]
+          },
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 3,
+            "wcag": [],
+            "sample": [
+              "h1 :: Some page content is not contained by landmarks",
+              ".box :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "internal_links": 0,
+        "external_links": 0,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-main__index.html__desktop.png",
+        "screenshot_sha256": "524b6ad7c56335c358c6e92dc178940f9858c172ebb321aedcdf3e7040bcba45"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": null,
+        "title": "We are now alive to all share \u2014 \u2282EvoAll+",
+        "h1": 1,
+        "main": 0,
+        "viewport_meta": false,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 46,
+        "first_tab_focus": "button [ I AM IN \u2014 a+++ > all etc ]",
+        "axe_violations": [
+          {
+            "id": "html-has-lang",
+            "impact": "serious",
+            "count": 1,
+            "wcag": [
+              "wcag2a",
+              "wcag311"
+            ],
+            "sample": [
+              "html :: The <html> element does not have a lang attribute"
+            ]
+          },
+          {
+            "id": "landmark-one-main",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              "html :: Document does not have a main landmark"
+            ]
+          },
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 3,
+            "wcag": [],
+            "sample": [
+              "h1 :: Some page content is not contained by landmarks",
+              ".box :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-main__index.html__mobile320.png",
+        "screenshot_sha256": "aeeaf63dc07b716d132e7d3a7355e981b16535f1d49e83b941ca52dacceda36a"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [
+        "html-has-lang"
+      ],
+      "axe_total_rule_ids": [
+        "html-has-lang",
+        "landmark-one-main",
+        "region"
+      ],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "FAIL"
+    }
+  }
+]
