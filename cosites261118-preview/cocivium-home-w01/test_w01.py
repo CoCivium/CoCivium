@@ -112,8 +112,11 @@ class W01FrontDoor(unittest.TestCase):
         self.assertNotIn("form", self.s.tags)
         self.assertNotIn("iframe", self.s.tags)
         self.assertNotRegex(low, r"\bon[a-z]+\s*=")
-        for marker in ("google-analytics", "googletagmanager", "gtag(", "plausible", "matomo", "javascript:"):
-            self.assertNotIn(marker, low)
+        # Markers are checked in markup only (tags and attributes), not visible prose:
+        # C4-J6 found "plausible" (the analytics vendor) as an ordinary English word in R2 text.
+        markup = " ".join(re.findall(r"<[^>]+>", low))
+        for marker in ("google-analytics", "googletagmanager", "gtag(", "plausible.io", "matomo", "javascript:"):
+            self.assertNotIn(marker, markup)
 
     def test_exactly_one_h1(self):
         self.assertEqual(self.s.tags.count("h1"), 1)

@@ -1,0 +1,35 @@
+# W01 C4-J6 R2 test run 2026-11-21T09:29:00Z, Python 3.13.18; live git dirs + default refs set
+## r2/test_r2.py
+test_attribution_present (__main__.R2.test_attribution_present) ... ok
+test_document_basics (__main__.R2.test_document_basics) ... ok
+test_every_href_resolves (__main__.R2.test_every_href_resolves) ... ok
+test_exactly_one_h1 (__main__.R2.test_exactly_one_h1) ... ok
+test_explore_the_idea_is_a_link (__main__.R2.test_explore_the_idea_is_a_link) ... ok
+test_has_links (__main__.R2.test_has_links) ... ok
+test_header_nav_targets_cover_every_section (__main__.R2.test_header_nav_targets_cover_every_section) ... ok
+test_link_target_size_css (__main__.R2.test_link_target_size_css) ... ok
+test_link_text_is_meaningful_and_unique (__main__.R2.test_link_text_is_meaningful_and_unique) ... ok
+test_live_cat_file_when_available (__main__.R2.test_live_cat_file_when_available) ... ok
+test_nav_labels_match_headings (__main__.R2.test_nav_labels_match_headings) ... ok
+test_no_script_form_or_analytics (__main__.R2.test_no_script_form_or_analytics) ... ok
+test_pins_on_default_branch_when_available (__main__.R2.test_pins_on_default_branch_when_available) ... ok
+test_r1_structure_preserved (__main__.R2.test_r1_structure_preserved) ... ok
+test_reaches_each_required_source (__main__.R2.test_reaches_each_required_source) ... ok
+test_status_note_present (__main__.R2.test_status_note_present) ... ok
+test_text_contrast_wcag_aa (__main__.R2.test_text_contrast_wcag_aa) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.078s
+
+OK
+## test_w01_render.py with W01_PAGE=r2/index.html
+Ran 7 tests in 1.316s
+OK
+## shared pinned scanner three_flagship_a11y_r0.cjs blob c453e2ed (one additive SPECS line), LOCAL_UNATTESTED
+PASS_AUTOMATED_A11Y_NO_DETECTED_VIOLATIONS_NOT_HUMAN_ACCEPTED c1e066d39d7c0a5edfbe7f1a64f1c8e1a916f082 [('mobile390', 0, 0), ('desktop1365', 0, 0)]
+## falsifiers: R1 blob ce97f53e under r2 suite -> expected FAIL
+Ran 17 tests in 0.057s
+FAILED (failures=9)
+## regression: test_w01.py on W01-C3 after markup-only marker change
+Ran 14 tests in 0.053s
+OK

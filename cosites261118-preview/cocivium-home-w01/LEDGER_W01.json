@@ -1,6 +1,6 @@
 {
  "worker_id": "W01",
- "utc": "2026-11-20T20:49:27Z",
+ "utc": "2026-11-21T09:29:00Z",
  "source": {
   "repo": "CoCivium/CoCivium",
   "commit": "a07f1544f83ccf13fad224328558fe77a176223b",
@@ -132,6 +132,12 @@
     "job": "C4-J5",
     "status": "DONE",
     "envelope_sha256": "eb5eeb4083358544640b21ea23317165b1b5719ad328db2311b0b9a3913c51a0"
+   },
+   {
+    "job": "C4-J6",
+    "status": "DONE",
+    "envelope_sha256": "a96c1646973fbbc550bea3552c3a510338c7904305903db0d1f61e76dbb5ccf7",
+    "r2_index_sha256": "35d09f0b9e616d90705db3ccc7418968fe5bf46872416f268704617cb5cc26e5"
    }
   ],
   "findings": [
@@ -139,6 +145,12 @@
    "Correction: C3 target-size findings were a stricter heuristic; axe target-size passes R1/W01-C2/W01-C3",
    "Shared scanner omits wcag22aa (target-size); adding it would not change current verdicts"
   ],
-  "intake_observed": "W01 C1 index.html (sha256 c5b90152...) is SOURCE_VISIBLE on claude/w01-intake-r0-20261119@90d7db45 via operator; C2-C4 not on GitHub"
+  "intake_observed": "W01 C1 index.html (sha256 c5b90152...) is SOURCE_VISIBLE on claude/w01-intake-r0-20261119@90d7db45 via operator; C2-C4 not on GitHub",
+  "backlog": [
+   "C4-J1 push+readback (blocked: auth)",
+   "C5-J1 owner source election R1/R2/R12 (human gate)",
+   "C4-J4 HTTP 200 check (blocked: egress)",
+   "C5-J2 offer wcag22aa addition to shared scanner (owner of CoSites scanner)"
+  ]
  }
 }
