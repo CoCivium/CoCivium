@@ -1,0 +1,97 @@
+{
+  "also_read": [
+    {
+      "sha256": "6ff8bfa493e007232963f5337b37c213e0a80059525a850c6b064f23dd22e7c7",
+      "uri": "https://github.com/CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:SESSION_BOOTSTRAP.md"
+    },
+    {
+      "sha256": "e740afa0cdafd097dc0ceea35ca27cc500a0713f9755a089ada079b9e20ce896",
+      "uri": "https://github.com/CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:docs/Onramp/AI_IA_COORBWARE_EVERGREEN_R0.md"
+    },
+    {
+      "sha256": "0bae162287972bb46359160c9ca6b431696af226420db25b40dc810a33d3a960",
+      "uri": "https://github.com/CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:docs/Onramp/AI_ONRAMP_CATCHUP_HUB_20261108.md"
+    },
+    {
+      "git_blob_sha1": "cbbebd41ee8132ab291fedb84d30cc77d3b0218f",
+      "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:tests/test_coomni_capability_passport_r0.py"
+    }
+  ],
+  "alternatives": [
+    "incumbent ChatGPT-lineage session (has GitHub write; lands and runs CI)",
+    "local Ollama models on X2 (different lineage, local-first)",
+    "GitHub Actions runners as a further vantage",
+    "humans for keyboard / NVDA / VoiceOver and first-use comprehension"
+  ],
+  "authority_scope": "read-only on all CoCivium repos; commits only on local branch claude/w10-fanin-20261118; no merge, publish, deploy, DNS, credentials, payments, deletion, issue/PR comments",
+  "capabilities": [
+    {
+      "evidence": "fetches of CoCivium, InSeed, CoPolitic-site candidate branches in this session",
+      "name": "git read of public GitHub repos"
+    },
+    {
+      "evidence": "J14 visitor review and its 16-case control test",
+      "name": "Linux workspace: Python 3.13, Node 22, headless Chrome 153, npm/pip registries"
+    },
+    {
+      "evidence": "J16 discoverability searches",
+      "name": "web search"
+    },
+    {
+      "evidence": "bundles c1-c4",
+      "name": "deliver files to the human as chat attachments"
+    },
+    {
+      "evidence": "tool present; NOT used; needs the human's approval per task",
+      "name": "scheduled tasks that start fresh sessions in this environment"
+    }
+  ],
+  "drift_check": {
+    "reference": "Priority=Value+Urgency+Deps+Risk",
+    "result": "DRIFT_HOLD; not adopted, not rewritten",
+    "seen_in_2026-11-21_relay": "Priory+Deps+Risk (3 times)"
+  },
+  "limitations": [
+    "acts only while a turn runs",
+    "usage limits can pause the session (seen 2026-11-20)",
+    "identity is self-declared; no signing key",
+    "memory store is the human's account, not CoCivium custody",
+    "same-provider lineage as any other Claude session: two Claudes are not independent"
+  ],
+  "model_id": "claude-opus-5-5",
+  "privacy_scope": "public-safe only; did not fetch or describe www.cocivium.org (owner privacy HOLD CoToolbelt#5)",
+  "provider": "Anthropic",
+  "receiver_id": "claude-w10-ccr-01MeMzzx",
+  "receiver_readproof": {
+    "git_blob_sha1": "2e54f2a8b646b755d3a35a134afa91d4a92ee388",
+    "note": "bytes fetched by git from GitHub in this session; this hash was not present in the human-relayed summary, so it shows retrieval beyond the relay, not receiver identity",
+    "observed_utc": "2026-11-21T03:38:45Z",
+    "sha256": "78e24c81c98f8561619913e0863f7bd53ba923c74e5e01aecae9839e8970271f",
+    "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md"
+  },
+  "recommended_work_id": "W10-J16-claude-onboard-challenge-and-discoverability",
+  "schema": "CoOmni.CapabilityPassport.R0+W10fields",
+  "selected_work_id": "W10-J16-claude-onboard-challenge-and-discoverability",
+  "source_ref": "docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md",
+  "source_revision": "a34c5665a24ff31df84c1ce6ab7839c742de581e",
+  "surface": "claude.ai chat with a cloud Linux workspace (agent tools)",
+  "task_evidence": "docs/CoOps/w10/claude_onboard_20261121/W10_HANDOFF_CHALLENGE_RECEIPT_R0.json",
+  "tool_access": [
+    "Bash",
+    "Read/Write/Edit",
+    "WebSearch",
+    "WebFetch (search-result/allowlisted URLs only)",
+    "SendUserFile",
+    "artifacts (private to the human until shared)",
+    "user memory store",
+    "scheduled-task tools (unused)",
+    "computer-use enable tool (unused; would act on the human's own PC)"
+  ],
+  "unavailable_capabilities": [
+    "GitHub write of any kind (gh token login fails; add_repo needs a linked account) - unchanged 2026-11-18..21",
+    "direct fetch of cocivium.org / inseed.com / copolitic.org (not on this session's fetch allowlist; route limit, not host state)",
+    "persistent background process after a reply; unattended continuation without a scheduled task",
+    "verifying any other worker's identity or provider"
+  ],
+  "worker_id": "W10"
+}

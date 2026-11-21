@@ -1,0 +1,85 @@
+{
+  "challenges": [
+    {
+      "evidence": "test_passport_falsifiers_w10.py (5 confirmed)",
+      "finding": "R0 validate() reaches its top state with a free-text readproof, placeholder revisions ('main','HEAD','example-only'), a readproof about a different object, and unevidenced capability claims ('github-write','deploy') with empty limitations",
+      "id": "C1"
+    },
+    {
+      "evidence": "tests/test_coomni_capability_passport_r0.py REQUIRED vs handoff 'Passport required' list",
+      "finding": "doc requires unavailable capabilities, selected WorkID and task evidence; contract lacks the first and last and names the WorkID 'recommended'",
+      "id": "C2"
+    },
+    {
+      "evidence": "this session: gh auth fails, add_repo needs linked account; the human's Downloads show W10 bundles (screenshot 2026-11-20)",
+      "finding": "handoff step 4 has no return channel for a Claude without GitHub write; today the only route back is the human carrying files, which Rick=0Routine forbids. The handoff should name the return channel and its permission",
+      "id": "C3"
+    },
+    {
+      "evidence": "W10 withdrew its own sixth falsifier",
+      "finding": "worker==receiver is legitimate for a handoff; the weakness is unrecomputable proof, not self-receipt. R1 keeps worker-as-receiver and requires a different VERIFIER for independence",
+      "id": "C4"
+    },
+    {
+      "evidence": "passport.limitations",
+      "finding": "Claude-vs-Claude is one lineage: another Claude session reviewing W10 is not independent; ChatGPT lineage, a local model and a human are",
+      "id": "C5"
+    }
+  ],
+  "cycle_id": "c261121-5",
+  "files": {
+    "falsifiers": {
+      "path": "test_passport_falsifiers_w10.py",
+      "sha256": "6649e5590667c24f9ce219fcc58a47d08dc4ff4f65e0c038e8bf2e959d93eb3f"
+    },
+    "passport": {
+      "path": "W10_CLAUDE_CAPABILITY_PASSPORT_R0.json",
+      "sha256": "3e79238fd721e8e8c1edd77c9faef8014c646b406edfac0845bb46ffa3a10f97"
+    }
+  },
+  "handoff": {
+    "introduced_in": "bc8fbf05",
+    "sha256": "78e24c81c98f8561619913e0863f7bd53ba923c74e5e01aecae9839e8970271f",
+    "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md"
+  },
+  "next": "A non-Claude verifier (incumbent ChatGPT session or a local model) runs passport_r1.validate on this passport against GitHub and records its own verifier id; only then does Claude pickup move past SELF_VERIFIED. Needs the W10 branch on GitHub first.",
+  "nonclaims": [
+    "NOT_ACCEPTANCE",
+    "NOT_INDEPENDENT_VERIFICATION",
+    "NOT_CONSUMED_BY_INCUMBENT",
+    "LIVE_SITES_NOT_OBSERVED_BY_W10",
+    "NO_GITHUB_WRITE",
+    "NO_PHANTOM_ACK",
+    "DRIFT_HOLD_PRESERVED"
+  ],
+  "observed_utc": "2026-11-21T03:38:45Z",
+  "passport_validation": {
+    "R0": "RECEIVER_EVIDENCE_PRESENT_NOT_ACCEPTANCE",
+    "R1_other_label_note": "a run with verifier label 'chatgpt-incumbent' returned VERIFIED, but W10 ran it, so it demonstrates the rule only; a real other verifier must run it",
+    "R1_self_recomputed_from_github": "SELF_VERIFIED_NOT_INDEPENDENT"
+  },
+  "proposal": {
+    "effect": "R0 parity on R0 fixtures; holds on C1 weaknesses; recomputes readproof bytes; SELF_VERIFIED vs VERIFIED by verifier identity",
+    "file": "tools/w10_fanin/passport/passport_r1.py",
+    "tests": "tools/w10_fanin/passport/test_passport_r1.py 15/15"
+  },
+  "receiver_id": "claude-w10-ccr-01MeMzzx",
+  "schema": "CoSites.W10.HandoffChallengeReceipt.R0",
+  "selected_task_result": {
+    "direct_fetch": "UNOBSERVED_FROM_THIS_SESSION: cocivium.org, inseed.com, copolitic.org, www.copolitic.org not on the fetch allowlist (route limit, not host state); www.cocivium.org deliberately not fetched (privacy HOLD)",
+    "discoverability": "NOT_FOUND_BY_NAME: searches for InSeed.com, CoPolitic.org, 'CoPolitic' civic claims, InSeed's own headline, CoCivium.org returned none of the three sites; the only third-party CoCivium mention is a LavX News article about the GitHub repo",
+    "implication": "credibility work is gated less by page quality (J14: source candidates pass) than by hosting the candidate at the domain root and becoming findable; both are owner gates (CoSteward#60 domain publication, CoToolbelt#5 privacy)",
+    "latest_live_root_observation": "incumbent 2026-11-19 receipt COSITES261119_LIVE_ROOT_PRIVACY_RECEIPT_R0 (not re-checked by W10)",
+    "method": "web search by name; direct fetch attempted",
+    "question": "are the three flagship sites discoverable and credible to a stranger today"
+  },
+  "steps": {
+    "1_fetch_and_pin": "DONE: handoff, SESSION_BOOTSTRAP, Evergreen onramp, catch-up hub pinned with sha256 (passport.also_read)",
+    "2_passport_and_workid": "DONE: W10_CLAUDE_CAPABILITY_PASSPORT_R0.json; selected W10-J16",
+    "3_challenge": "DONE: see challenges",
+    "4_receipt_and_readproof": "DONE locally; readproof is recomputable but SELF_VERIFIED only; NOT consumed by anyone",
+    "5_checkpoint": "DONE: commit + bundle; LOCAL_ONLY"
+  },
+  "work_id": "W10-J16-claude-onboard-challenge-and-discoverability",
+  "worker_id": "W10"
+}
