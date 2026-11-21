@@ -52,6 +52,13 @@ JOBS = [
        "docs/CoOps/COSITES261120_THREE_FLAGSHIP_CONTRAST_FANIN_R0.json"),
       ("37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0",
        "cosites261118-preview/cocivium-home-r1/index.html")]),
+    ("W10-J16-claude-onboard-challenge-and-discoverability", "c261121-5", "W10 J16", None,
+     ["R0 handoff tests 12/12", "W10 falsifiers 5 confirmed", "passport R1 15/15"],
+     "PREPARED_LOCAL_ONLY", ["W10-J6-independent-readback"],
+     [("a34c5665a24ff31df84c1ce6ab7839c742de581e",
+       "docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md"),
+      ("a34c5665a24ff31df84c1ce6ab7839c742de581e",
+       "tests/test_coomni_capability_passport_r0.py")]),
 ]
 
 

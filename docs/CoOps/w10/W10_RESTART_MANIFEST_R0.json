@@ -1,6 +1,11 @@
 {
   "backlog": [
     {
+      "job": "W10-J17-non-claude-verifier",
+      "needs": "W10 branch on GitHub; a ChatGPT-lineage or local-model verifier",
+      "what": "run passport_r1.validate on W10_CLAUDE_CAPABILITY_PASSPORT_R0.json against GitHub with its own verifier id; first real cross-provider pickup check"
+    },
+    {
       "job": "W10-J15-patch-pickup",
       "needs": "W10 branch on GitHub + site-branch writer decision",
       "what": "site writers apply or reject F1 patches (InSeed, CoPolitic); W10 re-runs visitor_check + axe on the resulting blobs as readback"
@@ -41,7 +46,7 @@
     }
   ],
   "branch": "claude/w10-fanin-20261118",
-  "cycle_id": "c261120-4",
+  "cycle_id": "c261121-5",
   "ex_state": "LOCAL_ONLY / LANDING_HOLD",
   "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's. Second local-only correction 2026-11-20: J14 receipt observed_utc was set in the future (21:20Z) and was corrected to the J14 commit time before any delivery; pre-fix tip kept locally as backup/w10-pre-utcfix-2c6df6e6 (not in bundle).",
   "jobs": {
@@ -64,6 +69,11 @@
     "W10-J14-visitor-review-20261120": {
       "commit": "3f54dd8725f26df3563a324fc8adce1dc54a55bf",
       "receipt": "docs/CoOps/w10/visitor_review_20261120/W10_VISITOR_REVIEW_RECEIPT_R0.json",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J16-claude-onboard-challenge-and-discoverability": {
+      "commit": "90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4",
+      "receipt": "docs/CoOps/w10/claude_onboard_20261121/W10_HANDOFF_CHALLENGE_RECEIPT_R0.json",
       "status": "DONE_LOCAL"
     },
     "W10-J2-hardening": {
@@ -92,6 +102,10 @@
       "status": "DONE_LOCAL"
     },
     "W10-checkpoint-c261120-4": {
+      "commit": "2553183bedc42f8d0d2af346e30502bae8c65af4",
+      "status": "DONE_LOCAL"
+    },
+    "W10-checkpoint-c261121-5": {
       "commit": "this commit (HEAD of bundle)",
       "status": "DONE_LOCAL"
     }
@@ -137,6 +151,7 @@
   "session_instance_id": "w10-ccr-01MeMzzx",
   "source_refs": {
     "bootstrap": "CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:SESSION_BOOTSTRAP.md + CoPre.md (main)",
+    "claude_handoff": "CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md sha256 78e24c81c98f8561619913e0863f7bd53ba923c74e5e01aecae9839e8970271f",
     "copre": "CoPre v8.1 (chat attachment; pointer only, not repo evidence)",
     "copre_branch_at_review": "CoCivium/CoCivium@37ef13179c1d841a83aa8ceb44dd98ed7c8f94b0 (candidate/copre-cof2b-release-rail-20261118)",
     "dispatch": "CoCivium/CoCivium@a07f1544f83ccf13fad224328558fe77a176223b:docs/CoOps/COCLAUDE_TEN_CONTEXT_DISPATCH_R0.md",
@@ -144,6 +159,6 @@
     "parallel_fanin_candidate": "CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py",
     "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
   },
-  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73 OK); cd tools/w10_fanin/visitor && npm ci && npm test (16/16; needs /usr/bin/google-chrome)",
+  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73); cd tools/w10_fanin/passport && python3 -m unittest test_passport_r1.py (15); cd tools/w10_fanin/visitor && npm ci && npm test (16)",
   "worker_id": "W10"
 }

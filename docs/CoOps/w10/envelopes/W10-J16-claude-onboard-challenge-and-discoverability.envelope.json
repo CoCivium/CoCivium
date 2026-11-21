@@ -1,0 +1,72 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261121-5",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "19dd157c0d98ccdc16a1add2e9c0bf1cd7b9ea02261f2c1991c2962592a0b794",
+  "evidence": [
+    {
+      "hash": "90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "77a649dca326b70fd10999b79294cd6ead72cb296e6cc2223ccc733f29a45bd9",
+  "input_refs": [
+    {
+      "sha256_or_commit": "78e24c81c98f8561619913e0863f7bd53ba923c74e5e01aecae9839e8970271f",
+      "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md"
+    },
+    {
+      "sha256_or_commit": "5e78e966b689a175dbc3716b170fbd1278ff8dfd8b22cf3881b3e95bf1248f3f",
+      "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:tests/test_coomni_capability_passport_r0.py"
+    }
+  ],
+  "job_id": "W10-J16-claude-onboard-challenge-and-discoverability",
+  "kind": "work",
+  "object_id": "commit:90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4",
+  "output_refs": [
+    {
+      "sha256_or_commit": "0a77e0b2cd543cbb283e2d091079cde057ab200376c2172836c0a5ffba6f43cf",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:docs/CoOps/w10/claude_onboard_20261121/README.md"
+    },
+    {
+      "sha256_or_commit": "3e79238fd721e8e8c1edd77c9faef8014c646b406edfac0845bb46ffa3a10f97",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:docs/CoOps/w10/claude_onboard_20261121/W10_CLAUDE_CAPABILITY_PASSPORT_R0.json"
+    },
+    {
+      "sha256_or_commit": "de98bcb657e7db592c077bf3a125a9c677eda1d08054b8f12981721b025205ac",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:docs/CoOps/w10/claude_onboard_20261121/W10_HANDOFF_CHALLENGE_RECEIPT_R0.json"
+    },
+    {
+      "sha256_or_commit": "6649e5590667c24f9ce219fcc58a47d08dc4ff4f65e0c038e8bf2e959d93eb3f",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:docs/CoOps/w10/claude_onboard_20261121/test_passport_falsifiers_w10.py"
+    },
+    {
+      "sha256_or_commit": "15c717eeda95132168c0c46eadcc571b0f8fdaa75052f8aa1dcd6d285eb1e3cf",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:tools/w10_fanin/passport/passport_r1.py"
+    },
+    {
+      "sha256_or_commit": "a44a2de1d76de3e56cc543773d1782020cedbcd304cf36c05ce23a0318105726",
+      "uri": "https://github.com/CoCivium/CoCivium@90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4:tools/w10_fanin/passport/test_passport_r1.py"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-21T03:39:23Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J6-independent-readback"
+  ],
+  "tests": [
+    "R0 handoff tests 12/12",
+    "W10 falsifiers 5 confirmed",
+    "passport R1 15/15"
+  ],
+  "worker_id": "W10"
+}
