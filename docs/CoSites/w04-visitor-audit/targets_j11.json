@@ -1,0 +1,47 @@
+[
+ {
+  "site": "inseed-main2",
+  "repo": "CoCivium/InSeed",
+  "commit": "d4f63d0e991b824e910cf408f05cd15e9ebb52ea",
+  "root": "sites/inseed-main2",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "inseed-origins",
+  "repo": "CoCivium/InSeed",
+  "commit": "1009acfc7a86add7acb62d12e4d5e0a3403ae4e1",
+  "root": "sites/inseed-origins",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "copol-minimal",
+  "repo": "CoCivium/CoPolitic-site",
+  "commit": "f0feaddb3ac5c67a81c35771540f3f03100c052d",
+  "root": "sites/copol-minimal",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "copol-review2",
+  "repo": "CoCivium/CoPolitic-site",
+  "commit": "784f1b7496763416f93a2f26ebe27266e456786b",
+  "root": "sites/copol-review2",
+  "pages": [
+   "index.html"
+  ]
+ },
+ {
+  "site": "copol-manifest",
+  "repo": "CoCivium/CoPolitic-site",
+  "commit": "248bef54b9fdc748781c281f0d400a7b50e5a4d8",
+  "root": "sites/copol-manifest",
+  "pages": [
+   "index.html"
+  ]
+ }
+]

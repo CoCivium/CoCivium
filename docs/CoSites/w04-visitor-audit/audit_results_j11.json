@@ -1,0 +1,346 @@
+[
+  {
+    "site": "inseed-main2",
+    "repo": "CoCivium/InSeed",
+    "commit": "d4f63d0e991b824e910cf408f05cd15e9ebb52ea",
+    "page": "index.html",
+    "page_sha256": "7a0cf90063eefefc4f3e1284671330e0afefbfafb06705ca8056a43422800002",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 643,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "internal_links": 9,
+        "external_links": 6,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-main2__index.html__desktop.png",
+        "screenshot_sha256": "3e13cd92dbd2c8dba359842935d697670acde571387f06eaf81e25d45bdd6c39"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 643,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-main2__index.html__mobile320.png",
+        "screenshot_sha256": "d8458572c95b413169ec79ecfdb6b9e7bd9f63d13d5f8c1143220c5c5f9c7149"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "inseed-origins",
+    "repo": "CoCivium/InSeed",
+    "commit": "1009acfc7a86add7acb62d12e4d5e0a3403ae4e1",
+    "page": "index.html",
+    "page_sha256": "8ceae254adecbef11fef3a3f97c501fbaa2a214b6091967e5d7c6d201b8a9c44",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 834,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "internal_links": 10,
+        "external_links": 10,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-origins__index.html__desktop.png",
+        "screenshot_sha256": "2ac5a0c5f8f4945d3c2391f57aafa894e2afe9f189b2906fbed87c5b77196d5b"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "InSeed | Useful systems. Clear evidence.",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": null,
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 834,
+        "first_tab_focus": "a Skip to main content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "inseed-origins__index.html__mobile320.png",
+        "screenshot_sha256": "deea4170d916edfe10719cec249c05bb71d57496d23948efdbb1f6e509d52267"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "copol-minimal",
+    "repo": "CoCivium/CoPolitic-site",
+    "commit": "f0feaddb3ac5c67a81c35771540f3f03100c052d",
+    "page": "index.html",
+    "page_sha256": "f702a9dc8cd16d4a5e57fa58d16427c18e80487e5920bef1030dc324e4de6875",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Better questions for an unsettled world",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none';img-src 'self' data:;style-src 'unsafe-inline';connect-src 'none';form-action 'none';base-uri 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 443,
+        "first_tab_focus": "a Skip to the story",
+        "axe_violations": [
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              ".ribbon :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "internal_links": 11,
+        "external_links": 3,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-minimal__index.html__desktop.png",
+        "screenshot_sha256": "c98f6e15ee9522b6d931e833168b8daa0d1e8d9b947724909be75bf3e31e6376"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Better questions for an unsettled world",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none';img-src 'self' data:;style-src 'unsafe-inline';connect-src 'none';form-action 'none';base-uri 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 440,
+        "first_tab_focus": "a Skip to the story",
+        "axe_violations": [
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              ".ribbon :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-minimal__index.html__mobile320.png",
+        "screenshot_sha256": "56a279b768a0a478835a7db525a265f434c77002312f174fd2dac82a369ecea5"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [
+        "region"
+      ],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "copol-review2",
+    "repo": "CoCivium/CoPolitic-site",
+    "commit": "784f1b7496763416f93a2f26ebe27266e456786b",
+    "page": "index.html",
+    "page_sha256": "e43281a01da0c3200d9eea415ffc4e6dcc33baa05e7f44d65626c69ea3b6057d",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Evidence before allegiance",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 913,
+        "first_tab_focus": "a Skip to content",
+        "axe_violations": [],
+        "internal_links": 14,
+        "external_links": 10,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-review2__index.html__desktop.png",
+        "screenshot_sha256": "a1437cdd0dede7b4082705e87b7718df45f482beb19a1c5e6eabad9574b604d3"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Evidence before allegiance",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 913,
+        "first_tab_focus": "a Skip to content",
+        "axe_violations": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-review2__index.html__mobile320.png",
+        "screenshot_sha256": "8249d516522d5d6ec66dadbacfd6015cda4cc5b4a509d4082512496591b59844"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  },
+  {
+    "site": "copol-manifest",
+    "repo": "CoCivium/CoPolitic-site",
+    "commit": "248bef54b9fdc748781c281f0d400a7b50e5a4d8",
+    "page": "index.html",
+    "page_sha256": "f9f019dc8ff62555efe5df0e1a32b389393079ff3616466f7feed84d0db6e464",
+    "views": {
+      "desktop": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Better questions for an unsettled world",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none';img-src 'self' data:;style-src 'unsafe-inline';connect-src 'none';form-action 'none';base-uri 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 450,
+        "first_tab_focus": "a Skip to the story",
+        "axe_violations": [
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              ".ribbon :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "internal_links": 13,
+        "external_links": 3,
+        "broken_internal_links": [],
+        "broken_fragments": [],
+        "blocked_external_requests": [],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-manifest__index.html__desktop.png",
+        "screenshot_sha256": "c98f6e15ee9522b6d931e833168b8daa0d1e8d9b947724909be75bf3e31e6376"
+      },
+      "mobile320": {
+        "http_status": 200,
+        "lang": "en",
+        "title": "CoPolitic | Better questions for an unsettled world",
+        "h1": 1,
+        "main": 1,
+        "viewport_meta": true,
+        "csp_meta": "default-src 'none';img-src 'self' data:;style-src 'unsafe-inline';connect-src 'none';form-action 'none';base-uri 'none'",
+        "overflow_px": 0,
+        "overflowing": [],
+        "imgs_no_alt": 0,
+        "words": 447,
+        "first_tab_focus": "a Skip to the story",
+        "axe_violations": [
+          {
+            "id": "region",
+            "impact": "moderate",
+            "count": 1,
+            "wcag": [],
+            "sample": [
+              ".ribbon :: Some page content is not contained by landmarks"
+            ]
+          }
+        ],
+        "console_errors": [],
+        "failed_local_requests": [],
+        "screenshot": "copol-manifest__index.html__mobile320.png",
+        "screenshot_sha256": "56a279b768a0a478835a7db525a265f434c77002312f174fd2dac82a369ecea5"
+      }
+    },
+    "summary": {
+      "axe_serious_or_critical": [],
+      "axe_total_rule_ids": [
+        "region"
+      ],
+      "mobile320_overflow_px": 0,
+      "broken_internal_links": 0,
+      "console_errors": 0,
+      "visitor_ready_gate": "PASS"
+    }
+  }
+]

@@ -28,6 +28,21 @@
 4. **CoCivium home R0 is a dead end:** zero links, nothing focusable (first Tab lands on `body`). Its successor `cocivium-home-w01` fixes this (8 internal and 14 external links, skip link first). Prefer W01 over R0 if one is promoted.
 5. **Minor:** in the focused state the skip link briefly covers the eyebrow/banner text on CoPolitic review and CoCivium W01 at 320 px. Only CoPolitic review declares a meta CSP (`default-src 'none'`); the others declare none. This is a hardening option, not a violation.
 
+## J11 addendum (2026-11-23): heads moved; finding 1 is superseded for InSeed
+
+| Site | Pinned source | Automated gate |
+|---|---|---|
+| InSeed **main** (new) | `CoCivium/InSeed@d4f63d0e` "publish truthful human-first prelaunch front door" | PASS |
+| InSeed origins review | `CoCivium/InSeed@1009acfc` `review/inseed-origins-rickpublic-20261121` | PASS |
+| CoPolitic minimal public | `CoCivium/CoPolitic-site@f0feaddb` `cosites/copolitic-minimal-public-20261121` | PASS (1 moderate `region`: `.ribbon` outside landmarks) |
+| CoPolitic manifest review | `CoCivium/CoPolitic-site@248bef54` | PASS (same `region`) |
+| CoPolitic human-first review (moved) | `CoCivium/CoPolitic-site@784f1b74` | PASS |
+
+- **InSeed release gap closed at source and observed live.** A W04 WebFetch of `https://inseed.com/` on 2026-11-23 returned title/h1 "Useful systems. Clear evidence.", a skip link, and no "I AM IN". That matches `main@d4f63d0e`. No HTTP headers, TLS log or screenshot were obtainable, so this is an observation, **not** a release receipt.
+- **CoPolitic now has three distinct front doors:** "Evidence before allegiance" (review), "Better public choices begin with checkable claims" (contrast-stable) and "Better questions for an unsettled world" (minimal/manifest). `main` is still `0fb29d92` with no page. The minimal line omits `CNAME` and points its canonical and sitemap at `https://cocivium.github.io/CoPolitic-site/`, which avoids claiming copolitic.org. Live state of that URL and copolitic.org was **not fetchable** from this session (fetch allowlist). One line still needs electing.
+- **Suggested fix for the minimal/manifest lines:** wrap `.ribbon` in `header` or `aside` (or move it inside an existing landmark) to clear the axe `region` finding.
+- **None of the new pages link a spelling-conflict domain;** the only inventory domain linked is `cocivium.org`. Finding 3 (constellation preview) is unchanged.
+
 ## Not checked (explicit nonclaims)
 
 Live domains, DNS, TLS and hosting; screen-reader behaviour; real-person usability; hover/focus contrast beyond axe; pages other than those listed; content accuracy of claims; correctness of external links; whether any line is the one the steward intends to ship.

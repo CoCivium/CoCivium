@@ -36,7 +36,7 @@ def test_classification_enum():
         assert r["classification"] in ENUM, (r["domain"], r["classification"])
 
 
-POINTER = re.compile(r"^(github:\S+@[0-9a-f]{7,40}|steward_report:\S+|directive:\S+|x2:\S+|registrar_export:\S+|dns_probe:\S+)")
+POINTER = re.compile(r"^(github:\S+@[0-9a-f]{7,40}|steward_report:\S+|directive:\S+|x2:\S+|registrar_export:\S+|dns_probe:\S+|webfetch:https://\S+@\d{4}-\d{2}-\d{2})")
 FIELD_TAGS = {"registrar_evidence": "[registrar] ", "dns_authority": "[dns] "}
 
 
@@ -115,7 +115,10 @@ def test_repository_and_hosting_claims_cited():
         if r["public_status"] != "unknown":
             tagged = [e for e in r["evidence"] if e.startswith("[public] ") and POINTER.match(e[9:])]
             assert tagged, (r["domain"], "public_status without [public]-tagged pointer")
-            assert "not observed by W04" in r["public_status"], r["domain"]
+            own = any(e.startswith("[public] webfetch:") for e in r["evidence"])
+            assert ("observed by W04 via WebFetch" in r["public_status"]) if own else ("not observed by W04" in r["public_status"]), r["domain"]
+            if own:
+                assert "not a release receipt" in r["public_status"], r["domain"]
 
 
 def test_no_delegation_overclaim():
@@ -134,7 +137,7 @@ def test_flagships_and_primary_present():
 
 
 def test_revision_metadata():
-    assert INV["revision"] == "R3" and INV["as_of_utc"].endswith("Z")
+    assert INV["revision"] == "R4" and INV["as_of_utc"].endswith("Z")
     assert INV["competing_artifacts_checked"]
 
 

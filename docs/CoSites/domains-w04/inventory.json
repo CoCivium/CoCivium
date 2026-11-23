@@ -1,9 +1,9 @@
 {
   "schema": "CoSites.domains-w04.inventory/v1",
   "worker_id": "W04",
-  "revision": "R3",
-  "supersedes": "R2 commit 7f786b5f95ca21956a1ca2e4d1a5b31c52a7dcae; R1 commit 6d09b8e0a85338fb3d44c68d09d5725b388c00ba (local only); R0 9d1c568e",
-  "as_of_utc": "2026-11-20T21:00:00Z",
+  "revision": "R4",
+  "supersedes": "R3 commit 071331f21a4855b210465deb30ea231c15cdc353; R2 commit 7f786b5f95ca21956a1ca2e4d1a5b31c52a7dcae; R1 commit 6d09b8e0a85338fb3d44c68d09d5725b388c00ba (local only); R0 9d1c568e",
+  "as_of_utc": "2026-11-23T06:00:00Z",
   "determinism": "Bytes depend only on pinned sources and as_of_utc; rerun with the same as_of_utc is byte-identical.",
   "sources": {
     "masterplan": {
@@ -608,12 +608,13 @@
       "hosting": "unknown",
       "intended_destination": "self",
       "classification": "INDEPENDENT",
-      "public_status": "serving main placeholder (third-party public fetch 2026-11-19: 'I AM IN' button; not observed by W04); main index blob b87017e0 fails W04-J8 visitor gate",
+      "public_status": "serving human-first front door (observed by W04 via WebFetch 2026-11-23: title/h1 'Useful systems. Clear evidence.', skip link present, 'I AM IN' absent; no HTTP headers visible, so not a release receipt). Content matches InSeed main d4f63d0e, which passes W04-J11 gate. Prior: main placeholder per third-party fetch 2026-11-19",
       "expiry_risk": "unknown",
       "evidence": [
         "github:CoCivium/CoCivium@090c532627cd014e6c41355ddd70b90a56cc03ff:plans/MasterPlan.md#MP.CGT.0735(blob 88d402f6ebf9e060b244ec1f000ef32cf74fc8fb) row 'inseed.com': bucket='enterprise/government delivery wrapper'; action='ACTIVE (keep ready)'; phase='Phase3+ (but ready earlier)'; note='Human site is sales/cred; CoAura can expose structured offerings'",
         "github:CoCivium/CoCivium@d32b34a928df0ed2ec7a568c82878132a9a3a82d:cosites261118-preview/index.html: listed in 40-domain screenshot transcription (registrar not named in source; per PRIOR_RECONCILIATION_R0.md)",
         "[dns] steward_report:CoW04.261118:cloudflare_active_zones(unverified)",
+        "[public] webfetch:https://inseed.com/@2026-11-23 (W04-J11; title+h1+skip-link text match; headers not exposed)",
         "[public] github:CoCivium/InSeed@683915897836053f73137cb48885a9820f394aea:evidence/cosites261119_public_delivery_readproof_r0.json (blob 60767bc74e18cf9ad0d5e105bacb4d1da44c20ca) external_observation 2026-11-19"
       ],
       "next_action": "verify registrar+expiry from X2 registry.json / CoDomainRegistryReconciliation_R0.json when machine-accessible (HOLD input); verify NS/DNS by authenticated or resolver probe"
