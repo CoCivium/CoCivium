@@ -1,0 +1,232 @@
+{
+  "site": "inseed",
+  "file_sha256": "f316bb895cecaf504bf0212f84b4d9a06e214e3b723dcc46106f3d5308971d81",
+  "viewports": {
+    "320": {
+      "reflow_overflow_px": 0,
+      "keyboard": {
+        "viewport": "320",
+        "focusable_count": 15,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:✳\nInSeed",
+          "a:What we explore",
+          "a:Approach",
+          "a:Open research",
+          "a:Contact",
+          "a:Explore the work",
+          "a:Discuss a project",
+          "a:Explore CoCivium public research",
+          "a:Read the proposed separation principles",
+          "a:CoCivium public repository and research",
+          "a:CoAcademy learning and experiment source",
+          "a:Commercial pilot hypotheses and their acceptance gates",
+          "a:Email contact@inseed.com",
+          "a:Back to top"
+        ]
+      }
+    },
+    "390": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "e4dc346deed5199cdc3a2c4ee5dd3996ae3a310454dfd8fd29e64e113c870896",
+      "keyboard": {
+        "viewport": "390",
+        "focusable_count": 15,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:✳\nInSeed",
+          "a:What we explore",
+          "a:Approach",
+          "a:Open research",
+          "a:Contact",
+          "a:Explore the work",
+          "a:Discuss a project",
+          "a:Explore CoCivium public research",
+          "a:Read the proposed separation principles",
+          "a:CoCivium public repository and research",
+          "a:CoAcademy learning and experiment source",
+          "a:Commercial pilot hypotheses and their acceptance gates",
+          "a:Email contact@inseed.com",
+          "a:Back to top"
+        ]
+      }
+    },
+    "1365": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "c85f9ab0a5395454875c159ec0d5053d1f73d7ef044a9100cd184b4a3d656f5c",
+      "keyboard": {
+        "viewport": "1365",
+        "focusable_count": 15,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to main content",
+          "a:✳\nInSeed",
+          "a:What we explore",
+          "a:Approach",
+          "a:Open research",
+          "a:Contact",
+          "a:Explore the work",
+          "a:Discuss a project",
+          "a:Explore CoCivium public research",
+          "a:Read the proposed separation principles",
+          "a:CoCivium public repository and research",
+          "a:CoAcademy learning and experiment source",
+          "a:Commercial pilot hypotheses and their acceptance gates",
+          "a:Email contact@inseed.com",
+          "a:Back to top"
+        ]
+      }
+    }
+  },
+  "screen_reader": {
+    "title": "InSeed | Useful systems. Clear evidence.",
+    "lang": "en",
+    "imgs_without_alt": 0,
+    "svgs_without_name": 0,
+    "landmarks": [
+      {
+        "role": "banner",
+        "name": ""
+      },
+      {
+        "role": "main",
+        "name": ""
+      },
+      {
+        "role": "contentinfo",
+        "name": ""
+      },
+      {
+        "role": "navigation",
+        "name": "Main navigation"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "name": "Useful systems. Clear evidence."
+      },
+      {
+        "level": 2,
+        "name": "Begin with problems people recognize."
+      },
+      {
+        "level": 2,
+        "name": "One accountable step at a time."
+      },
+      {
+        "level": 2,
+        "name": "Useful collaboration without blurred boundaries."
+      },
+      {
+        "level": 3,
+        "name": "Inspect, learn and challenge"
+      },
+      {
+        "level": 3,
+        "name": "Define what is being offered"
+      },
+      {
+        "level": 2,
+        "name": "What can be checked today?"
+      },
+      {
+        "level": 2,
+        "name": "Have a specific problem worth testing?"
+      },
+      {
+        "level": 3,
+        "name": "Contact InSeed"
+      },
+      {
+        "level": 3,
+        "name": "Governance and process review"
+      },
+      {
+        "level": 3,
+        "name": "Small, reversible improvements"
+      },
+      {
+        "level": 3,
+        "name": "Evidence before expansion"
+      },
+      {
+        "level": 3,
+        "name": "Define"
+      },
+      {
+        "level": 3,
+        "name": "Compare"
+      },
+      {
+        "level": 3,
+        "name": "Try"
+      },
+      {
+        "level": 3,
+        "name": "Verify"
+      }
+    ],
+    "heading_level_skips": [],
+    "link_count": 15,
+    "empty_link_names": 0,
+    "ambiguous_link_text": []
+  },
+  "links": {
+    "fragment_missing": [],
+    "relative_missing": [],
+    "relative_markdown": [],
+    "relative_ok": 0,
+    "external_domains": {
+      "github.com": 5
+    },
+    "mailto_tel": 1
+  },
+  "motion": {
+    "animations_default": 0,
+    "animations_reduced": 0
+  },
+  "forced_colors_screenshot_sha256": "a29769a08194b8a61da2d75c3e31149941502e534b89b2056d906aa77b086028",
+  "text_spacing_390": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "text": {
+    "main_words": 591,
+    "flesch_reading_ease": 25
+  },
+  "text_spacing_1365": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "blocked_network_requests": []
+}

@@ -1,0 +1,36 @@
+From 01a8fdc2c18ef21fd81b598d23873fd52528bca1 Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Mon, 23 Nov 2026 13:54:22 -0500
+Subject: [PATCH 2/2] seo: ask search engines to index only the front door
+
+GitHub Pages serves every file in main at inseed.com: 112 board/ pages,
+board.html, index-pretty.html, 19 .ps1 scripts, a log and a CSV, none with
+noindex and no robots.txt. Their titles (e.g. 'InSeed V6.8 GOD CLI ...')
+undercut the new human-first front door if a stranger lands on them.
+Advisory and reversible; the durable fix is publishing Pages from an
+allowlisted folder, as candidate CoPolitic minimal-public already does.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ robots.txt | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+ create mode 100644 robots.txt
+
+diff --git a/robots.txt b/robots.txt
+new file mode 100644
+index 0000000..ac919f1
+--- /dev/null
++++ b/robots.txt
+@@ -0,0 +1,8 @@
++# Only the human-first front door is intended for search engines.
++# Legacy experiment files remain in the repository (and history) but are not
++# part of the public InSeed presentation. robots.txt is advisory: it is not
++# access control and does not remove pages that are already indexed.
++User-agent: *
++Allow: /$
++Allow: /index.html
++Disallow: /
+-- 
+2.43.0
+

@@ -28,6 +28,12 @@ const checks = {
   "decorative overflow not flagged": !d.text_spacing_390.clipped_elements.some((c) => c.includes("deco")),
   "no keyboard trap": k.possible_trap === false,
 };
+// WCAG 2.4.11 bottom-edge probe: fixed banner caught, wrapped link and normal links not flagged
+const ob = JSON.parse(execFileSync("node", [path.join(__dirname, "obscure_edge.cjs"),
+  path.join(dir, "index.html"), "390", "844"]).toString());
+checks["obscure_edge: fixed banner fully covers its link"] = ob.some((r) => r.text.startsWith("Lands under fixed banner") && r.fully);
+checks["obscure_edge: wrapped link not flagged"] = !ob.some((r) => r.text.startsWith("A deliberately long link"));
+checks["obscure_edge: nothing else flagged"] = ob.length === 1;
 let fail = 0;
 for (const [name, ok] of Object.entries(checks)) { console.log((ok ? "PASS " : "FAIL ") + name); if (!ok) fail++; }
 fs.rmSync(out, { recursive: true, force: true });

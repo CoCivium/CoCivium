@@ -1,0 +1,111 @@
+{
+  "cycle_id": "c261123-6",
+  "handoff_status": "no reply on candidate/copre-cof2b-release-rail-20261118 since a34c5665 (2026-11-21); W10 Claude passport still SELF_VERIFIED",
+  "inputs": [
+    {
+      "CNAME": "inseed.com",
+      "commit": "d4f63d0e991b824e910cf408f05cd15e9ebb52ea",
+      "index_blob": "0effb59c4a4e830f2ce5297998df496786d49f32",
+      "note": "PR1 front door, not the contrast-stable candidate",
+      "ref": "main",
+      "repo": "CoCivium/InSeed"
+    },
+    {
+      "commit": "f0feaddb3ac5c67a81c35771540f3f03100c052d",
+      "files": 5,
+      "index_blob": "d443b1b05b44bddc3d3b40bd8eba0f555895e806",
+      "ref": "cosites/copolitic-minimal-public-20261121",
+      "repo": "CoCivium/CoPolitic-site"
+    }
+  ],
+  "next": "InSeed and CoPolitic site writers apply or reject the four patches; InSeed owner decides an allowlisted Pages folder (like CoPolitic minimal-public) to retire the legacy served surface; W10 re-runs these checks on whatever lands",
+  "nonclaims": [
+    "NOT_LIVE_OBSERVATION",
+    "PATCHES_NOT_APPLIED",
+    "NO_SITE_BRANCH_WRITES",
+    "ROBOTS_IS_NOT_ACCESS_CONTROL",
+    "NOT_HUMAN_ACCEPTANCE",
+    "NOT_3IND",
+    "LOCAL_IS_NOT_LANDED",
+    "NO_PHANTOM_ACK"
+  ],
+  "observed_utc": "2026-11-23T18:56:27Z",
+  "patches": {
+    "CoPolitic-site": {
+      "0001": "html{scroll-padding-bottom:96px}",
+      "0002": "CoCivium link -> https://github.com/CoCivium/CoCivium until www is cleared",
+      "base": "f0feaddb3ac5c67a81c35771540f3f03100c052d",
+      "files": [
+        {
+          "file": "patches/CoPolitic-site/0001-a11y-keep-keyboard-focus-clear-of-the-fixed-help-pil.patch",
+          "sha256": "68bc9639c6f4ea967f7b50efc2dcf0c6126f6009d05c31e1a8db20f82673b13c"
+        },
+        {
+          "file": "patches/CoPolitic-site/0002-content-link-CoCivium-to-its-public-repository-not-w.patch",
+          "sha256": "9266074bbb9bae485c6769bc694206ec2df9462bb51f1b4cd009b0d403f61df8"
+        }
+      ],
+      "result_index_blob": "2bd60a033080a18bf157ab04099520c06fa8e819"
+    },
+    "InSeed": {
+      "0001": "transparent border on .button (forced-colors outline)",
+      "0002": "robots.txt: allow / and /index.html only (advisory; durable fix = allowlisted Pages folder, owner/settings gate)",
+      "base": "d4f63d0e991b824e910cf408f05cd15e9ebb52ea",
+      "files": [
+        {
+          "file": "patches/InSeed/0001-a11y-keep-primary-buttons-outlined-in-forced-colors-.patch",
+          "sha256": "4b5fa9b70ac4c74506c55d41530c07593e1e387dbbacb5c8583c4414f7abb0e4"
+        },
+        {
+          "file": "patches/InSeed/0002-seo-ask-search-engines-to-index-only-the-front-door.patch",
+          "sha256": "d8239148fbb6009d18c3355598821f608174092ba6c7f83fb0d1e9e2923ac706"
+        }
+      ],
+      "result_index_blob": "e023e96139524bdb097bc2bd928c0d0bc820be50"
+    },
+    "verification": "each series applies cleanly on fresh clones of the remote tips; axe unchanged (0 violations); visitor_check keyboard/SR/spacing identical except CoPolitic obscured list emptied; obscure probe 0 after; forced-colors outline visible (screens/); robots.txt evaluated with longest-match semantics"
+  },
+  "results": {
+    "CoPolitic_minimal": {
+      "axe_wcag2a_aa_21": "0 violations, 0 incomplete (strict CSP: no scripts)",
+      "flesch": 52,
+      "focus_not_obscured_probe": "fixed 'Help me understand' pill partly covers 4 focus targets at 390px, 1 at 1365px (2.4.11 AA pass, 2.4.12 AAA fail)",
+      "forced_colors": "pass (all .btn have borders)",
+      "keyboard_sr_reflow_spacing": "pass",
+      "outbound_link": "closing paragraph links https://www.cocivium.org/ (privacy-held per COSITES261119_LIVE_ROOT_PRIVACY_RECEIPT_R0)"
+    },
+    "InSeed_main": {
+      "axe_wcag2a_aa_21": "0 violations; 9 incomplete color-contrast (pseudoContent)",
+      "flesch": 25,
+      "focus_not_obscured_probe": "none",
+      "forced_colors": "FAIL usability: primary buttons render as bare text (F1 recurs on main)",
+      "keyboard_sr_reflow_spacing": "pass (no traps, visible focus, skip link, landmarks, 1.4.10, 1.4.12)",
+      "pixel_contrast_of_the_9": "all PASS at 5th percentile (6.4-13.6 vs 4.5/3 required) at 390 and 1365; control on contrast-stable blob agrees",
+      "served_surface": "main has 286 files served by Pages at inseed.com if Pages serves main (unverified): 112 board/*.html (0 noindex), board.html titled 'InSeed V6.8 GOD CLI ...', index-pretty.html '⊂EvoAll+ a+++', 19 .ps1, 1 .log, 1 .csv; no robots.txt; front door has no noindex"
+    }
+  },
+  "schema": "CoSites.W10.PublicBoundReview.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "state": "SOURCE_REVIEW_DONE__4_PATCHES_PREPARED_NOT_APPLIED__LIVE_SERVING_UNOBSERVED",
+  "tool_changes": {
+    "added": [
+      "obscure_edge.cjs (2.4.11/2.4.12 bottom-edge probe, per-line points, fixed/sticky only)",
+      "pixel_contrast.cjs (text vs rendered background, p5)",
+      "axe_detail.cjs"
+    ],
+    "control_test": "19/19",
+    "fixed": [
+      "axe_run.cjs bypasses page CSP for the test only (strict CSP blocked axe injection)"
+    ],
+    "self_corrections": [
+      "first obscure probe flagged wrapped links on InSeed/CoCivium via bounding-box gaps -> per-line points + fixed/sticky requirement; control page now guards it"
+    ]
+  },
+  "trigger": "InSeed main moved 1d096463->d4f63d0e (2026-11-21 'publish truthful human-first prelaunch front door'); new CoPolitic branch cosites/copolitic-minimal-public-20261121",
+  "unobserved": [
+    "actual Pages source and deployment of d4f63d0e (API needs push attach; this session has none)",
+    "served bytes at inseed.com / copolitic.org (fetch tool cannot reach them)"
+  ],
+  "work_id": "W10-J18-public-bound-review-20261123",
+  "worker_id": "W10"
+}

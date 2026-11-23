@@ -1,0 +1,34 @@
+From 8cea07d560d2600abf2046f9fbb46284d6939b9d Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Mon, 23 Nov 2026 13:54:22 -0500
+Subject: [PATCH 2/2] content: link CoCivium to its public repository, not
+ www.cocivium.org
+
+The 2026-11-19 live-root receipt (COSITES261119_LIVE_ROOT_PRIVACY_RECEIPT_R0)
+records www.cocivium.org serving a legacy technical index under private
+owner review (CoToolbelt#5). A public page should not send strangers there
+until it is cleared. Revert this line once www.cocivium.org serves the
+reviewed front door.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.html b/index.html
+index 103705c..2bd60a0 100644
+--- a/index.html
++++ b/index.html
+@@ -77,7 +77,7 @@ html{scroll-padding-bottom:96px} /* keep keyboard focus clear of the fixed help
+ <details class="proof"><summary>Where can I inspect or challenge the sources?</summary><p>Visit the <a href="https://github.com/CoCivium/CoPolitic-site" rel="noreferrer">public project and its source history</a>. The draft materials are labelled. A GitHub account may be required to comment.</p></details>
+ </section>
+ <section class="ending"><div class="wrap"><p class="eyebrow">Part of a broader exploration</p>
+-<h2>Questions should lead somewhere useful.</h2><p>CoPolitic explores difficult public questions. <a href="https://www.cocivium.org/" rel="noreferrer">CoCivium</a> explores voluntary cooperation among people and AI tools. Neither requires a subscription to read.</p></div></section>
++<h2>Questions should lead somewhere useful.</h2><p>CoPolitic explores difficult public questions. <a href="https://github.com/CoCivium/CoCivium" rel="noreferrer">CoCivium</a> explores voluntary cooperation among people and AI tools. Neither requires a subscription to read.</p></div></section>
+ </main>
+ <footer>CoPolitic · Public research prelaunch · November 2026. The evidence and conclusions may change. No paid partnership is implied by these links. No account, analytics, microphone, tracking or live AI chat operates here.</footer>
+ <details class="bar" id="help"><summary>Help me understand</summary><div class="panel"><strong>Choose what to explore</strong>
+-- 
+2.43.0
+

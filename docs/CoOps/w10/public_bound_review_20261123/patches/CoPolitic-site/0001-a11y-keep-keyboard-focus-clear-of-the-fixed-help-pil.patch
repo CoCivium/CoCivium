@@ -1,0 +1,31 @@
+From 5b66036cba380dbb0d8cafebd49120b9730f1051 Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Mon, 23 Nov 2026 13:54:22 -0500
+Subject: [PATCH 1/2] a11y: keep keyboard focus clear of the fixed help pill
+
+Tabbing forward scrolls each target to the bottom edge, where the fixed
+'Help me understand' pill (up to 340px wide at 390px) partly covered four
+focus targets at 390px and one at 1365px (2 of 3 probe points each).
+scroll-padding-bottom makes the browser stop above the pill.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ index.html | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/index.html b/index.html
+index d443b1b..103705c 100644
+--- a/index.html
++++ b/index.html
+@@ -30,6 +30,7 @@ section.block{padding-top:60px;padding-bottom:65px}.cards{display:grid;grid-temp
+ details.proof{max-width:840px;border-top:1px solid var(--line);padding:16px 0}details.proof summary{cursor:pointer;font-weight:800}
+ .ending{background:var(--soft);padding:45px 0}.small,footer{font-size:13px;color:#485965}
+ footer{max-width:1120px;margin:auto;padding:23px 25px 120px}
++html{scroll-padding-bottom:96px} /* keep keyboard focus clear of the fixed help pill (WCAG 2.4.11/2.4.12) */
+ .bar{position:fixed;bottom:14px;right:max(12px,calc((100vw - 1120px)/2));width:min(340px,calc(100vw - 24px));z-index:10}
+ .bar summary{display:block;cursor:pointer;list-style:none;background:var(--red);color:#fff;border:2px solid #fff;border-radius:999px;padding:12px 19px;width:max-content;max-width:100%;margin-left:auto;font-weight:800;box-shadow:0 5px 19px #10283755}
+ .bar summary::-webkit-details-marker{display:none}.bar summary::before{content:'+';margin-right:9px}.bar[open] summary::before{content:'−'}
+-- 
+2.43.0
+

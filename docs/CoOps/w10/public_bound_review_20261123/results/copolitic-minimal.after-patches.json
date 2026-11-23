@@ -1,0 +1,204 @@
+{
+  "site": "copolitic",
+  "file_sha256": "75d790f473569d4d3c53f07f6c70a4e568d6df3ac38bfc9f68a489cca92c2723",
+  "viewports": {
+    "320": {
+      "reflow_overflow_px": 0,
+      "keyboard": {
+        "viewport": "320",
+        "focusable_count": 12,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to the story",
+          "a:CoPolitic",
+          "a:The questions",
+          "a:The idea",
+          "a:Explore the questions",
+          "a:The idea tying them together",
+          "a:Inspect the research under review",
+          "summary:Are the investigations final?",
+          "summary:Can I make my own version?",
+          "summary:Where can I inspect or challenge the sources?",
+          "a:CoCivium",
+          "summary:Help me understand"
+        ]
+      }
+    },
+    "390": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "514353e1a8f8543b10f03bacb07b6fce5b8d650dde9546b49f5bd0360fd303d1",
+      "keyboard": {
+        "viewport": "390",
+        "focusable_count": 12,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to the story",
+          "a:CoPolitic",
+          "a:The questions",
+          "a:The idea",
+          "a:Explore the questions",
+          "a:The idea tying them together",
+          "a:Inspect the research under review",
+          "summary:Are the investigations final?",
+          "summary:Can I make my own version?",
+          "summary:Where can I inspect or challenge the sources?",
+          "a:CoCivium",
+          "summary:Help me understand"
+        ]
+      }
+    },
+    "1365": {
+      "reflow_overflow_px": 0,
+      "screenshot_sha256": "67fab311b256976032da4743c53a87f73af173b0b5ed7b1d290543fff2000c02",
+      "keyboard": {
+        "viewport": "1365",
+        "focusable_count": 13,
+        "possible_trap": false,
+        "no_visible_focus": [],
+        "obscured_when_focused": [],
+        "offscreen_when_focused": [],
+        "skip_link": {
+          "present": true,
+          "target": "main",
+          "target_exists": true,
+          "target_is_main": true
+        },
+        "order": [
+          "a:Skip to the story",
+          "a:CoPolitic",
+          "a:The questions",
+          "a:The idea",
+          "a:Evidence and limits",
+          "a:Explore the questions",
+          "a:The idea tying them together",
+          "a:Inspect the research under review",
+          "summary:Are the investigations final?",
+          "summary:Can I make my own version?",
+          "summary:Where can I inspect or challenge the sources?",
+          "a:CoCivium",
+          "summary:Help me understand"
+        ]
+      }
+    }
+  },
+  "screen_reader": {
+    "title": "CoPolitic | Better questions for an unsettled world",
+    "lang": "en",
+    "imgs_without_alt": 0,
+    "svgs_without_name": 0,
+    "landmarks": [
+      {
+        "role": "banner",
+        "name": ""
+      },
+      {
+        "role": "main",
+        "name": ""
+      },
+      {
+        "role": "contentinfo",
+        "name": ""
+      },
+      {
+        "role": "navigation",
+        "name": "Main navigation"
+      }
+    ],
+    "headings": [
+      {
+        "level": 1,
+        "name": "When everything feels connected, how do we know what really is?"
+      },
+      {
+        "level": 2,
+        "name": "Fear can start the conversation. It shouldn't finish it."
+      },
+      {
+        "level": 2,
+        "name": "Better intelligence may begin by becoming better at being wrong."
+      },
+      {
+        "level": 2,
+        "name": "Every explanation should have a way to be challenged."
+      },
+      {
+        "level": 2,
+        "name": "Show the work, including what is still unknown."
+      },
+      {
+        "level": 2,
+        "name": "Questions should lead somewhere useful."
+      },
+      {
+        "level": 3,
+        "name": "Why does everything seem to fail at once?"
+      },
+      {
+        "level": 3,
+        "name": "Can AI become better at correcting itself?"
+      },
+      {
+        "level": 3,
+        "name": "Who decides what happens next?"
+      },
+      {
+        "level": 3,
+        "name": "Begin with the story."
+      },
+      {
+        "level": 3,
+        "name": "Then check the reasoning."
+      }
+    ],
+    "heading_level_skips": [],
+    "link_count": 8,
+    "empty_link_names": 0,
+    "ambiguous_link_text": []
+  },
+  "links": {
+    "fragment_missing": [],
+    "relative_missing": [],
+    "relative_markdown": [],
+    "relative_ok": 0,
+    "external_domains": {
+      "github.com": 3
+    },
+    "mailto_tel": 0
+  },
+  "motion": {
+    "animations_default": 0,
+    "animations_reduced": 0
+  },
+  "forced_colors_screenshot_sha256": "0d8257b76e5478b1b90414a14a1328ee54f03bd8ccc1396ae609fb77a1e5c9b6",
+  "text_spacing_390": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "text": {
+    "main_words": 372,
+    "flesch_reading_ease": 52
+  },
+  "text_spacing_1365": {
+    "clipped_elements": [],
+    "horizontal_overflow_px": 0
+  },
+  "blocked_network_requests": []
+}

@@ -1,0 +1,33 @@
+From 4b6c86db5dfbe13775c2f08beef9f339ec48c454 Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Mon, 23 Nov 2026 13:54:22 -0500
+Subject: [PATCH 1/2] a11y: keep primary buttons outlined in forced-colors
+ (high-contrast) mode
+
+Port of W10 F1 (2026-11-20, made against contrast-stable) to the PR1 front
+door now on main. Primary buttons are shaped only by background colour,
+which forced-colors removes. A transparent border renders as a visible
+system-colour outline there and is invisible otherwise.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/index.html b/index.html
+index 0effb59..e023e96 100644
+--- a/index.html
++++ b/index.html
+@@ -34,7 +34,7 @@
+     p { margin:0 0 16px; }
+     .lead { color:var(--quiet); font-size:1.14rem; max-width:650px; }
+     .actions { display:flex; flex-wrap:wrap; gap:13px; margin:26px 0 0; }
+-    .button { border-radius:12px; padding:12px 19px; font-weight:750; text-decoration:none; display:inline-flex; align-items:center; min-height:48px; }
++    .button { border-radius:12px; padding:12px 19px; font-weight:750; text-decoration:none; display:inline-flex; align-items:center; min-height:48px; border:1px solid transparent; /* visible outline in forced-colors (high-contrast) mode */ }
+     .button.primary { background:var(--mint); color:#0d2525; }
+     .button.secondary { border:1px solid #86c2b8; color:var(--ink); background:#173237; }
+     .button.primary:hover { background:#def9ec; color:#0d2525; }
+-- 
+2.43.0
+
