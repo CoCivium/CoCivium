@@ -59,6 +59,11 @@ JOBS = [
        "docs/Onramp/COCLAUDE_ROLE_SCOPED_HANDOFF_R0_20261120.md"),
       ("a34c5665a24ff31df84c1ce6ab7839c742de581e",
        "tests/test_coomni_capability_passport_r0.py")]),
+    ("W10-J18-public-bound-review-20261123", "c261123-6", "W10 J18", None,
+     ["visitor control 19/19", "axe 0 violations before/after", "4 patches apply on remote tips"],
+     "PREPARED_LOCAL_ONLY", ["W10-J15-patch-pickup"],
+     [("a34c5665a24ff31df84c1ce6ab7839c742de581e",
+       "docs/CoOps/COSITES261119_LIVE_ROOT_PRIVACY_RECEIPT_R0.json")]),
 ]
 
 

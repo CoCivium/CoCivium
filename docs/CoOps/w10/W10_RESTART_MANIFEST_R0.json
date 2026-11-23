@@ -8,7 +8,7 @@
     {
       "job": "W10-J15-patch-pickup",
       "needs": "W10 branch on GitHub + site-branch writer decision",
-      "what": "site writers apply or reject F1 patches (InSeed, CoPolitic); W10 re-runs visitor_check + axe on the resulting blobs as readback"
+      "what": "site writers apply or reject W10 patches: J14 F1 (contrast-stable, now superseded on InSeed by J18 0001) and J18 InSeed 0001/0002, CoPolitic 0001/0002; W10 re-runs visitor_check + obscure_edge + axe on what lands"
     },
     {
       "job": "W10-J6-independent-readback",
@@ -46,7 +46,7 @@
     }
   ],
   "branch": "claude/w10-fanin-20261118",
-  "cycle_id": "c261121-5",
+  "cycle_id": "c261123-6",
   "ex_state": "LOCAL_ONLY / LANDING_HOLD",
   "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's. Second local-only correction 2026-11-20: J14 receipt observed_utc was set in the future (21:20Z) and was corrected to the J14 commit time before any delivery; pre-fix tip kept locally as backup/w10-pre-utcfix-2c6df6e6 (not in bundle).",
   "jobs": {
@@ -74,6 +74,11 @@
     "W10-J16-claude-onboard-challenge-and-discoverability": {
       "commit": "90e209cb3c0d1e5e0e03a9ecda759c9fe825c8f4",
       "receipt": "docs/CoOps/w10/claude_onboard_20261121/W10_HANDOFF_CHALLENGE_RECEIPT_R0.json",
+      "status": "DONE_LOCAL"
+    },
+    "W10-J18-public-bound-review-20261123": {
+      "commit": "a7640ed4e9f6015da257a4cbb26ca13c89a01298",
+      "receipt": "docs/CoOps/w10/public_bound_review_20261123/W10_PUBLIC_BOUND_REVIEW_RECEIPT_R0.json",
       "status": "DONE_LOCAL"
     },
     "W10-J2-hardening": {
@@ -106,6 +111,10 @@
       "status": "DONE_LOCAL"
     },
     "W10-checkpoint-c261121-5": {
+      "commit": "f0dd57fb5324dc7d4bf8809857e31eed7b777760",
+      "status": "DONE_LOCAL"
+    },
+    "W10-checkpoint-c261123-6": {
       "commit": "this commit (HEAD of bundle)",
       "status": "DONE_LOCAL"
     }
@@ -138,6 +147,11 @@
       "ref": "incumbent CoSites receipts at 37ef1317",
       "result": "automated a11y/contrast/browser/release-HOLD already covered by incumbent; W10 took the open manual-keyboard/screen-reader gate (J14), no duplicate branch",
       "utc": "2026-11-20"
+    },
+    {
+      "ref": "InSeed main d4f63d0e; CoPolitic cosites/copolitic-minimal-public-20261121 f0feaddb",
+      "result": "public-bound sources reviewed (J18); shared copre branch unchanged since a34c5665, no handoff reply",
+      "utc": "2026-11-23"
     }
   ],
   "restart": [
@@ -159,6 +173,6 @@
     "parallel_fanin_candidate": "CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py",
     "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
   },
-  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73); cd tools/w10_fanin/passport && python3 -m unittest test_passport_r1.py (15); cd tools/w10_fanin/visitor && npm ci && npm test (16)",
+  "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73); cd tools/w10_fanin/passport && python3 -m unittest test_passport_r1.py (15); cd tools/w10_fanin/visitor && npm ci && npm test (19)",
   "worker_id": "W10"
 }

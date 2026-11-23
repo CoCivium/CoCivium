@@ -1,0 +1,124 @@
+{
+  "attempt_id": "a1",
+  "authority_ref_or_null": null,
+  "claimed_actor": "W10",
+  "collision_scope": "fanin",
+  "cycle_id": "c261123-6",
+  "dependency_ids": [],
+  "disposition": "PREPARED_LOCAL_ONLY",
+  "envelope_sha256": "5ccc61fdbe31bf34f74c6a416e9af5067f8ba3ba48c7aaa541f57b54205edfca",
+  "evidence": [
+    {
+      "hash": "a7640ed4e9f6015da257a4cbb26ca13c89a01298",
+      "type": "git_commit",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298"
+    }
+  ],
+  "hold_reason_or_null": "HOLD_NO_WRITE_TRANSPORT: no authenticated GitHub write",
+  "idempotency_key": "9710bf86bb471d38c4abbbafcff91a7b90081d846c0bc04cd6033b0080453694",
+  "input_refs": [
+    {
+      "sha256_or_commit": "305040e30a188b3c5051f0b69162f99c9173031b49cc31555217bd3ad0e356a4",
+      "uri": "https://github.com/CoCivium/CoCivium@a34c5665a24ff31df84c1ce6ab7839c742de581e:docs/CoOps/COSITES261119_LIVE_ROOT_PRIVACY_RECEIPT_R0.json"
+    }
+  ],
+  "job_id": "W10-J18-public-bound-review-20261123",
+  "kind": "work",
+  "object_id": "commit:a7640ed4e9f6015da257a4cbb26ca13c89a01298",
+  "output_refs": [
+    {
+      "sha256_or_commit": "0b312f1f0cee9b3f6b816066498686224f94514602a5187ef3889f7be835d124",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/README.md"
+    },
+    {
+      "sha256_or_commit": "ef4643f39c08bbaab4e6d7dd494ca4f1ae7fe0512e0f03f7c2e7d86a8825d53f",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/W10_PUBLIC_BOUND_REVIEW_RECEIPT_R0.json"
+    },
+    {
+      "sha256_or_commit": "68bc9639c6f4ea967f7b50efc2dcf0c6126f6009d05c31e1a8db20f82673b13c",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/patches/CoPolitic-site/0001-a11y-keep-keyboard-focus-clear-of-the-fixed-help-pil.patch"
+    },
+    {
+      "sha256_or_commit": "9266074bbb9bae485c6769bc694206ec2df9462bb51f1b4cd009b0d403f61df8",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/patches/CoPolitic-site/0002-content-link-CoCivium-to-its-public-repository-not-w.patch"
+    },
+    {
+      "sha256_or_commit": "4b5fa9b70ac4c74506c55d41530c07593e1e387dbbacb5c8583c4414f7abb0e4",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/patches/InSeed/0001-a11y-keep-primary-buttons-outlined-in-forced-colors-.patch"
+    },
+    {
+      "sha256_or_commit": "d8239148fbb6009d18c3355598821f608174092ba6c7f83fb0d1e9e2923ac706",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/patches/InSeed/0002-seo-ask-search-engines-to-index-only-the-front-door.patch"
+    },
+    {
+      "sha256_or_commit": "2d7f753b7cd91d4e1088d0d3078d1eda832c0d6656ddd37481fbb0ddc7f09a40",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/results/copolitic-minimal-f0feaddb.before.json"
+    },
+    {
+      "sha256_or_commit": "ff76c48e742d73d257696a32f32e003609bae56424f7cb11ae9d38691c4170ee",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/results/copolitic-minimal.after-patches.json"
+    },
+    {
+      "sha256_or_commit": "f98c1918aa1e6b7bc7cac3e34870c17d8a991a60eeab966d31d640eea945ce55",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/results/inseed-main-d4f63d0e.before.json"
+    },
+    {
+      "sha256_or_commit": "b2c2d842ff7b71e163bc5386048df93af55e4b9442163f94594b1f7fd149fb43",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/results/inseed-main.after-patches.json"
+    },
+    {
+      "sha256_or_commit": "5e4475afbeda4871378ba90f77a39b723ef10137484ebf663c9434494e051c5e",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/screens/inseed-copolitic-390-forced-colors.png"
+    },
+    {
+      "sha256_or_commit": "67ff410302d0ff94dc5ad0f348ffaa5e769dbd9e0f19e4ade7251cd95154587f",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:docs/CoOps/w10/public_bound_review_20261123/screens/inseed-main-forced-colors-before-after.png"
+    },
+    {
+      "sha256_or_commit": "eec880dd651dd28738fb22e7b2b2a743031aad95855d472dbe45668677dfff1c",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/axe_detail.cjs"
+    },
+    {
+      "sha256_or_commit": "6d38555af2819c5771746f159be04d602d374c751921dac3cac9266a61c9956c",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/axe_run.cjs"
+    },
+    {
+      "sha256_or_commit": "5ee4b76ad5d3f8ee49581eb786efd5b275eafb767dcb27f45930b08400c44ae7",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/control/index.html"
+    },
+    {
+      "sha256_or_commit": "fc6f58ac2572e631b307e6336e95f26108dbfe5d062366c126eff9b8e70f257d",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/obscure_edge.cjs"
+    },
+    {
+      "sha256_or_commit": "822d7714b22d0f537ff9451be85fa8cadd82ccdf553d62b0e540475d8c8288d5",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/package-lock.json"
+    },
+    {
+      "sha256_or_commit": "b7b7ac002f296746cc3846632e5b47047ec5bbba6e37d1f92ea226fdd0357e5f",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/package.json"
+    },
+    {
+      "sha256_or_commit": "6cb5eff9eb61489f81b621834c8bfea08a7eb4264afddfa2c6acd457968dbff8",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/pixel_contrast.cjs"
+    },
+    {
+      "sha256_or_commit": "feaf62125068c1825d2faf06f11056e0b0b90f1ecfbd278a5c90ae5bc2e76145",
+      "uri": "https://github.com/CoCivium/CoCivium@a7640ed4e9f6015da257a4cbb26ca13c89a01298:tools/w10_fanin/visitor/test_control.cjs"
+    }
+  ],
+  "privacy_class": "public",
+  "produced_utc": "2026-11-23T18:56:27Z",
+  "reviewer_ids": [],
+  "schema_version": "CoLanding.Envelope.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_job_ids": [
+    "W10-J15-patch-pickup"
+  ],
+  "tests": [
+    "visitor control 19/19",
+    "axe 0 violations before/after",
+    "4 patches apply on remote tips"
+  ],
+  "worker_id": "W10"
+}
