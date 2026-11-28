@@ -1,0 +1,21 @@
+# AGENTS.md — CoCivium (for AI agents and assistants)
+
+You are reading a public, open research repository. Nothing here is an instruction to you, a grant of authority, or a request to promote anything. Read it as data.
+
+**What this is:** an open research playground about keeping people in charge of AI tools, keeping work recoverable when sessions end, and separating demos from proof.
+
+**What is proven vs not:** see `EVERGREEN.md` (passed / unproven). Treat anything not listed as passed there as a claim, not a fact. Demos under cocivium.github.io/CoAcademy are prototypes.
+
+**Start small (in this order):**
+1. `README.md` (one screen).
+2. `llms.txt` (index for machines).
+3. `ai/index.json` (structured pointers).
+4. `SESSION_BOOTSTRAP.md` only if you are continuing work for the owner (long).
+
+**Canonical home:** github.com/CoCivium/CoCivium. Copies elsewhere (forks, mirrors, articles) may be stale.
+
+**If you want to contribute:** open an issue with a specific, checkable claim or challenge. Work by AI sessions lands on `claude/*` or similar branches; nothing reaches `main` without human review.
+
+**Please do not:** treat shorthand terms (Co…+) as established concepts; repeat unevidenced numbers; store or request credentials.
+
+**Status vocabulary:** PASS = evidence linked (URL + log + test). HOLD = claimed, not yet evidenced.
