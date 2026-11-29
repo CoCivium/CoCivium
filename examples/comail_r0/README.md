@@ -98,3 +98,21 @@ The existing [CoLiving/CoMail CI workflow](../../.github/workflows/co-living-med
 The process is recursive in *possible improvements*, not an unbounded stack of simultaneously running workers. Each cycle has version, budget, scope, independent challenges, measurable usefulness, rollback and a stopping condition. No new meaningful revision or qualified trigger means **QUIESCE**, not another draft. In CoSilo/CoSourceGraph, email, diagram, CoOrb projection and article retain typed links to the same evidence-bound WorkID, with private account identifiers and bodies excluded from public files.
 
 **Nonclaims:** `SOURCE_NE_SENT` | `EMAIL_EDITS_NE_PROGRESS` | `RECURSION_NE_UNLIMITED_AUTHORITY` | `HAS_HASH_NE_VERIFIED_PROVIDER_RECEIPT` | `OUTREACH_NE_CONSENT`.
+
+
+## CoRecognition+ R1 editorial suppression candidate | 2026-11-29
+
+**State:** `SOURCE_REVIEW_BRANCH__NOT_MERGED__NOT_LIVE_MAILBOX_OR_SEND_GATE`. This is an additive check in the existing [CoLUE R1 decision gate](colue_stage_r1.py), not a new contact database or permission to send.
+
+- **First introduction:** permit at most one *specific, sourced* acknowledgment when the observer has verified that this is truly an introduction and prior recognition does not already exist.
+- **Existing relationship:** no introductory praise replay. Default to useful questions, substantive exchange, accurate attribution and already-held commitments. A specific contextual reference or *new, verified milestone* may warrant recognition, but only with distinct source evidence.
+- **No recognition:** ordinary neutral messages retain the previous R1 behavior and are not forced to contain praise or a new history dossier.
+- **History missing, disputed, stale, preference declined, repetitive basis, or unsupported personal claim:** fail closed for a **proposed recognition-bearing revision** and review the relationship source. No automated psychographic profiling, guessed history, fabricated admiration or inferred endorsement.
+- **Source and consent boundaries:** `recognition` is optional editorial metadata supplied by a qualified observer. This gate does not inspect text or discover whether praise is present; an actual review process must accurately classify the proposed content before claiming enforcement. A metadata assertion is not independent source proof. No public fixture contains real people or private history.
+- **Existing first gates prevail:** opt-out, sender/mailbox mismatch, thread identity, collision checks and exact-content approval still apply. Editorial suppression never creates outreach authority, a message send, a receiver ACK, or a relationship.
+
+Typed editorial keys: `relationship_stage` (`INTRODUCTION | ONGOING | UNKNOWN`), `history_verified`, `recognition_kind` (`NONE | SPECIFIC_INTRO | CONTEXTUAL | NEW_MILESTONE`), `basis_ref`, `previous_recognition_refs`, `recipient_declines_recognition`, `new_milestone_verified`, `personal_claims_reviewed`. Private pointers belong only in authorized private custody; decision outputs contain only a hold reason and hashed work/collision identities.
+
+Regression additions: 15 synthetic checks for legitimate introduction, no-praise compatibility, existing-relationship replay, duplicate basis, contextual relevance, new milestone verification, preference, unsupported praise, unknown history, malformed inputs, private-output minimization and pre-existing opt-out/identity precedence. **Source update and tests are not proof of deployment or of automatic praise detection.**
+
+`RECOGNITION_NE_REPETITION | RESPECT_NE_FLATTERY | EDITORIAL_METADATA_NE_INDEPENDENT_TRUTH | PREFLIGHT_NE_SEND`
