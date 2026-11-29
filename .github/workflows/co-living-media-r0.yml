@@ -144,3 +144,16 @@ jobs:
             ${{ runner.temp }}/cowave-proposals.json
           if-no-files-found: error
           retention-days: 7
+
+  # Independent proof lane: the existing broad media job may legitimately
+  # fail on an unrelated CoNav source-pin drift. Keep it unchanged, including
+  # its original full CoMail gate and artifacts, until a reviewed split.
+  comail-independent-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify CoMail source-bound, no-send living resource
+        run: python3 -B examples/comail_r0/build.py --check --check-donors
+      - name: Test CoMail/CoLUE independently of CoNav
+        run: python3 -B -m unittest discover -s examples/comail_r0/tests -p 'test_*.py' -v
