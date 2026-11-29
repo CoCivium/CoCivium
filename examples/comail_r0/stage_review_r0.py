@@ -70,3 +70,31 @@ def evaluate(fixture: dict, stage: dict[str, Any]) -> dict[str, Any]:
         "sender_authority": "NOT_GRANTED",
         "next_wake": "SOURCE_OR_POLICY_CHANGE_OR_VERIFIED_REVIEW" if reasons else "EXPLICIT_HUMAN_SEND_DECISION",
     }
+
+
+def evaluate_with_recognition(fixture: dict, stage: dict[str, Any],
+                              recognition: dict) -> dict[str, Any]:
+    """CoRecognition+ shadow-required review entrypoint; never a send action.
+
+    Unlike the backwards-compatible R0 evaluate(), this function REQUIRES
+    a separate recognition review bound to the same synthetic fixed-message
+    digest. A real sender must bind actual current draft bytes independently.
+    """
+    from recognition_stage_r0 import evaluate as check_recognition
+
+    base = evaluate(fixture, stage)
+    recognition_result = check_recognition(stage["pinned_message_sha256"], recognition)
+    reasons = [*base["reasons"], *recognition_result["holds"]]
+    return {
+        **base,
+        "status": "HOLD_FOR_REQUALIFICATION" if reasons else "READY_FOR_EXPLICIT_HUMAN_REVIEW",
+        "reasons": reasons,
+        "next_wake": "SOURCE_OR_POLICY_CHANGE_OR_VERIFIED_REVIEW" if reasons
+                     else "EXPLICIT_HUMAN_SEND_DECISION",
+        "recognition_status": recognition_result["status"],
+        "recognition_evidence_class": recognition_result["evidence_class"],
+        "effect": "NONE",
+        "delivery": "NOT_SENT",
+        "receiver_ack": "UNPROVEN",
+        "sender_authority": "NOT_GRANTED",
+    }
