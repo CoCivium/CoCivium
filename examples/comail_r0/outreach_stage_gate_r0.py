@@ -108,3 +108,34 @@ def evaluate(draft: DraftEvidence) -> dict:
             "CONNECTED_ACCOUNT_NE_OTHER_ACCOUNT_AUTHORITY",
         ],
     }
+
+
+def evaluate_with_recognition(draft: DraftEvidence, recognition: dict) -> dict:
+    """Sender-path shadow gate: exact DRAFT bytes + contextual recognition review.
+
+    The legacy evaluate() remains available for compatibility, but cannot imply
+    this new gate is enforced by Gmail or any connected provider. Actual sender
+    must bind draft bytes, account, recipient, suppression checks and approval
+    independently at action time. The function never accesses or sends mail.
+    """
+    from recognition_stage_r0 import evaluate as recognition_evaluate
+
+    base = evaluate(draft)
+    # Crucial: this is the *current draft content* digest, not a historical
+    # immutable message digest or a public living-resource pointer.
+    context = recognition_evaluate(draft.content_sha256, recognition)
+    holds = [*base["holds"], *context["holds"]]
+    return {
+        **base,
+        "state": "STAGED_HELD" if holds else "PROVIDER_SEND_CANDIDATE_NOT_SENT",
+        "holds": holds,
+        "next_safe_action": holds[0] if holds
+                             else "REQUIRE_SEPARATE_PROVIDER_EFFECT_AND_RECEIPT",
+        "recognition_status": context["status"],
+        "recognition_evidence_class": context["evidence_class"],
+        "observed_effect": "NONE",
+        "sender_provider_receipt": None,
+        "delivery_verified": False,
+        "receiver_acceptance_verified": False,
+        "no_live_provider_enforcement": True,
+    }
