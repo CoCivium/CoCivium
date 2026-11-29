@@ -16,8 +16,7 @@ BOOLS = ("route_verified", "thread_verified", "claims_verified", "consent_curren
          "opt_out", "approver_authorized", "inbound_reply_readproof", "outcome_verified",
          "collision_inventory_verified")
 FIELDS = ("work_id", "sender_mailbox_id", "connected_mailbox_id", "recipient_ref",
-          "thread_ref", "purpose_id", "versions", "approval_sha256", "sent_receipt",
-          "recognition")
+          "thread_ref", "purpose_id", "versions", "approval_sha256", "sent_receipt")
 
 
 def _id(value: Any) -> str:
@@ -103,6 +102,8 @@ def recognition_hold(meta: Any) -> str | None:
     database, recognition generator, or independent proof of those assertions.
     'NONE' is the safe default: no one needs praise to receive a useful email.
     """
+    if meta is None:
+        return None  # Historical packets remain no-praise compatible.
     if not isinstance(meta, dict) or set(meta) != RECOGNITION_FIELDS:
         raise ValueError("HOLD_RECOGNITION_SCHEMA")
     for flag in ("history_verified", "recipient_declines_recognition",
@@ -212,7 +213,7 @@ def assess(case: dict[str, Any], peers: tuple[dict[str, Any], ...] = ()) -> dict
         return decision("SENT_RECEIPT_ASSERTED_UNVERIFIED", "VERIFY_PROVIDER_SEND_RECEIPT", case, revision=current)
     # Recognition is strongest on genuine introduction and otherwise quiet.
     # No-praise messages proceed through the existing identity/consent gates.
-    recognition_state = recognition_hold(case["recognition"])
+    recognition_state = recognition_hold(case.get("recognition"))
     if recognition_state:
         return decision(recognition_state, "REVIEW_RELATION_HISTORY_AND_CONTENT", case,
                         revision=current)
