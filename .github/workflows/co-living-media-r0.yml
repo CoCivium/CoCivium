@@ -149,6 +149,8 @@ jobs:
   # fail on an unrelated CoNav source-pin drift. Keep it unchanged, including
   # its original full CoMail gate and artifacts, until a reviewed split.
   comail-independent-evidence:
+    # PR-only proof: do not duplicate the existing daily scheduled job.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
