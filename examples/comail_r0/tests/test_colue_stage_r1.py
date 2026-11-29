@@ -183,5 +183,137 @@ class Tests(unittest.TestCase):
     def test_idempotent_without_time_or_randomness(self):
         self.assertEqual(colue.assess(packet()), colue.assess(packet()))
 
+class RecognitionTests(unittest.TestCase):
+    """Synthetic metadata only: recognition never grants send authority."""
+
+    def base(self):
+        return dict(
+            relationship_stage="INTRODUCTION", history_verified=True,
+            recognition_kind="SPECIFIC_INTRO", basis_ref="synthetic-reason-01",
+            previous_recognition_refs=[], recipient_declines_recognition=False,
+            new_milestone_verified=False, personal_claims_reviewed=True,
+        )
+
+    def test_neutral_existing_packet_stays_compatible(self):
+        self.assertEqual(colue.assess(packet())["state"], "PREFLIGHT_PASS_NO_SEND")
+
+    def test_new_intro_specific_source_checked_recognition_is_candidate_only(self):
+        p = packet()
+        p["recognition"] = self.base()
+        r = colue.assess(p)
+        self.assertEqual(r["state"], "PREFLIGHT_PASS_NO_SEND")
+        self.assertFalse(r["authorized_send"])
+        self.assertFalse(r["receiver_ack"])
+
+    def test_established_relation_rejects_intro_replay(self):
+        p = packet(); meta = self.base()
+        meta["relationship_stage"] = "ONGOING"
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_INTRO_RECOGNITION_REPLAY")
+
+    def test_previous_recognition_blocks_reusing_same_basis(self):
+        p = packet(); meta = self.base()
+        meta["previous_recognition_refs"] = ["synthetic-reason-01"]
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_REPEATED_RECOGNITION")
+
+    def test_prior_acknowledgment_blocks_second_intro(self):
+        p = packet(); meta = self.base()
+        meta["previous_recognition_refs"] = ["previous-intro-source"]
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_INTRO_RECOGNITION_REPLAY")
+
+    def test_contextual_recognition_needs_existing_relation(self):
+        p = packet(); meta = self.base()
+        meta["recognition_kind"] = "CONTEXTUAL"
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_CONTEXT_MISMATCH")
+        meta["relationship_stage"] = "ONGOING"
+        self.assertEqual(colue.assess(p)["state"], "PREFLIGHT_PASS_NO_SEND")
+
+    def test_new_milestone_requires_distinct_verification(self):
+        p = packet(); meta = self.base()
+        meta["relationship_stage"] = "ONGOING"
+        meta["recognition_kind"] = "NEW_MILESTONE"
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_UNVERIFIED_MILESTONE")
+        meta["new_milestone_verified"] = True
+        self.assertEqual(colue.assess(p)["state"], "PREFLIGHT_PASS_NO_SEND")
+
+    def test_declined_recognition_blocks_even_with_new_milestone(self):
+        p = packet(); meta = self.base()
+        meta["recognition_kind"] = "NEW_MILESTONE"
+        meta["new_milestone_verified"] = True
+        meta["recipient_declines_recognition"] = True
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_PREFERENCE")
+
+    def test_unsupported_personal_claim_and_no_history_are_held(self):
+        p = packet(); meta = self.base()
+        meta["personal_claims_reviewed"] = False
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_UNVERIFIED_PERSONAL_PRAISE")
+        meta["personal_claims_reviewed"] = True
+        meta["history_verified"] = False
+        self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_HISTORY")
+
+    def test_unknown_stage_does_not_infer_new_introduction(self):
+        p = packet(); meta = self.base()
+        meta["relationship_stage"] = "UNKNOWN"
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_STAGE_UNBOUND")
+
+    def test_neutral_message_needs_no_extra_praise_evidence(self):
+        p = packet(); meta = self.base()
+        meta.update(recognition_kind="NONE", history_verified=False,
+                    basis_ref=None, recipient_declines_recognition=True,
+                    personal_claims_reviewed=False)
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "PREFLIGHT_PASS_NO_SEND")
+
+    def test_missing_basis_and_malformed_history_fail_closed(self):
+        p = packet(); meta = self.base()
+        meta["basis_ref"] = None
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_BASIS")
+        meta["basis_ref"] = "synthetic-reason-01"
+        meta["previous_recognition_refs"] = ["duplicate", "duplicate"]
+        with self.assertRaisesRegex(ValueError, "HOLD_RECOGNITION_HISTORY_SCHEMA"):
+            colue.assess(p)
+
+    def test_input_flag_type_and_malformed_schema_fail_closed(self):
+        p = packet(); meta = self.base()
+        meta["history_verified"] = "true"
+        p["recognition"] = meta
+        with self.assertRaisesRegex(ValueError, "HOLD_RECOGNITION_FLAG"):
+            colue.assess(p)
+        p["recognition"] = {"relationship_stage": "INTRODUCTION"}
+        with self.assertRaisesRegex(ValueError, "HOLD_RECOGNITION_SCHEMA"):
+            colue.assess(p)
+
+    def test_private_basis_and_history_stay_out_of_result(self):
+        p = packet(); meta = self.base()
+        meta["basis_ref"] = "private-source-pointer"
+        meta["previous_recognition_refs"] = ["historical-private-source"]
+        meta["relationship_stage"] = "ONGOING"
+        meta["recognition_kind"] = "CONTEXTUAL"
+        p["recognition"] = meta
+        r = colue.assess(p)
+        self.assertEqual(r["state"], "PREFLIGHT_PASS_NO_SEND")
+        self.assertNotIn("private-source-pointer", str(r))
+        self.assertNotIn("historical-private-source", str(r))
+        self.assertNotIn("fictional-recipient", str(r))
+
+    def test_stop_and_identity_holds_precede_recognition(self):
+        p = packet(); meta = self.base()
+        meta["relationship_stage"] = "ONGOING"
+        p["recognition"] = meta
+        p["opt_out"] = True
+        self.assertEqual(colue.assess(p)["state"], "CLOSED_OPT_OUT")
+        p["opt_out"] = False
+        p["connected_mailbox_id"] = "wrong-mailbox"
+        self.assertEqual(colue.assess(p)["state"], "HOLD_WRONG_MAILBOX")
+
+
 if __name__ == '__main__':
     unittest.main(verbosity=2)
