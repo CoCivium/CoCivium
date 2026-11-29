@@ -144,3 +144,14 @@ jobs:
             ${{ runner.temp }}/cowave-proposals.json
           if-no-files-found: error
           retention-days: 7
+
+  comail-recognition-independent:
+    # Independent CoMail tests must run even if CoNav/CoLens fail on a stale donor.
+    # This is one more job within the existing CI, NOT a new schedule/runner.
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: CoMail + CoRecognition source-only regressions
+        run: |
+          python3 -B -m unittest discover -s examples/comail_r0/tests -p 'test_*.py' -v
