@@ -1,0 +1,106 @@
+{
+ "schema": "CoW01.ExtVer.HTTP.R0",
+ "worker_id": "W01",
+ "job_id": "C5-J1",
+ "utc": "2026-11-29T10:19:48Z",
+ "method": "GET api.github.com/repos/{owner}/{repo}/contents/{path}?ref={commit} for each pinned href in index.html and r2/index.html; compare returned blob sha to local git object",
+ "route": "Claude cloud session git/API proxy with repos attached via add_repo (read); not a browser fetch of github.com HTML pages",
+ "results": [
+  {
+   "http": "200",
+   "api_blob_sha": "940a9140eb0aee66cc37f3551faefa030fbd7501",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/BRIEF_FOR_REVIEWERS_R0.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "82823cdd80864b58b854c5ce6373a6f030c08dfd",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/POST_ELECTION_CONTINUITY_R0.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "a756e8c489a733741e53c3320dd458624433141f",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/civic-integrity/index.html"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "c3be07161b393ed69319d6741072be01fac40825",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/README.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "1389dfffa62081327bd52fc0a4f35ce25f36ee08",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoAcademy/blob/615b0e99ad4fb9ad2f126d71be0d57da82f98937/docs/relay/index.html"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "1546f99b1858502fa5e72ac399a021ca8be196c1",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/CONTRIBUTING.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "7941bc462136eb09321e15648fe36bac63a9424e",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/README.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "c5a301b8545df4c9a9b0b61aee5537347f27c0e1",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/SECURITY.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "bf9b8fa78aab3401b594d7fa5eb049b4586f0358",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/START_HERE.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "f18aec48eaa02fc15cdfb66a1b025460d57e02ff",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/docs/Onramp/COCIVIA_FIRST_USE_R0.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "d4b32a57318800231882bc678f8ae8bef2d07aa2",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/examples/coprecursor/README.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "773e9de7aa7c6b03bf0bc75eddb7ca0a0c8dd101",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoCivium/blob/090c532627cd014e6c41355ddd70b90a56cc03ff/examples/coprecursor/index.html"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "9a8017ff175a3f6515a8d4ffd547780ea1a64455",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/CoPolitic-site/blob/0fb29d921fb95b1d2aad055dbac792d0139086a1/README.md"
+  },
+  {
+   "http": "200",
+   "api_blob_sha": "826bcf9a9b72c5a076053cddf8a33ef146e787a2",
+   "local_blob_match": "MATCH",
+   "href": "https://github.com/CoCivium/InSeed/blob/1d0964637c68b49ef4274c5e48d034e148f1897a/README.md"
+  }
+ ],
+ "summary": {
+  "links": 14,
+  "http_200": 14,
+  "local_blob_match": 14
+ },
+ "supersedes": "EXT_VER_20261118.log HTTP_NOT_VERIFIED (shell proxy 403 / web fetch not allowlisted)",
+ "first_attempt_note": "7 of 14 first returned 403 because CoAcademy, InSeed, CoPolitic-site were not attached to the session; after read attach all 14 returned 200. Session scope, not link failure.",
+ "nonclaims": [
+  "API_200_NE_BROWSER_RENDERED_PAGE",
+  "SOURCE_LINK_NE_PUBLIC_DEPLOYMENT",
+  "NO_INDEPENDENT_REVIEW"
+ ]
+}
