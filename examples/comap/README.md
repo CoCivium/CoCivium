@@ -84,7 +84,7 @@ source_pin_currentness array preserves both explicit predecessor and successor.
 The CoMail offline output also changed because its publication donor source
 advanced. CoNav's retro manifest therefore advances that one source pointer
 from 0a91a7e4a3c0bac502908630e0eef8472ebf46f7 to
-9319360d2d8389086728303ba0afc1d69fddc204. This then
+84c012175c54937d91c2494261b76938a5bb5a5d. This then
 advances the retro manifest blob from
 51be2e100f4f01920c1e1cfa42af0bc6a4c78ff1 to
 c0e4a58d4cae90e3041df3ae7763c3569c6338ca, with the
@@ -97,3 +97,8 @@ This candidate is not a CoBar installation, runtime session rejoin, signed
 receiver acknowledgment, independent media clearance, or CoEx release.
 Preserve the strict original drift/rights/metadata tests and review CI before
 any integration.
+
+Exact Git blob identities, not pre-staging Windows CRLF worktree hashes, govern the
+transitive source pin. The current CoMegaScroller source blob
+1e99ea77b4e1910055debbee729d1856bb367aa4 has also been rebound in
+the existing frontier index without clearing its CI or hosting gates.

@@ -117,3 +117,10 @@ The same HTML is indexed by CoNav retro media, whose exact pointer also
 requires requalification. This is source synchronization, not email delivery,
 consent, subscriber enrollment, live hosting, or receiver ACK. The strict
 donor check remains enabled and old/source-new hashes are explicit.
+
+The compiler now writes LF bytes deterministically on Windows and Linux,
+and its check mode compares raw UTF-8 bytes rather than newline-normalizing
+text. Two additional synthetic tests verify exactness and CRLF rejection.
+The Git blob of the resulting HTML is
+84c012175c54937d91c2494261b76938a5bb5a5d; a Windows CRLF
+worktree hash is not an interchangeable version identity.

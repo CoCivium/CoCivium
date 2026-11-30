@@ -2,7 +2,7 @@
 
 **PUBLIC SOURCE-POINTER CANDIDATES ONLY. No media copied, no receiver ACK.**
 
-Projection SHA-256: `ef9e63d186c061c4b4f750093039af69718374772d57fdd7f3552143eda59416`
+Projection SHA-256: `7feb551ce60a2f648fb385e85669a8528f29cb33725f561e150aa5029646cc08`
 
 ```mermaid
 flowchart TD
@@ -54,7 +54,7 @@ flowchart TD
     N0["CoMail living draft demo"]
 ```
 
-- [CoMail living draft demo](https://github.com/CoCivium/CoCivium/blob/main/examples/comail_r0/index.html): `examples/comail_r0/index.html`; blob `9319360d2d8389086728303ba0afc1d69fddc204`; **review pending**, no adopted inspiration claim
+- [CoMail living draft demo](https://github.com/CoCivium/CoCivium/blob/main/examples/comail_r0/index.html): `examples/comail_r0/index.html`; blob `84c012175c54937d91c2494261b76938a5bb5a5d`; **review pending**, no adopted inspiration claim
 
 ## Evidence boundary
 
