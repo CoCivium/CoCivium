@@ -374,6 +374,113 @@ class ForensicWitnessTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "UNKNOWN_SAFETY_LATCH_MODE"):
             assess(p)
 
+    def test_user_satisfaction_report_is_first_person_not_automatic_emotion(self):
+        d = assess(packet(event("u1", "HUMAN_WITNESS", "USER_REPORTED_SATISFACTION")))
+        self.assertEqual(d["participant_feedback"]["reported_satisfaction_count"], 1)
+        self.assertFalse(d["participant_feedback"]["automatic_happiness_or_thought_detection"])
+        self.assertFalse(d["participant_feedback"]["declared_same_episode_gesture_report_candidate"])
+
+    def test_camera_posture_with_camera_off_is_rejected(self):
+        e = event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK")
+        with self.assertRaisesRegex(ValueError, "GESTURE_REQUIRES_CONSENTED_CAMERA_METADATA"):
+            assess(packet(e))
+
+    def test_user_labeled_gesture_pair_requires_consented_camera_and_same_context(self):
+        p = self._consented_safety_profile()
+        p["events"] = [
+            event("u1", "HUMAN_WITNESS", "USER_REPORTED_SATISFACTION"),
+            event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK", when=PRIOR),
+        ]
+        d = assess(p)
+        self.assertTrue(d["participant_feedback"]["declared_same_episode_gesture_report_candidate"])
+        self.assertEqual(d["participant_feedback"]["consented_camera_lean_back_count"], 1)
+        self.assertFalse(d["participant_feedback"]["automatic_happiness_or_thought_detection"])
+        self.assertFalse(d["participant_feedback"]["new_biometric_or_psychological_model_trained"])
+        self.assertEqual(d["effect"], "NONE")
+
+    def test_lean_back_without_a_user_report_is_not_called_happiness(self):
+        p = self._consented_safety_profile()
+        p["events"] = [event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK")]
+        d = assess(p)
+        self.assertFalse(d["participant_feedback"]["declared_same_episode_gesture_report_candidate"])
+        self.assertEqual(d["participant_feedback"]["reported_satisfaction_count"], 0)
+
+    def test_lean_back_on_other_surface_cannot_validate_this_witness(self):
+        p = self._consented_safety_profile()
+        p["events"] = [
+            event("u1", "HUMAN_WITNESS", "USER_REPORTED_SATISFACTION"),
+            event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK", surface="X2_Camera"),
+        ]
+        d = assess(p)
+        self.assertFalse(d["participant_feedback"]["declared_same_episode_gesture_report_candidate"])
+
+    def test_lean_back_other_episode_cannot_validate_this_witness(self):
+        p = self._consented_safety_profile()
+        p["events"] = [
+            event("u1", "HUMAN_WITNESS", "USER_REPORTED_SATISFACTION"),
+            event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK", episode="different"),
+        ]
+        d = assess(p)
+        self.assertFalse(d["participant_feedback"]["declared_same_episode_gesture_report_candidate"])
+
+    def test_rear_zone_notice_requires_separate_opt_in(self):
+        p = self._consented_safety_profile()
+        p["policy"]["rear_zone_alerts"] = "OPT_IN_REVIEW_CANDIDATE"
+        with self.assertRaisesRegex(ValueError, "REAR_ZONE_REQUIRES_SEPARATE_CONSENT_AND_CALIBRATION"):
+            assess(p)
+
+    def test_rear_zone_requires_camera_consent_and_calibration(self):
+        p = packet()
+        p["policy"].update(
+            rear_zone_alerts="OPT_IN_REVIEW_CANDIDATE",
+            rear_zone_user_opt_in=True,
+            rear_zone_calibrated=True,
+            rear_zone_quiet_notifications=True,
+            no_auto_emergency_contact=True,
+            rear_zone_visible_pause=True,
+            others_consent_confirmed=True,
+        )
+        with self.assertRaisesRegex(ValueError, "REAR_ZONE_REQUIRES_SEPARATE_CONSENT_AND_CALIBRATION"):
+            assess(p)
+
+    def test_opted_in_rear_zone_motion_is_not_threat_or_real_alert(self):
+        p = self._consented_safety_profile()
+        p["policy"].update(
+            rear_zone_alerts="OPT_IN_REVIEW_CANDIDATE",
+            rear_zone_user_opt_in=True,
+            rear_zone_calibrated=True,
+            rear_zone_quiet_notifications=True,
+            no_auto_emergency_contact=True,
+            rear_zone_visible_pause=True,
+        )
+        p["events"] = [event("rz1", "REAR_ZONE_MOTION_METADATA", "REAR_ZONE_ACTIVITY")]
+        d = assess(p)
+        self.assertEqual(d["rear_zone_safety"]["candidate_motion_events"], 1)
+        self.assertEqual(d["rear_zone_safety"]["alerts_sent"], 0)
+        self.assertFalse(d["rear_zone_safety"]["person_identity_detected"])
+        self.assertFalse(d["rear_zone_safety"]["danger_or_intent_detected"])
+        self.assertFalse(d["rear_zone_safety"]["physical_safety_guaranteed"])
+
+    def test_rear_zone_event_without_admitted_feature_rejected(self):
+        p = self._consented_safety_profile()
+        p["events"] = [event("rz1", "REAR_ZONE_MOTION_METADATA", "REAR_ZONE_ACTIVITY")]
+        with self.assertRaisesRegex(ValueError, "REAR_ZONE_REQUIRES_ADMITTED_OPTION"):
+            assess(p)
+
+    def test_unknown_gesture_code_rejected(self):
+        p = self._consented_safety_profile()
+        p["events"] = [event("g1", "CAMERA_GESTURE_METADATA", "MOTION_DETECTED")]
+        with self.assertRaisesRegex(ValueError, "GESTURE_REQUIRES_CONSENTED_CAMERA_METADATA"):
+            assess(p)
+
+    def test_no_raw_face_or_body_pose_bytes_in_event_schema(self):
+        p = self._consented_safety_profile()
+        e = event("g1", "CAMERA_GESTURE_METADATA", "GESTURE_LEAN_BACK")
+        e["body_pose_vector"] = [1, 2, 3]
+        p["events"] = [e]
+        with self.assertRaisesRegex(ValueError, "METADATA_ONLY_EVENT_FIELDS"):
+            assess(p)
+
     def test_invalid_schema_holds(self):
         p = packet()
         p["schema"] = "unknown"
