@@ -1,0 +1,42 @@
+{
+  "schema": "CoCivium.CoBarR5.NativeWorkPad.ExactLocalR6Readproof.R0",
+  "observed_utc": "2026-11-30T13:43:24.2079441+00:00",
+  "work_id": "CoObserve.IsolatedReceiver.20261130.R6",
+  "receiver_identity": "CoBarR5.WorkPad.R4.LocalX2",
+  "receiver_pid": 60000,
+  "source_ack_sha256": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a",
+  "source_observed_utc": "2026-11-30T12:15:06.0000000+00:00",
+  "source_age_seconds": 5298,
+  "source_file_hashes": [
+    {
+      "name": "RECEIVER_ACK_R6.json",
+      "sha256": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a"
+    },
+    {
+      "name": "FINAL_READBACK_R6.json",
+      "sha256": "c31b1e4f7c9b11df093d134486e492a75edf5e5b6fd39d190400b460ce9592ee"
+    },
+    {
+      "name": "RECEIPT_R6.json",
+      "sha256": "bfc0db4d36ee1b350d5f480a7e12c689ffbb3bbf355b17c5aed4c83e47a2d3f7"
+    },
+    {
+      "name": "ISOLATED_COBAR_PROJECTION_R6.html",
+      "sha256": "e3203db8798e37b9798bf6c150076e60fddfbb27801943bec00e60eeebb116b1"
+    }
+  ],
+  "source_semantic_scope": "HISTORICAL_ISOLATED_R6_TEST_RESULT",
+  "local_pickup_state": "R5_NATIVE_WORKPAD_EXACT_SOURCE_READPROOF",
+  "receiver_is_live_process": true,
+  "source_quality": "HISTORICAL_ONLY",
+  "host_currentness_ack": "NOT_ESTABLISHED",
+  "user_acceptance": false,
+  "external_sends": 0,
+  "new_scheduler": 0,
+  "nonclaims": [
+    "R5_LOCAL_WORKPAD_READPROOF_NE_COEX",
+    "R6_HISTORY_NE_CURRENT_WORKER_HEALTH",
+    "NATIVE_VIEW_NE_USER_ACCEPTANCE",
+    "NO_CROSS_VENDOR_SESSION_INTEGRATION"
+  ]
+}
