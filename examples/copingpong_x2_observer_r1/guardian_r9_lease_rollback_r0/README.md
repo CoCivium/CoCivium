@@ -52,6 +52,12 @@ The incumbent CoBar UI heartbeat was current but its underlying CoTime **sample 
 
 **No new scheduler, task, tray icon, or native owner was created by the shadow status.** Its source should be reconciled into the one elected future CoBar/Guardian status surface, not promoted as another separate resident icon.
 
+## R9-aware single-owner successor | source-only, 16:57 UTC
+
+The [versioned one-owner shadow and independent receiver bootcard](versioned_oneowner_shadow_r0/README.md) now provides **54/54 deterministic owner/exit HOLD checks**, **8/8 launcher-census regression checks**, an actual X2 source-pinned R7/Guardian Task Scheduler readback, and a separate same-X2 exact-object receiver receipt. The live result remains `HEALTHY_R7_NOOP_R9_RELEASE_HELD`.
+
+**New live-cutover blocker:** incumbent R7 Guardian's `Get-BarProcesses` regex can miss the composed R9 launcher suffix and miscount observer-command text. Its exact existing source must not be reused as an R9-aware process election without a new `-File` path/owner classifier. This source-only candidate does not run on a schedule or alter an owner, task or icon.
+
 ## Why R9 lease is still HOLD
 
 All five live transition conditions remain unproven or unsatisfied:
