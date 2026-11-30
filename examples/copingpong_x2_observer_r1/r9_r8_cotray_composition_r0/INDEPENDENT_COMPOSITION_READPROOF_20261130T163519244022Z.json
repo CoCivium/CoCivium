@@ -1,0 +1,50 @@
+{
+  "CoEx": "NOT_PROVEN",
+  "CoTime_ack": "NOT_ESTABLISHED",
+  "Guardian_observed": "2026-11-30T16:35:02.8369698+00:00",
+  "R7_status_observed": "2026-11-30T16:35:09.8880948+00:00",
+  "aggregate_tests": 89,
+  "cutover_observed": false,
+  "elected_native_R7_pid": 59440,
+  "external_sends": 0,
+  "guardian_changed": false,
+  "hashes": {
+    "adapter": "7792c74d78dc6ce18c59917d2e07019d49dc79ae97410c6db9e7b970eb990913",
+    "build": "effd54ed8acfce207a5ca7c864403a9acc4ac5e136c6fc7aed0ee19436e6ed64",
+    "exit_policy": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3",
+    "host": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "menu_qa": "fec400f0852d5eb0a4f1d976dea7c5eaa13abee613bbb3aac818181336d7b520",
+    "policy_qa": "18939f45f886c63ea1ba75ac85129a673b53602f92210112b6196fcb3170c87b",
+    "source_qa": "e3b8e7e36b4a55cdf048c1eea14d23853d5a30ffd5907a35703a17e20d597aff"
+  },
+  "historical_release_fence": "HOLD_NO_LIVE_CUTOVER",
+  "hosted_requests": 0,
+  "human_approval": "NOT_ESTABLISHED",
+  "live_candidate_process_count": 0,
+  "native_composite_started": false,
+  "new_scheduler": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SAME_X2_RECEIVER_NE_OFF_HOST",
+    "SOURCE_COMPOSED_NE_NATIVE_RUNTIME",
+    "WPF_EVENT_PRESENT_NE_OS_SESSION_ENDING_OBSERVED"
+  ],
+  "observed_utc": "2026-11-30T16:35:15.791851+00:00",
+  "owner_replaced": false,
+  "passed_tests": {
+    "exit_policy": 32,
+    "menu": 19,
+    "native_WorkPad": 15,
+    "source_WPF_semantics": 23
+  },
+  "real_shutdown_trial": false,
+  "receiver_identity": "SEPARATE_X2_PYTHON_TEST_PROCESS",
+  "schema": "CoCivium.CoBar.R9R8CoTray.IndependentSourceReadproof.R0",
+  "source_to_reader": "PICKED_UP_EXACT_SHA256_SAME_X2_ONLY",
+  "state": "PASS_LOCAL_SOURCE_AND_INDEPENDENT_RECEIVER_WITH_CUTOVER_HELD"
+}
