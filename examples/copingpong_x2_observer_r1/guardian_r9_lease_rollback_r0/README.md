@@ -29,12 +29,25 @@ The first in-memory COM attempt also revealed a format distinction: `TaskDefinit
 
 **The private XML files are deliberately not committed to GitHub.** This review branch holds code and source-qualified receipts; it is not an independent CoStead server copy or a deployed baseline. Task XML is recoverable on X2 only while the original path remains accessible.
 
+## Actual isolated Task Scheduler rollback rehearsal | 16:49–16:50 UTC
+
+The next test has now been **executed on X2** using a unique `CoCiviumRollbackSandbox_<uuid>` task, **not** the live Guardian task:
+
+1. [Preflight](disposable_rehearsal_r0/DISPOSABLE_REHEARSAL_20261130T1649524934853Z.json) source-checks the incumbent.
+2. [Rehearsal source](disposable_rehearsal_r0/Test-GuardianDisposableRollback_R0.ps1) registers a **disabled task with no triggers** and a harmless `cmd.exe /c exit 0` action. The sandbox was updated from the normalized Guardian XML with `Enabled=false` and a no-op action, then restored to its initial disabled baseline and **deleted**.
+3. The [writer receipt](disposable_rehearsal_r0/DISPOSABLE_REHEARSAL_20261130T1649524934853Z.json) reports `PASS_ISOLATED_DISABLED_TASK_UPDATE_ROLLBACK_AND_CLEANUP`; before and after live Guardian exported Task Scheduler XML are byte-identical after UTF-8 encoding, SHA-256 `078e1f29cc950cdc146203b77815071515e846e956f967c09c0f44d8659dff94`.
+4. A [separate X2 process](disposable_rehearsal_r0/Verify-GuardianDisposableIndependent_R0.py) verified the exact writer receipt/source, current Task Scheduler task names, no sandbox residue, pinned R7 Guardian action and triggers, Task Scheduler result 0, and R7 native PID 59440. Its [receiver receipt](disposable_rehearsal_r0/DISPOSABLE_INDEPENDENT_20261130T165043738744Z.json) is **`PASS_INDEPENDENT_DISPOSABLE_TASK_TRANSACTION_AND_CLEANUP`**, SHA-256 `d3b2db9ccd56feef72eac57796283ee39632acfaf45d57b3489fcc6eb209f737`.
+
+**Exact qualification:** This establishes one isolated Task Scheduler **create → update → restore → delete** transaction. It does **not** prove that the real R7 Guardian task can be cut over to R9, that an R9 appbar starts and becomes healthy, or that a real power failure can be recovered from. The sandbox action never invoked Guardian or R7; no new scheduler/task was left registered.
+
+The user's **16:46–16:47 UTC screenshots** still show the legacy R7 menu, the ambiguous CoGuardian `TASK_WARNING`, and CoCrystalMorph placeholder items. Those are accurate evidence of the **live** UI remaining unmodified despite source qualification. The R9+CoTray code cannot be treated as visibly deployed.
+
 ## Why R9 lease is still HOLD
 
 All five live transition conditions remain unproven or unsatisfied:
 
 1. A **Guardian R9 version lease issued and received** under the same elected task/owner authority, with no parallel watchdog.
-2. **Transactional rollback actually rehearsed** against an authorized disposable task, not merely an XML parse.
+2. **Live R7↔R9 transactional rollback remains unproven.** A disabled, isolated Task Scheduler sandbox create/update/restore/delete transaction now passes; this does not establish a real one-owner native handoff.
 3. Two source-bound **desktop-idle/closed Morning Brief checks**, sampled at the true effect time.
 4. **Explicit authorization for an interruption of the user's actual desktop**, separate from standing support for source work.
 5. A real, typed **Windows session-ending** event and receiver readproof if claiming post-boot recovery.
@@ -43,7 +56,7 @@ The existing task's time/logon triggers and current R7 action remain intact. A n
 
 ## Next safe effect boundary
 
-**NextSafeAction:** qualify a **disposable Task Scheduler rollback rehearsal**, isolated from the live Guardian name, action, triggers and process. Only if that is independently proven should an elected versioned Guardian R9 lease be considered under a real interrupted-desktop authorization.
+**NextSafeAction:** source-pin a **non-actuating Guardian R9 lease wrapper** against the existing one-minute task and the composed R9 host, with exact rollback pins and explicit one-owner/currentness checks. Keep the live task on R7 until fresh release authority and a real interrupt/rollback window are separately proven.
 
 The new chat/session recovery rail is the existing [CoSessionContinuity bootcard](../session_continuity_r0/README.md), which requires fresh `HEAD.json` and owner readback. A frozen chat UI or stale historical head must not be used as actual task currentness.
 
