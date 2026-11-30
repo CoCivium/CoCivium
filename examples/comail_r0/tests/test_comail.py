@@ -3,6 +3,7 @@ from __future__ import annotations
 import copy
 import json
 import subprocess
+import tempfile
 import sys
 import unittest
 import xml.etree.ElementTree as ET
@@ -96,6 +97,19 @@ class CoMailR0(unittest.TestCase):
         self.assertEqual(text_sha('abc'),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad')
     def test_35_fixed_resource_binding(self):
         self.assertEqual(self.fixture['fixed_message']['resource_ref'],self.fixture['resource']['resource_id'])
+    def test_37_output_bytes_are_cross_platform_exact(self):
+        for name, content in build.outputs().items():
+            with self.subTest(name=name):
+                self.assertTrue(build.exact_output_bytes(ROOT/name,content))
+
+    def test_38_crlf_change_is_not_a_false_pass(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/"view.html"
+            path.write_bytes(b"first\r\nsecond\r\n")
+            self.assertFalse(build.exact_output_bytes(path,"first\nsecond\n"))
+            path.write_bytes(b"first\nsecond\n")
+            self.assertTrue(build.exact_output_bytes(path,"first\nsecond\n"))
+
     def test_36_no_mutating_builder(self):
         proc=subprocess.run([sys.executable,str(ROOT/'build.py'),'--check'],cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
         self.assertEqual(proc.returncode,0,proc.stdout+proc.stderr)
