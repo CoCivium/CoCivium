@@ -107,5 +107,64 @@ class HistoricalSourceClassificationR0(unittest.TestCase):
         self.assertIn("LEGACY_MASQUERADES_AS_TYPED_DELTA", self.check(obj=obj))
 
 
+    def test_approved_witness_registry_has_one_exact_entry(self):
+        self.assertEqual(
+            set(v.QUALIFIED_HISTORICAL_WITNESSES),
+            {self.name},
+        )
+        self.assertEqual(
+            v.QUALIFIED_HISTORICAL_WITNESSES[self.name]["git_blob_sha1"],
+            "d6ecc3d8aef324c7777b5a41d6505eceaece87b7",
+        )
+
+    def test_second_waiver_in_policy_cannot_extend_reviewed_allowlist(self):
+        policy = copy.deepcopy(self.intake)
+        new_entry = copy.deepcopy(self.entry)
+        new_entry["path"] = "ai/evolution-deltas/2026-11-30/untyped-new-object.json"
+        policy["historical_source_classifications"].append(new_entry)
+        _, errors = v.historical_classification_map(policy)
+        self.assertIn("HISTORICAL_CLASSIFICATION_APPROVED_SET_MISMATCH", errors)
+        self.assertTrue(any(
+            e.startswith("HISTORICAL_CLASSIFICATION_UNAPPROVED_SOURCE:")
+            for e in errors
+        ))
+
+    def test_cannot_rename_legacy_path_even_with_same_pin(self):
+        policy = copy.deepcopy(self.intake)
+        policy["historical_source_classifications"][0]["path"] = (
+            "ai/evolution-deltas/2026-10-25/untyped-renamed.json"
+        )
+        _, errors = v.historical_classification_map(policy)
+        self.assertIn("HISTORICAL_CLASSIFICATION_APPROVED_SET_MISMATCH", errors)
+
+    def test_repin_of_changed_source_cannot_qualify_itself(self):
+        tampered = self.raw.replace(
+            b"UNPROVEN_WITHOUT_RECEIVER_PATH", b"PROVEN_WITHOUT_RECEIVER_PATH"
+        )
+        self.assertNotEqual(tampered, self.raw)
+        updated_entry = copy.deepcopy(self.entry)
+        updated_entry["git_blob_sha1"] = v.git_blob_sha1(tampered)
+        # A mutable manifest and its changed content cannot self-declare historical truth.
+        self.assertIn(
+            "LEGACY_SOURCE_FIXED_ANCHOR_DRIFT:git_blob_sha1",
+            self.check(raw=tampered, entry=updated_entry),
+        )
+
+    def test_policy_repin_without_original_bytes_fails_mapping(self):
+        policy = copy.deepcopy(self.intake)
+        policy["historical_source_classifications"][0]["git_blob_sha1"] = "0" * 40
+        _, errors = v.historical_classification_map(policy)
+        self.assertTrue(any(
+            e.endswith(":git_blob_sha1")
+            for e in errors
+        ))
+
+    def test_removed_declaration_must_not_silently_drop_history(self):
+        policy = copy.deepcopy(self.intake)
+        policy["historical_source_classifications"] = []
+        _, errors = v.historical_classification_map(policy)
+        self.assertIn("HISTORICAL_CLASSIFICATION_APPROVED_SET_MISMATCH", errors)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
