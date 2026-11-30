@@ -1,0 +1,31 @@
+{
+  "external_sends": 0,
+  "new_tasks": 0,
+  "nonclaims": [
+    "PARSEABLE_XML_NE_TASK_RESTORE_PROVEN",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "normalized_byte_encoding": "utf-8",
+  "normalized_encoding_declaration": "utf-8",
+  "normalized_file": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\GuardianTaskRestoreUtf8_20261130T164102575206Z.xml",
+  "normalized_sha256": "06cad508f350eb3fba3659d5faecaaf5d7c4e709ab25c38d5a6a7aed3c0d954b",
+  "observed_utc": "2026-11-30T16:41:02.577081+00:00",
+  "original_actual_byte_encoding": "utf-8",
+  "original_encoding_declaration": "utf-16",
+  "original_parser_status": "HOLD_STRICT_PARSER_REJECTED_ENCODING_MISMATCH",
+  "original_sha256": "86a20f809b1f3b3f1638283bdf7e2790f19de003b2811fa1f60b113573981a5e",
+  "original_xml_file": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\GuardianTaskSnapshot_20261130T1639167633393Z.xml",
+  "restore_execution": "NOT_EXECUTED",
+  "rollback_transaction": "NOT_REHEARSED",
+  "schema": "CoCivium.CoGuardian.R9LeaseRollback.EncodingCorrectRestoreCandidate.R0",
+  "semantic_body_unchanged_except_xml_encoding_declaration": true,
+  "state": "PASS_NORMALIZED_RESTORE_XML_PARSE_ONLY",
+  "task_mutation": false,
+  "test_scope": "BYTE_PARSE_AND_XML_SEMANTIC_BODY_ONLY",
+  "xml_root": "{http://schemas.microsoft.com/windows/2004/02/mit/task}Task"
+}
