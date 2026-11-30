@@ -1,0 +1,25 @@
+{
+  "schema": "CoCivium.CoGuardian.R7.ExistingTaskActionUpgrade.R0",
+  "state": "PASS_EXISTING_GUARDIAN_TASK_ACTION_BOUND_R7",
+  "utc": "2026-11-30T14:23:54.2025993+00:00",
+  "task": "CoGuardianTrayWatchdogR0",
+  "original_action": "wscript.exe D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianTray_R0_20261114\\CoGuardianWatchdog_R0.vbs",
+  "proposed_action": "wscript.exe \"D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0\\CoGuardianPlusR7_R4.vbs\"",
+  "original_task_state": "Ready",
+  "principal": "Owner",
+  "logon_type": "Interactive",
+  "multiple_instances": "IgnoreNew",
+  "original_last_result": 0,
+  "sources_sha256": {
+    "recover": "3826bcbbb09070e4000ed0884a724212c450f1af0e815f30e5bbc1920474edbd",
+    "original": "fb6b0b7725b7497d3dc042cf7ca04eb14b0e735169e303649cac096f475f532b",
+    "wrapper": "996d82070a907e233001e272e7e34beba45c15ae2dd3eba9ea430d55291987f6",
+    "combined": "386e29ddcccbdf059e5d6d7bcb5ce034f32d5870bc691c62e80f3b14ce476dd9"
+  },
+  "new_tasks": 0,
+  "new_schedulers": 0,
+  "other_triggers_changed": false,
+  "rollback": "OLD_ACTION_PRESERVED_AND_VERIFIED",
+  "backup_xml_path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0\\task_before_20261130T1423542360987Z.xml",
+  "backup_sha256": "fe1f4f30b8ec5fe5e0a3034fa75a3b96b7e77ac138b9bf49412fd1c1008d122d"
+}
