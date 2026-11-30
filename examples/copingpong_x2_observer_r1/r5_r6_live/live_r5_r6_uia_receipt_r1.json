@@ -1,0 +1,28 @@
+{
+  "schema": "CoBar.R5.NativeWorkPad.LiveR6UIAR1",
+  "observed_utc": "2026-11-30T13:31:00.6465789+00:00",
+  "pid": 54816,
+  "state": "PASS_CANDIDATE_NATIVE_R5_UIA",
+  "checks": {
+    "native_r5_window_visible": true,
+    "bar_pid_exact": true,
+    "work_button_found": true,
+    "native_pad_visible": true,
+    "controls_present": true,
+    "current_status_honest": true,
+    "content_hold_visible": true,
+    "r6_live_observe_visible": true,
+    "r6_receiver_receipt_present": true,
+    "r6_receiver_receipt_identity": true,
+    "no_silent_success_promotion": true,
+    "local_input_stop": true,
+    "pad_hide_after_close": true
+  },
+  "passed": 13,
+  "total": 13,
+  "no_model_calls": true,
+  "no_hosted_providers": true,
+  "native_bar_owner_pid": 54816,
+  "no_automated_worker_dispatch": true,
+  "not_cross_host": true
+}
