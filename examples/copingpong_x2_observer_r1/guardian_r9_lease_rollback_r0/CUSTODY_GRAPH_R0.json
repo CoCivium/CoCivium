@@ -80,7 +80,9 @@
     "preflight_receipt_sha256": "26ce4c4f760dc696b04e52e5f5d6cc17baaec87f65462774e5bad91eab429f98",
     "negative_control_receipt_sha256": "5301931b8cff4b784d165629a1318bc9410d17043d41214b432897c1657b4676",
     "R9_composed_source_sha256": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
-    "R9_boot_policy_sha256": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3"
+    "R9_boot_policy_sha256": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3",
+    "disposable_independent_receipt_sha256": "d3b2db9ccd56feef72eac57796283ee39632acfaf45d57b3489fcc6eb209f737",
+    "shadow_lease_receipt_sha256": "832e0771e97147a81aef2a7e0552a71f06ac0acd1b72428bbdfb4a142b4a8efd"
   },
   "duplicates": {
     "new_schedulers": 0,
@@ -97,18 +99,18 @@
     "normalized_XML_to_Windows_TaskScheduler": "13_OF_13_IN_MEMORY_COM_PASS_NO_REGISTRATION",
     "independent_reader_to_selected_local_receipts": "EXACT_SOURCE_READPROOF_PASS_SAME_X2",
     "Guardian_to_live_R9_lease": "NOT_CONNECTED",
-    "TaskScheduler_to_rollback_effect": "NOT_EXECUTED"
+    "TaskScheduler_to_rollback_effect": "NOT_EXECUTED",
+    "disposable_task_transaction": "PASS_DISABLED_SANDBOX_CREATE_UPDATE_ROLLBACK_DELETE",
+    "disposable_transaction_to_independent_X2_receiver": "PASS_EXACT_WRITER_RECEIPT_AND_ZERO_RESIDUAL_TASKS",
+    "shadow_R9_lease_observation": "PASS_RECONCILED_R7_GUARDIAN__RELEASE_HELD",
+    "live_Guardian_R9_lease": "NOT_ISSUED",
+    "live_R7_to_R9_rollback": "NOT_EXECUTED"
   },
   "missing_relations": [
     {
       "from": "GuardianR9 lease",
       "to": "elected Task Scheduler binding",
       "state": "NOT_ISSUED"
-    },
-    {
-      "from": "Normalized XML",
-      "to": "actual Task Scheduler restore",
-      "state": "NOT_EXECUTED"
     },
     {
       "from": "R9 composed host",
@@ -124,6 +126,11 @@
       "from": "User idle and authorization",
       "to": "release actuation",
       "state": "NOT_PROVEN"
+    },
+    {
+      "from": "Normalized task XML",
+      "to": "live Guardian R9 rollback",
+      "state": "ONLY_DISPOSABLE_DISABLED_NOOP_TASK_REHEARSED"
     }
   ],
   "content_classes": {
@@ -165,6 +172,15 @@
       "Contradiction": null,
       "Downgrade": "ACTUAL_TASK_RESTORE_NOT_PROVEN",
       "NextProof": "Isolated disposable task restore rehearsal"
+    },
+    {
+      "Claim": "A disposable task was updated, rolled back and removed without touching Guardian R7",
+      "ExactObject": "disposable_rehearsal_r0/DISPOSABLE_INDEPENDENT_20261130T165043738744Z.json",
+      "Evidence": "Writer PASS create/update/restore/delete; independent X2 check found no residual sandbox tasks, Guardian XML hash identical, R7 PID 59440",
+      "VerifiedState": "PICKED_UP_EXACT_SAME_X2_RECEIVER",
+      "Contradiction": "This did not change the real Guardian or run its executable action",
+      "Downgrade": "DISPOSABLE_TASK_REHEARSAL_ONLY_NOT_REAL_R7_R9_CUTOVER",
+      "NextProof": "Versioned R9 Guardian successor lease and live transactional rollback under authorized interruption"
     }
   ],
   "lifecycle_evidence": {
@@ -177,10 +193,13 @@
     "R7": "LIVE_ELECTED_AT_1644Z",
     "R9": "NOT_ELECTED",
     "UX": "UX_ACCEPTANCE_UNPROVEN",
-    "CoEx": "NOT_PROVEN"
+    "CoEx": "NOT_PROVEN",
+    "disposable_task_rollback": "EXECUTED_ISOLATED_DISABLED_NOOP_TASK_AND_INDEPENDENT_SAME_X2_READPROOF",
+    "live_Guardian_task_rollback": "NOT_EXECUTED",
+    "shadow_lease": "PASS_SOURCE_RECONCILIATION__NOT_SCHEDULED"
   },
   "eligible_next_transitions": [
-    "Isolated disposable task restore rehearsal with exact in-memory/registration/cleanup receipts",
+    "Build a single no-effect Guardian R9 lease wrapper reconciled with R8 exit-intent and current R7 task owner; do not schedule or elect until verified",
     "Source-pinned versioned Guardian R9 lease wrapper under existing task identity",
     "Independent idle and rollback currentness recheck before separately authorized native cutover"
   ],
@@ -192,10 +211,10 @@
     "Declare cold reboot recovery or CoTime hosted receiver ACK"
   ],
   "ux_summary": {
-    "CoHereNow": "R7/Guardian healthy; R9 lease proof improved; no live task or UI mutation",
-    "Meaning": "61 preflight/policy checks and 13 Task Scheduler native parse checks; encoding defect corrected",
-    "NextSafeAction": "Qualify isolated rollback transaction; keep R7 task untouched",
-    "Evidence": "Private X2 task XML hashes and draft PR receipts",
+    "CoHereNow": "R7 and Guardian healthy; sandbox Task Scheduler update/rollback/deletion independently verified; live R9 lease still HOLD",
+    "Meaning": "23 task preflight checks, 38 fail-closed policy cases, 13 native XML in-memory checks, and one actual disabled disposable-task transaction; live tray remains unchanged",
+    "NextSafeAction": "Source-pin R9 Guardian successor and validate lease/rollback in shadow mode, retaining R7 and live release HOLD",
+    "Evidence": "Private X2 XML and receipts; draft PR exact reader; shadow source sample 515 seconds old",
     "state": "UX_ACCEPTANCE_UNPROVEN"
   },
   "nonclaims": [
