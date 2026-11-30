@@ -9,7 +9,7 @@ import sys
 import tempfile
 import unittest
 
-from CoWaveDiversityR0 import choose, distance, axes_for, PROFILES
+from CoWaveDiversityR0 import choose, distance, axes_for, digest, PROFILES
 
 STAMP = '2026-11-09T21:23:40Z'
 
@@ -125,5 +125,258 @@ class Tests(unittest.TestCase):
         self.assertIn('semantic_fingerprint_sha256',p)
         self.assertGreaterEqual(len(p['semantic_fingerprint_sha256']),64)
         self.assertEqual(p['axes'],axes_for(p['front_id']))
+
+
+
+class ReentryTests(unittest.TestCase):
+    """Previously explored fronts are reconsidered only as explicit proposals."""
+
+    def baseline(self):
+        obj = fixture()
+        first = choose(obj, STAMP, limit=len(PROFILES))
+        self.assertEqual(len(first["proposals"]), len(PROFILES))
+        return obj, first
+
+    @staticmethod
+    def front(obj, fid):
+        return next(f for f in obj["fronts"] if f["id"] == fid)
+
+    def request(self, before, after, fid, kind, *, evidence=None):
+        old = next(p for p in before["proposals"] if p["front_id"] == fid)
+        return {
+            "front_id": fid,
+            "prior_proposal_id": old["proposal_id"],
+            "prior_source_sha256": before["source_sha256"],
+            "current_source_sha256": digest(after),
+            "change_kind": kind,
+            "evidence_ref": evidence or "sha256:" + "b" * 64,
+            "expected_information_gain": "Distinguish an actual changed state from noisy repetition.",
+            "counterexample": "A neutral observer measures no improvement after the change.",
+        }
+
+    def test_qualified_status_transition_proposes_only(self):
+        old, first = self.baseline()
+        fid = first["proposals"][-1]["front_id"]  # diversity-near control is allowed
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        request = self.request(first, updated, fid, "STATUS_CHANGED")
+        candidate = choose(updated, STAMP, limit=3, prior=first["proposals"],
+                           reentry_requests=[request])
+        self.assertEqual(len(candidate["proposals"]), 1)
+        row = candidate["proposals"][0]
+        self.assertEqual(row["front_id"], fid)
+        self.assertEqual(row["reentry_from_proposal_id"], request["prior_proposal_id"])
+        self.assertEqual(row["source_index_sha256"], digest(updated))
+        self.assertEqual(row["external_effect"], "NONE")
+        self.assertEqual(row["state"], "PROPOSED_ONLY")
+        self.assertIsNone(row["independent_readproof"])
+        self.assertEqual(candidate["receivers_acknowledged"], 0)
+        self.assertEqual(candidate["sessions_drained"], 0)
+
+    def test_changed_gate_needs_explicit_qualified_request(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["next_gate"] = "Measure new verified receiver effect"
+        silent = choose(updated, STAMP, limit=4, prior=first["proposals"])
+        self.assertEqual(silent["state"], "HOLD_NO_ADMISSIBLE_DISTINCT_WAVE")
+        request = self.request(first, updated, fid, "NEXT_GATE_CHANGED")
+        allowed = choose(updated, STAMP, limit=4, prior=first["proposals"],
+                         reentry_requests=[request])
+        self.assertEqual([p["front_id"] for p in allowed["proposals"]], [fid])
+        self.assertEqual(allowed["reentry_proposals"], [fid])
+
+    def test_unchanged_source_never_reenters(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        req = self.request(first, old, fid, "STATUS_CHANGED")
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_CURRENTNESS"):
+            choose(old, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_other_front_change_cannot_fake_target_delta(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        other = first["proposals"][1]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, other)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_NO_MATERIAL_DELTA"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_cosmetic_gate_rewording_is_not_new_work(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["next_gate"] = "  VERIFY    A SOURCE-BOUND USEFUL RECEIVER EFFECT   "
+        req = self.request(first, updated, fid, "NEXT_GATE_CHANGED")
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_NO_MATERIAL_DELTA"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_stale_source_identity_denied(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        req["current_source_sha256"] = "a" * 64
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_CURRENTNESS"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_prior_proposal_id_is_binding_not_a_free_label(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        req["prior_proposal_id"] = "fake-other-work"
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_HISTORY_BINDING"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_legacy_unbound_history_cannot_gain_new_authority(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        legacy = [dict(p) for p in first["proposals"]]
+        for row in legacy:
+            row.pop("source_index_sha256", None)
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_HISTORY_UNBOUND"):
+            choose(updated, STAMP, prior=legacy, reentry_requests=[req])
+
+    def test_source_blob_change_requires_exact_current_blob_pointer(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        self.front(old, fid)["wave_profile"] = {"source_blob_sha1": "a" * 40}
+        base = choose(old, STAMP, limit=len(PROFILES))
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["wave_profile"]["source_blob_sha1"] = "b" * 40
+        req = self.request(base, updated, fid, "SOURCE_PIN_CHANGED",
+                           evidence="gitblob:" + "b" * 40)
+        plan = choose(updated, STAMP, prior=base["proposals"],
+                      reentry_requests=[req])
+        self.assertEqual(plan["reentry_proposals"], [fid])
+        req["evidence_ref"] = "gitblob:" + "c" * 40
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_PIN_EVIDENCE_MISMATCH"):
+            choose(updated, STAMP, prior=base["proposals"], reentry_requests=[req])
+
+    def test_unknown_front_and_duplicate_request_hold(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        with self.assertRaisesRegex(ValueError, "HOLD_DUPLICATE_REENTRY"):
+            choose(updated, STAMP, prior=first["proposals"],
+                   reentry_requests=[req, dict(req)])
+        fake = dict(req, front_id="nonexistent-unknown-front")
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_FRONT"):
+            choose(updated, STAMP, prior=first["proposals"],
+                   reentry_requests=[fake])
+
+    def test_invalid_evidence_or_unfalsifiable_fitness_holds(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        req["evidence_ref"] = "personal-claim"
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_EVIDENCE_REF"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        req["counterexample"] = "none"
+        with self.assertRaisesRegex(ValueError, "HOLD_REENTRY_FITNESS_CLAIM"):
+            choose(updated, STAMP, prior=first["proposals"], reentry_requests=[req])
+
+    def test_next_cycle_requires_another_real_change(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED")
+        second = choose(updated, STAMP, limit=1, prior=first["proposals"],
+                        reentry_requests=[req])
+        history = first["proposals"] + second["proposals"]
+        quiet = choose(updated, STAMP, limit=1, prior=history)
+        self.assertEqual(quiet["state"], "HOLD_NO_ADMISSIBLE_DISTINCT_WAVE")
+        improved = copy.deepcopy(updated)
+        self.front(improved, fid)["next_gate"] = "Run independent receiver challenge after source change"
+        third_req = self.request(second, improved, fid, "NEXT_GATE_CHANGED")
+        third = choose(improved, STAMP, limit=1, prior=history,
+                       reentry_requests=[third_req])
+        self.assertEqual(third["reentry_proposals"], [fid])
+        self.assertEqual(third["proposals"][0]["external_effect"], "NONE")
+
+    def test_reentry_does_not_change_public_approval_scope(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        req = self.request(first, updated, fid, "STATUS_CHANGED",
+                           evidence="receipt:synthetic-public-source-only")
+        plan = choose(updated, STAMP, prior=first["proposals"],
+                      reentry_requests=[req])
+        self.assertFalse(plan["single_actuator_elected"])
+        self.assertEqual(plan["effects_performed"], 0)
+        self.assertEqual(plan["receivers_acknowledged"], 0)
+        self.assertIsNone(plan["proposals"][0]["independent_readproof"])
+        self.assertEqual(plan["proposals"][0]["reentry_evidence_ref_asserted"],
+                         "receipt:synthetic-public-source-only")
+
+
+    def test_cli_reentry_is_bounded_read_only_and_no_clobber(self):
+        old, first = self.baseline()
+        fid = first["proposals"][0]["front_id"]
+        updated = copy.deepcopy(old)
+        self.front(updated, fid)["status"] = "source_committed"
+        request = self.request(first, updated, fid, "STATUS_CHANGED")
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            source = folder/"index.json"
+            history = folder/"previous.json"
+            changes = folder/"reentries.json"
+            output = folder/"plan.json"
+            source.write_text(json.dumps(updated), encoding="utf-8")
+            history.write_text(json.dumps(first), encoding="utf-8")
+            changes.write_text(json.dumps([request]), encoding="utf-8")
+            cmd = [sys.executable, str(Path(__file__).with_name("CoWaveDiversityR0.py")),
+                   "--index", str(source), "--as-of", STAMP,
+                   "--prior", str(history), "--reentry-requests", str(changes),
+                   "--output", str(output)]
+            first_run = subprocess.run(cmd, capture_output=True, text=True, timeout=8)
+            self.assertEqual(first_run.returncode, 0, first_run.stderr)
+            actual = json.loads(output.read_text(encoding="utf-8"))
+            self.assertEqual(actual["reentry_proposals"], [fid])
+            self.assertEqual(actual["effects_performed"], 0)
+            before = output.read_bytes()
+            repeat = subprocess.run(cmd, capture_output=True, text=True, timeout=8)
+            self.assertNotEqual(repeat.returncode, 0)
+            self.assertEqual(output.read_bytes(), before)
+
+    def test_cli_rejects_wrong_typed_prior(self):
+        old, first = self.baseline()
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            source = folder/"index.json"
+            prior = folder/"prior.json"
+            output = folder/"candidate.json"
+            source.write_text(json.dumps(old), encoding="utf-8")
+            prior.write_text(json.dumps({"schema":"INVENTED",
+                                         "proposals":first["proposals"]}),encoding="utf-8")
+            cmd = [sys.executable,str(Path(__file__).with_name("CoWaveDiversityR0.py")),
+                   "--index",str(source),"--as-of",STAMP,
+                   "--prior",str(prior),"--output",str(output)]
+            proc = subprocess.run(cmd,capture_output=True,text=True,timeout=8)
+            self.assertNotEqual(proc.returncode,0)
+            self.assertIn("HOLD_PRIOR_PLAN_SCHEMA",proc.stderr)
+            self.assertFalse(output.exists())
+
+    def test_old_source_identity_cannot_be_relabelled(self):
+        old, first = self.baseline()
+        prior = [dict(row) for row in first["proposals"]]
+        prior[0]["source_index_sha256"] = "c"*64
+        with self.assertRaisesRegex(ValueError, "HOLD_PRIOR_SOURCE_IDENTITY"):
+            choose(old, STAMP, prior=prior)
+
 
 if __name__=='__main__':unittest.main(verbosity=2)
