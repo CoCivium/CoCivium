@@ -31,6 +31,8 @@ KINDS = {
     "RECEIVER_STATE": "RECEIVER_OBSERVER",
     "POPUP_OBSERVATION": "LOCAL_OS_OBSERVER",
     "SENSOR_MOTION_METADATA": "CONSENTED_SENSOR_METADATA",
+    "CAMERA_GESTURE_METADATA": "CONSENTED_SENSOR_METADATA",
+    "REAR_ZONE_MOTION_METADATA": "CONSENTED_SENSOR_METADATA",
 }
 PRIVACY_CLASSES = {"PUBLIC_SAFE_SYNTHETIC", "LOCAL_PRIVATE_METADATA", "REDACTED_METADATA"}
 CODES = {
@@ -38,7 +40,8 @@ CODES = {
     "POPUP_INTERRUPTION", "INPUT_ACTIVE", "INPUT_IDLE",
     "RENDER_CHANGED", "RENDER_ALIVE", "PROCESS_PRESENT",
     "PROCESS_MISSING", "RECEIVER_ACK", "RECEIVER_HELD",
-    "MOTION_DETECTED", "UNKNOWN"
+    "MOTION_DETECTED", "GESTURE_LEAN_BACK", "USER_REPORTED_SATISFACTION",
+    "REAR_ZONE_ACTIVITY", "UNKNOWN"
 }
 IDENTIFIER = re.compile(r"^[A-Za-z0-9_.-]{1,64}$")
 HEX256 = re.compile(r"^[a-f0-9]{64}$")
@@ -118,6 +121,22 @@ def _policy(policy: dict) -> dict:
         raise ValueError("NEVER_OVERRIDE_PHYSICAL_SHUTTER")
     if policy.get("reactivate_after_explicit_stop") is True:
         raise ValueError("STOP_IS_FINAL_WITHOUT_NEW_OPT_IN")
+    # Watching behind a participant is a distinct optional purpose, not a
+    # generic permission to identify people, follow them or raise alarms.
+    rear_zone = policy.get("rear_zone_alerts", "OFF")
+    if rear_zone not in {"OFF", "OPT_IN_REVIEW_CANDIDATE"}:
+        raise ValueError("UNKNOWN_REAR_ZONE_MODE")
+    if rear_zone == "OPT_IN_REVIEW_CANDIDATE":
+        if not all((
+            policy.get("camera") == "CONSENTED_SESSION",
+            policy.get("rear_zone_user_opt_in") is True,
+            policy.get("rear_zone_calibrated") is True,
+            policy.get("rear_zone_quiet_notifications") is True,
+            policy.get("no_auto_emergency_contact") is True,
+            policy.get("rear_zone_visible_pause") is True,
+            policy.get("others_consent_confirmed") is True,
+        )):
+            raise ValueError("REAR_ZONE_REQUIRES_SEPARATE_CONSENT_AND_CALIBRATION")
     return {
         "keyboard_mouse": "ACTIVE_UNINTERRUPTED",
         "key_contents_collected": False,
@@ -137,6 +156,9 @@ def _policy(policy: dict) -> dict:
         "video_ring_600s_installed": False,
         "live_safety_latch_activated": False,
         "post_stop_reactivation_authorized": False,
+        "rear_zone_alerts": rear_zone,
+        "actual_safety_alerts_sent": 0,
+        "safety_guarantee_proven": False,
     }
 
 
@@ -173,9 +195,19 @@ def assess(packet: dict) -> dict:
             or e["incident_code"] != "MOTION_DETECTED"
         ):
             raise ValueError("MOTION_OBSERVER_NOT_CONSENT_QUALIFIED")
+        if e["kind"] == "CAMERA_GESTURE_METADATA" and (
+            policy["capture_modes"]["camera"] != "CONSENTED_SESSION"
+            or e["incident_code"] != "GESTURE_LEAN_BACK"
+        ):
+            raise ValueError("GESTURE_REQUIRES_CONSENTED_CAMERA_METADATA")
+        if e["kind"] == "REAR_ZONE_MOTION_METADATA" and (
+            policy["rear_zone_alerts"] != "OPT_IN_REVIEW_CANDIDATE"
+            or e["incident_code"] != "REAR_ZONE_ACTIVITY"
+        ):
+            raise ValueError("REAR_ZONE_REQUIRES_ADMITTED_OPTION")
         if e["kind"] == "HUMAN_WITNESS" and e["incident_code"] not in {
             "RENDER_FROZEN", "REFRESH_RESTORED", "UI_UNRESPONSIVE",
-            "POPUP_INTERRUPTION", "UNKNOWN"
+            "POPUP_INTERRUPTION", "USER_REPORTED_SATISFACTION", "UNKNOWN"
         }:
             raise ValueError("HUMAN_REPORT_CODE_MISMATCH")
         time = utc(e["observed_at"])
@@ -214,6 +246,22 @@ def assess(packet: dict) -> dict:
         and h["episode_ref"] == m["episode_ref"]
         and abs((utc(h["observed_at"]) - utc(m["observed_at"])).total_seconds()) <= 120
         for h in human_candidates for m in machine_candidates
+    )
+    # A user-described gesture meaning is not a universal psychological
+    # classifier. Matching labels and episodes only yields a candidate link.
+    reported_satisfaction = [
+        e for e in kept if e["kind"] == "HUMAN_WITNESS"
+        and e["incident_code"] == "USER_REPORTED_SATISFACTION"
+    ]
+    observed_gesture = [
+        e for e in kept if e["kind"] == "CAMERA_GESTURE_METADATA"
+        and e["incident_code"] == "GESTURE_LEAN_BACK"
+    ]
+    personalized_pair_candidate = any(
+        h["surface_ref"] == m["surface_ref"]
+        and h["episode_ref"] == m["episode_ref"]
+        and abs((utc(h["observed_at"]) - utc(m["observed_at"])).total_seconds()) <= 120
+        for h in reported_satisfaction for m in observed_gesture
     )
     if has_reported_freeze and has_correlated_machine_alert:
         state = "DECLARED_MULTISOURCE_INCIDENT_NOT_AUTHENTICATED_OR_CAUSAL"
@@ -267,6 +315,22 @@ def assess(packet: dict) -> dict:
             "separate_machine_alert_present": has_correlated_machine_alert,
             "face_presence_identity_proven": False,
         },
+        "participant_feedback": {
+            "reported_satisfaction_count": len(reported_satisfaction),
+            "consented_camera_lean_back_count": len(observed_gesture),
+            "declared_same_episode_gesture_report_candidate": personalized_pair_candidate,
+            "automatic_happiness_or_thought_detection": False,
+            "new_biometric_or_psychological_model_trained": False,
+            "observer_identity_authenticated": False,
+        },
+        "rear_zone_safety": {
+            "candidate_motion_events": counts["REAR_ZONE_MOTION_METADATA"],
+            "alerts_sent": 0,
+            "person_identity_detected": False,
+            "danger_or_intent_detected": False,
+            "physical_safety_guaranteed": False,
+            "scope": "SYNTHETIC_CANDIDATE_ONLY",
+        },
         "policy": policy,
         "events": public_projection,
         "effect": "NONE",
@@ -284,6 +348,10 @@ def assess(packet: dict) -> dict:
             "OPT_IN_POLICY_NE_VERIFIED_OS_CONSENT",
             "SAFETY_LATCH_CANDIDATE_NE_LIVE_VIDEO_RING",
             "STOP_NE_AUTOMATIC_RESTART",
+            "GESTURE_NE_EMOTION_OR_THOUGHT",
+            "PERSONAL_GESTURE_NE_GENERAL_POPULATION_CLASSIFIER",
+            "REAR_MOTION_NE_THREAT_OR_INTENT",
+            "ALERT_CANDIDATE_NE_SAFETY_GUARANTEE",
             "POLICY_ASSERTION_NE_DEVICE_CONSENT",
             "SYNTHETIC_RING_NE_REAL_SCREEN_MOVIE",
             "LOCAL_DIGEST_NE_INDEPENDENT_TAMPER_PROOF",
