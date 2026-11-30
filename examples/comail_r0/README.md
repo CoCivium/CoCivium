@@ -156,3 +156,11 @@ For unsolicited `CONTEXTUAL` recognition in an `ONGOING` relationship, require `
 The original 15 synthetic recognition checks were updated where their accepted metadata now needs a fresh event, and eight additional negative/positive tests were added for event absence, repeated event, rephrased biography, malformed types, and quiet messages. Exact-head CI is a separate gate.
 
 `NEW_LABEL_NE_NEW_EVENT | REVIEWER_ASSERTION_NE_SOURCE_READPROOF | ORDINARY_CREDIT_NE_COMPLIMENT | APPROVAL_NE_SEND`.
+
+## Composed CI proof scope | 2026-11-30 | review-only branch
+
+This **temporary source-only composition** is derived from CoNav/CoMail donor recovery [PR #514](https://github.com/CoCivium/CoCivium/pull/514), exact source head `8f76504901805eaca93142a12d93b95e4d975160`. It layers the unchanged CoRecognition stage engine, unit tests, and independent CoMail CI job from [PR #512](https://github.com/CoCivium/CoCivium/pull/512), exact source head `6e4695ee2c6a7460d864588a1659afd133c117c2`. The two additive README histories are retained verbatim. The composed branch is **not a new authoritative implementation, merge, or public release**, and neither parent PR is superseded.
+
+**Acceptance target:** existing CoNav source-currentness checks and the exact-source CoMail donor/generation check remain enabled; existing fixed historical email/resource data and no-send semantics remain unchanged; the 178-case CoMail/CoLUE regression suite including the two-message no-repeated-praise chronology must pass, including neutral no-praise compatibility and real-account authority holds. This validation does not imply actual sender permission, domain deployment, recipient response, external ACK or human UX acceptance. Source history remains in Git; final adoption needs review of both parent PRs and an elected merged baseline.
+
+`COMPOSED_BRANCH_NE_MERGED_PRODUCT | REVIEW_TEST_NE_HUMAN_RECEPTION | PASS_ALL_WORKFLOWS_NE_EXTERNAL_ACK`.
