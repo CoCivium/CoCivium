@@ -1,0 +1,89 @@
+{
+ "schema": "CoSites.ResizeTextProbe.R0",
+ "tool": "resize_text_r0.cjs",
+ "wcag": [
+  "1.4.4 Resize Text",
+  "1.4.10 Reflow"
+ ],
+ "playwright_core": "1.56.0",
+ "browser_version": "153.0.8010.12",
+ "injected_remedy_css": "body{font-size:1.0625rem;overflow-wrap:break-word;hyphens:auto} main *{min-width:0}",
+ "sites": [
+  {
+   "label": "CoPolitic-minimal",
+   "file_sha256": "7cc95dad293b3e139b4862cc7d2ec9ddb0b4ac7ac78c8b9405ad0241e71191ba",
+   "git_blob_sha1": "6ed84daac0c43d9edadd57596247a5494e4f6aba",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 34,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 34,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 34,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 34,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [],
+   "text_scaled": true
+  }
+ ],
+ "state": "NO_RESIZE_TEXT_FINDINGS_AUTOMATED_ONLY",
+ "nonclaims": [
+  "not a WCAG conformance claim",
+  "headless Chromium only",
+  "no screen reader or real device",
+  "not hosted-site evidence"
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "schema": "CoSites.ResizeTextProbe.R0",
+ "tool": "resize_text_r0.cjs",
+ "wcag": [
+  "1.4.4 Resize Text",
+  "1.4.10 Reflow"
+ ],
+ "playwright_core": "1.56.0",
+ "browser_version": "153.0.8010.12",
+ "injected_remedy_css": null,
+ "sites": [
+  {
+   "label": "CoCivium-W01",
+   "file_sha256": "4c26b22c5ea6f19a04cf13a54a495a3b06108f76bb8e2372001da2afc9833137",
+   "git_blob_sha1": "c49e024f3f48525c110f89d2b37d345082876698",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 186,
+     "body_text_px": 18,
+     "wide_elements": [
+      "main",
+      "h1"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 186,
+     "body_text_px": 18,
+     "wide_elements": [
+      "main",
+      "h1"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 186px; wide main,h1; clipped -",
+    "reflow320/root200: overflow 186px; wide main,h1; clipped -",
+    "browser text-size setting did not double body text (px-locked font sizes?)"
+   ],
+   "text_scaled": false
+  },
+  {
+   "label": "CoCivium-W01-r2",
+   "file_sha256": "35d09f0b9e616d90705db3ccc7418968fe5bf46872416f268704617cb5cc26e5",
+   "git_blob_sha1": "c1e066d39d7c0a5edfbe7f1a64f1c8e1a916f082",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 148,
+     "body_text_px": 18,
+     "wide_elements": [
+      "main",
+      "h1"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 148,
+     "body_text_px": 18,
+     "wide_elements": [
+      "main",
+      "h1"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 18,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 148px; wide main,h1; clipped -",
+    "reflow320/root200: overflow 148px; wide main,h1; clipped -",
+    "browser text-size setting did not double body text (px-locked font sizes?)"
+   ],
+   "text_scaled": false
+  },
+  {
+   "label": "InSeed-hotfix",
+   "file_sha256": "aa2d18a12b16dac3f989261b86ec80eb70456f0393d8f38e5a24fe8f8dc5f98d",
+   "git_blob_sha1": "86d9266ca2afd172fd3e0995654b3c48e58d8540",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": [
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 12,
+     "body_text_px": 16,
+     "wide_elements": [
+      "main#main",
+      "div.eyebrow",
+      "h1",
+      "p.lead",
+      "a.button.secondary",
+      "div.note",
+      "span.signal-note",
+      "section#work"
+     ],
+     "clipped_text_elements": [
+      "div.hero",
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 12,
+     "body_text_px": 16,
+     "wide_elements": [
+      "main#main",
+      "div.eyebrow",
+      "h1",
+      "p.lead",
+      "a.button.secondary",
+      "div.note",
+      "span.signal-note",
+      "section#work"
+     ],
+     "clipped_text_elements": [
+      "div.hero",
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 12px; wide main#main,div.eyebrow,h1,p.lead,a.button.secondary,div.note,span.signal-note,section#work; clipped div.hero,div.signal",
+    "reflow320/root200: overflow 12px; wide main#main,div.eyebrow,h1,p.lead,a.button.secondary,div.note,span.signal-note,section#work; clipped div.hero,div.signal",
+    "browser text-size setting did not double body text (px-locked font sizes?)"
+   ],
+   "text_scaled": false
+  },
+  {
+   "label": "InSeed-frontdoor-doc",
+   "file_sha256": "9298a1dcd55f6494fb3e489d98fd6f940a231e85c989631b125f48bb61938919",
+   "git_blob_sha1": "a0eda43e416820223f846fd19683581fa7aa4c69",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": [
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 12,
+     "body_text_px": 16,
+     "wide_elements": [
+      "main#main",
+      "div.eyebrow",
+      "h1",
+      "p.lead",
+      "a.button.secondary",
+      "div.note",
+      "span.signal-note",
+      "section#work"
+     ],
+     "clipped_text_elements": [
+      "div.hero",
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 12,
+     "body_text_px": 16,
+     "wide_elements": [
+      "main#main",
+      "div.eyebrow",
+      "h1",
+      "p.lead",
+      "a.button.secondary",
+      "div.note",
+      "span.signal-note",
+      "section#work"
+     ],
+     "clipped_text_elements": [
+      "div.hero",
+      "div.signal"
+     ]
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 12px; wide main#main,div.eyebrow,h1,p.lead,a.button.secondary,div.note,span.signal-note,section#work; clipped div.hero,div.signal",
+    "reflow320/root200: overflow 12px; wide main#main,div.eyebrow,h1,p.lead,a.button.secondary,div.note,span.signal-note,section#work; clipped div.hero,div.signal",
+    "browser text-size setting did not double body text (px-locked font sizes?)"
+   ],
+   "text_scaled": false
+  },
+  {
+   "label": "CoPolitic-r2",
+   "file_sha256": "df2f71f77d1cd6a0999a5f37fa620053958e7fc70fbdfde1d800417bc1b046b3",
+   "git_blob_sha1": "b00ad82d8df0826a26b2ae313c35361509159e34",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 47,
+     "body_text_px": 32,
+     "wide_elements": [
+      "main#main.wrap",
+      "div.hero",
+      "h1",
+      "section#pattern",
+      "strong",
+      "span",
+      "p"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 47,
+     "body_text_px": 32,
+     "wide_elements": [
+      "main#main.wrap",
+      "div.hero",
+      "h1",
+      "section#pattern",
+      "strong",
+      "span",
+      "p"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 16,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 32,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 32,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 47px; wide main#main.wrap,div.hero,h1,section#pattern,strong,span,p; clipped -",
+    "reflow320/root200: overflow 47px; wide main#main.wrap,div.hero,h1,section#pattern,strong,span,p; clipped -"
+   ],
+   "text_scaled": true
+  },
+  {
+   "label": "CoPolitic-minimal",
+   "file_sha256": "7cc95dad293b3e139b4862cc7d2ec9ddb0b4ac7ac78c8b9405ad0241e71191ba",
+   "git_blob_sha1": "6ed84daac0c43d9edadd57596247a5494e4f6aba",
+   "results": [
+    {
+     "viewport": "reflow320",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 43,
+     "body_text_px": 17,
+     "wide_elements": [
+      "main#main",
+      "section.hero.wrap",
+      "p.eyebrow",
+      "h1",
+      "p.lead",
+      "div.actions",
+      "p.small",
+      "h2"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "reflow320",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 320,
+     "overflow_x_px": 43,
+     "body_text_px": 17,
+     "wide_elements": [
+      "main#main",
+      "section.hero.wrap",
+      "p.eyebrow",
+      "h1",
+      "p.lead",
+      "div.actions",
+      "p.small",
+      "h2"
+     ],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "base",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "browser",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    },
+    {
+     "viewport": "desktop1280",
+     "mode": "root200",
+     "blocked_requests": 0,
+     "viewport_width": 1280,
+     "overflow_x_px": 0,
+     "body_text_px": 17,
+     "wide_elements": [],
+     "clipped_text_elements": []
+    }
+   ],
+   "findings": [
+    "reflow320/browser: overflow 43px; wide main#main,section.hero.wrap,p.eyebrow,h1,p.lead,div.actions,p.small,h2; clipped -",
+    "reflow320/root200: overflow 43px; wide main#main,section.hero.wrap,p.eyebrow,h1,p.lead,div.actions,p.small,h2; clipped -",
+    "browser text-size setting did not double body text (px-locked font sizes?)"
+   ],
+   "text_scaled": false
+  }
+ ],
+ "state": "FINDINGS",
+ "nonclaims": [
+  "not a WCAG conformance claim",
+  "headless Chromium only",
+  "no screen reader or real device",
+  "not hosted-site evidence"
+ ]
+}
