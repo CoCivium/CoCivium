@@ -10,6 +10,7 @@ on:
       - "schemas/coevo-delta-v0.1.schema.json"
       - "schemas/coevo-delta-v0.2-union-candidate.schema.json"
       - "scripts/validate_coevo_convergence_r0.py"
+      - "scripts/test_coevo_historical_intake_r0.py"
       - ".github/workflows/validate-coevo-convergence-r0.yml"
   workflow_dispatch:
 
@@ -26,6 +27,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Verify exact historic source classification and negative controls
+        run: python -m unittest -v scripts.test_coevo_historical_intake_r0
       - name: Validate convergence schema union and intake election
         run: python scripts/validate_coevo_convergence_r0.py
 
