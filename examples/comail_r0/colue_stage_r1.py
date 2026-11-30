@@ -94,6 +94,8 @@ RECOGNITION_FIELDS = {
     "new_milestone_verified", "personal_claims_reviewed",
 }
 
+RECOGNITION_OPTIONAL_FIELDS = {"new_event_ref", "new_event_verified", "recognition_focus"}
+
 
 def recognition_hold(meta: Any) -> str | None:
     """Check explicitly supplied relationship-history evidence, never infer praise.
@@ -104,12 +106,15 @@ def recognition_hold(meta: Any) -> str | None:
     """
     if meta is None:
         return None  # Historical packets remain no-praise compatible.
-    if not isinstance(meta, dict) or set(meta) != RECOGNITION_FIELDS:
+    if (not isinstance(meta, dict) or not RECOGNITION_FIELDS.issubset(meta)
+            or not set(meta).issubset(RECOGNITION_FIELDS | RECOGNITION_OPTIONAL_FIELDS)):
         raise ValueError("HOLD_RECOGNITION_SCHEMA")
     for flag in ("history_verified", "recipient_declines_recognition",
                  "new_milestone_verified", "personal_claims_reviewed"):
         if type(meta[flag]) is not bool:
             raise ValueError("HOLD_RECOGNITION_FLAG")
+    if "new_event_verified" in meta and type(meta["new_event_verified"]) is not bool:
+        raise ValueError("HOLD_RECOGNITION_FLAG")
     stage = meta["relationship_stage"]
     kind = meta["recognition_kind"]
     if stage not in ("INTRODUCTION", "ONGOING", "UNKNOWN"):
@@ -126,6 +131,12 @@ def recognition_hold(meta: Any) -> str | None:
            for ref in previous) or len(set(previous)) != len(previous):
         raise ValueError("HOLD_RECOGNITION_HISTORY_SCHEMA")
 
+    new_event_ref = meta.get("new_event_ref")
+    if new_event_ref is not None:
+        _id(new_event_ref)
+    focus = meta.get("recognition_focus")
+    if focus is not None and focus not in ("BIOGRAPHICAL", "CONTRIBUTION", "MILESTONE"):
+        raise ValueError("HOLD_RECOGNITION_FOCUS")
     if kind == "NONE":
         return None
     if meta["recipient_declines_recognition"]:
@@ -142,10 +153,24 @@ def recognition_hold(meta: Any) -> str | None:
         return "HOLD_UNVERIFIED_PERSONAL_PRAISE"
     if kind == "SPECIFIC_INTRO" and (stage != "INTRODUCTION" or previous):
         return "HOLD_INTRO_RECOGNITION_REPLAY"
-    if kind == "CONTEXTUAL" and stage != "ONGOING":
-        return "HOLD_RECOGNITION_CONTEXT_MISMATCH"
-    if kind == "NEW_MILESTONE" and not meta["new_milestone_verified"]:
-        return "HOLD_UNVERIFIED_MILESTONE"
+    if kind == "CONTEXTUAL":
+        if stage != "ONGOING":
+            return "HOLD_RECOGNITION_CONTEXT_MISMATCH"
+        if focus == "BIOGRAPHICAL":
+            return "HOLD_REPEAT_BIOGRAPHICAL_PRAISE_AFTER_INTRO"
+        if focus != "CONTRIBUTION":
+            return "HOLD_UNCLASSIFIED_ONGOING_RECOGNITION"
+        if not new_event_ref or not meta.get("new_event_verified", False):
+            return "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT"
+        if new_event_ref in previous:
+            return "HOLD_REPEATED_RECOGNITION"
+    if kind == "NEW_MILESTONE":
+        if not meta["new_milestone_verified"]:
+            return "HOLD_UNVERIFIED_MILESTONE"
+        if focus != "MILESTONE" or not new_event_ref or not meta.get("new_event_verified", False):
+            return "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT"
+        if new_event_ref in previous:
+            return "HOLD_REPEATED_RECOGNITION"
     return None
 
 
