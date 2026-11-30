@@ -1,0 +1,31 @@
+{
+  "CoEx": "NOT_PROVEN",
+  "R7_observed_utc": "2026-11-30T16:27:24.5813041+00:00",
+  "actual_menu_clicks": 0,
+  "candidate_running_process_count": 0,
+  "custody_manifest_sha256": "3aa0ba03e88bde8c3bdfa4696d618b1fe2e7a107dbf30af4b1aaaf62ae05147b",
+  "external_sends": 0,
+  "github_review": "PENDING",
+  "guardian_observed_utc": "2026-11-30T16:27:02.5848221+00:00",
+  "hosted_provider_ack": false,
+  "live_owner_mutated": false,
+  "menu_deployed": false,
+  "native_R7_pid": 59440,
+  "new_schedulers": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "LOCAL_SOURCE_READPROOF_NE_ACTUAL_NATIVE_MENU",
+    "ROLLING_SOURCE_NE_IMMUTABLE"
+  ],
+  "objects_checked": 6,
+  "observed_utc": "2026-11-30T16:27:33.392619+00:00",
+  "receiver": "SEPARATE_X2_PYTHON_PROCESS",
+  "schema": "CoCivium.CoSingleTray.MenuAdapterR1.IndependentLocalReceiver",
+  "state": "PASS_SEPARATE_PROCESS_EXACT_LOCAL_CANDIDATE_PICKUP",
+  "total_tests": 34
+}
