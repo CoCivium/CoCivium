@@ -229,6 +229,9 @@ class RecognitionTests(unittest.TestCase):
         p["recognition"] = meta
         self.assertEqual(colue.assess(p)["state"], "HOLD_RECOGNITION_CONTEXT_MISMATCH")
         meta["relationship_stage"] = "ONGOING"
+        self.assertEqual(colue.assess(p)["state"], "HOLD_UNCLASSIFIED_ONGOING_RECOGNITION")
+        meta.update(recognition_focus="CONTRIBUTION", new_event_ref="fresh-contribution-02",
+                    new_event_verified=True)
         self.assertEqual(colue.assess(p)["state"], "PREFLIGHT_PASS_NO_SEND")
 
     def test_new_milestone_requires_distinct_verification(self):
@@ -238,6 +241,9 @@ class RecognitionTests(unittest.TestCase):
         p["recognition"] = meta
         self.assertEqual(colue.assess(p)["state"], "HOLD_UNVERIFIED_MILESTONE")
         meta["new_milestone_verified"] = True
+        self.assertEqual(colue.assess(p)["state"], "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT")
+        meta.update(recognition_focus="MILESTONE", new_event_ref="fresh-milestone-03",
+                    new_event_verified=True)
         self.assertEqual(colue.assess(p)["state"], "PREFLIGHT_PASS_NO_SEND")
 
     def test_declined_recognition_blocks_even_with_new_milestone(self):
@@ -297,11 +303,15 @@ class RecognitionTests(unittest.TestCase):
         meta["previous_recognition_refs"] = ["historical-private-source"]
         meta["relationship_stage"] = "ONGOING"
         meta["recognition_kind"] = "CONTEXTUAL"
+        meta.update(recognition_focus="CONTRIBUTION",
+                    new_event_ref="private-new-event-not-to-be-projected",
+                    new_event_verified=True)
         p["recognition"] = meta
         r = colue.assess(p)
         self.assertEqual(r["state"], "PREFLIGHT_PASS_NO_SEND")
         self.assertNotIn("private-source-pointer", str(r))
         self.assertNotIn("historical-private-source", str(r))
+        self.assertNotIn("private-new-event-not-to-be-projected", str(r))
         self.assertNotIn("fictional-recipient", str(r))
 
     def test_stop_and_identity_holds_precede_recognition(self):
@@ -313,6 +323,76 @@ class RecognitionTests(unittest.TestCase):
         p["opt_out"] = False
         p["connected_mailbox_id"] = "wrong-mailbox"
         self.assertEqual(colue.assess(p)["state"], "HOLD_WRONG_MAILBOX")
+
+    def test_ongoing_unsourced_contextual_praise_holds(self):
+        p = packet(); meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="CONTEXTUAL",
+                    recognition_focus="CONTRIBUTION")
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"],
+                         "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT")
+
+    def test_unreviewed_event_claim_is_not_a_new_reason(self):
+        p = packet(); meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="CONTEXTUAL",
+                    recognition_focus="CONTRIBUTION", new_event_ref="claimed-new-1",
+                    new_event_verified=False)
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"],
+                         "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT")
+
+    def test_old_biography_rephrased_with_new_basis_still_holds(self):
+        p = packet(); meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="CONTEXTUAL",
+                    recognition_focus="BIOGRAPHICAL", basis_ref="old-work-new-words",
+                    previous_recognition_refs=["old-work-intro"],
+                    new_event_ref="new-looking-label", new_event_verified=True)
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"],
+                         "HOLD_REPEAT_BIOGRAPHICAL_PRAISE_AFTER_INTRO")
+
+    def test_same_event_cannot_be_reintroduced_under_new_basis_key(self):
+        p = packet(); meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="CONTEXTUAL",
+                    recognition_focus="CONTRIBUTION", basis_ref="new-prose",
+                    previous_recognition_refs=["same-event-17"],
+                    new_event_ref="same-event-17", new_event_verified=True)
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_REPEATED_RECOGNITION")
+
+    def test_milestone_event_must_be_new_not_only_claimed_verified(self):
+        p = packet(); meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="NEW_MILESTONE",
+                    new_milestone_verified=True, recognition_focus="MILESTONE",
+                    new_event_ref="milestone-already-said",
+                    previous_recognition_refs=["milestone-already-said"],
+                    new_event_verified=True)
+        p["recognition"] = meta
+        self.assertEqual(colue.assess(p)["state"], "HOLD_REPEATED_RECOGNITION")
+
+    def test_new_event_flag_string_fails_closed(self):
+        p = packet(); meta = self.base()
+        meta["new_event_verified"] = "true"
+        p["recognition"] = meta
+        with self.assertRaisesRegex(ValueError, "HOLD_RECOGNITION_FLAG"):
+            colue.assess(p)
+
+    def test_unknown_recognition_focus_fails_closed(self):
+        p = packet(); meta = self.base()
+        meta["recognition_focus"] = "CHARM"
+        p["recognition"] = meta
+        with self.assertRaisesRegex(ValueError, "HOLD_RECOGNITION_FOCUS"):
+            colue.assess(p)
+
+    def test_neutral_packet_has_no_new_fields_or_send_side_effect(self):
+        p = packet()
+        p["recognition"] = dict(self.base(),
+                                recognition_kind="NONE", new_event_verified=False,
+                                recognition_focus=None, new_event_ref=None)
+        result = colue.assess(p)
+        self.assertEqual(result["state"], "PREFLIGHT_PASS_NO_SEND")
+        self.assertEqual(result["effect"], "NONE")
+        self.assertFalse(result["authorized_send"])
 
 
 if __name__ == '__main__':
