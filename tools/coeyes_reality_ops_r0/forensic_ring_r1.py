@@ -95,6 +95,29 @@ def _policy(policy: dict) -> dict:
         raise ValueError("FACE_NOT_SOLE_AUTHENTICATION")
     if policy.get("expression_as_thought_reading") is True:
         raise ValueError("NO_THOUGHT_INFERENCE_FROM_FACE")
+    # No implied device/biometric consent from an occupation, role or past nod.
+    # A local always-ready health monitor is distinct from a video recorder.
+    latch = policy.get("safety_latch", "OFF")
+    if latch not in {"OFF", "OPT_IN_LOCAL_ROLLING"}:
+        raise ValueError("UNKNOWN_SAFETY_LATCH_MODE")
+    if latch == "OPT_IN_LOCAL_ROLLING":
+        required = (
+            policy.get("camera") == "CONSENTED_SESSION",
+            policy.get("safety_latch_opt_in") is True,
+            policy.get("purpose") == "LOCAL_FORENSIC_SAFETY",
+            policy.get("microphone") == "OFF",
+            policy.get("shutter_has_absolute_priority") is True,
+            policy.get("stop_disables_capture") is True,
+            policy.get("no_background_reactivation_after_stop") is True,
+            policy.get("camera_device_selected_by_participant") is True,
+            policy.get("recording_notifies_bystanders") is True,
+        )
+        if not all(required):
+            raise ValueError("SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT")
+    if policy.get("automatic_reopen_closed_shutter") is True:
+        raise ValueError("NEVER_OVERRIDE_PHYSICAL_SHUTTER")
+    if policy.get("reactivate_after_explicit_stop") is True:
+        raise ValueError("STOP_IS_FINAL_WITHOUT_NEW_OPT_IN")
     return {
         "keyboard_mouse": "ACTIVE_UNINTERRUPTED",
         "key_contents_collected": False,
@@ -106,6 +129,14 @@ def _policy(policy: dict) -> dict:
         "motion_ready_requires_live_camera_processing": True,
         "facial_identity_verification": "NOT_PERFORMED",
         "expression_thought_inference": "DISABLED",
+        "safety_latch": latch,
+        "camera_privacy_shutter_state": "UNOBSERVED_HARDWARE_STATE",
+        "camera_microphone_controls_independent": True,
+        "physical_shutter_blocks_only_ITS_CAMERA_LENS": True,
+        "camera_source_identity_authenticated": False,
+        "video_ring_600s_installed": False,
+        "live_safety_latch_activated": False,
+        "post_stop_reactivation_authorized": False,
     }
 
 
@@ -248,6 +279,11 @@ def assess(packet: dict) -> dict:
             "FACE_RECORDING_NE_SECURE_IDENTITY_AUTH",
             "FACE_EXPRESSION_NE_THOUGHT_DECODING",
             "MOTION_TRIGGER_NE_CAMERA_OFF",
+            "HARDWARE_SHUTTER_NE_MICROPHONE_MUTE",
+            "SHUTTER_ONE_CAMERA_NE_ALL_CAMERAS_DISABLED",
+            "OPT_IN_POLICY_NE_VERIFIED_OS_CONSENT",
+            "SAFETY_LATCH_CANDIDATE_NE_LIVE_VIDEO_RING",
+            "STOP_NE_AUTOMATIC_RESTART",
             "POLICY_ASSERTION_NE_DEVICE_CONSENT",
             "SYNTHETIC_RING_NE_REAL_SCREEN_MOVIE",
             "LOCAL_DIGEST_NE_INDEPENDENT_TAMPER_PROOF",
