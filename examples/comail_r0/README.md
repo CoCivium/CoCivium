@@ -98,3 +98,29 @@ The existing [CoLiving/CoMail CI workflow](../../.github/workflows/co-living-med
 The process is recursive in *possible improvements*, not an unbounded stack of simultaneously running workers. Each cycle has version, budget, scope, independent challenges, measurable usefulness, rollback and a stopping condition. No new meaningful revision or qualified trigger means **QUIESCE**, not another draft. In CoSilo/CoSourceGraph, email, diagram, CoOrb projection and article retain typed links to the same evidence-bound WorkID, with private account identifiers and bodies excluded from public files.
 
 **Nonclaims:** `SOURCE_NE_SENT` | `EMAIL_EDITS_NE_PROGRESS` | `RECURSION_NE_UNLIMITED_AUTHORITY` | `HAS_HASH_NE_VERIFIED_PROVIDER_RECEIPT` | `OUTREACH_NE_CONSENT`.
+
+
+## Donor-currentness successor for CoLiving R0 | 2026-11-30
+
+Current CoPublication donor Git blob
+72c9bbc375296c14110701576785369dd20692d8 succeeds the
+previous 6c0a394f14a4aa02e76f4296383d19bd14abbfbb.
+The previous exact document is a byte-for-byte prefix of the current one;
+the appended section concerns CoMegaScroller resilience and explicitly
+disclaims a deployed multi-host publication network. The only change to the
+synthetic fixture is this source-contract pointer. The fixed-message hash,
+resource version IDs and content hashes, rights and no-send contract stay
+unchanged. Recompiled static output and receipt reflect the exact new source
+pointer; Git preserves the previous snapshot.
+
+The same HTML is indexed by CoNav retro media, whose exact pointer also
+requires requalification. This is source synchronization, not email delivery,
+consent, subscriber enrollment, live hosting, or receiver ACK. The strict
+donor check remains enabled and old/source-new hashes are explicit.
+
+The compiler now writes LF bytes deterministically on Windows and Linux,
+and its check mode compares raw UTF-8 bytes rather than newline-normalizing
+text. Two additional synthetic tests verify exactness and CRLF rejection.
+The Git blob of the resulting HTML is
+84c012175c54937d91c2494261b76938a5bb5a5d; a Windows CRLF
+worktree hash is not an interchangeable version identity.
