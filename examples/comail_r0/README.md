@@ -116,3 +116,19 @@ Typed editorial keys: `relationship_stage` (`INTRODUCTION | ONGOING | UNKNOWN`),
 Regression additions: 15 synthetic checks for legitimate introduction, no-praise compatibility, existing-relationship replay, duplicate basis, contextual relevance, new milestone verification, preference, unsupported praise, unknown history, malformed inputs, private-output minimization and pre-existing opt-out/identity precedence. **Source update and tests are not proof of deployment or of automatic praise detection.**
 
 `RECOGNITION_NE_REPETITION | RESPECT_NE_FLATTERY | EDITORIAL_METADATA_NE_INDEPENDENT_TRUTH | PREFLIGHT_NE_SEND`
+
+### CoRecognition+ event-freshness follow-up | 2026-11-30
+
+**Reused incumbent PR / no extra service.** PR #512 now adds a narrowly scoped, backwards-compatible *optional metadata envelope* to the existing `recognition_hold` evaluator; message packets without recognition (or with `recognition_kind=NONE`) retain their normal no-praise flow.
+
+- `recognition_focus`: `BIOGRAPHICAL | CONTRIBUTION | MILESTONE`, which separates a recycled biography from actual new contributions.
+- `new_event_ref`: exact canonical event pointer supplied by an authorized editorial reader, not a rewritten compliment or an invented new label.
+- `new_event_verified`: strictly boolean **caller assertion**, never treated as a provider readback or independent proof.
+
+For unsolicited `CONTEXTUAL` recognition in an `ONGOING` relationship, require `recognition_focus=CONTRIBUTION`, a nonempty new event pointer and a reviewer-asserted verification flag. Repeated event references and `BIOGRAPHICAL` replay are held even if the praise's `basis_ref` was reworded. For `NEW_MILESTONE`, additionally require `recognition_focus=MILESTONE` and the prior `new_milestone_verified` gate. Explicit recipient-requested feedback or appropriate thanks is a separate future editorial act, not automatically classified as recurring unsolicited praise.
+
+**Limits:** A dishonest or mistaken annotator can still relabel the same underlying occurrence with a fabricated `new_event_ref` and claim `new_event_verified=true`. No text scanning, semantic coreference, contact profile, independent event-readproof, account authority, sending or receiver acceptance is added. Actual source verification must occur in the separately authorized review before the metadata is trusted. Do not claim that syntactic event IDs establish novelty or factual truth. Never withhold factual author credit merely because praise is off.
+
+The original 15 synthetic recognition checks were updated where their accepted metadata now needs a fresh event, and eight additional negative/positive tests were added for event absence, repeated event, rephrased biography, malformed types, and quiet messages. Exact-head CI is a separate gate.
+
+`NEW_LABEL_NE_NEW_EVENT | REVIEWER_ASSERTION_NE_SOURCE_READPROOF | ORDINARY_CREDIT_NE_COMPLIMENT | APPROVAL_NE_SEND`.
