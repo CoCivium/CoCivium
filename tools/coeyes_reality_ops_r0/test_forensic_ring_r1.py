@@ -329,9 +329,12 @@ class ForensicWitnessTests(unittest.TestCase):
         p = self._consented_safety_profile()
         p["policy"].update(microphone="CONSENTED_SESSION",
                            microphone_consent_confirmed=True)
-        with self.assertRaisesRegex(ValueError, "UNQUALIFIED_CONSENT_AND_STOP_microphone"):
+        # Safety-latch policy forbids microphone even if its separate consent
+        # has not been qualified; this earliest error is the safer boundary.
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
             assess(p)
         p["policy"]["others_consent_confirmed"] = True
+        p["policy"]["microphone_consent_confirmed"] = True
         with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
             assess(p)
 
