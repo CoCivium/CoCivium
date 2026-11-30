@@ -25,6 +25,8 @@ jobs:
           python -O tools/coeyes_reality_ops_r0/test_assess.py -v
           python tools/coeyes_reality_ops_r0/test_forensic_ring_r1.py -v
           python -O tools/coeyes_reality_ops_r0/test_forensic_ring_r1.py -v
+          python tools/coeyes_reality_ops_r0/test_media_custody_r1.py -v
+          python -O tools/coeyes_reality_ops_r0/test_media_custody_r1.py -v
           python tools/coeyes_reality_ops_r0/assess.py tools/coeyes_reality_ops_r0/fixture.json > /tmp/coeyes-r0-decision.json
           python - <<'PY'
           import json
