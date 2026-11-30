@@ -277,6 +277,100 @@ class ForensicWitnessTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "INPUT_EVENT_BUDGET"):
             assess(packet(*[event("e%d" % i) for i in range(513)]))
 
+    def test_safety_latch_default_off_not_recording(self):
+        d = assess(packet())
+        self.assertEqual(d["policy"]["safety_latch"], "OFF")
+        self.assertFalse(d["policy"]["video_ring_600s_installed"])
+        self.assertFalse(d["policy"]["live_safety_latch_activated"])
+        self.assertTrue(d["policy"]["camera_microphone_controls_independent"])
+
+    def _consented_safety_profile(self):
+        p = packet()
+        p["policy"].update(
+            camera="CONSENTED_SESSION",
+            camera_consent_confirmed=True,
+            others_consent_confirmed=True,
+            visible_recording_indicator=True,
+            stop_control_present=True,
+            on_device_encrypted_storage=True,
+            safety_latch="OPT_IN_LOCAL_ROLLING",
+            safety_latch_opt_in=True,
+            purpose="LOCAL_FORENSIC_SAFETY",
+            shutter_has_absolute_priority=True,
+            stop_disables_capture=True,
+            no_background_reactivation_after_stop=True,
+            camera_device_selected_by_participant=True,
+            recording_notifies_bystanders=True,
+        )
+        return p
+
+    def test_safety_latch_explicit_consent_policy_not_real_sensor_start(self):
+        d = assess(self._consented_safety_profile())
+        self.assertEqual(d["policy"]["safety_latch"], "OPT_IN_LOCAL_ROLLING")
+        self.assertFalse(d["policy"]["actual_sensors_started"])
+        self.assertFalse(d["policy"]["actual_recording_performed"])
+        self.assertFalse(d["policy"]["consent_source_independently_authenticated"])
+        self.assertEqual(d["policy"]["camera_privacy_shutter_state"], "UNOBSERVED_HARDWARE_STATE")
+
+    def test_safety_latch_without_explicit_opt_in_holds(self):
+        p = self._consented_safety_profile()
+        p["policy"]["safety_latch_opt_in"] = False
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+
+    def test_safety_latch_must_be_camera_consented(self):
+        p = packet()
+        p["policy"].update(safety_latch="OPT_IN_LOCAL_ROLLING",
+                           safety_latch_opt_in=True)
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+
+    def test_safety_latch_camera_has_separate_microphone_off(self):
+        p = self._consented_safety_profile()
+        p["policy"].update(microphone="CONSENTED_SESSION",
+                           microphone_consent_confirmed=True)
+        with self.assertRaisesRegex(ValueError, "UNQUALIFIED_CONSENT_AND_STOP_microphone"):
+            assess(p)
+        p["policy"]["others_consent_confirmed"] = True
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+
+    def test_safety_latch_hardware_shutter_wins(self):
+        p = self._consented_safety_profile()
+        p["policy"]["shutter_has_absolute_priority"] = False
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+        p = self._consented_safety_profile()
+        p["policy"]["automatic_reopen_closed_shutter"] = True
+        with self.assertRaisesRegex(ValueError, "NEVER_OVERRIDE_PHYSICAL_SHUTTER"):
+            assess(p)
+
+    def test_safety_latch_stop_disables_recording_no_reactivation(self):
+        p = self._consented_safety_profile()
+        p["policy"]["stop_disables_capture"] = False
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+        p = self._consented_safety_profile()
+        p["policy"]["reactivate_after_explicit_stop"] = True
+        with self.assertRaisesRegex(ValueError, "STOP_IS_FINAL_WITHOUT_NEW_OPT_IN"):
+            assess(p)
+
+    def test_safety_latch_requires_participant_selected_device_and_notice(self):
+        p = self._consented_safety_profile()
+        p["policy"]["camera_device_selected_by_participant"] = False
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+        p = self._consented_safety_profile()
+        p["policy"]["recording_notifies_bystanders"] = False
+        with self.assertRaisesRegex(ValueError, "SAFETY_LATCH_REQUIRES_EXPLICIT_SCOPED_CONSENT"):
+            assess(p)
+
+    def test_safety_latch_mode_invalid_holds(self):
+        p = packet()
+        p["policy"]["safety_latch"] = "FOREVER_HIDDEN_RECORDING"
+        with self.assertRaisesRegex(ValueError, "UNKNOWN_SAFETY_LATCH_MODE"):
+            assess(p)
+
     def test_invalid_schema_holds(self):
         p = packet()
         p["schema"] = "unknown"
