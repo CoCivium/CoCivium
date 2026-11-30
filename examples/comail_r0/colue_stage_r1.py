@@ -88,6 +88,92 @@ def decision(state: str, next_event: str, case: dict[str, Any], *, revision: str
     }
 
 
+RECOGNITION_FIELDS = {
+    "relationship_stage", "history_verified", "recognition_kind",
+    "basis_ref", "previous_recognition_refs", "recipient_declines_recognition",
+    "new_milestone_verified", "personal_claims_reviewed",
+}
+
+RECOGNITION_OPTIONAL_FIELDS = {"new_event_ref", "new_event_verified", "recognition_focus"}
+
+
+def recognition_hold(meta: Any) -> str | None:
+    """Check explicitly supplied relationship-history evidence, never infer praise.
+
+    This is an editorial metadata gate, not a content classifier, contact
+    database, recognition generator, or independent proof of those assertions.
+    'NONE' is the safe default: no one needs praise to receive a useful email.
+    """
+    if meta is None:
+        return None  # Historical packets remain no-praise compatible.
+    if (not isinstance(meta, dict) or not RECOGNITION_FIELDS.issubset(meta)
+            or not set(meta).issubset(RECOGNITION_FIELDS | RECOGNITION_OPTIONAL_FIELDS)):
+        raise ValueError("HOLD_RECOGNITION_SCHEMA")
+    for flag in ("history_verified", "recipient_declines_recognition",
+                 "new_milestone_verified", "personal_claims_reviewed"):
+        if type(meta[flag]) is not bool:
+            raise ValueError("HOLD_RECOGNITION_FLAG")
+    if "new_event_verified" in meta and type(meta["new_event_verified"]) is not bool:
+        raise ValueError("HOLD_RECOGNITION_FLAG")
+    stage = meta["relationship_stage"]
+    kind = meta["recognition_kind"]
+    if stage not in ("INTRODUCTION", "ONGOING", "UNKNOWN"):
+        raise ValueError("HOLD_RECOGNITION_STAGE")
+    if kind not in ("NONE", "SPECIFIC_INTRO", "CONTEXTUAL", "NEW_MILESTONE"):
+        raise ValueError("HOLD_RECOGNITION_KIND")
+    basis = meta["basis_ref"]
+    if basis is not None:
+        _id(basis)
+    previous = meta["previous_recognition_refs"]
+    if not isinstance(previous, list) or len(previous) > 32:
+        raise ValueError("HOLD_RECOGNITION_HISTORY_SCHEMA")
+    if any(not isinstance(ref, str) or not ref.strip() or len(ref) > 256
+           for ref in previous) or len(set(previous)) != len(previous):
+        raise ValueError("HOLD_RECOGNITION_HISTORY_SCHEMA")
+
+    new_event_ref = meta.get("new_event_ref")
+    if new_event_ref is not None:
+        _id(new_event_ref)
+    focus = meta.get("recognition_focus")
+    if focus is not None and focus not in ("BIOGRAPHICAL", "CONTRIBUTION", "MILESTONE"):
+        raise ValueError("HOLD_RECOGNITION_FOCUS")
+    if kind == "NONE":
+        return None
+    if meta["recipient_declines_recognition"]:
+        return "HOLD_RECOGNITION_PREFERENCE"
+    if not meta["history_verified"]:
+        return "HOLD_RECOGNITION_HISTORY"
+    if stage == "UNKNOWN":
+        return "HOLD_RECOGNITION_STAGE_UNBOUND"
+    if not basis:
+        return "HOLD_RECOGNITION_BASIS"
+    if basis in previous:
+        return "HOLD_REPEATED_RECOGNITION"
+    if not meta["personal_claims_reviewed"]:
+        return "HOLD_UNVERIFIED_PERSONAL_PRAISE"
+    if kind == "SPECIFIC_INTRO" and (stage != "INTRODUCTION" or previous):
+        return "HOLD_INTRO_RECOGNITION_REPLAY"
+    if kind == "CONTEXTUAL":
+        if stage != "ONGOING":
+            return "HOLD_RECOGNITION_CONTEXT_MISMATCH"
+        if focus == "BIOGRAPHICAL":
+            return "HOLD_REPEAT_BIOGRAPHICAL_PRAISE_AFTER_INTRO"
+        if focus != "CONTRIBUTION":
+            return "HOLD_UNCLASSIFIED_ONGOING_RECOGNITION"
+        if not new_event_ref or not meta.get("new_event_verified", False):
+            return "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT"
+        if new_event_ref in previous:
+            return "HOLD_REPEATED_RECOGNITION"
+    if kind == "NEW_MILESTONE":
+        if not meta["new_milestone_verified"]:
+            return "HOLD_UNVERIFIED_MILESTONE"
+        if focus != "MILESTONE" or not new_event_ref or not meta.get("new_event_verified", False):
+            return "HOLD_NO_NEW_VERIFIED_RECOGNITION_EVENT"
+        if new_event_ref in previous:
+            return "HOLD_REPEATED_RECOGNITION"
+    return None
+
+
 def assess(case: dict[str, Any], peers: tuple[dict[str, Any], ...] = ()) -> dict:
     """Choose one fail-closed step. Only metadata; no effects or implicit sends.
 
@@ -150,6 +236,12 @@ def assess(case: dict[str, Any], peers: tuple[dict[str, Any], ...] = ()) -> dict
         if case["inbound_reply_readproof"]:
             return decision("REPLY_READPROOF_ASSERTED_NOT_INDEPENDENT", "VERIFY_REPLY_THEN_REVIEW", case, revision=current)
         return decision("SENT_RECEIPT_ASSERTED_UNVERIFIED", "VERIFY_PROVIDER_SEND_RECEIPT", case, revision=current)
+    # Recognition is strongest on genuine introduction and otherwise quiet.
+    # No-praise messages proceed through the existing identity/consent gates.
+    recognition_state = recognition_hold(case.get("recognition"))
+    if recognition_state:
+        return decision(recognition_state, "REVIEW_RELATION_HISTORY_AND_CONTENT", case,
+                        revision=current)
     if not case["collision_inventory_verified"]:
         return decision("HOLD_COLLISION_INVENTORY", "READ_ACCOUNT_SENT_AND_DRAFTS", case, revision=current)
     if not case["route_verified"]:
