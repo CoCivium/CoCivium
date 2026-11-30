@@ -145,8 +145,8 @@
       "source": {
         "repository": "CoCivium/CoCivium",
         "path": "examples/conodcothumb/context_rail_r1/index.html",
-        "git_blob_sha1": "6a079d2a2a6d1be3bc1f9aacd3bb082ba42513c0",
-        "readback": "VERIFIED_PUBLIC_GITHUB_SOURCE_2026_11_11"
+        "git_blob_sha1": "ae74bf0d42b06409fab4a825881c675584c2c770",
+        "readback": "VERIFIED_EXACT_SOURCE_2026_11_30"
       },
       "media_kind": "HTML_INTERACTIVE",
       "motifs": [
@@ -192,6 +192,15 @@
       "prior_observation_date": "2026-11-09",
       "requalified_date": "2026-11-11",
       "interpretation": "EXACT_PUBLIC_SOURCE_REVISION_ADVANCED; PREDECESSOR_PRESERVED_IN_GIT_HISTORY",
+      "rights_state": "UNCHANGED_DERIVATIVE_RIGHTS_UNVERIFIED"
+    },
+    {
+      "source_path": "examples/conodcothumb/context_rail_r1/index.html",
+      "prior_git_blob_sha1": "6a079d2a2a6d1be3bc1f9aacd3bb082ba42513c0",
+      "successor_git_blob_sha1": "ae74bf0d42b06409fab4a825881c675584c2c770",
+      "prior_observation_date": "2026-11-11",
+      "requalified_date": "2026-11-30",
+      "interpretation": "ADDITIVE_SOURCE_BOUND_REJOIN_PANEL; PREDECESSOR_IN_GIT_HISTORY; NO_OS_EFFECT",
       "rights_state": "UNCHANGED_DERIVATIVE_RIGHTS_UNVERIFIED"
     }
   ]

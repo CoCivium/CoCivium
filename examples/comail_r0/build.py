@@ -81,6 +81,11 @@ def check_donors(obj: dict) -> None:
     print("PASS_COMAIL_R0_PINNED_SOURCE_DONORS",len(obj["source_contracts"]))
 
 
+def exact_output_bytes(path: Path, text: str) -> bool:
+    """Compare raw bytes, not newline-normalizing text reads."""
+    return path.is_file() and path.read_bytes() == text.encode("utf-8")
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
     p.add_argument("--check", action="store_true")
@@ -91,10 +96,10 @@ def main() -> None:
     for name, content in outputs().items():
         path = ROOT / name
         if args.check:
-            if not path.exists() or path.read_text("utf-8") != content:
+            if not exact_output_bytes(path, content):
                 raise SystemExit("FAIL_DETERMINISM " + name)
         else:
-            path.write_text(content, encoding="utf-8")
+            path.write_text(content, encoding="utf-8", newline="\n")
     print("PASS_COMAIL_R0_DETERMINISM_AND_BOUNDARIES" if args.check else "GENERATED_COMAIL_R0")
 
 
