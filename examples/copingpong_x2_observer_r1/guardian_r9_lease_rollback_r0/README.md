@@ -58,6 +58,12 @@ The [versioned one-owner shadow and independent receiver bootcard](versioned_one
 
 **New live-cutover blocker:** incumbent R7 Guardian's `Get-BarProcesses` regex can miss the composed R9 launcher suffix and miscount observer-command text. Its exact existing source must not be reused as an R9-aware process election without a new `-File` path/owner classifier. This source-only candidate does not run on a schedule or alter an owner, task or icon.
 
+## Native Guardian R9 candidate | 17:20 UTC
+
+The [native PowerShell successor and independent X2 readproof](native_powershell_shadow_r0/README.md) now qualify **25/25** source/one-owner negative controls and a successful live `Inspect` readback. It uses typed R7/R9 launcher classification and treats unknown, multiple, or absent native owners as HOLD. A separate X2 Python process rechecked exact local source, current Task Scheduler action and R7 PID. **No live Guardian lease, scheduled-task replacement, second native bar, stop or start occurred.**
+
+The old Guardian launcher-census defect remains a **live cutover blocker** until the versioned replacement is actually elected and accepted. Keep the source-only candidate separate from runtime.
+
 ## Why R9 lease is still HOLD
 
 All five live transition conditions remain unproven or unsatisfied:
