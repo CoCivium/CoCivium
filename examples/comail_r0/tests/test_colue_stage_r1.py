@@ -422,6 +422,10 @@ class RecognitionTests(unittest.TestCase):
                     recognition_focus="BIOGRAPHICAL",
                     new_event_ref="new-looking-label",
                     new_event_verified=True)
+        # Unreviewed personal claims must hold before assessing content stage.
+        self.assertEqual(colue.assess(p)["state"],
+                         "HOLD_UNVERIFIED_PERSONAL_PRAISE")
+        meta["personal_claims_reviewed"] = True
         rejected = colue.assess(p)
         self.assertEqual(rejected["state"],
                          "HOLD_REPEAT_BIOGRAPHICAL_PRAISE_AFTER_INTRO")
