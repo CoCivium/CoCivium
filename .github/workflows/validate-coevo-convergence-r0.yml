@@ -11,6 +11,7 @@ on:
       - "schemas/coevo-delta-v0.2-union-candidate.schema.json"
       - "scripts/validate_coevo_convergence_r0.py"
       - "scripts/test_coevo_historical_intake_r0.py"
+      - "examples/coevo_metaselection_r0/**"
       - ".github/workflows/validate-coevo-convergence-r0.yml"
   workflow_dispatch:
 
@@ -93,3 +94,5 @@ jobs:
                     path, hashlib.sha256(data).hexdigest(), "negative_cases=4")
           print("FULL_REPO_INTAKE_VALIDATION_REMAINS_SEPARATE")
           PY
+      - name: Compare source-aware fan-in against synthetic all-candidates control
+        run: python3 -m unittest -v examples.coevo_metaselection_r0.compare
