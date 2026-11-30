@@ -99,5 +99,56 @@ class R2Tests(unittest.TestCase):
     def test_foreign_host_refused(self):
         self.assertEqual(self.req("GET", "/api/providers", host="evil.example:%d" % self.port)[0], 403)
 
+class FakeSearx(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.0"
+    queries = []
+    def log_message(self, *a): pass
+    def do_GET(self):
+        from urllib.parse import urlsplit, parse_qs
+        q = parse_qs(urlsplit(self.path).query)
+        FakeSearx.queries.append(q.get("q", [""])[0])
+        d = json.dumps({"results": [{"title": "Paris", "url": "https://example.org/paris", "content": "Paris is the capital of France."},
+                                    {"title": "bad", "url": "javascript:alert(1)", "content": "x"}]}).encode()
+        self.send_response(200); self.send_header("Content-Length", str(len(d))); self.end_headers(); self.wfile.write(d)
+
+class WebLookupTests(R2Tests):
+    def test_web_off_by_default_sends_nothing(self):
+        FakeSearx.queries.clear(); old = r2.WEB_CONFIG
+        s = ThreadingHTTPServer(("127.0.0.1", 0), FakeSearx); threading.Thread(target=s.serve_forever, daemon=True).start()
+        r2.WEB_CONFIG = {"kind": "searxng", "url": "http://127.0.0.1:%d" % s.server_address[1]}
+        try:
+            cid = self.conv(); c, r = self.turn(cid, "w0", "capital of France?", "plain:1")
+            self.assertEqual(c, 200); self.assertNotIn("web", r); self.assertEqual(FakeSearx.queries, [])
+        finally: r2.WEB_CONFIG = old
+    def test_web_opt_in_only_question_leaves(self):
+        FakeSearx.queries.clear(); FakeOllama.seen.clear(); old = r2.WEB_CONFIG
+        s = ThreadingHTTPServer(("127.0.0.1", 0), FakeSearx); threading.Thread(target=s.serve_forever, daemon=True).start()
+        r2.WEB_CONFIG = {"kind": "searxng", "url": "http://127.0.0.1:%d" % s.server_address[1]}
+        try:
+            cid = self.conv(); self.turn(cid, "w1", "SECRET earlier turn", "plain:1")
+            e = self.req("GET", "/api/conversation/" + cid)[1]["epoch"]
+            c, r = self.req("POST", "/api/turn", {"conversation_id": cid, "turn_id": "w2", "prompt": "capital of France?", "epoch": e, "model": "plain:1", "web": True})
+            self.assertEqual(c, 200); self.assertTrue(r["web"]["used"]); self.assertTrue(r["web"]["left_x2"])
+            self.assertEqual(FakeSearx.queries, ["capital of France?"])            # history never sent
+            self.assertEqual([x["url"] for x in r["web"]["sources"]], ["https://example.org/paris"])  # unsafe URL dropped
+            self.assertIn("[1] Paris", FakeOllama.seen[-1]["prompt"])
+            meta = self.req("GET", "/api/r2meta/" + cid)[1]["meta"]["w2"]; self.assertTrue(meta["web"]["used"])
+            self.assertEqual(r2.WEB, {})                                           # per-turn only
+        finally: r2.WEB_CONFIG = old
+    def test_web_not_configured_answers_anyway(self):
+        old = r2.WEB_CONFIG; r2.WEB_CONFIG = None
+        try:
+            cid = self.conv(); e = self.req("GET", "/api/conversation/" + cid)[1]["epoch"]
+            c, r = self.req("POST", "/api/turn", {"conversation_id": cid, "turn_id": "w3", "prompt": "hi", "epoch": e, "model": "plain:1", "web": True})
+            self.assertEqual(c, 200); self.assertFalse(r["web"]["used"]); self.assertFalse(r["web"]["left_x2"]); self.assertIn("without the web", r["web"]["why"])
+        finally: r2.WEB_CONFIG = old
+    def test_web_provider_down_answers_anyway(self):
+        old = r2.WEB_CONFIG; r2.WEB_CONFIG = {"kind": "searxng", "url": "http://127.0.0.1:%d" % free_port()}
+        try:
+            cid = self.conv(); e = self.req("GET", "/api/conversation/" + cid)[1]["epoch"]
+            c, r = self.req("POST", "/api/turn", {"conversation_id": cid, "turn_id": "w4", "prompt": "hi", "epoch": e, "model": "plain:1", "web": True})
+            self.assertEqual(c, 200); self.assertEqual(r["web"]["status"], "WEB_UNAVAILABLE")
+        finally: r2.WEB_CONFIG = old
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

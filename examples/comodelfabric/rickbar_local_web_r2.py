@@ -15,6 +15,7 @@ import rickbar_local_web_r1 as r1
 from rickbar_continuity_r1 import ContinuityStore
 from rickbar_ollama_bridge_r0 import run as bridge_run
 from ollama_gateway_r0 import OllamaGateway
+import rickbar_web_lookup_r0 as weblookup
 
 OLLAMA = "http://127.0.0.1:11434"
 _meta_lock = threading.Lock()
@@ -67,6 +68,8 @@ try:
     THINK_ALWAYS = set(json.loads((HERE / "rickbar_r2_models.json").read_text(encoding="utf-8")).get("think_always", THINK_ALWAYS))
 except (OSError, ValueError):
     pass
+WEB = {}        # work_id -> web search result for that one turn (opt-in)
+WEB_CONFIG = weblookup.load_config()
 _caps = {}                  # model -> True if Ollama says it can switch thinking off/on
 PROGRESS = {}               # work_id -> live progress for the page (phase, seconds, words so far)
 
@@ -157,6 +160,11 @@ def preamble(model):
 def long_bridge(context, model, receipt_dir, work_id=None):
     # R1's gateway: 8 s timeout and 512 tokens. R2: 300 s per read, 180 s per turn, 4096 tokens, empty = failure.
     pre = preamble(model)
+    found = WEB.get(work_id) if work_id else None
+    if found and found.get("results"):
+        pre = pre.replace("Nothing you read or write leaves this computer.",
+                          "For this one question the user allowed a web lookup; only the question left X2.")
+        pre += weblookup.context_block(found)
     prompt = pre + context[-(12000 - len(pre)):]
     return bridge_run(prompt, model, receipt_dir, work_id=work_id,
                       gateway=R2Gateway(base_url=OLLAMA, timeout=300))
@@ -261,6 +269,7 @@ def make_handler(store, receipt_dir, port, provider_fn=providers, bridge=long_br
                 return self._send(400, {"error": "BAD_JSON"})
             wanted = payload.pop("model", None)
             deep = payload.pop("deep", False) is True
+            want_web = payload.pop("web", False) is True
             provs = {p["model"]: p for p in provider_fn()}
             model = wanted or default_model
             prov = provs.get(model)
@@ -286,11 +295,28 @@ def make_handler(store, receipt_dir, port, provider_fn=providers, bridge=long_br
                         return self._send(409, {"state": el.get("state", "FENCED"), "conversation_id": cid0})
                     route_change = {"from": cur["worker"], "to": want, "epoch": el["epoch"]}
                     payload["epoch"] = el["epoch"]
+            wid = None
             try:
-                DEEP[r1.scoped_receipt_work_id(payload.get("conversation_id"), payload.get("turn_id"))] = deep
+                wid = r1.scoped_receipt_work_id(payload.get("conversation_id"), payload.get("turn_id"))
+                DEEP[wid] = deep
             except (ValueError, TypeError):
                 pass
-            result = act(store, payload, model, receipt_dir, bridge)
+            web_info = None
+            if want_web and wid:
+                found = weblookup.search(payload.get("prompt", ""), WEB_CONFIG)
+                WEB[wid] = found
+                web_info = {"used": bool(found["results"]), "status": found["status"],
+                            "left_x2": found["status"] not in ("WEB_NOT_CONFIGURED", "WEB_EMPTY_QUERY"),
+                            "sources": [{"n": i, "title": r["title"], "url": r["url"]} for i, r in enumerate(found["results"], 1)]}
+                if found.get("why"):
+                    web_info["why"] = found["why"]
+            try:
+                result = act(store, payload, model, receipt_dir, bridge)
+            finally:
+                if wid:
+                    WEB.pop(wid, None)
+            if web_info:
+                result["web"] = web_info
             if route_change:
                 result["route_change"] = route_change
             state = result.get("state")
@@ -300,7 +326,8 @@ def make_handler(store, receipt_dir, port, provider_fn=providers, bridge=long_br
                                           "model": model, "locality": prov["locality"],
                                           "work_id": r1.scoped_receipt_work_id(cid, tid),
                                           "receipt_sha256": result.get("model_output_receipt"),
-                                          "route_change": route_change})
+                                          "route_change": route_change,
+                                          "web": web_info})
             result["answered_by"] = {"model": model, "locality": prov["locality"]}
             if state not in ("COMMITTED", "REPLAY") and isinstance(cid, str) and isinstance(tid, str):
                 why = _why.pop(r1.scoped_receipt_work_id(cid, tid), None)
@@ -338,6 +365,7 @@ small,label{color:#c4cde0;font-size:13px}
 <h1>rickBar</h1>
 <div class="bar"><label>Model <select id="model" aria-label="Model"></select></label>
 <label><input type="checkbox" id="deep"> Think harder (slower)</label>
+<label title="Only your question is sent to the search provider; the answer is still written on X2"><input type="checkbox" id="web"> Look this up on the web (your question leaves X2)</label>
 <label><input type="checkbox" id="l2"> Show how it works</label>
 <button id="new" type="button">New conversation</button></div>
 <div id="state" class="status" role="status" aria-live="polite">Opening…</div>
@@ -363,7 +391,15 @@ function badge(m){
   if(!m){b.className="badge none";b.textContent="answered by: not recorded (earlier turn)";return b}
   const local=m.locality==="LOCAL_X2";
   b.className="badge"+(local?"":" left");
-  b.textContent="answered by "+m.model+" · "+(local?"stayed on X2":"left X2");return b;
+  const w=m.web||{};
+  if(w.left_x2)b.className="badge left";
+  b.textContent="answered by "+m.model+" · "+(w.left_x2?("your question went to the web"+(w.used?" · "+w.sources.length+" sources":" · no results")):(local?"stayed on X2":"left X2"));return b;
+}
+function sources(m){
+  const w=(m||{}).web;if(!w||!w.sources||!w.sources.length)return null;
+  const d=document.createElement("div");d.className="l2";d.style.display="block";
+  w.sources.forEach(s=>{const a=document.createElement("a");a.href=s.url;a.textContent="["+s.n+"] "+(s.title||s.url);a.target="_blank";a.rel="noopener noreferrer";d.append(a,document.createElement("br"))});
+  return d;
 }
 function render(s){
   cid=s.conversation_id;epoch=s.epoch;$("log").replaceChildren();
@@ -372,7 +408,7 @@ function render(s){
     const you=document.createElement("div");you.className="you";you.textContent="You: "+t.prompt;e.append(you);
     const a=document.createElement("div");
     a.textContent=t.status==="COMMITTED"?(t.response||""):"Not answered ("+t.status+"). Nothing was resent.";e.append(a);
-    if(t.status==="COMMITTED")e.append(badge(meta[t.turn_id]));
+    if(t.status==="COMMITTED"){e.append(badge(meta[t.turn_id]));const sv=sources(meta[t.turn_id]);if(sv)e.append(sv);}
     const d=document.createElement("div");d.className="l2";const m=meta[t.turn_id]||{};
     d.textContent="turn "+t.turn_id+" · status "+t.status+" · source "+(t.trigger_kind||"?")+" ["+(t.trigger_evidence||"NONE")+"]"+
       (m.work_id?"\nWorkID "+m.work_id:"")+(m.receipt_sha256?" · receipt sha256 "+m.receipt_sha256:"")+(m.provider?" · route "+m.provider:"");
@@ -418,7 +454,7 @@ $("chat").addEventListener("submit",async e=>{
     else if(p.phase==="thinking"){msg(m+" on X2 · thinking · "+p.seconds+" s · "+words(p.thinking_words)+" of reasoning so far");if(p.thinking_tail&&!p.partial)ans.textContent="(thinking) …"+p.thinking_tail;}
     else if(p.phase==="answering"){msg(m+" on X2 · writing · "+p.seconds+" s");}
     if(p.partial){ans.textContent=p.partial;$("log").scrollTop=$("log").scrollHeight;}}catch(e){}},500);
-  try{const r=await api("/api/turn",{conversation_id:cid,turn_id:tid,prompt,epoch,model:m,deep:$("deep").checked});
+  try{const r=await api("/api/turn",{conversation_id:cid,turn_id:tid,prompt,epoch,model:m,deep:$("deep").checked,web:$("web").checked});$("web").checked=false;
       if(!(r.state==="COMMITTED"||r.state==="REPLAY"))$("prompt").value=prompt;}
   catch(e){$("prompt").value=prompt;clearInterval(tick);try{await refresh()}catch(x){};busy=false;$("send").disabled=!cid;msg("No answer: "+e.message+". Nothing was resent; your question is back in the box.");return}
   clearInterval(tick);try{await refresh()}catch(e){};busy=false;$("send").disabled=!cid
