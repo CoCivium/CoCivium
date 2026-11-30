@@ -1,0 +1,41 @@
+{
+  "schema": "CoCivium.CoGuardian.R9Rollback.DisposableTaskRehearsal.R0",
+  "observed_utc": "2026-11-30T16:49:52.4868140+00:00",
+  "state": "PASS_ISOLATED_DISABLED_TASK_UPDATE_ROLLBACK_AND_CLEANUP",
+  "mode": "ISOLATED_DISABLED_TASK_REHEARSAL",
+  "original_task": "CoGuardianTrayWatchdogR0",
+  "isolated_task_name": "CoCiviumRollbackSandbox_2e5dbcb98c8e44d28fd7c7cfecc9249f",
+  "isolated_task_created": true,
+  "isolated_task_disabled": null,
+  "isolated_task_deleted": true,
+  "replacement_from_normalized_XML_accepted": true,
+  "reversed_to_sandbox_baseline": true,
+  "incumbent_guardian_unchanged": true,
+  "incumbent_R7_unchanged": true,
+  "output_covers_real_R7_restart": false,
+  "test_action_exec_count": 0,
+  "no_scheduled_task_started_by_test": true,
+  "no_native_cobar_changes": true,
+  "no_existing_task_reconfigured": true,
+  "error": null,
+  "steps": [
+    "PRECONDITIONS_PINNED",
+    "UNIQUE_SANDBOX_NAME_FREE",
+    "SANDBOX_CREATED_DISABLED_NO_TRIGGERS",
+    "SANDBOX_UPDATED_FROM_SOURCE_XML_DISABLED_NOOP_ONLY",
+    "SANDBOX_ROLLBACK_TO_DISABLED_BASELINE",
+    "SANDBOX_DELETED_CONFIRMED"
+  ],
+  "nonclaims": [
+    "DISPOSABLE_TASK_REHEARSAL_NE_LIVE_GUARDIAN_ROLLBACK",
+    "SANDBOX_DISABLED_NOOP_ACTION_NE_REAL_RECOVERY_ACTION",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "pre_task_snapshot_SHA256_UTF8": "078e1f29cc950cdc146203b77815071515e846e956f967c09c0f44d8659dff94",
+  "post_task_snapshot_SHA256_UTF8": "078e1f29cc950cdc146203b77815071515e846e956f967c09c0f44d8659dff94"
+}
