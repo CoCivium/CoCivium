@@ -99,7 +99,6 @@ The process is recursive in *possible improvements*, not an unbounded stack of s
 
 **Nonclaims:** `SOURCE_NE_SENT` | `EMAIL_EDITS_NE_PROGRESS` | `RECURSION_NE_UNLIMITED_AUTHORITY` | `HAS_HASH_NE_VERIFIED_PROVIDER_RECEIPT` | `OUTREACH_NE_CONSENT`.
 
-
 ## Donor-currentness successor for CoLiving R0 | 2026-11-30
 
 Current CoPublication donor Git blob
@@ -124,3 +123,44 @@ text. Two additional synthetic tests verify exactness and CRLF rejection.
 The Git blob of the resulting HTML is
 84c012175c54937d91c2494261b76938a5bb5a5d; a Windows CRLF
 worktree hash is not an interchangeable version identity.
+
+## CoRecognition+ R1 editorial suppression candidate | 2026-11-29
+
+**State:** `SOURCE_REVIEW_BRANCH__NOT_MERGED__NOT_LIVE_MAILBOX_OR_SEND_GATE`. This is an additive check in the existing [CoLUE R1 decision gate](colue_stage_r1.py), not a new contact database or permission to send.
+
+- **First introduction:** permit at most one *specific, sourced* acknowledgment when the observer has verified that this is truly an introduction and prior recognition does not already exist.
+- **Existing relationship:** no introductory praise replay. Default to useful questions, substantive exchange, accurate attribution and already-held commitments. A specific contextual reference or *new, verified milestone* may warrant recognition, but only with distinct source evidence.
+- **No recognition:** ordinary neutral messages retain the previous R1 behavior and are not forced to contain praise or a new history dossier.
+- **History missing, disputed, stale, preference declined, repetitive basis, or unsupported personal claim:** fail closed for a **proposed recognition-bearing revision** and review the relationship source. No automated psychographic profiling, guessed history, fabricated admiration or inferred endorsement.
+- **Source and consent boundaries:** `recognition` is optional editorial metadata supplied by a qualified observer. This gate does not inspect text or discover whether praise is present; an actual review process must accurately classify the proposed content before claiming enforcement. A metadata assertion is not independent source proof. No public fixture contains real people or private history.
+- **Existing first gates prevail:** opt-out, sender/mailbox mismatch, thread identity, collision checks and exact-content approval still apply. Editorial suppression never creates outreach authority, a message send, a receiver ACK, or a relationship.
+
+Typed editorial keys: `relationship_stage` (`INTRODUCTION | ONGOING | UNKNOWN`), `history_verified`, `recognition_kind` (`NONE | SPECIFIC_INTRO | CONTEXTUAL | NEW_MILESTONE`), `basis_ref`, `previous_recognition_refs`, `recipient_declines_recognition`, `new_milestone_verified`, `personal_claims_reviewed`. Private pointers belong only in authorized private custody; decision outputs contain only a hold reason and hashed work/collision identities.
+
+Regression additions: 15 synthetic checks for legitimate introduction, no-praise compatibility, existing-relationship replay, duplicate basis, contextual relevance, new milestone verification, preference, unsupported praise, unknown history, malformed inputs, private-output minimization and pre-existing opt-out/identity precedence. **Source update and tests are not proof of deployment or of automatic praise detection.**
+
+`RECOGNITION_NE_REPETITION | RESPECT_NE_FLATTERY | EDITORIAL_METADATA_NE_INDEPENDENT_TRUTH | PREFLIGHT_NE_SEND`
+
+### CoRecognition+ event-freshness follow-up | 2026-11-30
+
+**Reused incumbent PR / no extra service.** PR #512 now adds a narrowly scoped, backwards-compatible *optional metadata envelope* to the existing `recognition_hold` evaluator; message packets without recognition (or with `recognition_kind=NONE`) retain their normal no-praise flow.
+
+- `recognition_focus`: `BIOGRAPHICAL | CONTRIBUTION | MILESTONE`, which separates a recycled biography from actual new contributions.
+- `new_event_ref`: exact canonical event pointer supplied by an authorized editorial reader, not a rewritten compliment or an invented new label.
+- `new_event_verified`: strictly boolean **caller assertion**, never treated as a provider readback or independent proof.
+
+For unsolicited `CONTEXTUAL` recognition in an `ONGOING` relationship, require `recognition_focus=CONTRIBUTION`, a nonempty new event pointer and a reviewer-asserted verification flag. Repeated event references and `BIOGRAPHICAL` replay are held even if the praise's `basis_ref` was reworded. For `NEW_MILESTONE`, additionally require `recognition_focus=MILESTONE` and the prior `new_milestone_verified` gate. Explicit recipient-requested feedback or appropriate thanks is a separate future editorial act, not automatically classified as recurring unsolicited praise.
+
+**Limits:** A dishonest or mistaken annotator can still relabel the same underlying occurrence with a fabricated `new_event_ref` and claim `new_event_verified=true`. No text scanning, semantic coreference, contact profile, independent event-readproof, account authority, sending or receiver acceptance is added. Actual source verification must occur in the separately authorized review before the metadata is trusted. Do not claim that syntactic event IDs establish novelty or factual truth. Never withhold factual author credit merely because praise is off.
+
+The original 15 synthetic recognition checks were updated where their accepted metadata now needs a fresh event, and eight additional negative/positive tests were added for event absence, repeated event, rephrased biography, malformed types, and quiet messages. Exact-head CI is a separate gate.
+
+`NEW_LABEL_NE_NEW_EVENT | REVIEWER_ASSERTION_NE_SOURCE_READPROOF | ORDINARY_CREDIT_NE_COMPLIMENT | APPROVAL_NE_SEND`.
+
+## Composed CI proof scope | 2026-11-30 | review-only branch
+
+This **temporary source-only composition** is derived from CoNav/CoMail donor recovery [PR #514](https://github.com/CoCivium/CoCivium/pull/514), exact source head `8f76504901805eaca93142a12d93b95e4d975160`. It layers the unchanged CoRecognition stage engine, unit tests, and independent CoMail CI job from [PR #512](https://github.com/CoCivium/CoCivium/pull/512), exact source head `6e4695ee2c6a7460d864588a1659afd133c117c2`. The two additive README histories are retained verbatim. The composed branch is **not a new authoritative implementation, merge, or public release**, and neither parent PR is superseded.
+
+**Acceptance target:** existing CoNav source-currentness checks and the exact-source CoMail donor/generation check remain enabled; existing fixed historical email/resource data and no-send semantics remain unchanged; the 178-case CoMail/CoLUE regression suite including the two-message no-repeated-praise chronology must pass, including neutral no-praise compatibility and real-account authority holds. This validation does not imply actual sender permission, domain deployment, recipient response, external ACK or human UX acceptance. Source history remains in Git; final adoption needs review of both parent PRs and an elected merged baseline.
+
+`COMPOSED_BRANCH_NE_MERGED_PRODUCT | REVIEW_TEST_NE_HUMAN_RECEPTION | PASS_ALL_WORKFLOWS_NE_EXTERNAL_ACK`.
