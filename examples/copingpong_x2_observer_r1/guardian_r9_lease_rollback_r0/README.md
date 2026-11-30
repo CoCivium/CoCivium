@@ -42,6 +42,16 @@ The next test has now been **executed on X2** using a unique `CoCiviumRollbackSa
 
 The user's **16:46–16:47 UTC screenshots** still show the legacy R7 menu, the ambiguous CoGuardian `TASK_WARNING`, and CoCrystalMorph placeholder items. Those are accurate evidence of the **live** UI remaining unmodified despite source qualification. The R9+CoTray code cannot be treated as visibly deployed.
 
+## No-effect R9 shadow lease and source-age readback | 16:52 UTC
+
+[`Observe-GuardianR9ShadowLease_R0.py`](disposable_rehearsal_r0/Observe-GuardianR9ShadowLease_R0.py) is a **one-shot, read-only** adapter of the pure lease policy to live X2 Task Scheduler/CoBar/Guardian evidence. It is **not scheduled** and has no effectful branch.
+
+The [observed receipt](disposable_rehearsal_r0/SHADOW_R9_LEASE_STATUS_20261130T165240118765Z.json) returned `PASS_SHADOW_STATUS_WITH_R9_RELEASE_HELD` with exact local SHA-256 `832e0771e97147a81aef2a7e0552a71f06ac0acd1b72428bbdfb4a142b4a8efd`. It independently classified the candidate's native release as `HOLD_NO_R9_INTEGRATED_RECEIVER_OR_LIVE_ROLLBACK`.
+
+The incumbent CoBar UI heartbeat was current but its underlying CoTime **sample age was 515 seconds** at the readback. A current UI tick is not proof of a fresh CoTime source or receiver acknowledgment. The old CoGuardian `TASK_WARNING` and CoCrystalMorph placeholder entries remain visible in the user's 16:46–16:47 UTC screenshots. This work does not claim they were replaced or that any CoTray R9 menu was deployed.
+
+**No new scheduler, task, tray icon, or native owner was created by the shadow status.** Its source should be reconciled into the one elected future CoBar/Guardian status surface, not promoted as another separate resident icon.
+
 ## Why R9 lease is still HOLD
 
 All five live transition conditions remain unproven or unsatisfied:
