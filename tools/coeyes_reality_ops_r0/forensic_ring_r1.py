@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""CoEyes R1: private human-plus-machine ten-minute event witness, not a recorder.
+
+All inputs are synthetic or caller-labelled. No OS sensors, screenshot capture,
+video/audio access, keystrokes, file writes, network, background work, or actuation.
+Consent assertions in metadata are not authenticated permission grants.
+"""
+from __future__ import annotations
+
+from collections import Counter
+from datetime import datetime, timezone
+import hashlib
+import json
+import re
+
+SCHEMA = "CoEyes.ForensicWitnessRing.R1.SYNTHETIC"
+WINDOW_SECONDS = 600
+MAX_INPUT_EVENTS = 512
+MAX_RETAINED_EVENTS = 240
+EVENT_KEYS = frozenset((
+    "event_id", "observed_at", "kind", "observer_class",
+    "privacy_class", "incident_code", "evidence_sha256"
+))
+KINDS = {
+    "HUMAN_WITNESS": "HUMAN_FIRST_PERSON",
+    "INPUT_ACTIVITY_TRANSITION": "LOCAL_ACTIVITY_METADATA",
+    "UI_RENDER_DELTA": "LOCAL_UI_OBSERVER",
+    "UI_HEARTBEAT": "LOCAL_UI_OBSERVER",
+    "OS_PROCESS_STATE": "LOCAL_OS_OBSERVER",
+    "RECEIVER_STATE": "RECEIVER_OBSERVER",
+    "POPUP_OBSERVATION": "LOCAL_OS_OBSERVER",
+    "SENSOR_MOTION_METADATA": "CONSENTED_SENSOR_METADATA",
+}
+PRIVACY_CLASSES = {"PUBLIC_SAFE_SYNTHETIC", "LOCAL_PRIVATE_METADATA", "REDACTED_METADATA"}
+CODES = {
+    "RENDER_FROZEN", "REFRESH_RESTORED", "UI_UNRESPONSIVE",
+    "POPUP_INTERRUPTION", "INPUT_ACTIVE", "INPUT_IDLE",
+    "RENDER_CHANGED", "RENDER_ALIVE", "PROCESS_PRESENT",
+    "PROCESS_MISSING", "RECEIVER_ACK", "RECEIVER_HELD",
+    "MOTION_DETECTED", "UNKNOWN"
+}
+IDENTIFIER = re.compile(r"^[A-Za-z0-9_.-]{1,64}$")
+HEX256 = re.compile(r"^[a-f0-9]{64}$")
+SENSOR_MODES = {"OFF", "READY_NO_SENSOR_ACCESS", "CONSENTED_SESSION"}
+
+
+def utc(text: str) -> datetime:
+    if not isinstance(text, str):
+        raise ValueError("INVALID_TIME")
+    try:
+        moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise ValueError("INVALID_TIME") from exc
+    if moment.tzinfo is None or moment.utcoffset() is None:
+        raise ValueError("NAIVE_TIME")
+    return moment.astimezone(timezone.utc)
+
+
+def _policy(policy: dict) -> dict:
+    if not isinstance(policy, dict):
+        raise ValueError("POLICY_REQUIRED")
+    if policy.get("keyboard_mouse") != "ACTIVITY_TRANSITIONS_ONLY":
+        raise ValueError("RAW_KEYS_NOT_PERMITTED")
+    if policy.get("input_passthrough") is not True:
+        raise ValueError("KEYBOARD_MOUSE_MUST_REMAIN_USABLE")
+    if policy.get("retention_seconds") != WINDOW_SECONDS:
+        raise ValueError("TEN_MINUTE_WINDOW_REQUIRED")
+    if policy.get("max_retained_events") != MAX_RETAINED_EVENTS:
+        raise ValueError("EVENT_CAPACITY_REQUIRED")
+    if policy.get("local_only") is not True or policy.get("no_cloud_upload") is not True:
+        raise ValueError("LOCAL_NO_UPLOAD_REQUIRED")
+    if policy.get("auto_expiry") is not True:
+        raise ValueError("AUTO_EXPIRY_REQUIRED")
+    for sensor in ("screen", "camera", "microphone"):
+        mode = policy.get(sensor)
+        if mode not in SENSOR_MODES:
+            raise ValueError("INVALID_SENSOR_MODE_" + sensor)
+        if mode == "CONSENTED_SESSION":
+            required = [
+                sensor + "_consent_confirmed",
+                "visible_recording_indicator",
+                "stop_control_present",
+                "on_device_encrypted_storage",
+            ]
+            if sensor == "screen":
+                required += ["mask_sensitive_windows", "allowlisted_surfaces"]
+            if sensor in ("camera", "microphone"):
+                required += ["others_consent_confirmed"]
+            if not all(policy.get(key) is True for key in required):
+                raise ValueError("UNQUALIFIED_CONSENT_AND_STOP_" + sensor)
+    if policy.get("motion_trigger_requested") is True and policy["camera"] != "CONSENTED_SESSION":
+        raise ValueError("MOTION_REQUIRES_ACTIVE_CONSENTED_CAMERA")
+    if policy.get("facial_identity_as_sole_authentication") is True:
+        raise ValueError("FACE_NOT_SOLE_AUTHENTICATION")
+    if policy.get("expression_as_thought_reading") is True:
+        raise ValueError("NO_THOUGHT_INFERENCE_FROM_FACE")
+    return {
+        "keyboard_mouse": "ACTIVE_UNINTERRUPTED",
+        "key_contents_collected": False,
+        "input_transitions_only": True,
+        "capture_modes": {key: policy[key] for key in ("screen", "camera", "microphone")},
+        "actual_sensors_started": False,
+        "actual_recording_performed": False,
+        "consent_source_independently_authenticated": False,
+        "motion_ready_requires_live_camera_processing": True,
+        "facial_identity_verification": "NOT_PERFORMED",
+        "expression_thought_inference": "DISABLED",
+    }
+
+
+def assess(packet: dict) -> dict:
+    if not isinstance(packet, dict) or packet.get("schema") != SCHEMA:
+        raise ValueError("INVALID_SCHEMA")
+    now = utc(packet.get("as_of"))
+    policy = _policy(packet.get("policy"))
+    events = packet.get("events")
+    if not isinstance(events, list) or len(events) > MAX_INPUT_EVENTS:
+        raise ValueError("INPUT_EVENT_BUDGET")
+    distinct: dict[str, dict] = {}
+    stale = 0
+    for e in events:
+        if not isinstance(e, dict) or set(e) != EVENT_KEYS:
+            raise ValueError("METADATA_ONLY_EVENT_FIELDS")
+        event_id = e["event_id"]
+        if not isinstance(event_id, str) or not IDENTIFIER.fullmatch(event_id):
+            raise ValueError("INVALID_EVENT_ID")
+        if e["kind"] not in KINDS or e["observer_class"] != KINDS[e["kind"]]:
+            raise ValueError("MISMATCHED_WITNESS_IDENTITY_CLASS")
+        if e["privacy_class"] not in PRIVACY_CLASSES or e["incident_code"] not in CODES:
+            raise ValueError("INVALID_PRIVACY_OR_EVENT_CLASS")
+        if e["evidence_sha256"] is not None and (
+            not isinstance(e["evidence_sha256"], str)
+            or not HEX256.fullmatch(e["evidence_sha256"])
+        ):
+            raise ValueError("INVALID_EVIDENCE_DIGEST")
+        if e["kind"] == "SENSOR_MOTION_METADATA" and (
+            policy["capture_modes"]["camera"] != "CONSENTED_SESSION"
+            or e["incident_code"] != "MOTION_DETECTED"
+        ):
+            raise ValueError("MOTION_OBSERVER_NOT_CONSENT_QUALIFIED")
+        if e["kind"] == "HUMAN_WITNESS" and e["incident_code"] not in {
+            "RENDER_FROZEN", "REFRESH_RESTORED", "UI_UNRESPONSIVE",
+            "POPUP_INTERRUPTION", "UNKNOWN"
+        }:
+            raise ValueError("HUMAN_REPORT_CODE_MISMATCH")
+        time = utc(e["observed_at"])
+        age = (now - time).total_seconds()
+        if age < -2:
+            raise ValueError("FUTURE_EVENT_HELD")
+        if event_id in distinct:
+            if distinct[event_id] != e:
+                raise ValueError("DUPLICATE_ID_CONFLICT")
+            continue
+        if age > WINDOW_SECONDS:
+            stale += 1
+            continue
+        if age < 0:
+            raise ValueError("FUTURE_EVENT_HELD")
+        distinct[event_id] = e
+    kept = sorted(distinct.values(), key=lambda e: (utc(e["observed_at"]), e["event_id"]))
+    evicted_capacity = max(0, len(kept) - MAX_RETAINED_EVENTS)
+    if evicted_capacity:
+        kept = kept[-MAX_RETAINED_EVENTS:]
+    # Deterministic only; no background clock or independent write evidence.
+    counts = Counter(e["kind"] for e in kept)
+    human_codes = [e["incident_code"] for e in kept if e["kind"] == "HUMAN_WITNESS"]
+    machine_codes = [e["incident_code"] for e in kept if e["kind"] != "HUMAN_WITNESS"]
+    has_reported_freeze = any(x in {"RENDER_FROZEN", "UI_UNRESPONSIVE"} for x in human_codes)
+    has_correlated_machine_alert = "UI_UNRESPONSIVE" in machine_codes
+    if has_reported_freeze and has_correlated_machine_alert:
+        state = "MULTISOURCE_RENDER_INCIDENT_CANDIDATE_NOT_CAUSE_PROOF"
+    elif has_reported_freeze:
+        state = "HUMAN_WITNESS_RENDER_INCIDENT_PENDING_CORROBORATION"
+    elif kept:
+        state = "BOUNDED_OBSERVATIONS_NO_CAUSE_PROOF"
+    else:
+        state = "NO_FRESH_EVENTS"
+    public_projection = [
+        {
+            "event_id": e["event_id"],
+            "observed_at": utc(e["observed_at"]).isoformat(),
+            "kind": e["kind"],
+            "observer_class": e["observer_class"],
+            "incident_code": e["incident_code"],
+            "privacy_class": e["privacy_class"],
+            "digest_present": e["evidence_sha256"] is not None,
+        }
+        for e in kept
+    ]
+    digest = hashlib.sha256(
+        json.dumps(public_projection, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()
+    return {
+        "schema": "CoEyes.ForensicWitnessDecision.R1.SYNTHETIC",
+        "state": state,
+        "as_of": now.isoformat(),
+        "ring": {
+            "window_seconds": WINDOW_SECONDS,
+            "eviction": "OLDEST_FIRST",
+            "playback": "CHRONOLOGICAL_OR_REVERSE_CHRONOLOGICAL",
+            "retained": len(kept),
+            "expired": stale,
+            "evicted_capacity": evicted_capacity,
+            "counts_by_kind": dict(sorted(counts.items())),
+            "projection_sha256": digest,
+            "projection_is_independent_anchor": False,
+        },
+        "witness": {
+            "first_person_reports": counts["HUMAN_WITNESS"],
+            "human_report_preserved": bool(counts["HUMAN_WITNESS"]),
+            "human_report_proves_root_cause": False,
+            "machine_evidence_proves_inner_thoughts": False,
+            "render_freeze_reported": has_reported_freeze,
+            "refresh_restored_reported": "REFRESH_RESTORED" in human_codes,
+            "separate_machine_alert_present": has_correlated_machine_alert,
+            "face_presence_identity_proven": False,
+        },
+        "policy": policy,
+        "events": public_projection,
+        "effect": "NONE",
+        "capture_runtime": "NOT_INSTALLED",
+        "receiver_ack": "NOT_OBSERVED",
+        "nonclaims": [
+            "PERSONAL_WITNESS_NE_ROOT_CAUSE",
+            "SCREENSHOT_NE_RUNTIME",
+            "FACE_RECORDING_NE_SECURE_IDENTITY_AUTH",
+            "FACE_EXPRESSION_NE_THOUGHT_DECODING",
+            "MOTION_TRIGGER_NE_CAMERA_OFF",
+            "POLICY_ASSERTION_NE_DEVICE_CONSENT",
+            "SYNTHETIC_RING_NE_REAL_SCREEN_MOVIE",
+            "LOCAL_DIGEST_NE_INDEPENDENT_TAMPER_PROOF",
+            "UI_VISIBLE_NE_RECEIVER_ACK",
+        ],
+    }
