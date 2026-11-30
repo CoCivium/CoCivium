@@ -126,6 +126,17 @@ HISTORICAL_KEYS = {
     "observed_at", "state", "disposition", "rationale",
     "provenance", "effect_ceiling", "nonclaims"
 }
+# Immutable R0 witness registry, independent from the editable intake policy.
+# Future entries require a reviewed source change and distinct exact tests;
+# simply adding a policy declaration must never bypass CoEvoDelta typing.
+QUALIFIED_HISTORICAL_WITNESSES = {
+    "ai/evolution-deltas/2026-10-25/coevo-standing-authorization-unblock-r2.json": {
+        "git_blob_sha1": "d6ecc3d8aef324c7777b5a41d6505eceaece87b7",
+        "delta_id": "CoStandingAuthorizationUnblock-20261025-R2",
+        "observed_at": "2026-10-25T19:41:23Z",
+        "state": "PUBLIC_CURRENTNESS_DELTA__NOT_GLOBAL_PICKUP_PROOF",
+    },
+}
 
 def git_blob_sha1(data: bytes) -> str:
     """Git blob identity, not an assertion that a receiver adopted the content."""
@@ -155,6 +166,16 @@ def historical_classification_map(intake: dict[str, Any]) -> tuple[dict[str, dic
         if set(entry) != HISTORICAL_KEYS:
             errors.append(f"HISTORICAL_CLASSIFICATION_FIELDS:{name}")
         entries[name] = entry
+    if set(entries) != set(QUALIFIED_HISTORICAL_WITNESSES):
+        errors.append("HISTORICAL_CLASSIFICATION_APPROVED_SET_MISMATCH")
+    for name, entry in entries.items():
+        witness = QUALIFIED_HISTORICAL_WITNESSES.get(name)
+        if witness is None:
+            errors.append(f"HISTORICAL_CLASSIFICATION_UNAPPROVED_SOURCE:{name}")
+        else:
+            for key, expected in witness.items():
+                if entry.get(key) != expected:
+                    errors.append(f"HISTORICAL_CLASSIFICATION_ANCHOR_DRIFT:{name}:{key}")
     return entries, errors
 
 def validate_historical_source(
@@ -166,6 +187,13 @@ def validate_historical_source(
         errors.append("LEGACY_METADATA_FIELDS_DRIFT")
     if entry.get("path") != path:
         errors.append("LEGACY_SOURCE_PATH_MISMATCH")
+    witness = QUALIFIED_HISTORICAL_WITNESSES.get(path)
+    if witness is None:
+        errors.append("LEGACY_SOURCE_NOT_IN_REVIEWED_WITNESSES")
+    else:
+        for key, expected in witness.items():
+            if entry.get(key) != expected:
+                errors.append(f"LEGACY_SOURCE_FIXED_ANCHOR_DRIFT:{key}")
     if entry.get("source_class") != HISTORICAL_SOURCE_CLASS:
         errors.append("LEGACY_SOURCE_CLASS_UNQUALIFIED")
     if entry.get("disposition") != HISTORICAL_DISPOSITION:
