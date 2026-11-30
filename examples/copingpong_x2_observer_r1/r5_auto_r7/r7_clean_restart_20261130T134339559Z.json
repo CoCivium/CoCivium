@@ -1,0 +1,33 @@
+{
+  "schema": "CoCivium.CoBarR5.AutoObserveR7.CleanRestartProof.R0",
+  "observed_utc": "2026-11-30T13:43:39.5585371+00:00",
+  "state": "PASS_CLEAN_RESTART_R7_WITH_AUTOMATIC_PICKUP",
+  "prior_pid": 19004,
+  "new_pid": 60000,
+  "previous_owner_exit_verified": true,
+  "first_check_utc": "2026-11-30T13:43:24.0000000+00:00",
+  "second_check_utc": "2026-11-30T13:43:39.0000000+00:00",
+  "recovery": "NOT_NEEDED",
+  "error": null,
+  "source_pins": {
+    "module": "4ce25aa75c9a34fe4c209625d7504e329f809bc23c1b04c0d1345b9d36a16bf5",
+    "helper": "71f266997be9c1dbea89e4f90b2ff8950334e4ce06f2e98051c54635b79a73f9",
+    "stopper": "9ccd59472527731b56134cc35c7ac904bb35db4ad7a922996f797da482cf124c",
+    "starter": "f0a36b87eb129dca05790412b1272399d4c16cad5a0a796844f4d9c78be99e23"
+  },
+  "prior_ack_sha256": "5342976e728b90384dff144d486542d6e20daf2a609ba46dbd5c4d245c0ee4b6",
+  "new_schedulers": 0,
+  "external_sends": 0,
+  "human_relay_during_test": 0,
+  "effect": "BOUNDED_CLEAN_NATIVE_PROCESS_RESTART",
+  "reboot_or_crash_recovery": "NOT_TESTED",
+  "hosted_cross_vendor_ack": "NOT_TESTED",
+  "human_ux_acceptance": "NOT_TESTED",
+  "historical_r6_only": true,
+  "nonclaims": [
+    "CLEAN_RESTART_NE_UNATTENDED_FAILURE_RECOVERY",
+    "ONE_HOST_NE_CROSS_VENDOR",
+    "HISTORICAL_RECEIPT_NE_FRESH_WORLD_STATE",
+    "NO_CANON_COEX_PUBLIC_RELEASE"
+  ]
+}
