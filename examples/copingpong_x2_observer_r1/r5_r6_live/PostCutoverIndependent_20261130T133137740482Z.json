@@ -1,0 +1,43 @@
+{
+  "schema": "CoCivium.CoBarR5.CoObserveR6.IndependentLiveReadback.R0",
+  "observed_utc": "2026-11-30T13:31:37.739981+00:00",
+  "state": "PASS_INDEPENDENT_LIVE_R5_SOURCE_READPROOF",
+  "receiver_pid": 54816,
+  "previous_pid": 54336,
+  "live_status_age_seconds": 9.66,
+  "live_r5_ack_only": "PICKED_UP_HISTORIC_R6_WITH_SCOPED_LOCAL_READPROOF",
+  "legacy_cotime_ack": "NOT_ESTABLISHED",
+  "human_ux_acceptance": false,
+  "cross_vendor_autonomous_cycle": false,
+  "source_sha256": {
+    "Start-CoDesktopR5_R6.ps1": "024a7c7249f66acec7bc31b78f706443552d4d15424d7e64462ebaed4dec21dd",
+    "CoBarWorkPadR6.ps1": "4ce25aa75c9a34fe4c209625d7504e329f809bc23c1b04c0d1345b9d36a16bf5",
+    "Stop-CoDesktopR5_R6.ps1": "447e58091115eea0626c5a6d2934ce1d5566e71fc07dbd81326010f404f5a1e4",
+    "Test-R5LiveObserveR6_R1.ps1": "8e0ae8265a6faacd26904818f8e2969834cda8d97f80900b81f5b0f6e3bf6611",
+    "Cutover-R5R6-R1.ps1": "959c75bfb2fe935334e725c855e088c2978873b9098a44425f850f7aabd0d690",
+    "live_r5_r6_uia_receipt_r1.json": "43d9ed99d8c1bee05271c4af4267563c0515ff3c2f42dc92e3038061788f18b1",
+    "cutover_receipt_20261130T133101862Z.json": "12af5f67add1164ab59400af6ed458255a3282bd65799017de77efce269648d3",
+    "r5_r6_receiver_ack_54816.json": "c9fe043644a4d20d0e691aee2959af7c187bbd84fbd776d003e85e48dfd399fe"
+  },
+  "effect_boundary": {
+    "new_schedulers": 0,
+    "external_sends": 0,
+    "autostart_changed": false
+  },
+  "lifecycle_evidence": {
+    "r6_source_to_live_r5": "PICKED_UP__EXACT_RECEIVER_READPROOF",
+    "full_ecosystem_integration": "NOT_PROVEN",
+    "coex": "NOT_PROVEN"
+  },
+  "ux_summary": "Native UI automation 13/13; human-use acceptance unproven.",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "HISTORICAL_R6_NE_CURRENT_WORK",
+    "ONE_HOST_NE_CROSS_VENDOR_AUTOCYCLE"
+  ]
+}
