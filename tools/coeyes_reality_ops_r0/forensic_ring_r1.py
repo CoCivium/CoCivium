@@ -19,7 +19,8 @@ MAX_INPUT_EVENTS = 512
 MAX_RETAINED_EVENTS = 240
 EVENT_KEYS = frozenset((
     "event_id", "observed_at", "kind", "observer_class",
-    "privacy_class", "incident_code", "evidence_sha256"
+    "privacy_class", "incident_code", "evidence_sha256",
+    "surface_ref", "episode_ref"
 ))
 KINDS = {
     "HUMAN_WITNESS": "HUMAN_FIRST_PERSON",
@@ -124,6 +125,9 @@ def assess(packet: dict) -> dict:
         event_id = e["event_id"]
         if not isinstance(event_id, str) or not IDENTIFIER.fullmatch(event_id):
             raise ValueError("INVALID_EVENT_ID")
+        for scoped in ("surface_ref", "episode_ref"):
+            if not isinstance(e[scoped], str) or not IDENTIFIER.fullmatch(e[scoped]):
+                raise ValueError("INVALID_SCOPED_WITNESS_REF")
         if e["kind"] not in KINDS or e["observer_class"] != KINDS[e["kind"]]:
             raise ValueError("MISMATCHED_WITNESS_IDENTITY_CLASS")
         if e["privacy_class"] not in PRIVACY_CLASSES or e["incident_code"] not in CODES:
@@ -166,9 +170,22 @@ def assess(packet: dict) -> dict:
     human_codes = [e["incident_code"] for e in kept if e["kind"] == "HUMAN_WITNESS"]
     machine_codes = [e["incident_code"] for e in kept if e["kind"] != "HUMAN_WITNESS"]
     has_reported_freeze = any(x in {"RENDER_FROZEN", "UI_UNRESPONSIVE"} for x in human_codes)
-    has_correlated_machine_alert = "UI_UNRESPONSIVE" in machine_codes
+    human_candidates = [
+        e for e in kept if e["kind"] == "HUMAN_WITNESS"
+        and e["incident_code"] in {"RENDER_FROZEN", "UI_UNRESPONSIVE"}
+    ]
+    machine_candidates = [
+        e for e in kept if e["kind"] != "HUMAN_WITNESS"
+        and e["incident_code"] == "UI_UNRESPONSIVE"
+    ]
+    has_correlated_machine_alert = any(
+        h["surface_ref"] == m["surface_ref"]
+        and h["episode_ref"] == m["episode_ref"]
+        and abs((utc(h["observed_at"]) - utc(m["observed_at"])).total_seconds()) <= 120
+        for h in human_candidates for m in machine_candidates
+    )
     if has_reported_freeze and has_correlated_machine_alert:
-        state = "MULTISOURCE_RENDER_INCIDENT_CANDIDATE_NOT_CAUSE_PROOF"
+        state = "DECLARED_MULTISOURCE_INCIDENT_NOT_AUTHENTICATED_OR_CAUSAL"
     elif has_reported_freeze:
         state = "HUMAN_WITNESS_RENDER_INCIDENT_PENDING_CORROBORATION"
     elif kept:
@@ -182,6 +199,8 @@ def assess(packet: dict) -> dict:
             "kind": e["kind"],
             "observer_class": e["observer_class"],
             "incident_code": e["incident_code"],
+            "surface_ref": e["surface_ref"],
+            "episode_ref": e["episode_ref"],
             "privacy_class": e["privacy_class"],
             "digest_present": e["evidence_sha256"] is not None,
         }
@@ -209,6 +228,8 @@ def assess(packet: dict) -> dict:
             "first_person_reports": counts["HUMAN_WITNESS"],
             "human_report_preserved": bool(counts["HUMAN_WITNESS"]),
             "human_report_proves_root_cause": False,
+            "reported_identity_authenticated": False,
+            "cross_source_ids_are_caller_claimed": True,
             "machine_evidence_proves_inner_thoughts": False,
             "render_freeze_reported": has_reported_freeze,
             "refresh_restored_reported": "REFRESH_RESTORED" in human_codes,
@@ -222,6 +243,7 @@ def assess(packet: dict) -> dict:
         "receiver_ack": "NOT_OBSERVED",
         "nonclaims": [
             "PERSONAL_WITNESS_NE_ROOT_CAUSE",
+            "DECLARED_SCOPE_NE_AUTHENTICATED_WITNESS",
             "SCREENSHOT_NE_RUNTIME",
             "FACE_RECORDING_NE_SECURE_IDENTITY_AUTH",
             "FACE_EXPRESSION_NE_THOUGHT_DECODING",
