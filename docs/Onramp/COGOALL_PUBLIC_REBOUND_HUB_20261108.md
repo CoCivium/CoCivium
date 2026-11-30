@@ -129,3 +129,50 @@ The **existing** [CoLiving-media CI](../../.github/workflows/co-living-media-r0.
 ## 2026-11-12 | First source-safe logical autocycle proof
 
 A scheduled-capable existing GitHub Actions pulse now includes [CoSessionAutoTurn R1](../../scripts/CoSessionAutoTurnR1.py): [three public CoLocal WorkIDs](../../ai/session-autoturn-public-sources-r1.json) are source-verified, one is elected per run, and a different CI job recomputes the result. [First pushed-source execution PASS](https://github.com/CoCivium/CoCivium/actions/runs/43301674513) with 19 new tests, [typed receipt](../../ai/currentness/cosession-autoturn-source-ci-r1-20261112.json). **This is not interactive chat/session cycling or actual live X2 work.** Schedule-event qualification and provider-neutral receiver operation remain future, independently evidenced gates. No extra X2 terminal or scheduled task.
+
+## CoWave+ material-delta re-entry candidate | 2026-11-30
+
+**Review scope: source-only, no autonomous sessions, no authority grant.**
+The existing CoWave diversity selector can now reconsider a previously
+proposed front *only* when an explicit optional re-entry request binds its
+earlier proposal ID, canonical previous/current frontier-index SHA-256,
+a declared source-change class, an asserted evidence pointer, a testable
+information-gain hypothesis and a counterexample. This is an additive
+exception to QUIESCE, not a new scheduler, policy authority or second selector.
+
+Three bounded change classes are eligible:
+
+- STATUS_CHANGED: the frontier's typed source-status actually differs.
+- NEXT_GATE_CHANGED: a materially different next gate, ignoring superficial
+  capitalization and spacing changes.
+- SOURCE_PIN_CHANGED: a 40-hex Git blob in the frontier's wave_profile
+  changed and the asserted evidence_ref equals that exact new gitblob ID.
+
+An asserted reference is **not** independently fetched evidence. This
+algorithm validates local source/index consistency and proposal lineage, not
+the underlying truth of the event, useful human outcome, receiver receipt
+or permit to change external systems. All outputs remain PROPOSED_ONLY,
+with zero authorized sends, elected actuators, receiver ACKs or worker effects.
+Legacy proposal histories without source-index identities remain eligible
+for read-only history but not automatic re-entry. Preserve their originals.
+
+The current CLI can accept --prior (a typed prior CoWave plan) and
+--reentry-requests (a JSON array of exact, bounded re-entry requests).
+Absent explicit requests, the original 11-front anti-repetition and
+diversity rules remain unchanged. A qualified re-entry is deliberate
+repeat-with-new-evidence, **not** synthetically novel; controls may reuse
+the same axes when their hypotheses and falsifiers are fresh. The
+write-once --output continues to refuse overwriting an existing receipt.
+
+Source candidate and fail-closed tests:
+[scripts/CoWaveDiversityR0.py](../../scripts/CoWaveDiversityR0.py),
+[scripts/test_cowave_diversity_r0.py](../../scripts/test_cowave_diversity_r0.py).
+Local X2 isolated candidate preflight: 34/34 Python tests passed on
+2026-11-30, including 16 re-entry/CLI checks. Historical November 9
+18-test and Git-blob receipt references below are predecessor observations,
+not current source-identity claims. Independent CI and qualified review are
+distinct, still required steps.
+
+MATERIAL_DELTA_NE_USEFULNESS | REENTRY_REQUEST_NE_RECEIVER_ACK |
+SELF_EVOLUTION_NE_SELF_AUTHORIZATION | NO_DELTA_QUIESCE |
+GREEN_UNIT_TEST_NE_DEPLOYED_PRODUCT

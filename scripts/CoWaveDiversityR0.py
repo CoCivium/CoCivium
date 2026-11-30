@@ -72,7 +72,106 @@ def distance(a, b):
     return sum(a[k] != b[k] for k in AXES)
 
 
-def choose(index, observed_at_utc, *, limit=4, prior=()):
+REENTRY_FIELDS = {
+    "front_id", "prior_proposal_id", "prior_source_sha256",
+    "current_source_sha256", "change_kind", "evidence_ref",
+    "expected_information_gain", "counterexample",
+}
+HEXDIGEST = re.compile(r"^[a-f0-9]{64}$")
+EVIDENCE_REF = re.compile(
+    r"^(?:gitblob:[a-f0-9]{40}|sha256:[a-f0-9]{64}|"
+    r"receipt:[A-Za-z0-9][A-Za-z0-9._:-]{3,120})$"
+)
+
+
+def _meaningful_gate(value):
+    """Ignore only superficial case and spacing differences."""
+    return " ".join(value.split()).casefold()
+
+
+def qualify_reentries(current, source, prior, requests):
+    """Allow re-evaluation proposals, never effects or self-approved truth.
+
+    Exact snapshot and predecessor identity are checked locally; a supplied
+    evidence reference remains an ASSERTED pointer, not a fetched/verified
+    third-party receipt. The caller must separately audit its meaning.
+    """
+    if not isinstance(requests, (list, tuple)) or len(requests) > len(PROFILES):
+        raise ValueError("HOLD_REENTRY_BUDGET")
+    history = {}
+    for row in prior:
+        fid = row["front_id"]
+        if "source_index_sha256" in row:
+            oldhash = row["source_index_sha256"]
+            if not isinstance(oldhash, str) or not HEXDIGEST.fullmatch(oldhash):
+                raise ValueError("HOLD_PRIOR_SOURCE_IDENTITY")
+            signature = digest({"front_id": fid, "axes": axes_for(fid)})
+            expected = f"cowave:{fid}:{oldhash[:12]}:{signature[:12]}"
+            if row.get("proposal_id") != expected:
+                raise ValueError("HOLD_PRIOR_SOURCE_IDENTITY")
+        history[fid] = row  # the last admissible proposal is the comparison base
+
+    qualified = {}
+    for req in requests:
+        if not isinstance(req, dict) or set(req) != REENTRY_FIELDS:
+            raise ValueError("HOLD_REENTRY_SCHEMA")
+        fid = req["front_id"]
+        if not isinstance(fid, str) or fid not in PROFILES or fid not in current:
+            raise ValueError("HOLD_REENTRY_FRONT")
+        if fid in qualified:
+            raise ValueError("HOLD_DUPLICATE_REENTRY")
+        old = history.get(fid)
+        if old is None or not old.get("source_index_sha256"):
+            raise ValueError("HOLD_REENTRY_HISTORY_UNBOUND")
+        for field in ("prior_source_sha256", "current_source_sha256"):
+            if (not isinstance(req[field], str)
+                    or not HEXDIGEST.fullmatch(req[field])):
+                raise ValueError("HOLD_REENTRY_SOURCE_IDENTITY")
+        if (req["prior_proposal_id"] != old.get("proposal_id")
+                or req["prior_source_sha256"] != old["source_index_sha256"]):
+            raise ValueError("HOLD_REENTRY_HISTORY_BINDING")
+        if (req["current_source_sha256"] != source
+                or req["prior_source_sha256"] == source):
+            raise ValueError("HOLD_REENTRY_CURRENTNESS")
+        if any(p["front_id"] == fid and p.get("source_index_sha256") == source
+               for p in prior):
+            raise ValueError("HOLD_ALREADY_PROPOSED_THIS_SOURCE")
+        evidence = req["evidence_ref"]
+        if not isinstance(evidence, str) or not EVIDENCE_REF.fullmatch(evidence):
+            raise ValueError("HOLD_REENTRY_EVIDENCE_REF")
+        for field in ("expected_information_gain", "counterexample"):
+            claim = req[field]
+            if not isinstance(claim, str) or not 12 <= len(claim.strip()) <= 256:
+                raise ValueError("HOLD_REENTRY_FITNESS_CLAIM")
+        kind = req["change_kind"]
+        updated = current[fid]
+        if updated["status"] == "released":
+            raise ValueError("HOLD_RELEASED_FRONT")
+        if kind == "STATUS_CHANGED":
+            changed = old["source_status"] != updated["status"]
+        elif kind == "NEXT_GATE_CHANGED":
+            changed = (_meaningful_gate(old["next_gate"])
+                       != _meaningful_gate(updated["next_gate"]))
+        elif kind == "SOURCE_PIN_CHANGED":
+            oldpin = old.get("front_source_blob_sha1")
+            envelope = updated.get("wave_profile")
+            newpin = (envelope.get("source_blob_sha1")
+                      if isinstance(envelope, dict) else None)
+            changed = (isinstance(oldpin, str) and isinstance(newpin, str)
+                       and re.fullmatch(r"[a-f0-9]{40}", oldpin)
+                       and re.fullmatch(r"[a-f0-9]{40}", newpin)
+                       and oldpin != newpin)
+            if changed and req["evidence_ref"] != "gitblob:" + newpin:
+                raise ValueError("HOLD_REENTRY_PIN_EVIDENCE_MISMATCH")
+        else:
+            raise ValueError("HOLD_REENTRY_CHANGE_KIND")
+        if not changed:
+            raise ValueError("HOLD_REENTRY_NO_MATERIAL_DELTA")
+        qualified[fid] = req
+    return qualified
+
+
+def choose(index, observed_at_utc, *, limit=4, prior=(), reentry_requests=()):
     stamp = utc(observed_at_utc)
     if type(limit) is not int or not 1 <= limit <= len(PROFILES):
         raise ValueError("HOLD_WAVE_LIMIT")
@@ -107,18 +206,19 @@ def choose(index, observed_at_utc, *, limit=4, prior=()):
             raise ValueError("HOLD_UNTYPED_WAVE_STATE")
         previous.append(row)
     source = digest(index)
+    reentries = qualify_reentries(current, source, previous, reentry_requests)
     remaining = {fid for fid in current if fid in PROFILES and current[fid]["status"] != "released"}
     proposals = []
     while len(proposals) < limit and remaining:
         candidates = []
         for fid in remaining:
             candidate_axes = axes_for(fid)
-            if any(p["front_id"] == fid for p in previous):
-                continue  # no silent same-wave replay; controls need a separate explicit test
+            if any(p["front_id"] == fid for p in previous) and fid not in reentries:
+                continue  # no silent replay; a sourced re-entry must be explicit
             most_recent = (previous + proposals)[-2:]
             nearest = min((distance(candidate_axes, p["axes"]) for p in most_recent), default=5)
-            if nearest < 3:
-                continue  # no synthetic novelty by mere renaming of a front
+            if nearest < 3 and fid not in reentries:
+                continue  # source-qualified control replay is NOT novelty
             priority = PROFILES[fid][5]
             candidates.append((nearest, priority, fid))
         if not candidates:
@@ -128,11 +228,22 @@ def choose(index, observed_at_utc, *, limit=4, prior=()):
         f = current[chosen]
         profile = axes_for(chosen)
         signature = digest({"front_id": chosen, "axes": profile})
+        reentry = reentries.get(chosen)
         proposals.append({
             "front_id": chosen, "state": "PROPOSED_ONLY", "axes": profile,
             "semantic_fingerprint_sha256": signature,
             "proposal_id": f"cowave:{chosen}:{source[:12]}:{signature[:12]}",
+            "source_index_sha256": source,
+            "front_source_blob_sha1": (
+                f.get("wave_profile", {}).get("source_blob_sha1")
+                if isinstance(f.get("wave_profile"), dict) else None),
             "source_status": f["status"], "next_gate": f["next_gate"],
+            "reentry_from_proposal_id": reentry["prior_proposal_id"] if reentry else None,
+            "reentry_change_kind": reentry["change_kind"] if reentry else None,
+            "reentry_evidence_ref_asserted": reentry["evidence_ref"] if reentry else None,
+            "reentry_information_gain_hypothesis": (
+                reentry["expected_information_gain"] if reentry else None),
+            "reentry_counterexample": reentry["counterexample"] if reentry else None,
             "independent_readproof": None, "external_effect": "NONE",
             "collision_domain": chosen,
             "next_step": "OBSERVE_OR_CHALLENGE_ONLY_UNTIL_AUTHORIZED",
@@ -143,6 +254,9 @@ def choose(index, observed_at_utc, *, limit=4, prior=()):
         "as_of_declared_utc": stamp,
         "state": "PROPOSED_ONLY" if proposals else "HOLD_NO_ADMISSIBLE_DISTINCT_WAVE",
         "proposals": proposals,
+        "reentry_request_count": len(reentry_requests),
+        "reentry_proposals": sorted(
+            p["front_id"] for p in proposals if p["reentry_from_proposal_id"]),
         "held_fronts": sorted(set(current) - {p["front_id"] for p in proposals}),
         "unknown_profile_fronts": sorted(set(current) - set(PROFILES)),
         "single_actuator_elected": False, "receivers_acknowledged": 0,
@@ -157,9 +271,26 @@ def main():
     parser.add_argument("--index", type=Path, required=True)
     parser.add_argument("--as-of", required=True)
     parser.add_argument("--limit", type=int, default=4)
+    parser.add_argument("--prior", type=Path,
+                        help="Existing typed CoWave result JSON; source-only history")
+    parser.add_argument("--reentry-requests", type=Path,
+                        help="Explicit bounded re-entry request JSON list; never sends")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
-    result = choose(json.loads(args.index.read_text(encoding="utf-8")), args.as_of, limit=args.limit)
+    prior = ()
+    if args.prior is not None:
+        prior_doc = json.loads(args.prior.read_text(encoding="utf-8"))
+        if (not isinstance(prior_doc, dict)
+                or prior_doc.get("schema") != SCHEMA
+                or not isinstance(prior_doc.get("proposals"), list)):
+            raise ValueError("HOLD_PRIOR_PLAN_SCHEMA")
+        prior = prior_doc["proposals"]
+    requests = ()
+    if args.reentry_requests is not None:
+        requests = json.loads(args.reentry_requests.read_text(encoding="utf-8"))
+    result = choose(json.loads(args.index.read_text(encoding="utf-8")),
+                    args.as_of, limit=args.limit, prior=prior,
+                    reentry_requests=requests)
     encoded = json.dumps(result, indent=2, sort_keys=True) + "\n"
     if args.output:
         with args.output.open("x", encoding="utf-8") as stream: stream.write(encoded)
