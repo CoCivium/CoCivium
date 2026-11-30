@@ -72,3 +72,28 @@ CoMap has now **read and indexed** the [public CoLocal CoRelGRAILS+ Seed](../../
 - **Disposition:** `REFERENCED_FOR_REVIEW`. No independent agent pickup, executable graph mutation, operational integration, or governance authority is implied.
 - **Next qualification:** map the candidate through the existing graph's explicit source registry only after graph schema validation, rights/authority review, and a regression test that maintains the previous projection as recoverable predecessor.
 
+
+## CoNav + CoMail transitive source-currentness candidate | 2026-11-30
+
+The old CoNav context-rail source was pinned at Git blob
+6a079d2a2a6d1be3bc1f9aacd3bb082ba42513c0; exact current bytes are
+ae74bf0d42b06409fab4a825881c675584c2c770. A later optional
+source-bound role rejoin panel is the observed additive change. The
+source_pin_currentness array preserves both explicit predecessor and successor.
+
+The CoMail offline output also changed because its publication donor source
+advanced. CoNav's retro manifest therefore advances that one source pointer
+from 0a91a7e4a3c0bac502908630e0eef8472ebf46f7 to
+9319360d2d8389086728303ba0afc1d69fddc204. This then
+advances the retro manifest blob from
+51be2e100f4f01920c1e1cfa42af0bc6a4c78ff1 to
+c0e4a58d4cae90e3041df3ae7763c3569c6338ca, with the
+existing audience policy's exact source pin updated to match. Derived
+diagram/HTML revisions are deterministic candidates; original bytes remain
+in Git history and isolated X2 predecessor backups. No prior artifact,
+source meaning, rights assumption or provenance is silently declared obsolete.
+
+This candidate is not a CoBar installation, runtime session rejoin, signed
+receiver acknowledgment, independent media clearance, or CoEx release.
+Preserve the strict original drift/rights/metadata tests and review CI before
+any integration.
