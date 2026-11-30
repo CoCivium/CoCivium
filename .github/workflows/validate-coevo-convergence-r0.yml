@@ -28,3 +28,65 @@ jobs:
           python-version: "3.12"
       - name: Validate convergence schema union and intake election
         run: python scripts/validate_coevo_convergence_r0.py
+
+validate-meta-selection-candidate:
+    # This independent lane does not mask the existing strict full-intake job.
+    # Some historical JSON under the primary intake is not a typed CoEvoDelta.
+    # Keep that debt visible; validate new exact candidate objects separately.
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Verify meta-selection delta schema and effect ceiling
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import copy
+          import hashlib
+          import json
+          from pathlib import Path
+          from scripts.validate_coevo_convergence_r0 import validate_instance
+
+          schema = json.loads(Path("schemas/coevo-delta-v0.2-union-candidate.schema.json").read_text("utf-8"))
+          candidates = sorted(Path("ai/evolution-deltas").rglob("coevo-metaselection-*.json"))
+          if not candidates:
+              print("NOT_APPLICABLE_NO_COEVO_METASELECTION_CANDIDATE")
+          for path in candidates:
+              data = path.read_bytes()
+              obj = json.loads(data)
+              def qualifies(row):
+                  return (
+                      not validate_instance(schema, row)
+                      and row.get("epistemic_class") == "PLANNED"
+                      and row.get("mutation_class") == "PROPOSE"
+                      and row.get("confidentiality") == "PUBLIC"
+                      and row.get("effect_classes") == ["NONE"]
+                      and row.get("effect_gate") == "NOT_APPLICABLE"
+                      and "NO_MERGE" in row.get("authority_ceiling", "")
+                      and "NO_SELF_AUTHORITY" in row.get("authority_ceiling", "")
+                      and len(row.get("source_refs", [])) >= 3
+                      and len(row.get("tests", [])) >= 3
+                      and "NO_CAUSAL_SPEEDUP_MEASURED" in row.get("nonclaims", [])
+                      and "POINTER_NE_RECEIVER_ACK" in row.get("nonclaims", [])
+                  )
+              assert qualifies(obj), f"HOLD_META_SELECTION_CANDIDATE {path}"
+              negatives = []
+              for corruption in ("missing_receiver", "executed", "self_authorized", "missing_nonclaim"):
+                  bad = copy.deepcopy(obj)
+                  if corruption == "missing_receiver":
+                      bad.pop("next_receiver", None)
+                  elif corruption == "executed":
+                      bad["effect_gate"] = "EXECUTED"
+                  elif corruption == "self_authorized":
+                      bad["mutation_class"] = "EFFECT_GATED"
+                  else:
+                      bad["nonclaims"].remove("POINTER_NE_RECEIVER_ACK")
+                  negatives.append(not qualifies(bad))
+              assert all(negatives), f"HOLD_META_SELECTOR_NEGATIVE_FALSE_ACCEPT {path}"
+              print("PASS_META_SELECTION_SINGLE_OBJECT",
+                    path, hashlib.sha256(data).hexdigest(), "negative_cases=4")
+          print("FULL_REPO_INTAKE_VALIDATION_REMAINS_SEPARATE")
+          PY
