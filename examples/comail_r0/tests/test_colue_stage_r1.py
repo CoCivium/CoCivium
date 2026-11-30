@@ -394,6 +394,39 @@ class RecognitionTests(unittest.TestCase):
         self.assertEqual(result["effect"], "NONE")
         self.assertFalse(result["authorized_send"])
 
+    def test_two_message_intro_then_reply_is_useful_without_praise(self):
+        # One fictional source/relationship, two immutable draft revisions,
+        # an actual-looking reply scenario without claiming a real send/ACK.
+        p = packet(); p["recognition"] = self.base()
+        intro = colue.assess(p)
+        self.assertEqual(intro["state"], "PREFLIGHT_PASS_NO_SEND")
+        self.assertFalse(intro["authorized_send"])
+        original = p["versions"][0]["content_sha256"]
+        revised = colue.content_sha256("synthetic substantive reply v1")
+        p["versions"].append(dict(revision=1, content_sha256=revised,
+                                  predecessor_sha256=original))
+        p["approval_sha256"] = revised
+        meta = self.base()
+        meta.update(relationship_stage="ONGOING", recognition_kind="NONE",
+                    basis_ref=None, previous_recognition_refs=["synthetic-reason-01"],
+                    personal_claims_reviewed=False)
+        p["recognition"] = meta
+        reply = colue.assess(p)
+        self.assertEqual(reply["state"], "PREFLIGHT_PASS_NO_SEND")
+        self.assertFalse(reply["authorized_send"])
+        self.assertEqual(reply["effect"], "NONE")
+        # A recycled first-introduction compliment reworded as contextual
+        # recognition must fail even though reply content was newly reviewed.
+        meta.update(recognition_kind="CONTEXTUAL",
+                    basis_ref="synthetic-old-biography-in-new-words",
+                    recognition_focus="BIOGRAPHICAL",
+                    new_event_ref="new-looking-label",
+                    new_event_verified=True)
+        rejected = colue.assess(p)
+        self.assertEqual(rejected["state"],
+                         "HOLD_REPEAT_BIOGRAPHICAL_PRAISE_AFTER_INTRO")
+        self.assertFalse(rejected["authorized_send"])
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
