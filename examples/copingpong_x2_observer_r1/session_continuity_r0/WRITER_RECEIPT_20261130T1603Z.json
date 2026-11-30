@@ -1,0 +1,14 @@
+{
+  "checkpoint": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoSessionContinuity_20261130_R0\\snapshots\\HANDOFF_20261130T160316676333Z.json",
+  "checkpoint_sha256": "051a20ed33a1e170785bdcff7a6f824331a201c75feb62cd126079093c7776ca",
+  "expected_reader": "EXACT_SHA_256_INDEPENDENT_PROCESS_NOT_YET_ACKED",
+  "external_sends": 0,
+  "no_new_schedulers": true,
+  "observed_utc": "2026-11-30T16:03:16.724560+00:00",
+  "old_live_process_modified": false,
+  "schema": "CoCivium.CoSessionContinuity.HandoffWriterReceipt.R0",
+  "snapshot_state": "PASS_EXACT_BOUNDARY_READBACK",
+  "source_objects_readable": 7,
+  "source_objects_requested": 7,
+  "writer_pid": 39820
+}
