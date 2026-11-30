@@ -29,7 +29,7 @@ jobs:
       - name: Validate convergence schema union and intake election
         run: python scripts/validate_coevo_convergence_r0.py
 
-validate-meta-selection-candidate:
+  validate-meta-selection-candidate:
     # This independent lane does not mask the existing strict full-intake job.
     # Some historical JSON under the primary intake is not a typed CoEvoDelta.
     # Keep that debt visible; validate new exact candidate objects separately.
