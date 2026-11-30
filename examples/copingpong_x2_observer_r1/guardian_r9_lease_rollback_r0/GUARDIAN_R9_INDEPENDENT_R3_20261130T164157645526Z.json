@@ -1,0 +1,79 @@
+{
+  "CoTime_receiver_ack": "NOT_ESTABLISHED",
+  "actual_task_result": 0,
+  "current_task_action": "PINNED_R7_WSCRIPT_WRAPPER",
+  "external_sends": 0,
+  "frozen_private_task_sha256": "86a20f809b1f3b3f1638283bdf7e2790f19de003b2811fa1f60b113573981a5e",
+  "last_task_run_utc": "2026-11-30T16:41:01.0000000Z",
+  "lease_issued": false,
+  "live_lease_receipt": "NOT_ISSUED",
+  "live_rollback": "NOT_EXECUTED",
+  "native_R9_started": false,
+  "native_live_R7_pid": 59440,
+  "negative_control_sha256": "5301931b8cff4b784d165629a1318bc9410d17043d41214b432897c1657b4676",
+  "new_schedulers": 0,
+  "new_tasks": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SAME_HOST_READER_NE_INDEPENDENT_HOST_OR_HOSTED_VENDOR",
+    "EXACT_XML_SNAPSHOT_NE_PROVEN_ROLLBACK_TRANSACTION",
+    "ELIGIBILITY_DECISION_NE_USER_APPROVAL"
+  ],
+  "normalized_restore_candidate_sha256": "06cad508f350eb3fba3659d5faecaaf5d7c4e709ab25c38d5a6a7aed3c0d954b",
+  "observed_utc": "2026-11-30T16:41:55.132733+00:00",
+  "policy_negative_controls_passed": 38,
+  "preflight_receipt_sha256": "26ce4c4f760dc696b04e52e5f5d6cc17baaec87f65462774e5bad91eab429f98",
+  "receiver_effect": "SAME_X2_EXACT_OBJECT_READPROOF_ONLY",
+  "receiver_identity": "SECOND_SEPARATE_X2_PYTHON_PROCESS",
+  "release_holds": [
+    "guardian_R9_version_lease_issued",
+    "transactional_rollback_effect_tested",
+    "brief_closed_in_two_independent_samples",
+    "user_authorized_live_desktop_interruption",
+    "real_Windows_session_ending_tested"
+  ],
+  "rollback_executed": false,
+  "schema": "CoCivium.CoGuardian.R9LeaseRollback.LocalIndependentReader.R3",
+  "selected_immutable_sources": {
+    "composed_host": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoBarR9_R8_CoTray_20261130_R0\\Start-CoDesktopR5_R9_R8_CoTray_R0.ps1",
+      "sha256": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f"
+    },
+    "composed_policy": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoBarR9_R8_CoTray_20261130_R0\\Resolve-CoR9ComposedPostBootDecision_R0.ps1",
+      "sha256": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3"
+    },
+    "incumbent_r7_wrapper": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0\\CoGuardianPlusR7_R6.vbs",
+      "sha256": "dfd12854fb8001f5250892336bde622e516698a7aea04f138a3595bb2efdcaa3"
+    },
+    "policy_qa": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\LEASE_ROLLBACK_POLICY_QA_20261130T164003934006Z.json",
+      "sha256": "5301931b8cff4b784d165629a1318bc9410d17043d41214b432897c1657b4676"
+    },
+    "preflight_receipt": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\GUARDIAN_R9_PREFLIGHT_20261130T1639168301074Z.json",
+      "sha256": "26ce4c4f760dc696b04e52e5f5d6cc17baaec87f65462774e5bad91eab429f98"
+    },
+    "preflight_source": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\Invoke-GuardianR9LeasePreflight_R0.ps1",
+      "sha256": "5c82815d5e91f340abee5b834b4496d635a2cd53e8809bd239b3517f9d102da7"
+    },
+    "pure_policy": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\CoGuardianR9LeasePolicy_R0.py",
+      "sha256": "13d95aaaeb2414eaac39c9da03a8751de54636145251dac974c8f4f3aed68682"
+    },
+    "pure_tests": {
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0\\Test-CoGuardianR9LeasePolicy_R0.py",
+      "sha256": "ebb28f07c34c1c07a25f02bbabb83c4dc89296d9756893a2d3575134d535d018"
+    }
+  },
+  "source_checks_passed": 23,
+  "state": "PASS_INDEPENDENT_GUARDIAN_R9_PREFLIGHT_WITH_CUTOVER_HELD",
+  "task_mutations": 0
+}
