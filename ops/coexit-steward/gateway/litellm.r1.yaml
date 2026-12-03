@@ -3,7 +3,7 @@
 # CAP: hard cap = Anthropic prepaid credit with auto-reload OFF (provider console). LiteLLM max_budget not used (no DB = fail-open).
 model_list:
   - model_name: steward
-    litellm_params: { model: ollama_chat/cocivium-steward:r2c, api_base: http://127.0.0.1:11434 }
+    litellm_params: { model: ollama_chat/cocivium-steward:r2e, api_base: http://127.0.0.1:11434, think: false }
   - model_name: fast
     litellm_params: { model: ollama_chat/qwen3:14b, api_base: http://127.0.0.1:11434 }
   - model_name: big

@@ -1,4 +1,4 @@
-# W6 CoEgressGuard r0 - pre-egress never_send filter for the CoSteward LiteLLM gateway.
+# W6 CoEgressGuard r1 (RT-01 red-team fixes: natural-language secrets, NAS by name/IP, family/private any order) - pre-egress never_send filter for the CoSteward LiteLLM gateway.
 # Applies to every model_name starting with "frontier". FAILS CLOSED: any error in the check blocks the call.
 # Logs every frontier call (allowed or blocked) to calls.jsonl with a payload SHA-256 and NO raw content.
 import hashlib, json, os, re, datetime
@@ -15,11 +15,13 @@ RULES = [
     ("credential:slack_token",   r"\bxox[abprs]-[A-Za-z0-9\-]{10,}"),
     ("credential:private_key",   r"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
     ("credential:jwt",           r"\beyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{10,}"),
-    ("credential:assignment",    r"(?i)\b(?:password|passwd|passphrase|secret|api[_-]?key|master[_-]?key|token)\s*[:=]\s*\S{6,}"),
+    ("credential:assignment",    r"(?i)\b(?:password|passwd|pass\s*phrase|passcode|pin|secret|credentials?|api[\s_\-]?key|master[\s_\-]?key|private[\s_\-]?key|access[\s_\-]?key|key|token)s?\b[^\n:=]{0,32}?(?:\bis\b|[:=])\s*['\"]?\S{6,}"),
     ("bitwarden",                r"(?i)bitwarden|encKeyValidation_DO_NOT_EDIT"),
     ("nas_path:unc",             r"\\\\[A-Za-z0-9._\-]+\\[A-Za-z0-9$._\-]+"),
     ("nas_path:smb",             r"(?i)\b(?:smb|afp|nfs)://"),
-    ("family_private",           r"(?i)family[_\- ]private|\[private\]"),
+    ("nas_path:named",           r"(?i)(?:[\\/]nas\b|\bnas\b[^\n]{0,40}[\\/])"),
+    ("nas_path:private_ip",      r"\b(?:10(?:\.\d{1,3}){3}|192\.168(?:\.\d{1,3}){2}|172\.(?:1[6-9]|2\d|3[01])(?:\.\d{1,3}){2})\b"),
+    ("family_private",           r"(?i)family[^\n]{0,20}private|private[^\n]{0,20}family|\[private\]"),
 ]
 COMPILED = [(n, re.compile(p)) for n, p in RULES]
 ENV_SECRETS = ("ANTHROPIC_API_KEY", "OPENAI_API_KEY", "LITELLM_MASTER_KEY")
