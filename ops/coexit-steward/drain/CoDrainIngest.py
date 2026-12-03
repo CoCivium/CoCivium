@@ -22,7 +22,7 @@ new, notes, sessions, topics, mem_tags = [], 0, set(), [], {}
 for path in sorted(glob.glob(os.path.join(CARRY, "*.md"))):
     if os.path.basename(path).startswith("CoDrain-"): continue
     text = open(path, encoding="utf-8").read()
-    m = re.search(r"^\s*### Co(Memory|Inventory|Carry)\b", text, re.M)
+    m = re.search(r"^\s*(?:###\s*)?Co(Memory|Inventory|Carry)\s*$", text, re.M)
     if not m: continue
     kind = m.group(1).lower(); notes += 1
     note_sha = hashlib.sha256(text.encode()).hexdigest()
@@ -30,7 +30,7 @@ for path in sorted(glob.glob(os.path.join(CARRY, "*.md"))):
     if sess: sessions.add(sess.strip())
     section = {"memory": "memory", "inventory": "inventory", "carry": "carry"}[kind]
     for raw in text.splitlines():
-        h = re.match(r"^##\s+(\w[\w ]*)", raw)
+        h = re.match(r"^##\s+(\w[\w ]*)", raw) or (kind == "carry" and re.match(r"^(Decisions|Facts|Open loops|Artifacts|Terms|Stale)\b", raw))
         if h: section = h.group(1).strip().split()[0].lower(); continue
         b = re.match(r"^\s*-\s+(.*\S)", raw)
         if not b: continue
@@ -48,7 +48,7 @@ for path in sorted(glob.glob(os.path.join(CARRY, "*.md"))):
         new.append({"item_sha": sha, "ts": now, "source_file": os.path.basename(path), "note_sha256": note_sha,
                     "kind": kind, "section": tag or section, "session": sess, "text": item,
                     "unsure": "(unsure)" in item, "verification": "UNVERIFIED (provider self-report)",
-                    "boundary": "private" if hits else "shareable-candidate", "boundary_rules": hits,
+                    "boundary": "private", "boundary_rules": hits or ["default: provider drain is personal until reviewed"],
                     "status": "stale" if section == "stale" else "candidate"})
 
 with open(LEDGER, "a", encoding="utf-8") as f:
@@ -62,7 +62,7 @@ lines = [f"# CoDrain status ({now})", "",
          f"Sessions carried: {len(sessions)} | inventory topics: {len(topics)} | topics with a carry: {len(covered)}"
          + (f" ({100*len(covered)//len(topics)}%)" if topics else ""),
          f"Memory items by tag: {mem_tags}", f"Items by kind: {by('kind')}", f"Items by section: {by('section')}",
-         f"Boundary: {by('boundary')} (private = matched never_send rules; stays local)",
+         f"Boundary: {by('boundary')} (ALL drained items private by default; never_send rule hits: {sum(1 for r in allrows if not str(r['boundary_rules'][0]).startswith('default'))})",
          f"Unsure items: {sum(1 for r in allrows if r.get('unsure'))} | stale: {sum(1 for r in allrows if r['status']=='stale')}",
          "", "## Topics not yet carried"] + [f"- {t}" for t in topics if t not in covered] + [
          "", "## Deletion gate (CoGuardian)",
@@ -71,6 +71,6 @@ lines = [f"# CoDrain status ({now})", "",
 open(STATUS, "w", encoding="utf-8").write("\n".join(lines) + "\n")
 rc = {"job": "DRAIN-" + datetime.datetime.now().strftime("%y%m%d-%H%M%S"), "ts": now, "carry_dir": CARRY, "notes": notes,
       "new_items": len(new), "ledger_items": len(allrows), "sessions": len(sessions), "topics": len(topics),
-      "topics_covered": len(covered), "private_items": sum(1 for r in allrows if r["boundary"] == "private"), "frontier_calls": 0}
+      "topics_covered": len(covered), "private_items": sum(1 for r in allrows if r["boundary"] == "private"), "rule_hits": sum(1 for r in allrows if not str(r["boundary_rules"][0]).startswith("default")), "frontier_calls": 0}
 with open(os.path.join(OUT, "receipts.jsonl"), "a", encoding="utf-8") as f: f.write(json.dumps(rc) + "\n")
 print(json.dumps(rc)); print(open(STATUS, encoding="utf-8").read())
