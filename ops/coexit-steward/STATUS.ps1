@@ -15,3 +15,8 @@ $t = Get-ScheduledTask -TaskName 'CoCGX02-ExportWatch','CoBackup-OpenWebUI' -ea 
 'tasks: ' + ($t -join '  ')
 'carry notes: ' + ((Get-ChildItem 'D:\.RickOnLimits\ChatGPT-Carry' -Filter '*.md' -ea 0 | Measure-Object).Count)
 'PR 518: ' + ((gh pr view 518 --repo CoCivium/CoCivium --json state,mergeable --jq '.state + " " + .mergeable') 2>$null)
+$cl = 'D:\.RickOnLimits\CoSteward\gateway\calls.jsonl'; $today=(Get-Date).ToString('yyyy-MM-dd'); $mon=(Get-Date).ToString('yyyy-MM')
+$fc = if (Test-Path $cl) { Get-Content $cl | % { try { $_ | ConvertFrom-Json } catch {} } | ? { "$($_.model)" -like 'frontier*' } } else { @() }
+$sum = { param($r) '{0:N4}' -f [double](($r | ? { -not $_.blocked } | Measure-Object cost_usd -Sum).Sum) }
+'frontier spend USD: today ' + (& $sum ($fc | ? { "$($_.ts)" -like "$today*" })) + '  month ' + (& $sum ($fc | ? { "$($_.ts)" -like "$mon*" })) + '  blocked(all) ' + (($fc | ? blocked).Count) + '  cap: $20 prepaid, auto-reload off'
+'steward route: ' + ((Select-String -Path 'D:\.RickOnLimits\CoSteward\gateway\litellm.r1.yaml' -Pattern 'cocivium-steward:\w+').Matches[0].Value)
