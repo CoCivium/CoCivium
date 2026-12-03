@@ -1,0 +1,17 @@
+# STATUS — read-only one-glance state of the CoExit stack (safe to run any time)
+$u = { param($n) [bool][Environment]::GetEnvironmentVariable($n,'User') }
+$p = { param($n) [bool](Get-NetTCPConnection -LocalPort $n -State Listen -ea 0) }
+'ollama:11434      ' + (& $p 11434)
+'open-webui:8080   ' + (& $p 8080)
+'rickbar:8767      ' + (& $p 8767)
+'gateway:4000      ' + (& $p 4000)
+'keys: OPENAI=' + (& $u 'OPENAI_API_KEY') + ' ANTHROPIC=' + (& $u 'ANTHROPIC_API_KEY') + ' GATEWAY=' + (& $u 'LITELLM_MASTER_KEY') + '  (presence only)'
+$kp = Get-AppxPackage -Name '*kdeconnect*' -ea 0 | Select-Object -First 1
+$cli = if ($kp) { Get-ChildItem $kp.InstallLocation -Recurse -Filter 'kdeconnect-cli.exe' -ea 0 | Select-Object -First 1 -ExpandProperty FullName }
+'kde devices: ' + $(if ($cli) { ((& $cli --list-available --id-name-only 2>&1) -join ' | ') } elseif ($kp) { "pkg $($kp.Version), no cli (pair in app)" } else { 'not installed' })
+$er = 'D:\.RickOnLimits\ChatGPT-Export\receipts.jsonl'
+'export landed: ' + $(if (Test-Path $er) { (Get-Content $er | Measure-Object).Count } else { 0 })
+$t = Get-ScheduledTask -TaskName 'CoCGX02-ExportWatch','CoBackup-OpenWebUI' -ea 0 | ForEach-Object { $_.TaskName + '=' + $_.State + '/' + (Get-ScheduledTaskInfo $_).LastTaskResult }
+'tasks: ' + ($t -join '  ')
+'carry notes: ' + ((Get-ChildItem 'D:\.RickOnLimits\ChatGPT-Carry' -Filter '*.md' -ea 0 | Measure-Object).Count)
+'PR 518: ' + ((gh pr view 518 --repo CoCivium/CoCivium --json state,mergeable --jq '.state + " " + .mergeable') 2>$null)

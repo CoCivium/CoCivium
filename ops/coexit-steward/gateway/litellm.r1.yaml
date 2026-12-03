@@ -1,0 +1,17 @@
+# CoSteward gateway r1 - ACTIVE from 2026-12-02 (W5, CoGuardian approval Rick 19:42 ET). Local models + Anthropic frontier.
+# Keys are read from user env at start (never stored here). OpenAI slot stays out until OPENAI_API_KEY exists.
+# CAP: hard cap = Anthropic prepaid credit with auto-reload OFF (provider console). LiteLLM max_budget not used (no DB = fail-open).
+model_list:
+  - model_name: steward
+    litellm_params: { model: ollama_chat/cocivium-steward:r2c, api_base: http://127.0.0.1:11434 }
+  - model_name: fast
+    litellm_params: { model: ollama_chat/qwen3:14b, api_base: http://127.0.0.1:11434 }
+  - model_name: big
+    litellm_params: { model: ollama_chat/qwen3:30b, api_base: http://127.0.0.1:11434 }
+  - model_name: frontier-anthropic
+    litellm_params: { model: anthropic/claude-sonnet-5-5, api_key: os.environ/ANTHROPIC_API_KEY }
+  - model_name: frontier-anthropic-cheap
+    litellm_params: { model: anthropic/claude-haiku-5-5, api_key: os.environ/ANTHROPIC_API_KEY }
+litellm_settings:
+  drop_params: true
+  callbacks: co_egress_guard.proxy_handler_instance   # W6 pre-egress never_send filter, fail closed
