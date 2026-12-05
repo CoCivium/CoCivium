@@ -1,0 +1,382 @@
+{
+  "blocked_transitions": [
+    "Assume this ChatGPT/Claude/WhatsApp app has read CoFarm receipt",
+    "Change existing R7 Guardian task, reboot or launch second CoBar",
+    "Treat one-shot Qwen text as accepted model answer",
+    "Publish raw local model output or private screen contents",
+    "Auto-repeat stale source context indefinitely"
+  ],
+  "claim_evidence_audit": [
+    {
+      "Claim": "rickBar is a current CoCivium state assistant",
+      "Contradiction": "Source-only adapter newly qualified; running process unchanged",
+      "Downgrade": "CURRENTNESS_UNGROUNDED_IN_LIVE_RICKBAR",
+      "Evidence": "Model preamble includes X2 identity and clock, not CoFarm source",
+      "ExactObject": "C:\\Users\\Owner\\CoCivium\\Sessions\\rickbar_web\\rickbar_local_web_r2.py",
+      "NextProof": "One authorized live R2 successor turn with exact prompt/receiver receipt",
+      "VerifiedState": "NOT_BOUND_LIVE"
+    },
+    {
+      "Claim": "Qwen gave an acceptable answer to X2 currentness",
+      "Contradiction": "Visible generation leaked reasoning and ended before final user answer",
+      "Downgrade": "MODEL_UX_HOLD_NOT_ACCEPTED",
+      "Evidence": "Model got source-bound prompt and mentioned R7, CoTime, no federation",
+      "ExactObject": "LOCAL_MODEL_ANSWER_R0.txt",
+      "NextProof": "Prefer deterministic source-backed formatter or independent user-visible response QA",
+      "VerifiedState": "TRANSPORT_PASS"
+    },
+    {
+      "Claim": "Cross-vendor live federation is running",
+      "Contradiction": "No live Claude, WhatsApp, ChatGPT session pickup ACK",
+      "Downgrade": "SOURCE_AND_LOCAL_WORKER_PROOFS_ONLY",
+      "Evidence": "Two separate X2 processes historical one-shot only; GitHub CI reviewed source",
+      "ExactObject": "CoSessionRoom_R3_PreRelay_20261130/R3_RECEIPT.json",
+      "NextProof": "Receiver-origin exact ACK via an elected authenticated connector/worker",
+      "VerifiedState": "NOT_PROVEN"
+    }
+  ],
+  "content_classes": {
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "SUBSTANTIVE_TEXT_CANDIDATE": 10,
+    "TRANSIENT_CONTROL_FILE": 7,
+    "UPLOAD_SIDECAR": 0
+  },
+  "coverage": {
+    "all_CoFarm_and_CoStead_scanned": false,
+    "count": 17,
+    "original_session_HEAD_overwritten": false,
+    "private_model_answer_not_for_public_review": true,
+    "roots": [
+      "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0"
+    ],
+    "screenshots_semantically_reviewed_by_author": "YES_VISUAL_ONLY_NOT_DURABLY_COPIED",
+    "selected_items": [
+      "capsule_writer",
+      "capsule_local_receiver",
+      "rickbar_context_adapter",
+      "rickbar_adapter_QA",
+      "local_model_test",
+      "deterministic_formatter",
+      "deterministic_QA",
+      "new_separate_HEAD",
+      "CAPSULE",
+      "context_text",
+      "local_status_HTML",
+      "writer_receipt",
+      "independent_receiver",
+      "adapter_QA_receipt",
+      "local_model_receipt",
+      "model_visible_text_private",
+      "status_QA_receipt"
+    ]
+  },
+  "duplicates": {
+    "new_live_workers": 0,
+    "new_tray_icons": 0,
+    "new_windows_tasks": 0,
+    "original_HEAD_changed": false,
+    "same_hash_candidates": []
+  },
+  "eligible_next_transitions": [
+    "Recheck fresh X2 source snapshots at moment of action; never use aged sample as live",
+    "Integrate a source-bound status endpoint with one fenced local rickBar R2 successor, versioned and reversible",
+    "Prove one real rickBar turn or endpoint readback against exact capsule hash",
+    "Seek explicit authenticated cross-provider receiver ACK separately"
+  ],
+  "graph_validation": {
+    "Claude_WhatsApp_to_authenticated_CoVIA_receiver": "NOT_ESTABLISHED",
+    "CoCrossSurface_adapter_to_guarded_QA": "14_OF_14_PASS",
+    "CoCrossSurface_capsule_to_independent_local_reader": "PASS_EXACT_BYTE_PICKUP",
+    "CoCrossSurface_to_local_Ollama_prompt": "ONE_LOCAL_QWEN3_4B_TURN_RECEIVED_CONTEXT",
+    "CoSessionRoom_R3_to_cross_vendor": "ONE_SHOT_TWO_LOCAL_WORKERS_NO_LIVE_ADOPTION",
+    "CoTime_source_to_independent_ACK": "NOT_ESTABLISHED",
+    "CoTime_to_current_ui": "SAMPLE_224_9_SECONDS_OLD_AT_SNAPSHOT__RECEIVER_UNACKED",
+    "Deterministic_X2_status_format": "17_OF_17_PASS",
+    "Deterministic_X2_status_to_running_rickBar": "NOT_CONNECTED",
+    "GitHub_hosted_CoWave_to_CoStead": "HOSTED_CI_SOURCE_REVIEW_ONLY",
+    "Local_Qwen3_answer_to_user_acceptance": "HOLD_ANALYSIS_LEAK_INCOMPLETE",
+    "R7_Guardian_native_owner_to_capsule": "PASS_BOUNDED_SOURCE_READ",
+    "old_SessionContinuity_HEAD_to_capsule": "EXACT_SHA_OLD_HEAD_AT_1603Z__FRESHNESS_STALE"
+  },
+  "hashes": {
+    "CAPSULE": {
+      "bytes": 10243,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\CAPSULE.json",
+      "semantic_reviewed": true,
+      "sha256": "16bcc52624b4e33fe1917af0dc9b2b24c44978b3a7d63dab0550897d0ce4f25a"
+    },
+    "adapter_QA_receipt": {
+      "bytes": 920,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\ADAPTER_QA_20261130T172909111311Z.json",
+      "semantic_reviewed": false,
+      "sha256": "e57f05986ee7efc2973756befffbfa7dc5aaf71e0e5f460a1f1592b5ffb9680a"
+    },
+    "capsule_local_receiver": {
+      "bytes": 5362,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\Verify-CoCrossSurfaceReceiver_R0.py",
+      "semantic_reviewed": false,
+      "sha256": "5d40d6feb26ee2e2d6bf936b2473af04a6fd41c726cc736ca078197c0871c3b2"
+    },
+    "capsule_writer": {
+      "bytes": 16689,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\Build-CoCrossSurfaceHereNow_R0.py",
+      "semantic_reviewed": false,
+      "sha256": "b30268b8a61c479f62f7656770e2e0bae09c043e49e5c7cdd7baa7f09043cb6c"
+    },
+    "context_text": {
+      "bytes": 931,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\rickbar_context.txt",
+      "semantic_reviewed": true,
+      "sha256": "26750d83e7d849a0b8cfc0e6ca2290cbe345c9fbe7746f5a8f973200d77f8853"
+    },
+    "deterministic_QA": {
+      "bytes": 3989,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\Test-CoCrossSurfaceDeterministic_R0.py",
+      "semantic_reviewed": false,
+      "sha256": "93f254fa252446c28aaa5d1ed33df067bc66e0414c884985418a8ac3994ad8cd"
+    },
+    "deterministic_formatter": {
+      "bytes": 3493,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\rickbar_verified_status_answer_r0.py",
+      "semantic_reviewed": false,
+      "sha256": "4bc367180abe10be93dd50b235b578940af746bdb70ff1fc28aaf890f7d1eb25"
+    },
+    "independent_receiver": {
+      "bytes": 2672,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\RECEIVER_20261130T172823041755Z.json",
+      "semantic_reviewed": false,
+      "sha256": "d287edcc1dbc2e203541f006c3490e6a261cfcfe54e277d2642412c986735724"
+    },
+    "local_model_receipt": {
+      "bytes": 1512,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\LOCAL_MODEL_TURN_RECEIPT_20261130T172956407578Z.json",
+      "semantic_reviewed": true,
+      "sha256": "cbac6675af38e4d465880b172d7ade3bf0a129ba8d396f6a2138e4a86ea16414"
+    },
+    "local_model_test": {
+      "bytes": 4317,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\Test-RickBarLocalEvidenceTurn_R0.py",
+      "semantic_reviewed": false,
+      "sha256": "ea14306cfc9a7076011d0de461bdb5c48c7386c6e9edf8c0a4a5292886c4bef2"
+    },
+    "local_status_HTML": {
+      "bytes": 2115,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\index.html",
+      "semantic_reviewed": false,
+      "sha256": "740919d4829881a396acfae5d042f8f2384db2b89088db2a696827ce7ce69ea6"
+    },
+    "model_visible_text_private": {
+      "bytes": 1476,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\LOCAL_MODEL_ANSWER_R0.txt",
+      "semantic_reviewed": true,
+      "sha256": "2d04f2b7a671062d020223114444161469de151280646738cc72d522f49157e9"
+    },
+    "new_separate_HEAD": {
+      "bytes": 1119,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\HEAD.json",
+      "semantic_reviewed": false,
+      "sha256": "7ae2b39bdc32444fad0bb8c6ca091f7661bd00826da0aa65841bdc8d00d90728"
+    },
+    "rickbar_adapter_QA": {
+      "bytes": 6968,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\Test-RickBarSourceContext_R0.py",
+      "semantic_reviewed": false,
+      "sha256": "d0ca6b1bd1736eb98f7a42303664c13d6b102bdb9afd91c65b5a555fd4b94dfe"
+    },
+    "rickbar_context_adapter": {
+      "bytes": 4405,
+      "content_class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\rickbar_source_context_adapter_r0.py",
+      "semantic_reviewed": false,
+      "sha256": "290b055926ee7759ade43caf6b7f61c36f5dc2f1b428d9c78ee9578a27fee0ff"
+    },
+    "status_QA_receipt": {
+      "bytes": 1728,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\STATUS_ANSWER_QA_20261130T173103813700Z.json",
+      "semantic_reviewed": true,
+      "sha256": "1fa1f57bbdec92bcc516322ebd4ad5e7e0c9b53744f182c3fdbde7e20fb438b7"
+    },
+    "writer_receipt": {
+      "bytes": 1175,
+      "content_class": "TRANSIENT_CONTROL_FILE",
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\WRITER_RECEIPT.json",
+      "semantic_reviewed": false,
+      "sha256": "fb8800870e983c47240a4592fd4f749b56f3d4e118bf85cec218550685b591f0"
+    }
+  },
+  "lifecycle_evidence": {
+    "CoEx": "NOT_PROVEN",
+    "deterministic_status": "SOURCE_TESTED_NOT_LIVE",
+    "human_UX": "UX_ACCEPTANCE_UNPROVEN",
+    "local_model": "ONE_LOCAL_TEST_PROMPT_SEEN_OUTPUT_UNACCEPTED",
+    "one_shot_capsule": "LANDED_ISOLATED_COFARM_WITH_WRITER_RECEIPT",
+    "public_release": "NOT_PROVEN",
+    "r2_context": "SOURCE_CANDIDATE_ONLY",
+    "reader": "PICKED_UP_BY_SEPARATE_SAME_X2_PROCESS",
+    "selected_source": "VERIFIED_LOCAL"
+  },
+  "missing_relations": [
+    {
+      "from": "Source-bound evidence capsule",
+      "state": "NOT_INTEGRATED",
+      "to": "rickBar R2 live turn"
+    },
+    {
+      "from": "One-shot CoSession continuity packet",
+      "state": "NOT_ACKED",
+      "to": "new hosted ChatGPT session"
+    },
+    {
+      "from": "Claude Code screen",
+      "state": "NOT_CONFIRMED",
+      "to": "machine-generated exact-source receiver"
+    },
+    {
+      "from": "WhatsApp CoBot screen",
+      "state": "NOT_CONFIRMED",
+      "to": "authenticated CoVIA work sink"
+    },
+    {
+      "from": "CoTime local source",
+      "state": "NOT_ACKED",
+      "to": "CoTime receiving runtime"
+    },
+    {
+      "from": "Local model prompt",
+      "state": "HOLD_ANALYSIS_LEAK_AND_INCOMPLETE",
+      "to": "acceptable user answer"
+    }
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "LOCAL_MODEL_PROMPT_UPTAKE_NE_USER_ACCEPTED_OUTPUT",
+    "SAME_X2_RECEIVER_NE_CLAUDE_WHATSAPP_CHATGPT_RECEIVER",
+    "ONE_SHOT_STATUS_HTML_NE_NATIVE_COBAR_INTEGRATED",
+    "SOURCE_CURRENTNESS_EXPIRES_AFTER_CAPTURE"
+  ],
+  "objects": [
+    {
+      "Authority": "READ_ONLY_SOURCE_ARTIFACT",
+      "CollisionDomain": "RickBar context / CoDesktop owner / Cross-provider receiver",
+      "ContentHash": "16bcc52624b4e33fe1917af0dc9b2b24c44978b3a7d63dab0550897d0ce4f25a",
+      "Dependencies": [
+        "CoCivium X2 selected evidence",
+        "one elected Guardian R7 owner"
+      ],
+      "DuplicateOf": null,
+      "Identity": "CAPSULE",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Bind tested adapter to one authorized local rickBar R2 service version",
+      "Owner": "X2 CoFarm",
+      "ProofGate": "No hosted/vendor ACK",
+      "Provenance": "Bound X2 source observation on 2026-11-30",
+      "Receiver": "separate X2 Python reader",
+      "RetirementCondition": "A versioned integrated receiver supersedes this dated snapshot with exact readproof",
+      "Supersedes": null,
+      "VisibleSurface": "LOCAL_STATIC_HTML_ONLY"
+    },
+    {
+      "Authority": "READ_ONLY_SOURCE_ARTIFACT",
+      "CollisionDomain": "RickBar context / CoDesktop owner / Cross-provider receiver",
+      "ContentHash": "d287edcc1dbc2e203541f006c3490e6a261cfcfe54e277d2642412c986735724",
+      "Dependencies": [
+        "CoCivium X2 selected evidence",
+        "one elected Guardian R7 owner"
+      ],
+      "DuplicateOf": null,
+      "Identity": "independent_receiver",
+      "LifecycleState": "VERIFIED_LOCAL_RECEIVER_READPROOF",
+      "NextDeed": "Require actual hosted/sandbox receiver exact bytes and accept receipt",
+      "Owner": "X2 verification process",
+      "ProofGate": "No off-host failure-domain independence",
+      "Provenance": "Bound X2 source observation on 2026-11-30",
+      "Receiver": "same host only",
+      "RetirementCondition": "A versioned integrated receiver supersedes this dated snapshot with exact readproof",
+      "Supersedes": null,
+      "VisibleSurface": "LOCAL_STATIC_HTML_ONLY"
+    },
+    {
+      "Authority": "READ_ONLY_SOURCE_ARTIFACT",
+      "CollisionDomain": "RickBar context / CoDesktop owner / Cross-provider receiver",
+      "ContentHash": "290b055926ee7759ade43caf6b7f61c36f5dc2f1b428d9c78ee9578a27fee0ff",
+      "Dependencies": [
+        "CoCivium X2 selected evidence",
+        "one elected Guardian R7 owner"
+      ],
+      "DuplicateOf": null,
+      "Identity": "rickbar_context_adapter",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Compose candidate source with current R2 no-clobber and verify one fenced conversation turn",
+      "Owner": "X2 candidate",
+      "ProofGate": "Not connected to live service",
+      "Provenance": "Bound X2 source observation on 2026-11-30",
+      "Receiver": "QA process",
+      "RetirementCondition": "A versioned integrated receiver supersedes this dated snapshot with exact readproof",
+      "Supersedes": null,
+      "VisibleSurface": "LOCAL_STATIC_HTML_ONLY"
+    },
+    {
+      "Authority": "READ_ONLY_SOURCE_ARTIFACT",
+      "CollisionDomain": "RickBar context / CoDesktop owner / Cross-provider receiver",
+      "ContentHash": "4bc367180abe10be93dd50b235b578940af746bdb70ff1fc28aaf890f7d1eb25",
+      "Dependencies": [
+        "CoCivium X2 selected evidence",
+        "one elected Guardian R7 owner"
+      ],
+      "DuplicateOf": null,
+      "Identity": "deterministic_formatter",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Make source-status route deterministic, without model improvisation",
+      "Owner": "X2 candidate",
+      "ProofGate": "Not connected to live rickBar HTTP API",
+      "Provenance": "Bound X2 source observation on 2026-11-30",
+      "Receiver": "17-case deterministic QA",
+      "RetirementCondition": "A versioned integrated receiver supersedes this dated snapshot with exact readproof",
+      "Supersedes": null,
+      "VisibleSurface": "LOCAL_STATIC_HTML_ONLY"
+    }
+  ],
+  "observed_utc": "2026-11-30T17:31:42.968803+00:00",
+  "schema": "CoCivium.CoCrossSurfaceHereNow.TypedCustody.R0",
+  "semantic_coverage": {
+    "directly_reviewed": [
+      "CAPSULE",
+      "context_text",
+      "local_model_receipt",
+      "model_visible_text_private",
+      "status_QA_receipt"
+    ],
+    "not_reviewed": "Other local file bytes hashed and programmatic state verified but not full semantic reading",
+    "original_head": "Versioned original 16:03 checkpoint retained; no alias overwrite",
+    "screenshot_detail": "Observed four visible interfaces only; screen pixels are not an authenticated receiver ACK"
+  },
+  "state": "PASS_BOUNDED_CUSTODY_WITH_MODEL_UX_AND_CROSS_VENDOR_HOLD",
+  "ux_summary": {
+    "CoHereNow": "R7 and Guardian local are healthy; all four visible conversation surfaces are not one verified federation",
+    "Evidence": "X2 isolated HEAD, source hashes, separate reader and selected QA receipts",
+    "Meaning": "Exact capsule picked up locally, rickBar adapter 14 QA and deterministic source-status formatter 17 QA; Qwen output UX held",
+    "NextSafeAction": "Wire the source-bound deterministic status answer into a reversible rickBar R2 successor under one service owner",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  }
+}

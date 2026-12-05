@@ -1,0 +1,30 @@
+{
+  "schema": "CoCivium.CoBarR5.AutoObserveR7.ShadowQA.R0",
+  "observed_utc": "2026-11-30T13:38:48.0123051+00:00",
+  "state": "PASS_AUTO_R7_SHADOW_TESTS",
+  "passed": 10,
+  "total": 10,
+  "checks": {
+    "qualified_shadow": true,
+    "utc_normalized": true,
+    "source_historical": true,
+    "no_scheduler": true,
+    "missing_source_rejected": true,
+    "tamper_rejected": true,
+    "no_ack_created_by_test": true,
+    "workpad_test_pass": true,
+    "workpad_no_live_effect": true,
+    "no_pretend_live_state": true
+  },
+  "test_process_pid": 42064,
+  "new_schedulers": 0,
+  "external_sends": 0,
+  "live_r5_changed": false,
+  "claimed_current_work": false,
+  "source_kind": "HISTORICAL_R6_ONLY",
+  "nonclaims": [
+    "TEST_PASS_NE_LIVE_R7",
+    "NO_CROSS_VENDOR_DISPATCH",
+    "NO_COEX_CANON"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "cases": {
+    "composed_R9": {
+      "expected": "R9",
+      "expected_legacy_pattern_match": false,
+      "legacy_pattern_match": false,
+      "new_classification": "R9",
+      "pass": true
+    },
+    "hosted_python_not_native": {
+      "expected": null,
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": null,
+      "pass": true
+    },
+    "incumbent_R7": {
+      "expected": "R7",
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": "R7",
+      "pass": true
+    },
+    "observer_substring": {
+      "expected": null,
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": null,
+      "pass": true
+    },
+    "observer_with_File_in_Command": {
+      "expected": null,
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": null,
+      "pass": true
+    },
+    "quoted_R7": {
+      "expected": "R7",
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": "R7",
+      "pass": true
+    },
+    "unknown_R10": {
+      "expected": "OTHER",
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": "OTHER",
+      "pass": true
+    },
+    "unknown_native_R11": {
+      "expected": "OTHER",
+      "expected_legacy_pattern_match": true,
+      "legacy_pattern_match": true,
+      "new_classification": "OTHER",
+      "pass": true
+    }
+  },
+  "legacy_can_count_observer_source_mentions": true,
+  "legacy_misses_composed_R9": true,
+  "legacy_pattern": "Start-CoDesktopR5_R[0-9]+\\.ps1",
+  "legacy_source_sha256": "6c4a1399882fcb23cd937edf2e4212f767c821a3a16a73a889723171213eec6f",
+  "live_guardian_modified": false,
+  "native_process_modified": false,
+  "new_requires_real_File_entrypoint": true,
+  "new_schedulers": 0,
+  "new_source_sha256": "093465f576a5ddf63ceabc61490a929a784c0904bbd44f26622f02e6c0c3559d",
+  "new_unknown_CoBar_holds": true,
+  "nonclaims": [
+    "REGEX_TEST_NE_NATIVE_PROCESS_RECEIVER",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T16:57:14.230368+00:00",
+  "passed": 8,
+  "required_cutover_fix": "R9-aware Guardian native owner census and same-session/elected task-version lease, prior to actuation",
+  "schema": "CoCivium.CoGuardian.R9VersionedProcessCensusRegression.R1",
+  "state": "PASS_TYPED_NATIVE_PROCESS_CENSUS_REGRESSION",
+  "total": 8
+}

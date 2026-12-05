@@ -1,0 +1,40 @@
+{
+  "CoEx": "NOT_PROVEN",
+  "R7_Guardian_last_result": 0,
+  "R7_Guardian_last_run_utc": "2026-11-30T16:57:01.0000000Z",
+  "R9_release": "HOLD_UNELECTED_NO_RECEIVER",
+  "census_cases": 8,
+  "census_regression_QA_sha256": "058aef13a1ffca7aabae9526eba4456caa62fbfc6e14272d75a364120b9be72b",
+  "external_sends": 0,
+  "hosted_provider_ack": false,
+  "lease_verdict": "HEALTHY_R7_NOOP_R9_RELEASE_HELD",
+  "live_R9_lease": false,
+  "live_single_owner_pid": 59440,
+  "negative_controls_QA_sha256": "45ccb4987f9119b1d69b14521220b3df744fbf355266a3f38437ebf0a0415660",
+  "new_native_host": 0,
+  "new_scheduler": 0,
+  "new_task": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SAME_MACHINE_READER_NE_OFFHOST_FAILOVER",
+    "SHADOW_PROCESS_CENSUS_NE_ELECTED_GUARDIAN_R9_WATCHDOG"
+  ],
+  "observed_utc": "2026-11-30T16:57:43.596484+00:00",
+  "policy_cases": 54,
+  "receiver": "SEPARATE_LOCAL_X2_PYTHON_PROCESS",
+  "schema": "CoCivium.CoGuardian.R9VersionedShadow.IndependentReaderR0",
+  "shadow_receipt_sha256": "6294bab7cd1a24f834b870b541cd279d7140b1c03de90ca141e87ff4c3af0f74",
+  "source_CoTime_age_seconds": 224,
+  "source_hashes": {
+    "R9_composed": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "observer": "093465f576a5ddf63ceabc61490a929a784c0904bbd44f26622f02e6c0c3559d",
+    "policy": "bdd60a8c3fe1b627a6f16dbde54d8c0f3ec92af7ec7379e67691d754549efe49"
+  },
+  "state": "PASS_SAME_X2_EXACT_VERSIONED_SHADOW_READPROOF",
+  "task_mutation": false
+}

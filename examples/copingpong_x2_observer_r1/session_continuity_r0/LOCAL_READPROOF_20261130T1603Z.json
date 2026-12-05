@@ -1,0 +1,32 @@
+{
+  "checkpoint": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoSessionContinuity_20261130_R0\\snapshots\\HANDOFF_20261130T160316676333Z.json",
+  "checkpoint_sha256": "051a20ed33a1e170785bdcff7a6f824331a201c75feb62cd126079093c7776ca",
+  "external_sends": 0,
+  "hosted_provider_receipt": false,
+  "lifecycle_evidence": {
+    "CoEx": "NOT_PROVEN",
+    "local_reader": "PICKED_UP_EXACT_CHECKPOINT_SHA256",
+    "new_chat": "NOT_PROVEN",
+    "offhost": "NOT_PROVEN"
+  },
+  "native_owner_pid_at_checkpoint": 59440,
+  "new_chat_session_receipt": false,
+  "new_schedulers": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "LOCAL_READPROOF_NE_NEW_CHAT_OR_HOSTED_RECEIVER"
+  ],
+  "observed_utc": "2026-11-30T16:03:43.591843+00:00",
+  "receiver_identity": "SEPARATE_LOCAL_PYTHON_VERIFIER_ON_X2",
+  "receiver_pid": 36420,
+  "schema": "CoCivium.CoSessionContinuity.LocalIndependentReceiverReadproof.R0",
+  "source_objects": 7,
+  "state": "PASS_INDEPENDENT_SAME_X2_HANDOFF_PICKUP",
+  "writer_receipt": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoSessionContinuity_20261130_R0\\snapshots\\WRITER_RECEIPT_20261130T160316676333Z.json",
+  "writer_receipt_sha256": "50aa1bdd78a560d80ea701c2410f7f2d14230c0bf13495f9daa72fe7c62d12ef"
+}

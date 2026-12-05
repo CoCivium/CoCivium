@@ -1,0 +1,40 @@
+{
+  "schema": "CoCivium.CoGuardian.R9LeaseRollback.NativeInMemoryXMLQualification.R2",
+  "observed_utc": "2026-11-30T16:44:22.5693429+00:00",
+  "state": "PASS_WINDOWS_IN_MEMORY_TASK_XML_PARSE_ONLY",
+  "checks": {
+    "normalized_source_pin": true,
+    "xml_parser_valid": true,
+    "windows_in_memory_task_XML_accepted": true,
+    "exact_one_action": true,
+    "exact_two_triggers": true,
+    "action_type_exec": true,
+    "action_pinned_existing_guardian": true,
+    "same_interactive_owner": true,
+    "roundtrip_Principals": true,
+    "roundtrip_Settings": true,
+    "roundtrip_TimeTrigger": true,
+    "roundtrip_LogonTrigger": true,
+    "roundtrip_Actions": true
+  },
+  "registered_task": "NONE",
+  "task_scheduler_task_mutation": false,
+  "no_task_registration_api_called": true,
+  "COM_method": "Schedule.Service.NewTask(0) then taskDefinition.XmlText assignment only",
+  "no_scheduled_task_created": true,
+  "live_Guardian_task_unchanged": "MUST_RECHECK",
+  "direct_native_restore": "NOT_EXECUTED",
+  "external_sends": 0,
+  "error": null,
+  "nonclaims": [
+    "IN_MEMORY_XML_PARSE_NE_LIVE_TASK_RESTORE",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "passed": 13,
+  "total": 13
+}

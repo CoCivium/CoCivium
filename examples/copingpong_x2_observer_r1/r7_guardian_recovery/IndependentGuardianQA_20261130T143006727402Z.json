@@ -1,0 +1,43 @@
+{
+  "content_quality": "NOT_REASSESSED",
+  "coverage": "EXACT_X2_R7_AND_ORIGINAL_GUARDIAN_TASK_ONLY",
+  "current_pid": 59440,
+  "current_source_kind": "HISTORICAL_R6_ONLY",
+  "evidence_sha256": {
+    "helper": "e451485d38cb067b99354f0e62753b9582a4c61cd6860734f84cd56dc35dc71e",
+    "new_wrapper": "0c9cfd9bff91333b4ac1e416ab71151c8b4a813229d0026f907800314fbdaa1b",
+    "previous_failed_canary": "6363ed95bf9b39cdf8d06762c8cbd73fc6f0717c443e0ada8645c57be0920f7d",
+    "receiver_ack": "b4ba1a64d3242e30a2aae1c95eb035186dcc57541d79386bf8498440284ff735",
+    "recovery_event": "c7bb548575eca7cbf97eb7bd4214c31c5b34428442811dc8df6be55836517c74",
+    "task_change": "18392c8c821236da13b79af309c6bfa11a6227d878a4bb6c2f66aefb3bbd279a"
+  },
+  "guardian_task_last_utc": "2026-11-30T14:29:01.0000000Z",
+  "independent_timer_delta_s": 15.01,
+  "lifecycle_evidence": {
+    "independent_same_host_check": "PASS",
+    "off_host": "NOT_TESTED",
+    "reboot": "NOT_TESTED",
+    "unexpected_R7_exit_to_restarted_owner": "PICKED_UP__EXACT_RECEIVER_READPROOF"
+  },
+  "manual_fallback_used_for_success": false,
+  "no_external_sends": true,
+  "no_new_schedulers": true,
+  "nonclaims": [
+    "BOUNDED_RECOVERY_NE_COLD_REBOOT_PROOF",
+    "ONE_HOST_NE_OFF_HOST_FAILOVER",
+    "HISTORICAL_R6_NE_CURRENT_WORK",
+    "NATIVE_UI_VISIBLE_NE_HUMAN_ACCEPTANCE",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T14:29:57.110540+00:00",
+  "previous_failed_canary_preserved": true,
+  "previous_pid": 60000,
+  "schema": "CoCivium.CoBarR7.GuardianUnattendedCrashRecoveryIndependentQA.R0",
+  "state": "PASS_SCHEDULED_GUARDIAN_RECOVERED_CRASHED_R7_WITH_SINGLE_OWNER",
+  "ux_state": "UX_ACCEPTANCE_UNPROVEN"
+}
