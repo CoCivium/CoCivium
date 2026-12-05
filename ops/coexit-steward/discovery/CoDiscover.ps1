@@ -1,5 +1,5 @@
 # CoDiscover r0 — local-only, $0 discovery loop. No frontier models, no writes to any repo, no publication.
-# Scans: CoCivium (fresh detached snapshot of origin/main, never the shared checkout) + InSeed working tree (read-only).
+# Scans (r1): CoCivium origin/main snapshot + InSeed and CoPolitic-site from their deploying GitHub main (discovery-owned mirrors).
 # Finds candidate work with deterministic checks, triages each NEW candidate with the local steward (gateway route 'steward'),
 # appends to queue.jsonl (deduped by fingerprint), writes a run summary + receipt.
 param([int]$MaxTriage = 2000)
@@ -11,7 +11,13 @@ git -C $repo fetch origin main --quiet
 if (Test-Path $snap) { git -C $repo worktree remove --force $snap 2>$null; if (Test-Path $snap) { Remove-Item $snap -Recurse -Force } }
 git -C $repo worktree add --quiet --detach $snap origin/main 2>&1 | Out-Null
 $snapHead = (git -C $snap rev-parse --short HEAD).Trim()
-$targets = @(@{ name='CoCivium'; root=$snap; ref="origin/main@$snapHead" }, @{ name='InSeed'; root='C:\Users\Owner\Desktop\InSeed'; ref='working-tree' })
+$targets = @(@{ name='CoCivium'; root=$snap; ref="origin/main@$snapHead" })
+# r1: site repos from their DEPLOYING source (GitHub main), in discovery-owned mirrors (never a shared checkout)
+foreach ($sr in 'InSeed','CoPolitic-site') {
+  $m = Join-Path $d "repos\$sr"
+  if (-not (Test-Path "$m\.git")) { New-Item -ItemType Directory -Force (Split-Path $m) | Out-Null; git clone --quiet "https://github.com/CoCivium/$sr.git" $m 2>&1 | Out-Null }
+  git -C $m fetch --quiet origin main; git -C $m checkout --quiet --detach origin/main 2>&1 | Out-Null
+  $targets += @{ name=$sr; root=$m; ref="origin/main@$((git -C $m rev-parse --short HEAD).Trim())" } }
 $skip = '\\(\.git|\.venv|node_modules|\.pytest_cache|__pycache__|Sessions)\\'
 $found = New-Object System.Collections.Generic.List[object]
 function Add($repoName, $root, $file, $cat, $detail) {
@@ -44,6 +50,10 @@ foreach ($tg in $targets) {
 }
 $seen = @{}; if (Test-Path $q) { Get-Content $q | % { try { $seen[($_ | ConvertFrom-Json).fp] = 1 } catch {} } }
 $new = @($found | ? { -not $seen[$_.fp] })
+# r1b: reopen items whose latest state is 'superseded' but which this run found again (append-only)
+$lat = @{}; if (Test-Path $q) { Get-Content $q | % { try { $o = $_ | ConvertFrom-Json; $lat[$o.fp] = $o } catch {} } }
+$srcRef = @{}; foreach ($tg in $targets) { $srcRef[$tg.name] = $tg.ref }; $reopened = 0
+foreach ($c in $found) { $o = $lat[$c.fp]; if ($o -and $o.status -eq 'superseded') { $o.status = 'new'; $o.detail = "$($c.detail) [confirmed in deploying source $($srcRef[$c.repo])]"; $o.run = $run; $o.ts = (Get-Date).ToString('o'); ($o | ConvertTo-Json -Compress) | Add-Content $q -Encoding utf8NoBOM; $reopened++ } }
 $mk = [Environment]::GetEnvironmentVariable('LITELLM_MASTER_KEY','User'); $tri = @{ LOCAL=0; ESCALATE=0; INDETERMINATE=0; UNTRIAGED=0 }
 $i = 0
 foreach ($c in $new) {
@@ -68,5 +78,5 @@ $sum = Join-Path $d "$run.md"
   "New triage: LOCAL $($tri.LOCAL) / ESCALATE $($tri.ESCALATE) / INDETERMINATE $($tri.INDETERMINATE) / UNTRIAGED $($tri.UNTRIAGED)", "",
   "| category | found |", "|---|---|") + $byCat | Set-Content $sum -Encoding utf8NoBOM
 $rc = [ordered]@{ job=$run; ts=(Get-Date).ToString('o'); host='X2'; sources=(($targets | % { "$($_.name) $($_.ref)" }) -join '; '); found=$found.Count; new=$new.Count
-  triage=("L{0}/E{1}/I{2}/U{3}" -f $tri.LOCAL,$tri.ESCALATE,$tri.INDETERMINATE,$tri.UNTRIAGED); catchup_triaged=$catch; frontier_calls=0; secs=[math]::Round(((Get-Date)-$t0).TotalSeconds,1); summary=$sum }
+  triage=("L{0}/E{1}/I{2}/U{3}" -f $tri.LOCAL,$tri.ESCALATE,$tri.INDETERMINATE,$tri.UNTRIAGED); catchup_triaged=$catch; reopened=$reopened; frontier_calls=0; secs=[math]::Round(((Get-Date)-$t0).TotalSeconds,1); summary=$sum }
 ($rc | ConvertTo-Json -Compress) | Add-Content (Join-Path $cs 'receipts.jsonl'); "receipt: $($rc | ConvertTo-Json -Compress)"; Get-Content $sum
