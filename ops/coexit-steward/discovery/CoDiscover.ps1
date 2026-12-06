@@ -43,13 +43,19 @@ foreach ($tg in $targets) {
   foreach ($f in $html) {
     $h = [IO.File]::ReadAllText($f.FullName)
     if ($h -notmatch '<html[^>]*\blang=') { Add $tg.name $tg.root $f.FullName 'web:no-lang' 'missing <html lang>' }
+    $noidx = $h -match 'name=["'']robots["''][^>]*noindex'   # noindexed pages: only lang is checked
+    if (-not $noidx) {
     if ($h -notmatch '<meta[^>]+name=["'']description') { Add $tg.name $tg.root $f.FullName 'web:no-description' 'missing meta description' }
     if ($h -notmatch 'hreflang=') { Add $tg.name $tg.root $f.FullName 'web:no-hreflang' 'no hreflang alternates (multilingual)' }
-    if ($h -notmatch 'application/ld\+json') { Add $tg.name $tg.root $f.FullName 'web:no-jsonld' 'no JSON-LD (machine-readable)' } }
+    if ($h -notmatch 'application/ld\+json') { Add $tg.name $tg.root $f.FullName 'web:no-jsonld' 'no JSON-LD (machine-readable)' } } }
   Get-ChildItem $tg.root -Directory -ea 0 | ? { $_.Name -notmatch '^\.|^(node_modules|Sessions|\.venv)$' } | ? { -not (Get-ChildItem $_.FullName -File -Filter 'README*' -ea 0) } | % { Add $tg.name $tg.root (Join-Path $_.FullName '.') 'doc:no-readme' "top-level dir $($_.Name) has no README" }
 }
 $seen = @{}; if (Test-Path $q) { Get-Content $q | % { try { $seen[($_ | ConvertFrom-Json).fp] = 1 } catch {} } }
 $new = @($found | ? { -not $seen[$_.fp] })
+# r2: resolve items whose repo was scanned this run but which were NOT found again (append-only; latest line per fp wins)
+$foundFp = @{}; foreach ($c in $found) { $foundFp[$c.fp] = 1 }; $scanned = @{}; foreach ($tg in $targets) { $scanned[$tg.name] = $tg.ref }; $resolved = 0
+$lat2 = @{}; if (Test-Path $q) { Get-Content $q | % { try { $o = $_ | ConvertFrom-Json; $lat2[$o.fp] = $o } catch {} } }
+foreach ($o in $lat2.Values) { if ($o.status -eq 'new' -and $scanned.ContainsKey($o.repo) -and -not $foundFp[$o.fp]) { $o.status = 'resolved'; $o.detail = "$($o.detail) [not found in $($scanned[$o.repo])]"; $o.run = $run; $o.ts = (Get-Date).ToString('o'); ($o | ConvertTo-Json -Compress) | Add-Content $q -Encoding utf8NoBOM; $resolved++ } }
 # r1b: reopen items whose latest state is 'superseded' but which this run found again (append-only)
 $lat = @{}; if (Test-Path $q) { Get-Content $q | % { try { $o = $_ | ConvertFrom-Json; $lat[$o.fp] = $o } catch {} } }
 $srcRef = @{}; foreach ($tg in $targets) { $srcRef[$tg.name] = $tg.ref }; $reopened = 0
@@ -78,5 +84,5 @@ $sum = Join-Path $d "$run.md"
   "New triage: LOCAL $($tri.LOCAL) / ESCALATE $($tri.ESCALATE) / INDETERMINATE $($tri.INDETERMINATE) / UNTRIAGED $($tri.UNTRIAGED)", "",
   "| category | found |", "|---|---|") + $byCat | Set-Content $sum -Encoding utf8NoBOM
 $rc = [ordered]@{ job=$run; ts=(Get-Date).ToString('o'); host='X2'; sources=(($targets | % { "$($_.name) $($_.ref)" }) -join '; '); found=$found.Count; new=$new.Count
-  triage=("L{0}/E{1}/I{2}/U{3}" -f $tri.LOCAL,$tri.ESCALATE,$tri.INDETERMINATE,$tri.UNTRIAGED); catchup_triaged=$catch; reopened=$reopened; frontier_calls=0; secs=[math]::Round(((Get-Date)-$t0).TotalSeconds,1); summary=$sum }
+  triage=("L{0}/E{1}/I{2}/U{3}" -f $tri.LOCAL,$tri.ESCALATE,$tri.INDETERMINATE,$tri.UNTRIAGED); catchup_triaged=$catch; reopened=$reopened; resolved=$resolved; frontier_calls=0; secs=[math]::Round(((Get-Date)-$t0).TotalSeconds,1); summary=$sum }
 ($rc | ConvertTo-Json -Compress) | Add-Content (Join-Path $cs 'receipts.jsonl'); "receipt: $($rc | ConvertTo-Json -Compress)"; Get-Content $sum
