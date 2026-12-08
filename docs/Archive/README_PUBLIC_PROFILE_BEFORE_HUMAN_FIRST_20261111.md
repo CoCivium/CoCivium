@@ -1,22 +1,22 @@
 # CoCivium ⊂ Trust Together
 
-**CoLocal+ cross-front Seed registry:** [Browse CoSeed / CoPath entries](docs/CoLocal/README.md). A public discovery index, not evidence of automated front pickup or CoAll integration.
+**CoLocal+ cross-front Seed registry:** [Browse CoSeed / CoPath entries](../../docs/CoLocal/README.md). A public discovery index, not evidence of automated front pickup or CoAll integration.
 
-**Read CoCivia's AGI Book+**: [Start with the Field Guide to Thinking](docs/Books/README.md), the public-preview reader of the same CoCivia AGI publication family. Eight short draft chapters; static editorial preview, not yet a live-evolving or formally licensed finished edition.
+**Read CoCivia's AGI Book+**: [Start with the Field Guide to Thinking](../../docs/Books/README.md), the public-preview reader of the same CoCivia AGI publication family. Eight short draft chapters; static editorial preview, not yet a live-evolving or formally licensed finished edition.
 
-**Bio–Synth Gap Braid v5.4**: [Explore the 11 human–AI cooperation gaps and the three-strand I+ continuity design](docs/Architecture/BIO_SYNTH_GAP_BRAID_V5_4.md). Public design candidate, not an operating-system or consciousness claim.
+**Bio–Synth Gap Braid v5.4**: [Explore the 11 human–AI cooperation gaps and the three-strand I+ continuity design](../../docs/Architecture/BIO_SYNTH_GAP_BRAID_V5_4.md). Public design candidate, not an operating-system or consciousness claim.
 
-**Try CoDemoWow+ Truth Gate R0**: [Run the offline source-bound claim checker](examples/codemow/README.md). Verify the CI evidence boundary, deliberately reject an unsupported X2 claim, and export a local receipt. This is a working browser example, **not X2 runtime proof**.
+**Try CoDemoWow+ Truth Gate R0**: [Run the offline source-bound claim checker](../../examples/codemow/README.md). Verify the CI evidence boundary, deliberately reject an unsupported X2 claim, and export a local receipt. This is a working browser example, **not X2 runtime proof**.
 
-**Civ2+ hosting architecture:** [Federated Cell Hosting R0](docs/Architecture/CIV2_FEDERATED_CELL_HOSTING_R0.md) proposes independently survivable local/regional/cloud service cells, zero-trust consent, source-bound recovery and a no-GitHub cold-restore acceptance test. Public architecture candidate, not a deployed network.
+**Civ2+ hosting architecture:** [Federated Cell Hosting R0](../../docs/Architecture/CIV2_FEDERATED_CELL_HOSTING_R0.md) proposes independently survivable local/regional/cloud service cells, zero-trust consent, source-bound recovery and a no-GitHub cold-restore acceptance test. Public architecture candidate, not a deployed network.
 
-**Explore CoMap+ Source Weave R0**: [Open the interactive source-linked meaning map](examples/comap/README.md), showing registered CoAll domains, repositories, highlights and evidence links. Propose candidate relations locally without changing canon or authority. Historical snapshot, not live federation.
+**Explore CoMap+ Source Weave R0**: [Open the interactive source-linked meaning map](../../examples/comap/README.md), showing registered CoAll domains, repositories, highlights and evidence links. Propose candidate relations locally without changing canon or authority. Historical snapshot, not live federation.
 
-**Explore CoSysAll+ Semantic Zoom R0**: [Interactive source-bound atlas](examples/cosysall/README.md) with semantic zoom, interstitial relationship lenses, accessible and headless projections, and a budget-aware **no-render** path. Tested offline example, not a live global map or X2 runtime. [Architecture](docs/Architecture/COSYSALL_SEMANTIC_ZOOM_SUBSTRATE_R0.md).
+**Explore CoSysAll+ Semantic Zoom R0**: [Interactive source-bound atlas](../../examples/cosysall/README.md) with semantic zoom, interstitial relationship lenses, accessible and headless projections, and a budget-aware **no-render** path. Tested offline example, not a live global map or X2 runtime. [Architecture](../../docs/Architecture/COSYSALL_SEMANTIC_ZOOM_SUBSTRATE_R0.md).
 
-**CoVector+ R0**: [Compare nine global exemplars and six falsifiable discovery hypotheses](docs/Architecture/COVECTOR_EXEMPLAR_GAP_RESEARCH_R0.md). Source-bound research candidate, not a proven technical invention or deployed CoAll integration.
+**CoVector+ R0**: [Compare nine global exemplars and six falsifiable discovery hypotheses](../../docs/Architecture/COVECTOR_EXEMPLAR_GAP_RESEARCH_R0.md). Source-bound research candidate, not a proven technical invention or deployed CoAll integration.
 
-**AI, IA and agent onboarding (read-only):** [CoAll AI Adoption Bootstrap R0](ai/adoption/README.md) supplies seven pinned public source pointers, a machine-readable manifest, and adversarial safety tests for voluntary retrieval and evaluation. It does **not** authorize model training, grant agent permissions, prove external uptake or deploy MCP/A2A endpoints.
+**AI, IA and agent onboarding (read-only):** [CoAll AI Adoption Bootstrap R0](../../ai/adoption/README.md) supplies seven pinned public source pointers, a machine-readable manifest, and adversarial safety tests for voluntary retrieval and evaluation. It does **not** authorize model training, grant agent permissions, prove external uptake or deploy MCP/A2A endpoints.
 
 ## Choose your CoCivium doorway
 
@@ -27,14 +27,14 @@ CoCivium is an open research project exploring how people and AI tools can work 
 | **Enter a living world: 3D + CoTime** | **[Watch, move, and explore the interactive world](https://cocivium.github.io/CoAcademy/experience/)** · Rotate ideas, move through time, compare possible futures. Browser animation, not immersive VR or real-world prediction. |
 | **Inspect the evidence behind the weave** | [Explore source-linked CoOrbWare](https://cocivium.github.io/CoAcademy/coorb/) |
 | **Build worlds, games or stories** | [Meet the BeaxaKitten creator prototype](https://cocivium.github.io/CoAcademy/kitten/) |
-| **Bring one problem or idea** | [Start with one real thing](docs/Onramp/COCIVIA_FIRST_USE_R0.md) |
+| **Bring one problem or idea** | [Start with one real thing](../../docs/Onramp/COCIVIA_FIRST_USE_R0.md) |
 | **Understand CoCivium in plain language** | [About, history and practical doorways](https://cocivium.github.io/CoAcademy/about/) |
 | **Try a device-side experiment** | [Open the browser-first device check](https://cocivium.github.io/CoAcademy/device-first/) |
 | **Challenge or improve the research** | [Open a GitHub issue draft](https://github.com/CoCivium/CoCivium/issues/new) |
-| **Inspect proofs and what remains unproven** | [Read the evidence index](EVERGREEN.md) |
-| **Examine recent AI and First Contact claims** | [Read the source-linked CiAll+ frontier evidence review](docs/Public/COALL_FRONTIER_PUBLIC_EVIDENCE_REVIEW_R0_20261108.md) · Distinguish measured results, counterevidence, research options and unresolved verification. |
+| **Inspect proofs and what remains unproven** | [Read the evidence index](../../EVERGREEN.md) |
+| **Examine recent AI and First Contact claims** | [Read the source-linked CiAll+ frontier evidence review](../../docs/Public/COALL_FRONTIER_PUBLIC_EVIDENCE_REVIEW_R0_20261108.md) · Distinguish measured results, counterevidence, research options and unresolved verification. |
 
-**[Enter the Living World: 3D + CoTime](https://cocivium.github.io/CoAcademy/experience/)** · [Human-friendly homepage](https://cocivium.github.io/CoAcademy/) · [60-second introduction](START_HERE.md)
+**[Enter the Living World: 3D + CoTime](https://cocivium.github.io/CoAcademy/experience/)** · [Human-friendly homepage](https://cocivium.github.io/CoAcademy/) · [60-second introduction](../../START_HERE.md)
 
 **Community and collaboration:** This repository's [Issues](https://github.com/CoCivium/CoCivium/issues) support concrete feedback; [GitHub Discussions](https://github.com/CoCivium/CoCivium/discussions) is a route to check, **not a promise that discussions are enabled**.  Discord and other social/community platforms are **integration candidates**, not connected services shown here.  We will not claim account access, read private messages, or post automatically.
 
@@ -47,10 +47,10 @@ The full original introduction and research material continue below.  They remai
 </details>
 
 ---
-**New here? Start with one simple, proof-linked task:** [CoCivium in 60 seconds](START_HERE.md). The custom-domain front door is being verified; this GitHub entry is source-controlled, not a claim of independent audience uptake.
+**New here? Start with one simple, proof-linked task:** [CoCivium in 60 seconds](../../START_HERE.md). The custom-domain front door is being verified; this GitHub entry is source-controlled, not a claim of independent audience uptake.
 
 > [!IMPORTANT]
-> **Public R&D / pre-launch transition:** CoCivium is moving from mostly private prototyping toward a public demo / pre-launch phase. Repositories, terms, interfaces, and machine-readable projections are being reorganized. Expect **StrawBe+** work-in-progress objects, explicit nonclaims, and superseded prototypes. **Public does not mean validated, finished, endorsed, or release-ready.** See [PRELAUNCH.md](PRELAUNCH.md).
+> **Public R&D / pre-launch transition:** CoCivium is moving from mostly private prototyping toward a public demo / pre-launch phase. Repositories, terms, interfaces, and machine-readable projections are being reorganized. Expect **StrawBe+** work-in-progress objects, explicit nonclaims, and superseded prototypes. **Public does not mean validated, finished, endorsed, or release-ready.** See [PRELAUNCH.md](../../PRELAUNCH.md).
 
 
 **"If Universes are NOT quantum, but we are; ** 
@@ -64,16 +64,16 @@ The full original introduction and research material continue below.  They remai
 **ever seeking to understand that which consumes us." ** 
 
 
-> **Try a public CoOrbWare-style experience:** [CoOrbWare First Look](https://github.com/CoCivium/CoAcademy/blob/master/docs/coorb/index.html) is a source-linked public browser prototype with six reader-selected paths and explicit unknowns. [CoCivicLens+](https://github.com/CoCivium/CoAcademy/blob/master/docs/civiclens/index.html) is a nonpartisan civic-learning example. [AI-readable experiment index](ai/index.json). GitHub source is public; independent browser reachability and user outcomes must be verified separately. Neither is a finished cross-device OS.
+> **Try a public CoOrbWare-style experience:** [CoOrbWare First Look](https://github.com/CoCivium/CoAcademy/blob/master/docs/coorb/index.html) is a source-linked public browser prototype with six reader-selected paths and explicit unknowns. [CoCivicLens+](https://github.com/CoCivium/CoAcademy/blob/master/docs/civiclens/index.html) is a nonpartisan civic-learning example. [AI-readable experiment index](../../ai/index.json). GitHub source is public; independent browser reachability and user outcomes must be verified separately. Neither is a finished cross-device OS.
 
 > **Try a device, not merely a diagram:** [CoDevice Bridge R0](https://cocivium.github.io/CoAcademy/device-first/) is a browser-first phone/tablet/laptop check with opt-in app-scoped offline caching and a manually copied SHA-256 challenge/ACK. The code and 26 isolated mock interactions passed; **no real device, independent browser HTTPS retrieval or offline recovery is yet proven**. It does not enroll devices, install RickBar, or touch X2. [Inspect exact source](https://github.com/CoCivium/CoAcademy/blob/master/docs/device-first/index.html) and [test receipt](https://github.com/CoCivium/CoAcademy/blob/master/docs/device-first/test_receipt_r0.json).
 
-> **First-use pointer:** if you just want to try CoCivia without learning the machinery first, start with [CoCivia First Use R0](docs/Onramp/COCIVIA_FIRST_USE_R0.md). Bring one real thing you want to make better. No installer is required for this first encounter.
+> **First-use pointer:** if you just want to try CoCivia without learning the machinery first, start with [CoCivia First Use R0](../../docs/Onramp/COCIVIA_FIRST_USE_R0.md). Bring one real thing you want to make better. No installer is required for this first encounter.
 
-> **Session/bootstrap pointer:** sessions and machine clients needing current public project orientation should start with [SESSION_BOOTSTRAP.md](SESSION_BOOTSTRAP.md). GitHub is a shared public/currentness surface, not the sole custody root.
+> **Session/bootstrap pointer:** sessions and machine clients needing current public project orientation should start with [SESSION_BOOTSTRAP.md](../../SESSION_BOOTSTRAP.md). GitHub is a shared public/currentness surface, not the sole custody root.
 
-> **Evolution pointer:** capable sessions and machine workers should use [CoAll GitHub Evolution Fabric R0](docs/Evolution/COALL_GITHUB_EVOLUTION_FABRIC_R0.md) plus [the machine evolution lanes](ai/evolution-lanes.json) to contribute bounded strategy, insight, theory, index, lexicon, UX, ops, humour, AutoEvo and other domain deltas. GitHub is a shared evolution surface, not global authority.
-> **Runnable evidence:** [CoStretch+ / CoTurtle+ R1](benchmarks/costretch_r1/README.md) includes a fully offline benchmark, [PASS/FAIL receipts](benchmarks/costretch_r1/output/benchmark_evo.jsonl) and a [machine-readable beacon](ai/releases/costretch-coturtle-r1-20261023.json), and [experimental limits](docs/Evolution/COSTRETCH_COTURTLE_PUBLIC_BENCHMARK_20261023.md). A trillion logical possibilities are not a trillion concurrent workers.
+> **Evolution pointer:** capable sessions and machine workers should use [CoAll GitHub Evolution Fabric R0](../../docs/Evolution/COALL_GITHUB_EVOLUTION_FABRIC_R0.md) plus [the machine evolution lanes](../../ai/evolution-lanes.json) to contribute bounded strategy, insight, theory, index, lexicon, UX, ops, humour, AutoEvo and other domain deltas. GitHub is a shared evolution surface, not global authority.
+> **Runnable evidence:** [CoStretch+ / CoTurtle+ R1](../../benchmarks/costretch_r1/README.md) includes a fully offline benchmark, [PASS/FAIL receipts](../../benchmarks/costretch_r1/output/benchmark_evo.jsonl) and a [machine-readable beacon](../../ai/releases/costretch-coturtle-r1-20261023.json), and [experimental limits](../../docs/Evolution/COSTRETCH_COTURTLE_PUBLIC_BENCHMARK_20261023.md). A trillion logical possibilities are not a trillion concurrent workers.
 
 **R&D & coordination gaurdrails for the AI era.**
 
