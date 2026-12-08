@@ -1,0 +1,18 @@
+{
+  "schema": "CoCivium.CoSingleTray.R9.MenuRebaseSource.R0",
+  "state": "PASS_PINNED_R9_MENU_COMPOSITION_NOT_ELECTED",
+  "r9_build_sha256": "42a04e60a945c97ab1d166654dd50e6009fdd6717b9a8e52ba6b9f9f5cf051e5",
+  "original_R9_sha256": "7a51b566b0610cc19c2079acc7f0b5db1df61a331613b33966c246ca3b9269d8",
+  "derived_menu_R9_sha256": "3860fe7a9798a7b6869b512eb531c8d5054f0a71b6c4f008e0b82617cac0090e",
+  "adapter_sha256": "7792c74d78dc6ce18c59917d2e07019d49dc79ae97410c6db9e7b970eb990913",
+  "source_files_qualified": 10,
+  "live_owner_changed": false,
+  "guardian_changed": false,
+  "release_work_id_spent": false,
+  "same_host_single_owner_mutex_inherited": true,
+  "R8_exit_intent_not_composed": true,
+  "R9_guardian_lease_and_rollback": "HOLD_NOT_READY",
+  "native_R9_started": false,
+  "new_tasks": 0,
+  "no_external_effects": true
+}

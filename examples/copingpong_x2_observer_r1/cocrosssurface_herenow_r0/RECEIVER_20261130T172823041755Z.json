@@ -1,0 +1,68 @@
+{
+  "ChatGPT_session_ack": false,
+  "Claude_worker_ack": false,
+  "CoEx": "NOT_PROVEN",
+  "WhatsApp_worker_ack": false,
+  "actual_receiving_process": "SEPARATE_LOCAL_VERIFIER_ONLY",
+  "cap_to_live_model": "NOT_INTEGRATED",
+  "external_sends": 0,
+  "files": {
+    "CAPSULE.json": {
+      "bytes": 10243,
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\CAPSULE.json",
+      "sha256": "16bcc52624b4e33fe1917af0dc9b2b24c44978b3a7d63dab0550897d0ce4f25a"
+    },
+    "WRITER_RECEIPT.json": {
+      "bytes": 1175,
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\WRITER_RECEIPT.json",
+      "sha256": "fb8800870e983c47240a4592fd4f749b56f3d4e118bf85cec218550685b591f0"
+    },
+    "index.html": {
+      "bytes": 2115,
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\index.html",
+      "sha256": "740919d4829881a396acfae5d042f8f2384db2b89088db2a696827ce7ce69ea6"
+    },
+    "rickbar_context.txt": {
+      "bytes": 931,
+      "path": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoCrossSurfaceHereNow_20261130_R0\\runs\\20261130T172746890254Z\\rickbar_context.txt",
+      "sha256": "26750d83e7d849a0b8cfc0e6ca2290cbe345c9fbe7746f5a8f973200d77f8853"
+    }
+  },
+  "head_sha256": "7ae2b39bdc32444fad0bb8c6ca091f7661bd00826da0aa65841bdc8d00d90728",
+  "new_workers": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "LOCAL_READER_NE_OFFHOST_FAILOVER",
+    "ONE_SHOT_CAPSULE_NE_LIVE_RICKBAR_CONTEXT",
+    "CURRENT_OBSERVATION_NE_CURRENT_SOURCE_SAMPLE"
+  ],
+  "observed_utc": "2026-11-30T17:28:23.040372+00:00",
+  "off_host_ack": false,
+  "pinned_source_count": 8,
+  "prior_session_head_age_s": 5070.2,
+  "receiver_identity": "SEPARATE_X2_PYTHON_PROCESS",
+  "rickBar_R2_loopback_listening_at_snapshot": true,
+  "rickBar_active_service_modified": false,
+  "schema": "CoCivium.CoCrossSurfaceHereNow.IndependentReader.R0",
+  "scope": "SELECTED_LOCAL_EXACT_BYTES_ONLY",
+  "snapshot_CoTime_source_age_s": 224.9,
+  "source_hash_drift_at_recheck": [
+    "Guardian_receiver",
+    "R7_observation"
+  ],
+  "source_hash_matches_at_recheck": [
+    "CoWave_hosted_CI",
+    "Guardian_R9_local_receiver",
+    "Guardian_R9_native_source",
+    "SessionRoom_R3",
+    "rickBar_R2_running_source",
+    "session_HEAD"
+  ],
+  "state": "PASS_SAME_X2_EXACT_CAPSULE_PICKUP",
+  "task_changes": 0
+}

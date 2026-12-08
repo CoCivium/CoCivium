@@ -1,0 +1,211 @@
+{
+  "schema": "CoAll.CoGuardianR7.LogonRecoveryCustodyManifest.R0",
+  "observed_utc": "2026-11-30T14:53:24Z",
+  "state": "PASS_LOGON_TRIGGER_REGISTERED_AND_TIMER_ACTION_VERIFIED__REAL_LOGON_REBOOT_UNTESTED",
+  "coverage": {
+    "machine": "X2",
+    "task": "CoGuardianTrayWatchdogR0",
+    "user_scope": "X2\\Owner interactive",
+    "source_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0",
+    "receiver_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\20261130_CoBarR5_AutoObserve_R7",
+    "observed_time_window_utc": "2026-11-30T14:47Z to 2026-11-30T14:53Z",
+    "visited_sources": "selected named source files only; not complete CoFarm or X2 history",
+    "scope": "SAME_WINDOWS_HOST_INTERACTIVE_LOGON_REHYDRATION_CANDIDATE"
+  },
+  "objects": [
+    {
+      "id": "existing_guardian_task",
+      "Identity": "CoGuardianTrayWatchdogR0",
+      "LifecycleState": "EXISTING_ACTION_AND_TRIGGER_MUTATED_WITH_RECEIPT",
+      "Owner": "X2\\Owner",
+      "Receiver": "Windows Task Scheduler",
+      "Authority": "Interactive Limited",
+      "CollisionDomain": "Existing one-minute Guardian task",
+      "NextDeed": "Real logon trial when authorized"
+    },
+    {
+      "id": "time_trigger",
+      "Identity": "Existing time repetition PT1M, StartBoundary 2026-11-14T17:09:00",
+      "LifecycleState": "UNCHANGED_COMPARISON_PASS"
+    },
+    {
+      "id": "logon_trigger",
+      "Identity": "X2\\Owner logon",
+      "LifecycleState": "REGISTERED_NOT_ACTUALLY_FIRED_IN_TEST"
+    },
+    {
+      "id": "native_r7",
+      "Identity": "Start-CoDesktopR5_R7.ps1 at PID 59440",
+      "LifecycleState": "PICKED_UP_LOCAL_HISTORICAL_R6_READPROOF_AT_LAST_CHECK",
+      "Receiver": "Native CoBar R7"
+    },
+    {
+      "id": "boot_policy",
+      "Identity": "Invoke-CoBarR7Recovery_R3.ps1",
+      "LifecycleState": "INSTALLED_IN_GUARDIAN_WRAPPER__SYNTHETIC_PASS",
+      "Provenance": "R2 predecessor retained"
+    },
+    {
+      "id": "native_intentional_exit",
+      "Identity": "last_exit.json PID-match suppression",
+      "LifecycleState": "PROTECTED_BY_SHADOW_POLICY",
+      "ProofGate": "No clean-exit override"
+    }
+  ],
+  "hashes": {
+    "recovery_R3_sha256": "6c4a1399882fcb23cd937edf2e4212f767c821a3a16a73a889723171213eec6f",
+    "wrapper_R6_sha256": "dfd12854fb8001f5250892336bde622e516698a7aea04f138a3595bb2efdcaa3",
+    "combined_R6_sha256": "a2648fa19294ea5ea98fd0a89b6f8a1b23f2ce02fe00f6f40e20c357bc125ef1",
+    "pre_logon_task_xml_local_sha256": "f9c5e72080e855ff7d29567f39f147892df6eddbc35b485ce84eae2fdc44545f",
+    "postboot_shadow_QA_sha256": "603c8aeefeedc347c955c777ff2e490c107164e4155b6b3ae4b99c0a3ea46b78",
+    "task_binding_receipt_sha256": "21a9062d16930801eec98b3b4b2e6e6dd29a6abce7defb411f9f28c94864d762",
+    "independent_binding_QA_sha256": "0136d2a490a9ce41ca179fd5b076412b2396ff564441b0922d7a981e8cb6cf2e"
+  },
+  "duplicates": {
+    "native_r7_owner_count_at_readback": 1,
+    "new_task_created": 0,
+    "existing_task_reused": 1,
+    "duplicate_trigger_count": 0,
+    "full_machine_source_duplicate_scan": "NOT_PERFORMED"
+  },
+  "graph_validation": {
+    "existing_guardian_task_to_R6_wrapper": "EXACT_TASK_ACTION_READBACK",
+    "original_time_trigger_to_new_task": "PRESERVED_EQUAL_IN_XML",
+    "X2_owner_logon_trigger_to_task": "REGISTERED",
+    "R6_wrapper_to_R3_boot_policy": "EXACT_SOURCE_HASH_QUALIFIED",
+    "R3_policy_to_preboot_source_receipt": "19_SYNTHETIC_CASES_PASS",
+    "task_to_healthy_R7_noop": "ACTUAL_TIME_TRIGGER_PASS",
+    "R7_to_historic_R6": "EXACT_HISTORICAL_READPROOF_PID59440",
+    "task_principals_settings": "UNCHANGED_XML_COMPARE",
+    "rollback_candidate_to_original_task": "DRYRUN_PREFLIGHT_PASS",
+    "actual_logon_event_to_R7": "NOT_PROVEN",
+    "cold_reboot_to_R7": "NOT_PROVEN"
+  },
+  "missing_relations": [
+    {
+      "from": "Actual Owner Windows logon",
+      "to": "Guardian task firing and R7 restoration",
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "from": "Orderly shutdown",
+      "to": "native intention/suspension classification",
+      "state": "AMBIGUOUS; current policy FAILS CLOSED on matching last_exit"
+    },
+    {
+      "from": "Cold boot with user signed out",
+      "to": "R7 visible process",
+      "state": "NOT_OBSERVED_AND_INTERACTIVE_TASK_LIMIT"
+    },
+    {
+      "from": "X2 power/battery state",
+      "to": "Guardian task launch",
+      "state": "DisallowStartIfOnBatteries true observed; not exercised"
+    },
+    {
+      "from": "X2 failure",
+      "to": "CoStead independent recovery",
+      "state": "NOT_PROVEN"
+    },
+    {
+      "from": "R7 CoTime status",
+      "to": "CoTime receiver ACK",
+      "state": "NOT_ESTABLISHED"
+    }
+  ],
+  "content_classes": {
+    "substantive_text_candidate": 7,
+    "substantive_binary_candidate": 0,
+    "image_evidence_candidate": 0,
+    "transient_control_file": "task_before_logon XML kept private, source digest and rolling status, no binary released",
+    "upload_sidecar": 0
+  },
+  "semantic_coverage": {
+    "source_inspected": "Selected R3 policy + R6 wrapper + scheduled task actions and triggers",
+    "selected_receipts": "Semantically read states and test counts",
+    "complete_historical_review": "NOT_PERFORMED",
+    "source_byte_coverage": "Pinned and exact GitHub text readback for R3, R6 VBS and independent receipt"
+  },
+  "claim_evidence_audit": [
+    {
+      "Claim": "R3 policy handles boot-aged status",
+      "ExactObject": "postboot_shadow_qa_20261130T145025539Z.json",
+      "Evidence": "19/19 synthetic positive and negative cases",
+      "VerifiedState": "SIMULATED_POLICY_PASS",
+      "Contradiction": null,
+      "Downgrade": "NOT_REAL_REBOOT",
+      "NextProof": "Real login after protected reboot"
+    },
+    {
+      "Claim": "Existing task now wakes on logon",
+      "ExactObject": "logon_binding_receipt_20261130T145146314Z.json",
+      "Evidence": "Task Scheduler registered enabled Owner logon trigger",
+      "VerifiedState": "REGISTERED",
+      "Contradiction": null,
+      "Downgrade": "NO_ACTUAL_LOGON_TRIGGER_EVENT",
+      "NextProof": "Record true logon event with receipt"
+    },
+    {
+      "Claim": "Old time trigger and settings preserved",
+      "ExactObject": "IndependentLogonBinding_20261130T145324094Z.json",
+      "Evidence": "17/17 independent checks including original XML comparison",
+      "VerifiedState": "VERIFIED_X2_SAME_HOST",
+      "Contradiction": null,
+      "Downgrade": "NO_COLD_BOOT_INFERENCE",
+      "NextProof": "Repeat after actual logon"
+    },
+    {
+      "Claim": "Rollback code ready",
+      "ExactObject": "Restore-GuardianLogonBinding_R1.ps1",
+      "Evidence": "No-effect dry-run passed; predecessor XML saved privately",
+      "VerifiedState": "QUALIFIED_PREFLIGHT",
+      "Contradiction": "R0 used nonexistent Get-ScheduledTaskTrigger command and failed no-effect preflight",
+      "Downgrade": "ROLLBACK_NOT_EXECUTED",
+      "NextProof": "Bounded rollback execution if needed"
+    }
+  ],
+  "lifecycle_evidence": {
+    "installed_working_task": "PASS_ORIGINAL_ONE_MINUTE_WAKE_WITH_NEW_ACTION",
+    "registered_logon_trigger": "PASS_REGISTERED",
+    "policy_source": "LANDED_ON_X2_AND_REFERENCED_IN_EXISTING_TASK",
+    "policy_shadows": "PASS_19_OF_19",
+    "independent_live_task_validation": "PASS_17_OF_17",
+    "coherent_native_owner": "PASS_SINGLE_OWNER_AT_LAST_CHECK",
+    "actual_user_logon": "NOT_TESTED",
+    "reboot_recovery": "NOT_TESTED",
+    "permission_escalation": "NONE",
+    "coex": "NOT_PROVEN",
+    "github_branch": "DRAFT_PR_NOT_MERGED"
+  },
+  "eligible_next_transitions": [
+    "DEFINE_EXPLICIT_USER_STOP_INTENT_SEPARATELY_FROM_WINDOWS_SHUTDOWN",
+    "VERIFY_BATTERY_AND_STARTUP_COLLISION_RULES_WITHOUT_MUTATING_RUNNING_X2",
+    "PERFORM_FIRST_REAL_OWNER_LOGON_RECOVERY_TRIAL_WHEN_WINDOW_IS_AUTHORIZED",
+    "PERFORM_COLD_REBOOT_RECOVERY_TRIAL_ONLY_WITH_EXPLICIT_INTERRUPTION_APPROVAL"
+  ],
+  "blocked_transitions": [
+    "DECLARE_REBOOT_RECOVERY_PROVEN",
+    "DECLARE_SYNTHETIC_LOGON_AS_REAL",
+    "AUTO_REBOOT_X2_WHILE_USER_WORK_IS_UNKNOWN",
+    "START_SECOND_R7_HOST_OR_NEW_COMPETING_SCHEDULER",
+    "OVERRIDE_MATCHING_CLEAN_EXIT_WITHOUT_EXPLICIT_INTENT_PROOF",
+    "DECLARE_COTIME_ACK_OR_CROSS_PROVIDER_COEX_OR_CANON"
+  ],
+  "ux_summary": {
+    "state": "UX_ACCEPTANCE_UNPROVEN",
+    "visible_surface": "Native CoBar R7 remains active on X2 in last sampled session",
+    "actual_user_logon_recovery_experience": "NOT_TESTED",
+    "user_manual_relay_for_synthetic_tests": 0
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "LOGON_TRIGGER_REGISTERED_NE_LOGON_EVENT_PROVEN",
+    "BOOT_POLICY_SYNTHETIC_NE_REBOOT_RECOVERY",
+    "INTENTIONAL_STOP_SUPPRESSION_NE_WINDOWS_SHUTDOWN_CLASSIFICATION"
+  ]
+}

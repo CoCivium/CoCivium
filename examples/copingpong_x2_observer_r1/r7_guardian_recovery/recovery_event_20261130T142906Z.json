@@ -1,0 +1,30 @@
+{
+  "mode": "Act",
+  "state": "PASS_UNEXPECTED_R7_PROCESS_RECOVERED",
+  "decision": "ELIGIBLE_UNEXPECTED_R7_EXIT",
+  "original_pid": 60000,
+  "launched_pid": 59440,
+  "old_ack_sha256": null,
+  "new_ack_sha256": "b4ba1a64d3242e30a2aae1c95eb035186dcc57541d79386bf8498440284ff735",
+  "live_ack_verified": true,
+  "new_scheduler": 0,
+  "new_task": 0,
+  "external_send": 0,
+  "duplicate_owners": 0,
+  "user_intent_override": false,
+  "effect": "ONE_NATIVE_COBAR_START",
+  "error": null,
+  "nonclaims": [
+    "ONE_HOST_NE_CROSS_PROVIDER",
+    "NO_COLD_BOOT_PROOF",
+    "NO_CROSS_VENDOR_SESSION_ACCESS",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "schema": "CoCivium.CoBarR7.GuardianRecoveryEvent.R0",
+  "utc": "2026-11-30T14:29:06.8425241+00:00"
+}
