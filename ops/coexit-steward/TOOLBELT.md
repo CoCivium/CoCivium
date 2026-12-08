@@ -21,14 +21,19 @@ Shell in DC: `pwsh` (7.6). Python: `C:\Python314\python.exe`; LiteLLM's python (
 - Open WebUI `:8080` (Ollama + gateway connections); rickBar `:8767` (r46_comx)
 - GitHub: `gh` CLI authenticated; repo clone `C:\Users\Owner\CoCivium` (shared checkout: do NOT pull/checkout there; use `git worktree add` from `origin/main`)
 
+- CoTools read-only API `:4100` (cotools\CoToolServer.py): /health /status /discovery /accounts /sessions /receipts /toolbelt. Registered in CoChat as a tool server; never exposes the drain or secrets.
+
 ## 3. Scheduled (machine-owned, no human)
-CoDiscover-Daily 03:17 · CoRollup-Daily 04:17 (lossless zip of >7-day samples/runs) · CoBackup-RickOnLimits 02:47 (-> E: + Server NAS zip, task XML export) · CoHealth-5Min (SLO probe -> health.jsonl) · CoToolScan-Weekly Sun 05:17 · CoDrain-Ingest 15 min · CoCGX02-ExportWatch 15 min · CoBackup-OpenWebUI nightly · CoBoot-Status at login (+3 min) · W09 X2 BootCheck (heals listed services)
+CoDiscover-Daily 03:17 · CoRollup-Daily 04:17 (lossless zip of >7-day samples/runs) · CoBackup-RickOnLimits 02:47 (-> E: + Server NAS zip, task XML export) · CoHealth-5Min (SLO probe + heals gateway/cotools; MTTR 43 s measured) · CoToolScan-Weekly Sun 05:17 · CoDrain-Ingest 15 min · CoCGX02-ExportWatch 15 min · CoBackup-OpenWebUI nightly · CoBoot-Status at login (+3 min) · W09 X2 BootCheck (heals listed services)
 
 ## 4. Scripts (all in `D:\.RickOnLimits\CoSteward` unless noted)
 STATUS.ps1 · CoMetrics.ps1 · discovery\CoDiscover.ps1 (queue `discovery\queue.jsonl`) · CoIndex.py (`find <words>`) · CoLexCensus.py · CoCensus2.py · CoRollup.py · colex_census\DupConfirm.py / DupHardlink.py · Test-StewardTriage.ps1 · Test-EgressRedTeam.ps1 · gateway\Set-CoProviderKey.ps1 (Rick only, `-FromClipboard`) · ChatGPT-Carry\CoDrainIngest.py
 
 ## 4b. Attention ledger
 Append one line per human turn to attention_turns.jsonl ({ts, session, relay}); relay=true when the human had to DO something (paste/click/copy) rather than decide. python CoAttention.py reports relay share and jobs per turn. Goal: relay share < 0.10, jobs per turn > 5.
+
+## 4c. Accounts + sessions registry (private)
+`registry\CoRegistry.py list|find|set`: every AI/email/code/infra account and live session lane, METADATA ONLY (credential_ref points at a Bitwarden item, never contains it). Private: never published, never sent to frontier models.
 
 ## 5. Memory of work (not chat)
 HANDOFF.md (current state + next deeds) · receipts.jsonl (one job = one receipt) · repo `ops/coexit-steward/` (landed code) · CoFarm (proof substrate) · CoIndex receiver inbox `D:\CoCivium\CoFarm\CoIndex\programmatic_receiver_endpoint\inbox` (advisory requests to other lanes)
