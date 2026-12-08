@@ -9,12 +9,12 @@ foreach ($r in 'C:\Users\Owner\CoCivium', 'D:\CoCivium\RickPublic') { if (Test-P
   git -C $r worktree list 2>$null | Select-Object -Skip 1 | ForEach-Object { Item "leftover worktree in ${r}: $_" } } }
 Get-ChildItem $cs -Directory -Filter 'wt-*' -ea 0 | ForEach-Object { Item "leftover temp dir $($_.FullName)" }
 # 3. open PRs in CoCivium (a PR is a pending gate, not a failure)
-$prs = gh search prs --owner CoCivium --state open --json repository,title,url --limit 50 2>$null | ConvertFrom-Json
+$prs = gh search prs --owner CoCivium --state open --json repository,title,url --limit 300 2>$null | ConvertFrom-Json
 foreach ($p in $prs) { Item "open PR (gate): $($p.repository.nameWithOwner) - $($p.title) $($p.url)" }
 # 4. receipts in last 48 h that report failure without a later correction
 $since = (Get-Date).AddHours(-48)
 Get-Content "$cs\receipts.jsonl" -ea 0 | ForEach-Object { try { $_ | ConvertFrom-Json } catch {} } |
-  Where-Object { $_.ts -and ([datetime]$_.ts) -gt $since -and (($_ | ConvertTo-Json -Compress) -match 'FAIL|ERROR|NOT_LISTENING') } |
+  Where-Object { $_.ts -and ([datetime]$_.ts) -gt $since -and (($_ | ConvertTo-Json -Compress) -match ':\s*"[^"]*(FAIL|ERROR|NOT_LISTENING)') } |
   ForEach-Object { Item "receipt flagged: $($_.job) at $($_.ts)" }
 # 5. HANDOFF items waiting on Rick (wake condition = Rick) and NEXT deeds
 $h = Get-Content "$cs\HANDOFF.md" -Raw -ea 0
