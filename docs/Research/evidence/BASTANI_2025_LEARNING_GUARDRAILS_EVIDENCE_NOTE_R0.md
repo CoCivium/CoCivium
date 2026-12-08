@@ -2,7 +2,7 @@
 
 **Evidence class:** Direct inspection of publisher-hosted article text on 2026-12-08; not an independent replication or full supplementary-material audit.  
 **Primary source:** https://www.pnas.org/doi/10.1073/pnas.2422633122  
-**Article:** *Generative AI without guardrails can harm learning: Evidence from high school mathematics*. Published June 25, 2025. Publisher notes a correction dated August 20, 2025; the correction and supplementary appendices have **not** been independently evaluated here.
+**Article:** *Generative AI without guardrails can harm learning: Evidence from high school mathematics*. Published June 25, 2025. Publisher notes a correction dated August 20, 2025. The correction was checked against its published one-page text on 2026-12-08: it changes Osbert Bastani's affiliation only, not the study's reported results. Supplementary appendices have **not** been independently evaluated here.
 
 ## Design directly reported by the article
 
@@ -27,8 +27,8 @@ Authors report that perceived learning was more optimistic than measured unaided
 3. Report the human cost of curating verified examples, hints and corrections. The safeguarded condition in the source was labor-intensive.
 4. Separate user confidence from actual comprehension and from independently graded outcomes.
 5. Distinguish the high-school mathematics context from adult research, long-term collaboration and multiagent autonomy. Transfer is a hypothesis, not a finding.
-6. Check the publisher's correction and supplementary analysis before formal citation or quantitative reuse.
+6. The published correction is affiliation-only; still inspect supplementary analysis and statistical specifications before formal quantitative reuse.
 
 ## Outstanding evidence
 
-The other three suggested works remain **unreviewed in full** for this branch. The PNAS correction and appendices remain unchecked. No CoCivium experiment, participant study, or verified benefit has been conducted as a result of this note.
+The other three suggested works remain **unreviewed in full** for this branch. The PNAS correction was checked and concerns Osbert Bastani's affiliation only; the appendices remain unchecked. Correction DOI: https://doi.org/10.1073/pnas.2518204122 ; accessible one-page full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/pdf/ . No CoCivium experiment, participant study, or verified benefit has been conducted as a result of this note.
