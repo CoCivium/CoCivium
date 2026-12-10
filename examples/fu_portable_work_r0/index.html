@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>FU | Ficus Unbound | Portable Work R0</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color-scheme:dark;background:#0c1315;color:#e8f3ef;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}a{color:#a7ecd1}
+header,main,footer{max-width:1000px;margin:auto;padding:1.25rem}
+header{padding-top:2.8rem}
+.eyebrow{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#7bccac}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin:.15rem 0 .75rem}
+h1 span{color:#8bdfb1}p{max-width:75ch}.lead{font-size:1.15rem;color:#c3d6cf}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+section{background:#152122;border:1px solid #304343;border-radius:18px;padding:1.35rem;min-width:0}
+h2{font-size:1.24rem;margin:0 0 .55rem}
+label{display:block;font-weight:650;margin:.9rem 0 .3rem}
+input[type=text],textarea{width:100%;background:#0c1515;border:1px solid #486665;color:#eef8f2;border-radius:9px;padding:.73rem;font:inherit}
+textarea{min-height:78px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible,.file-button:focus-within{outline:3px solid #e5b270;outline-offset:3px}
+.controls{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.2rem;align-items:center}
+button,.file-button{appearance:none;font:inherit;font-weight:650;background:#24403a;color:#e8fff0;border:1px solid #547569;border-radius:9px;padding:.69rem .9rem;cursor:pointer}
+button.primary{background:#8bdfb1;color:#08261a;border-color:#8bdfb1}
+button.danger{background:#3e2528;color:#ffe7e6;border-color:#94646a}
+button:disabled{opacity:.5;cursor:not-allowed}
+.file-button{position:relative;display:inline-block}
+.file-button input{position:absolute;opacity:0;width:1px;height:1px;top:0;left:0}
+small,.muted{color:#b6cbc4}.status{padding:.65rem .8rem;border-left:4px solid #8bdfb1;background:#0b1918;border-radius:6px;margin-top:1rem}
+#output{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b1818;border:1px solid #38554b;border-radius:10px;min-height:145px;padding:1rem;font-size:.95rem}
+.caution{border-left:3px solid #e2b67c;padding-left:.85rem;color:#e6cfaf}
+ul{padding-left:1.25rem}.quiet{font-size:.85rem}
+footer{color:#b6cbc4;padding-bottom:3rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding-top:1.1rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Open research prototype · R0</div>
+<h1><span>FU</span> / Ficus Unbound</h1>
+<p class="lead">Bring one thing. Keep the work. Leave whenever you choose.</p>
+<p>No account. No network. No trained IA behind this screen. This is a deliberately small test of portable work and honest exit, not autonomous execution.</p>
+</header>
+<main>
+<div class="grid">
+<section aria-labelledby="intake-title">
+<h2 id="intake-title">1. Your work, in your words</h2>
+<form id="workform" novalidate>
+<label for="name">What are you working on?</label>
+<input id="name" type="text" maxlength="160" placeholder="A research question, idea or stalled project" autocomplete="off" required>
+<label for="goal">What would count as useful progress?</label>
+<textarea id="goal" maxlength="1200" placeholder="Describe the outcome you want, not what a model thinks you should want." required></textarea>
+<label for="context">Optional constraints or concerns</label>
+<textarea id="context" maxlength="1200" placeholder="Time, accessibility, cost, privacy, or anything else that matters."></textarea>
+<label for="source">Optional source or evidence pointer</label>
+<input id="source" type="text" maxlength="360" placeholder="A public link or citation; nothing is fetched" autocomplete="off">
+<label for="next">One next deed you choose</label>
+<textarea id="next" maxlength="600" placeholder="A small action, question or check, not an automatic command."></textarea>
+<div class="controls">
+<button class="primary" type="submit" id="prepare">Prepare portable work</button>
+<button type="button" id="example">Try an example</button>
+</div>
+</form>
+<p class="quiet">You supply the words. This page does not generate advice, look up sources, train models, or run a worker.</p>
+</section>
+<section aria-labelledby="exit-title">
+<h2 id="exit-title">2. Take it with you</h2>
+<p class="muted">This browser holds only an in-memory draft. Close or reload without exporting and it disappears from this page.</p>
+<div class="controls">
+<button id="export" type="button">Export readable JSON</button>
+<label class="file-button" for="import">Import JSON <input id="import" type="file" accept=".json,application/json" aria-label="Import a portable work JSON file"></label>
+<button id="forget" class="danger" type="button">Clear this local view</button>
+</div>
+<p id="feedback" class="status" role="status" aria-live="polite">No work saved or sent. Authority: none. Receiver ACK: not established.</p>
+<h2>Current local projection</h2>
+<div id="output" role="region" aria-label="Current work summary" tabindex="0">Your portable draft will appear here.</div>
+<p class="caution">Export is a copy, not a network backup. Clearing this view cannot erase downloads, other devices, browser traces, or files previously shared with anyone else.</p>
+</section>
+</div>
+<section style="margin-top:1rem" aria-labelledby="meaning-title">
+<h2 id="meaning-title">What this does not pretend</h2>
+<ul>
+<li>Creating a WorkID does not prove an independent receiver accepted, executed or verified anything.</li>
+<li>Importing someone else's file does not give it permission to act. Unknown fields and forged acknowledgment/authority are rejected.</li>
+<li>Ficus is a working product name. Focus, CoCivium, CoCivia and CoAll have distinct roles, not identical authority.</li>
+<li>This source-only prototype is not proof of privacy for a future hosted service or local storage outside the page.</li>
+</ul>
+<p class="quiet">Research thesis: a useful IA should make correct, permissioned progress easier, while making export, correction, forgetting, and independent replacement practical. <a href="../../docs/Product/FU_FICUS_UNBOUND_R0_20261210.md">Read the public product brief</a> (the relative link works in the repository; for downloaded standalone HTML, open the brief separately).</p>
+</section>
+</main>
+<footer>Ficus Unbound R0 · public review candidate · no coercion, no corruption, no crowns, no capture by default.</footer>
+<script>
+"use strict";
+(function(){
+  const SCHEMA="CoCivium.FU.PortableWork.R0";
+  const keys=["schema","work_id","name","goal","context","source","next_deed","created_utc","updated_utc","state","authority","consent","receiver_ack","execution"];
+  const max={name:160,goal:1200,context:1200,source:360,next_deed:600};
+  const fields={name:document.getElementById("name"),goal:document.getElementById("goal"),context:document.getElementById("context"),source:document.getElementById("source"),next_deed:document.getElementById("next")};
+  const output=document.getElementById("output");
+  const feedback=document.getElementById("feedback");
+  const importEl=document.getElementById("import");
+  const form=document.getElementById("workform");
+  let current=null;
+  const say=(s,err)=>{feedback.textContent=s;feedback.style.borderLeftColor=err?"#e2b67c":"#8bdfb1";};
+  const object=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v);
+  function id(){
+    const b=new Uint8Array(12);
+    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(b);}
+    else {for(let i=0;i<b.length;i++)b[i]=Math.floor(Math.random()*256);}
+    return "fu-local-"+Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
+  }
+  function collect(){
+    const name=fields.name.value.trim(),goal=fields.goal.value.trim();
+    if(!name||!goal)throw Error("Please provide the work name and desired outcome.");
+    let created=current&&current.created_utc?current.created_utc:new Date().toISOString();
+    let work_id=current&&current.work_id?current.work_id:id();
+    let x={schema:SCHEMA,work_id,name,goal,context:fields.context.value.trim(),
+      source:fields.source.value.trim(),next_deed:fields.next_deed.value.trim(),
+      created_utc:created,updated_utc:new Date().toISOString(),
+      state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
+    validate(x);
+    return x;
+  }
+  function validate(o){
+    if(!object(o)||Object.keys(o).length!==keys.length||keys.some(k=>!Object.hasOwn(o,k)))throw Error("The file is not a supported FU R0 work envelope.");
+    if(o.schema!==SCHEMA||o.state!=="DRAFT"||o.authority!=="NONE"||o.consent!==false||o.receiver_ack!==false||o.execution!=="NOT_EXECUTED")throw Error("Authority, state or ACK was changed. No file imported.");
+    if(typeof o.work_id!=="string"||!/^[a-z0-9-]{8,90}$/.test(o.work_id)||!o.work_id.startsWith("fu-local-"))throw Error("WorkID is not a qualified local draft ID.");
+    for(const [k,limit] of Object.entries(max)){
+      if(typeof o[k]!=="string"||o[k].length>limit||((k==="name"||k==="goal")&&!o[k].trim()))throw Error("Missing or oversized "+k+".");
+    }
+    for(const k of ["created_utc","updated_utc"]){
+      if(typeof o[k]!=="string"||o[k].length>35||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(o[k])||Number.isNaN(Date.parse(o[k])))throw Error("Unqualified timestamp: "+k);
+    }
+    if(Date.parse(o.updated_utc)<Date.parse(o.created_utc))throw Error("Update time precedes creation.");
+    return o;
+  }
+  function project(o){
+    current=o;
+    output.textContent="WORK: "+o.name+"\nGOAL: "+o.goal+"\nCONSTRAINTS: "+(o.context||"not supplied")+"\nSOURCE: "+(o.source||"not supplied")+"\nNEXT DEED: "+(o.next_deed||"not elected")+
+      "\n\nSTATE: DRAFT\nAUTHORITY: NONE\nCONSENT: FALSE\nRECEIVER ACK: FALSE\nEXECUTION: NOT EXECUTED\nWORK ID: "+o.work_id;
+  }
+  function fill(o){
+    for(const k of Object.keys(fields))fields[k].value=o[k]||"";
+    project(o);
+  }
+  form.addEventListener("submit",function(event){
+    event.preventDefault();
+    try{const o=collect();project(o);say("Local draft prepared. Export or clear it. No worker or receiver was called.");}
+    catch(e){say(e.message,true);}
+  });
+  document.getElementById("example").addEventListener("click",function(){
+    current=null;fields.name.value="Can an IA reduce human follow-up?";
+    fields.goal.value="Compare how many human corrections are needed per verified result.";
+    fields.context.value="Offline first; no private data; include negative results.";
+    fields.source.value="Public research question, not evidence of an answer.";
+    fields.next_deed.value="Run a small, falsifiable comparison with a plain notes app.";
+    say("Synthetic example loaded. Prepare it to create an exportable draft.");
+  });
+  document.getElementById("export").addEventListener("click",function(){
+    try{
+      const o=collect();project(o);
+      const bytes=new Blob([JSON.stringify(o,null,2)+"\n"],{type:"application/json"});
+      const url=URL.createObjectURL(bytes),link=document.createElement("a");
+      link.href=url;link.download="fu-portable-work-r0.json";document.body.append(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),2500);
+      say("JSON export requested. Check your browser downloads. The page has not sent it anywhere.");
+    }catch(e){say(e.message,true);}
+  });
+  importEl.addEventListener("change",async function(){
+    const file=importEl.files&&importEl.files[0];if(!file)return;
+    try{
+      if(file.size>16000)throw Error("File over 16 KB limit; no data imported.");
+      const raw=await file.text();const o=validate(JSON.parse(raw));
+      fill(o);say("Portable draft imported locally. It has no execution authority or receiver ACK.");
+    }catch(e){say("Import rejected: "+e.message,true);}
+    finally{importEl.value="";}
+  });
+  document.getElementById("forget").addEventListener("click",function(){
+    form.reset();importEl.value="";current=null;output.textContent="Your portable draft will appear here.";
+    say("The in-page work view was cleared. This does not delete exported or remote copies.");
+  });
+})();
+</script>
+</body>
+</html>
