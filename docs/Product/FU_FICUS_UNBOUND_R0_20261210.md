@@ -69,7 +69,7 @@ Measure *task completion, understanding, human touches per accepted result, erro
 - [CoCivia first use](../Onramp/COCIVIA_FIRST_USE_R0.md): existing public first-value and progressive-disclosure design.
 - [Public machine index](../../ai/index.json) and [session bootstrap](../../SESSION_BOOTSTRAP.md): existing discoverability and currentness surfaces; *reading a link is not session pickup*.
 - [CoSteward model fabric #277](https://github.com/CoCivium/CoSteward/issues/277): local/open/frontier routing owner.
-- [CoShareHub sessionless continuity #64](https://github.com/CoCivium/CoShareHub/issues/64): work survives tabs/sessions; provider-independent receiver remains unproven.
+- Existing separately maintained sessionless-continuity work: provider/session loss and receiver acceptance remain unproven; consult authorized currentness sources rather than inferring private owners.
 - [CoSteward brand relation #160](https://github.com/CoCivium/CoSteward/issues/160): Ficus/Focus identity remains a candidate, not a global rebrand.
 - [G_dSide / CoPriMath #377](https://github.com/CoCivium/CoCivium/issues/377): future-oriented economic models and falsifiable baselines.
 - [CoGuardian StateTruth](../COBUS_LITE/guardian/CoGuardian_StateTruth_v0.md): historical public operational truth-precedence proposal; requalify before governing use.
