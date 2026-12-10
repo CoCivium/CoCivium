@@ -1,7 +1,7 @@
 {
   "schema": "CoCivium.AIDiscoveryIndex.v0.2-candidate",
   "state": "PUBLIC_MACHINE_NAVIGATION__NON_DIRECTIVE__RELATIONAL_CURRENTNESS_POINTERS",
-  "updated_utc": "2026-11-09T23:04:47Z",
+  "updated_utc": "2026-12-10T16:51:12Z",
   "observed_main_commit": "948ba3b72b3bb6d893f97132ac32e4b3a05be140",
   "identity": "CoCivium",
   "human_start": "README.md",
@@ -271,6 +271,16 @@
       "class": "public_safe_connected_philosophical_coterm_candidate_graph_not_canon",
       "path": "ai/continuity/conu-existentialism-candidate-field-r0.json",
       "currentness_ref": "main"
+    },
+    {
+      "id": "fu_ficus_unbound_public_review_r0",
+      "class": "public_candidate_offline_portable_work_demo_not_ia_runtime",
+      "path": "ai/handoffs/fu-ficus-unbound-r0.json",
+      "currentness_ref": "candidate/fu-ficus-unbound-portable-handoff-r0-20261210",
+      "related_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
+      "related_exemplar_path": "examples/fu_portable_work_r0/index.html",
+      "related_browser_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
+      "claim_boundary": "14/14 local headless browser checks across two profiles on same X2; no external first use, receiver pickup, live model or independent failure domain"
     }
   ],
   "navigation": {
