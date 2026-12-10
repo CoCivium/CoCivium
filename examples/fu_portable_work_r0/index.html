@@ -55,7 +55,7 @@ footer{color:#b6cbc4;padding-bottom:3rem}
 <label for="context">Optional constraints or concerns</label>
 <textarea id="context" maxlength="1200" placeholder="Time, accessibility, cost, privacy, or anything else that matters."></textarea>
 <label for="source">Optional source or evidence pointer</label>
-<input id="source" type="text" maxlength="360" placeholder="A public link or citation; nothing is fetched" autocomplete="off">
+<textarea id="source" maxlength="360" placeholder="Public links or citations; nothing is fetched"></textarea>
 <label for="next">One next deed you choose</label>
 <textarea id="next" maxlength="600" placeholder="A small action, question or check, not an automatic command."></textarea>
 <div class="controls">
@@ -103,6 +103,8 @@ footer{color:#b6cbc4;padding-bottom:3rem}
   const importEl=document.getElementById("import");
   const form=document.getElementById("workform");
   let current=null;
+  let rendered=null;
+  const readField=k=>current&&rendered&&fields[k].value===rendered[k]?current[k]:fields[k].value;
   const say=(s,err)=>{feedback.textContent=s;feedback.style.borderLeftColor=err?"#e2b67c":"#8bdfb1";};
   const object=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v);
   function id(){
@@ -112,12 +114,12 @@ footer{color:#b6cbc4;padding-bottom:3rem}
     return "fu-local-"+Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
   }
   function collect(){
-    const name=fields.name.value.trim(),goal=fields.goal.value.trim();
-    if(!name||!goal)throw Error("Please provide the work name and desired outcome.");
+    const name=readField("name"),goal=readField("goal");
+    if(!name.trim()||!goal.trim())throw Error("Please provide the work name and desired outcome.");
     let created=current&&current.created_utc?current.created_utc:new Date().toISOString();
     let work_id=current&&current.work_id?current.work_id:id();
-    let x={schema:SCHEMA,work_id,name,goal,context:fields.context.value.trim(),
-      source:fields.source.value.trim(),next_deed:fields.next_deed.value.trim(),
+    let x={schema:SCHEMA,work_id,name,goal,context:readField("context"),
+      source:readField("source"),next_deed:readField("next_deed"),
       created_utc:created,updated_utc:new Date().toISOString(),
       state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
     validate(x);
@@ -138,6 +140,7 @@ footer{color:#b6cbc4;padding-bottom:3rem}
   }
   function project(o){
     current=o;
+    rendered=Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v.value]));
     output.textContent="WORK: "+o.name+"\nGOAL: "+o.goal+"\nCONSTRAINTS: "+(o.context||"not supplied")+"\nSOURCE: "+(o.source||"not supplied")+"\nNEXT DEED: "+(o.next_deed||"not elected")+
       "\n\nSTATE: DRAFT\nAUTHORITY: NONE\nCONSENT: FALSE\nRECEIVER ACK: FALSE\nEXECUTION: NOT EXECUTED\nWORK ID: "+o.work_id;
   }
