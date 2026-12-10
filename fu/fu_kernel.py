@@ -1,0 +1,267 @@
+"""FU r0: a small, forkable, local-first IA kernel.
+
+Ideas borrowed from MemGPT/Letta (Apache-2.0): editable core memory blocks plus searchable archival memory.
+Everything runs on Ollama. Memory is plain files in a git repo (memory/), so a person can read it,
+carry it away, or fork it. No cloud, no account, no telemetry.
+
+Serves an OpenAI-compatible API on 127.0.0.1:4200 (model id "fu"), so Open WebUI / CoChat can talk to it.
+"""
+import json, os, re, subprocess, threading, time, uuid
+from pathlib import Path
+
+import httpx, numpy as np
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse, StreamingResponse
+
+ROOT = Path(__file__).parent
+MEM = ROOT / "memory"
+OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
+CHAT_MODEL = os.environ.get("FU_MODEL", "qwen3:14b")
+FAST_MODEL = os.environ.get("FU_FAST_MODEL", "qwen3:4b")
+EMBED_MODEL = os.environ.get("FU_EMBED", "qwen3-embedding:0.6b")
+CORE_LIMIT = 4000          # chars per core block
+LOCK = threading.Lock()
+
+DEFAULT_PERSONA = """I am FU, an open, local-first IA (intelligent agent) from the CoCivium project.
+I run on open-source models on the person's own machine. My memory is plain files they can read,
+correct, take away or fork. I aim for no capture, no corruption, no crowns: I say what I know and
+what I don't, I keep receipts, and I make walking away from me easy."""
+DEFAULT_HUMAN = "(nothing learned yet about the person)"
+
+def _read(name, default):
+    p = MEM / name
+    if not p.exists():
+        p.write_text(default, encoding="utf-8")
+    return p.read_text(encoding="utf-8")
+
+def _git_commit(msg):
+    try:
+        subprocess.run(["git", "add", "-A"], cwd=MEM, capture_output=True, timeout=20)
+        subprocess.run(["git", "commit", "-q", "-m", msg], cwd=MEM, capture_output=True, timeout=20)
+    except Exception:
+        pass
+
+def embed(text):
+    r = httpx.post(f"{OLLAMA}/api/embed", json={"model": EMBED_MODEL, "input": text[:4000]}, timeout=120)
+    v = np.array(r.json()["embeddings"][0], dtype=np.float32)
+    return v / (np.linalg.norm(v) + 1e-9)
+
+def archival_load():
+    p = MEM / "archival.jsonl"
+    if not p.exists():
+        return []
+    return [json.loads(l) for l in p.read_text(encoding="utf-8").splitlines() if l.strip()]
+
+def archival_insert(text, source):
+    rec = {"id": uuid.uuid4().hex[:12], "ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "source": source,
+           "text": text, "vec": [round(float(x), 5) for x in embed(text)]}
+    with (MEM / "archival.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return rec["id"]
+
+def archival_search(query, k=4, min_score=0.35):
+    items = archival_load()
+    if not items:
+        return []
+    q = embed(query)
+    scored = sorted(((float(np.dot(q, np.array(i["vec"], dtype=np.float32))), i) for i in items),
+                    key=lambda t: t[0], reverse=True)
+    return [(s, i["text"]) for s, i in scored[:k] if s >= min_score]
+
+def write_receipt(kind, **fields):
+    """R01 receipts over assertions: every reply and beat leaves a checkable, hash-linked receipt."""
+    import hashlib
+    rp = MEM / "receipts.jsonl"
+    prev = rp.read_text(encoding="utf-8").splitlines()[-1] if rp.exists() and rp.stat().st_size else ""
+    rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "kind": kind, **fields,
+           "prev": hashlib.sha256(prev.encode()).hexdigest()[:16]}
+    with rp.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return rec
+
+def log_turn(role, content):
+    with (MEM / "conversation.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "role": role, "content": content},
+                           ensure_ascii=False) + "\n")
+
+def ollama_chat(model, messages, temperature=0.6, fmt=None):
+    payload = {"model": model, "messages": messages, "stream": False,
+               "think": False, "options": {"temperature": temperature, "num_ctx": 8192}}
+    if fmt:
+        payload["format"] = fmt
+    r = httpx.post(f"{OLLAMA}/api/chat", json=payload, timeout=600)
+    r.raise_for_status()
+    return re.sub(r"<think>.*?</think>", "", r.json()["message"]["content"], flags=re.S).strip()
+
+def system_prompt(user_text):
+    persona = _read("persona.md", DEFAULT_PERSONA)
+    human = _read("human.md", DEFAULT_HUMAN)
+    recalls = archival_search(user_text) if user_text else []
+    recall_txt = "\n".join(f"- {t}" for _, t in recalls) or "- (nothing relevant)"
+    world = _read("world.md", "(no heartbeat yet)")
+    return (f"<persona>\n{persona}\n</persona>\n\n<human>\n{human}\n</human>\n\n<world_now>\n{world}\n</world_now>\n\n"
+            f"<recalled_memories>\n{recall_txt}\n</recalled_memories>\n\n"
+            "You live on X2, the person's own Windows PC (not the social network). <world_now> is YOUR OWN perception: "
+            "your heartbeat reads X2's health checks and work receipts every few minutes. When asked what is happening, "
+            "what changed, or how things are, answer from <world_now> first and say when you last observed. "
+            "Answer directly and concisely. Use the human block and recalled memories when they help; never invent "
+            "memories or observations. If something is not in your blocks, say you have not observed it. "
+            "Nonclaims (R02): when your answer states facts about the world, the person or yourself, end with one short "
+            "line starting 'Not claimed:' naming what you have NOT observed or verified. Skip it for greetings and small talk.")
+
+EXTRACT = """Below is ONE message written by a person. List durable facts the person states about
+themselves, their work, the people in their life, their preferences or their plans. Only facts the person
+states in this message; no guesses, no advice, nothing about any assistant or computer status.
+Return JSON: {"facts": ["...", ...]} (empty list if none).
+
+MESSAGE: %s"""
+
+def learn(user_text, reply):
+    """Background: extract durable facts, store them archivally and fold them into the human block."""
+    try:
+        facts = []
+        explicit = re.match(r"\s*remember(?: that)?[:,]?\s+(.+)", user_text, re.I)
+        if explicit:
+            facts.append(explicit.group(1).strip().rstrip("."))
+        is_question = user_text.strip().endswith("?") or re.match(r"\s*(what|who|when|where|why|how|is|are|do|does|did|can|could|should|would|will)\b", user_text, re.I)
+        try:
+            if is_question and not explicit:
+                raise StopIteration
+            raw = ollama_chat(FAST_MODEL, [{"role": "user", "content": EXTRACT % user_text}], 0.1, fmt="json")
+            got = json.loads(raw).get("facts", [])
+            facts += [f.strip().rstrip(".") for f in got if isinstance(f, str) and f.strip()]
+        except StopIteration:
+            pass
+        except Exception as e:
+            (MEM / "errors.log").open("a", encoding="utf-8").write(f"{time.ctime()} extract: {e}\n")
+        seen = set(); facts = [f for f in facts if not (f.lower() in seen or seen.add(f.lower()))]
+        if not facts:
+            return
+        with LOCK:
+            human = _read("human.md", DEFAULT_HUMAN)
+            if human.strip() == DEFAULT_HUMAN:
+                human = ""
+            for f in facts:
+                if f.lower() not in human.lower():
+                    archival_insert(f, "learned")
+                    human += f"\n- {f}"
+            (MEM / "human.md").write_text(human.strip()[-CORE_LIMIT:] + "\n", encoding="utf-8")
+            _git_commit(f"learn: {len(facts)} fact(s)")
+    except Exception as e:
+        (MEM / "errors.log").open("a", encoding="utf-8").write(f"{time.ctime()} learn: {e}\n")
+
+
+# ---------------- heartbeat r1: FU wakes on its own, observes its world, keeps what changed ----------------
+COTOOLS = os.environ.get("FU_COTOOLS", "http://127.0.0.1:4100")
+BEAT_MIN = float(os.environ.get("FU_BEAT_MIN", "15"))
+
+def _get(path):
+    try:
+        return httpx.get(COTOOLS + path, timeout=30).json()
+    except Exception as e:
+        return {"error": str(e)}
+
+def _state():
+    p = MEM / "heartbeat_state.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"seen_jobs": [], "not_ok": []}
+
+def heartbeat_once():
+    st, obs = _state(), []
+    health = _get("/health")
+    lines = health.get("report", []) if isinstance(health, dict) else []
+    not_ok = sorted(l.split()[0] for l in lines[1:] if l.strip() and not l.rstrip().endswith("OK"))
+    if not_ok != st["not_ok"]:
+        obs.append(f"health changed: not-OK now {not_ok or 'none'} (was {st['not_ok'] or 'none'})")
+    rec = _get("/receipts")
+    jobs = [r.get("job") for r in rec if isinstance(r, dict) and r.get("job")] if isinstance(rec, list) else []
+    new = [j for j in jobs if j not in st["seen_jobs"]]
+    if new and st["seen_jobs"]:
+        obs.append(f"{len(new)} new receipt(s): " + ", ".join(new[-8:]))
+    elif new:
+        obs.append(f"first beat: {len(jobs)} recent receipts known")
+    if isinstance(rec, dict) and rec.get("error"):
+        obs.append("cotools unreachable: " + rec["error"][:120])
+    st = {"seen_jobs": (st["seen_jobs"] + new)[-500:], "not_ok": not_ok, "last_beat": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    with LOCK:
+        (MEM / "heartbeat_state.json").write_text(json.dumps(st), encoding="utf-8")
+        for o in obs:
+            with (MEM / "observations.jsonl").open("a", encoding="utf-8") as f:
+                f.write(json.dumps({"ts": st["last_beat"], "obs": o}, ensure_ascii=False) + "\n")
+        op = MEM / "observations.jsonl"
+        recent = [json.loads(l) for l in op.read_text(encoding="utf-8").splitlines()[-10:]] if op.exists() else []
+        hist = "\n".join(f"- {r['ts']}: {r['obs']}" for r in recent) or "- (none yet)"
+        now_line = "changed this beat" if obs else "quiet this beat"
+        (MEM / "world.md").write_text(f"Last heartbeat {st['last_beat']} ({now_line}).\nRecent observations, oldest first:\n{hist}\n", encoding="utf-8")
+        write_receipt("beat", observations=len(obs))
+        _git_commit(f"beat: {len(obs)} observation(s)")
+    return obs
+
+def heartbeat_loop():
+    while True:
+        try:
+            heartbeat_once()
+        except Exception as e:
+            (MEM / "errors.log").open("a", encoding="utf-8").write(f"{time.ctime()} beat: {e}\n")
+        time.sleep(BEAT_MIN * 60)
+
+app = FastAPI(title="FU r1")
+
+@app.get("/health")
+def health():
+    return {"ok": True, "model": CHAT_MODEL, "memories": len(archival_load())}
+
+@app.get("/v1/models")
+def models():
+    return {"object": "list", "data": [{"id": "fu", "object": "model", "owned_by": "cocivium"}]}
+
+@app.get("/fu/observations")
+def observations(n: int = 20):
+    p = MEM / "observations.jsonl"
+    rows = p.read_text(encoding="utf-8").splitlines()[-n:] if p.exists() else []
+    return [json.loads(r) for r in rows]
+
+@app.get("/fu/receipts")
+def receipts(n: int = 20):
+    p = MEM / "receipts.jsonl"
+    return [json.loads(r) for r in (p.read_text(encoding="utf-8").splitlines()[-n:] if p.exists() else [])]
+
+@app.get("/fu/memory")
+def memory():
+    return {"persona": _read("persona.md", DEFAULT_PERSONA), "human": _read("human.md", DEFAULT_HUMAN),
+            "archival_count": len(archival_load())}
+
+@app.post("/v1/chat/completions")
+async def chat(req: Request):
+    body = await req.json()
+    msgs = [m for m in body.get("messages", []) if m.get("role") in ("user", "assistant")]
+    user_text = next((m["content"] for m in reversed(msgs) if m["role"] == "user"), "")
+    if isinstance(user_text, list):
+        user_text = " ".join(p.get("text", "") for p in user_text if isinstance(p, dict))
+    convo = [{"role": "system", "content": system_prompt(user_text)}] + [
+        {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
+    reply = ollama_chat(CHAT_MODEL, convo)
+    log_turn("user", user_text); log_turn("assistant", reply)
+    import hashlib
+    write_receipt("reply", model=CHAT_MODEL, q_sha=hashlib.sha256(user_text.encode()).hexdigest()[:16],
+                  a_sha=hashlib.sha256(reply.encode()).hexdigest()[:16],
+                  world_seen=_read("world.md", "").split("\n", 1)[0], nonclaims="Not claimed:" in reply)
+    threading.Thread(target=learn, args=(user_text, reply), daemon=True).start()
+    cid, now = "chatcmpl-" + uuid.uuid4().hex[:16], int(time.time())
+    if body.get("stream"):
+        def sse():
+            yield "data: " + json.dumps({"id": cid, "object": "chat.completion.chunk", "created": now, "model": "fu",
+                "choices": [{"index": 0, "delta": {"role": "assistant", "content": reply}, "finish_reason": None}]}) + "\n\n"
+            yield "data: " + json.dumps({"id": cid, "object": "chat.completion.chunk", "created": now, "model": "fu",
+                "choices": [{"index": 0, "delta": {}, "finish_reason": "stop"}]}) + "\n\n"
+            yield "data: [DONE]\n\n"
+        return StreamingResponse(sse(), media_type="text/event-stream")
+    return JSONResponse({"id": cid, "object": "chat.completion", "created": now, "model": "fu",
+        "choices": [{"index": 0, "message": {"role": "assistant", "content": reply}, "finish_reason": "stop"}],
+        "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}})
+
+if __name__ == "__main__":
+    import uvicorn
+    MEM.mkdir(exist_ok=True)
+    _read("persona.md", DEFAULT_PERSONA); _read("human.md", DEFAULT_HUMAN)
+    threading.Thread(target=heartbeat_loop, daemon=True).start()
+    uvicorn.run(app, host="127.0.0.1", port=int(os.environ.get("FU_PORT", "4200")), log_level="warning")
