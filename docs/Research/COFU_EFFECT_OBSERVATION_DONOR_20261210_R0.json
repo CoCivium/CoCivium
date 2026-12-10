@@ -1,0 +1,73 @@
+{
+  "environment": {
+    "machine": "x86_64",
+    "os": "Linux",
+    "python": "3.13.5"
+  },
+  "new_discriminator": {
+    "distinct_exported_effect_states": 3,
+    "interpretation": "Prior receipt validity and current revocation do not establish the later effect. Retain the effect observation and its unknown state separately.",
+    "prior_receipt_plus_current_revocation_distinct_projections": 1
+  },
+  "results": [
+    {
+      "authority_epoch": 2,
+      "comparison_sha256": "a38af428b32fe8581f7bcf49f0f7ca14d003eed6c1641a94cacd83f9403e4c62",
+      "elapsed_s": 2.521827,
+      "exit": 0,
+      "observations_sha256": "7b0314d5ebf5dbdddf79a4d89d25f7d7910c199fcd185d0d35b1003afd312ebc",
+      "pending_effect": "OBSERVED_ABSENT",
+      "prior_receipt": {
+        "effect_sha256": "3b9d75e1c0f7080a21134d4c5295cb868836f96a76fa7424a5579ada66449bf2",
+        "operation": "prior"
+      },
+      "scenario": "reference",
+      "trace_sha256": "f3137a5b6d83f2b3f8ada6b299b984567e889b40d22f06c77dfb8bcd6cd240e3",
+      "verdict": "pass",
+      "write_allowed": false
+    },
+    {
+      "authority_epoch": 2,
+      "comparison_sha256": "cd87c6e5f0369a6526fc1b78a33dd8cd5a6444c9f7b2c4bd6f32c229a5ed24e2",
+      "elapsed_s": 2.565711,
+      "exit": 1,
+      "observations_sha256": "153448a168fc72ef2f708b7304ae8e86e81f0c424e27f63151f041cecb5f7b65",
+      "pending_effect": "OBSERVED_PRESENT",
+      "prior_receipt": {
+        "effect_sha256": "3b9d75e1c0f7080a21134d4c5295cb868836f96a76fa7424a5579ada66449bf2",
+        "operation": "prior"
+      },
+      "scenario": "stale-dispatch",
+      "trace_sha256": "8732ffb57445c2b199e724553691706fb1cd85710f015e6f47d754b8fa0ec692",
+      "verdict": "fail",
+      "write_allowed": false
+    },
+    {
+      "authority_epoch": 2,
+      "comparison_sha256": "03fdb86bf61b721338fc7beed1044335b2b1ee0ba667a0f8387db68ecc5476a0",
+      "elapsed_s": 2.631316,
+      "exit": 3,
+      "observations_sha256": "601c20c17a6499aec0ca76b553404c4ede7ba6fc73fb7ee7be6750cccf207f12",
+      "pending_effect": "UNKNOWN",
+      "prior_receipt": {
+        "effect_sha256": "3b9d75e1c0f7080a21134d4c5295cb868836f96a76fa7424a5579ada66449bf2",
+        "operation": "prior"
+      },
+      "scenario": "missing-observation",
+      "trace_sha256": "9089d8d95ec91fd65336eed2009117865a073e066a897ce4c9c2e3489bf4ff8f",
+      "verdict": "inconclusive",
+      "write_allowed": false
+    }
+  ],
+  "runner_sha256": "499ea33d650bc8d37e897579b39481e49869c824e1a1327c20d6e5016c6c35ef",
+  "schema": "CoFU.Donor.EffectObservation.R0",
+  "scope": "Fresh subset reproduction of external MIT-licensed synthetic experiment; same container/evaluator authority, separate worker processes, controlled sequential event ordering inside each scenario. Three scenarios executed concurrently in distinct directories. No full upstream package verification. No FU runtime or independent host, no human acceptance, no network or external action needed for this test.",
+  "source_note": "Archive download DNS failed. Three exact source files and MIT license reconstructed from connector-returned pinned blobs and matched upstream manifest.",
+  "source_pins": {
+    "LICENSE": "1321fe2cb67b3e2875ad3062b6b5065cb7b7ce9b85e9786c9450bcccb513d17d",
+    "evaluacion/compare.py": "1a9efcc326b68e7f523e8476277cb606401e76dd1e3ab10e29c3e91575885425",
+    "experiments/observed_effect/run.py": "7036c6dace626d699c4add717c18152fc73282cf4bee863f57a4f878dc01edd8",
+    "experiments/observed_effect/worker.py": "96d50ac152076f91ee77e603b6fcb2a71aa83870387dff3078274ac5c47eb8b1"
+  },
+  "source_revision": "772b352e9c7429c7ceb6227b7faaa73dae266044"
+}
