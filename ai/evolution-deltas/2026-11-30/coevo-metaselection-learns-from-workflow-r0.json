@@ -1,0 +1,93 @@
+{
+  "delta_id": "COEVO.METASELECTION.LEARNS_FROM_FANIN_AND_RECEIVER_R0_20261130",
+  "session_id": "CoEvoAll.MetaSelection.20261130.R0",
+  "observed_at": "2026-11-30T13:25:40Z",
+  "domain": [
+    "CoEvoAll+",
+    "CoMetaSelection+",
+    "CoAllEvo+",
+    "CoTurtle+",
+    "CoEvergreen+"
+  ],
+  "subject": "Make CoEvo's proposal selector, evaluation strategy, budget and stopping conditions evolve from their own measured results without self-expanding authority",
+  "relation": "PROPOSES_EVIDENCE_BOUND_SUCCESSOR_OF_SELECTION_AND_VERIFICATION_METHODS",
+  "epistemic_class": "PLANNED",
+  "source_refs": [
+    "github:CoCivium/CoCivium:docs/Architecture/COEVO_ELIGIBILITY_PRESERVATION_R0_20261025.md@blob:312c935d4a36d1ad174512b439039aa8bbfececc",
+    "github:CoCivium/CoCivium:docs/Architecture/COEVOALL_EVERGREEN_R1.md@blob:8afa08942dd8d7f97303e1851848a6c7428b270a",
+    "https://github.com/CoCivium/CoCivium/pull/510",
+    "https://github.com/CoCivium/CoCivium/pull/511",
+    "https://github.com/CoCivium/CoCivium/pull/512",
+    "https://github.com/CoCivium/CoCivium/pull/514",
+    "https://github.com/CoCivium/CoCivium/pull/515",
+    "https://github.com/CoCivium/CoCivium/actions/runs/46425812271"
+  ],
+  "target_surfaces": [
+    "ai/evolution-deltas/2026-11-30/coevo-metaselection-learns-from-workflow-r0.json",
+    "docs/Evolution/COALL_EVOLUTION_CONVERGENCE_R1.md",
+    "docs/Architecture/COEVO_ELIGIBILITY_PRESERVATION_R0_20261025.md",
+    "CoCivium/CoCivium#24"
+  ],
+  "mutation_class": "PROPOSE",
+  "authority_ceiling": "PUBLIC_SAFE_SOURCE_PROPOSAL_ONLY__NO_MERGE_NO_SELF_AUTHORITY_NO_PROVIDER_MAIL_NO_RUNTIME",
+  "confidentiality": "PUBLIC",
+  "confidence": 0.7,
+  "contradictions": [
+    "More parallel implementations can create overlapping solutions rather than higher receiver value; compare actual contribution, not PR count.",
+    "A passing synthetic CI composition proves source compatibility but not operator improvement, recipient adoption or user-time reduction.",
+    "An unrestricted meta-optimizer can optimize its own benchmark and erase difficult tests; freeze predecessor metrics and retain falsifiers.",
+    "Keeping one established selection method forever can suppress useful counterexamples; permit competing shadow selectors and reviewed supersession."
+  ],
+  "tests": [
+    "Comparative replay with same frozen inputs: current selector versus one proposed selector on the 2026-11-29/30 CoRecognition PR510/511/512, CoNav/CoMail PR514 and composed PR515 record. Distinguish observed prior events from counterfactual replay.",
+    "Candidate selector should identify three overlapping recognition proposals and preserve unique donor contributions without spawning a fourth recognition runtime; no silent last-writer-wins.",
+    "Pin exact source revisions and record per-workflow outcomes: PR515 head b1b84de27576fd3b88cee6cfdb199080357e086c had hosted CoLiving/CoMail CI run 46425812271 completed SUCCESS, 180 CoMail/CoLUE cases PASS, CoNav source-currentness PASS. Do not treat CI tests as independent human reviewers.",
+    "Adversarial control: a selector promising more throughput by weakening identity, privacy, consent, effect fences, source hashes, recovery or independent receiver checks MUST HOLD.",
+    "Adversarial control: renamed benchmark, reworded claim, changed attribution or synthetic receiver acknowledgment MUST NOT be counted as true outcome gain.",
+    "Measure duplicate branches avoided, unique evidence coverage, independent checks retained, effect collision count, end-to-end receiver value, time-to-usefulness, human attention minutes, resource consumption and recovery; leave unknown metrics UNKNOWN.",
+    "Preserve baseline, candidate, counterexamples, dissent and regression results as immutable or versioned records; require explicit reviewed supersession.",
+    "Stop/QUIESCE when no material improvement is proven, budget is consumed, or receiver/evidence authority is absent; wake on a material source, test, receiver or dependency delta.",
+    "Before promotion, independently test a real receiver-specific task without Rick relaying; require exact-object readproof and measured benefit, not merely green CI."
+  ],
+  "expected_benefit": "Reduce duplicate implementation and wasted human relay by teaching the evolution selector to prefer verified fan-in, currentness and receiver usefulness; remain unproven until paired comparison and independent receiver tests.",
+  "risks": [
+    "Metric gaming and self-justifying evaluators",
+    "Recursive test or scheduler multiplication",
+    "Historical source loss if revisions are silently overwritten",
+    "Underexploration of dissent and novel candidate branches",
+    "Hidden authority escalation via self-modifying rule",
+    "Overclaiming automated progress from CI or a public pointer"
+  ],
+  "wake_conditions": [
+    "One new source-bound duplicate candidate arises against an existing WorkID or owner",
+    "Exact currentness or CI contract mismatch is newly observed",
+    "An authorized independent reader supplies an exact-object acceptance/rejection and time-to-useful-result result",
+    "An existing evaluator, budget, selection rule or wake condition is falsified",
+    "A reviewed successor policy becomes eligible for a bounded shadow A/B comparison"
+  ],
+  "supersedes": [],
+  "next_receiver": "CoCivium/CoCivium#24 CoAll evergreen evolution fan-in owner; proposal review only",
+  "effect_classes": [
+    "NONE"
+  ],
+  "effect_gate": "NOT_APPLICABLE",
+  "effect_scope": "SOURCE_REVIEW_ONLY; no live authority, merge, external send or deployment",
+  "materiality": "MATERIAL",
+  "want_projection": {
+    "objective": "Increase verified receiver value per human interruption, resource unit and review collision; allow CoEvo selection methods themselves to be replaced under proof",
+    "priority": null,
+    "preferred_transition": "CHALLENGE"
+  },
+  "nonclaims": [
+    "SOURCE_CANDIDATE_NE_RUNTIME",
+    "META_EVOLUTION_NE_SELF_AUTHORITY",
+    "ELIGIBLE_TO_EVOLVE_NE_SILENT_MUTATION",
+    "COMPOSED_CI_PASS_NE_HUMAN_RECEIVER_VALUE",
+    "SYNTHETIC_TEST_COUNT_NE_INDEPENDENT_AGENTS",
+    "NO_CAUSAL_SPEEDUP_MEASURED",
+    "NO_NEW_SCHEDULER_OR_MAIL_AUTHORITY",
+    "GITHUB_BRANCH_NE_COCIVIUM_CANON",
+    "UNKNOWN_METRIC_NE_ZERO",
+    "POINTER_NE_RECEIVER_ACK"
+  ]
+}
