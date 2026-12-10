@@ -117,20 +117,32 @@
     "public_persistence": "GITHUB_SINGLE_PROVIDER_ONLY__SECOND_PUBLIC_HOST_NOT_PROVEN",
     "same_host_browser_proof": {
       "status": "PASS_SCOPED_OFFLINE_BROWSER_CONTINUITY",
-      "tested_on": "X2 Edge headless, two distinct temporary profiles, one physical failure domain",
-      "receipt_path": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
-      "receipt_blob_sha1": "152a45d7e300e04613c22a546dff6a8b8ccfebc4",
-      "passed": 14,
-      "total": 14,
-      "forged_ack_rejected": true,
-      "import_preserved": true,
-      "no_remote_resources_observed": true
+      "tested_on": "X2 Edge headless, two temporary browser profiles, one physical failure domain",
+      "current_app_blob_sha1": "0a7cb689b1382307608b54680a1b5f2ddbac85af",
+      "current_test_source_blob_sha1": "40583472c90dafac5cebcd22a56c2d13aed3fdb3",
+      "receipt_path": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json",
+      "receipt_blob_sha1": "082172d87fb108ebccfb8b6e3559206d67d4478a",
+      "review": "examples/fu_portable_work_r0/qa/CURRENT_SOURCE_R4_REVIEW.md",
+      "passed": 27,
+      "total": 27,
+      "unicode_whitespace_preserved": true,
+      "hostile_html_inert": true,
+      "forged_ack_consent_execution_rejected": true,
+      "import_reexport_exact_user_fields": true,
+      "no_remote_resources_observed": true,
+      "independent_node_proof": false
     },
     "public_anonymous_access": {
       "status": "HTTP_200_FOR_PR_HANDOFF_AND_DEMO_RAW",
       "method": "X2 PowerShell anonymous Invoke-WebRequest no credentials",
       "limitations": "Single GitHub provider and one probing machine; no independent host availability SLA or second-provider mirror"
-    }
+    },
+    "prior_browser_proof": {
+      "status": "HISTORICAL_R3_14_OF_14",
+      "previous_app_blob_sha1": "43509b80c4bad08814352ba30b20b4c99dcbb07c",
+      "note": "Older source proof retained; R3 replayed on current source and passed 14/14 but R4 is elected current test."
+    },
+    "independent_linux_browser_run": "BLOCKED_SOURCE_RETRIEVAL__NO_PASS_OR_FAIL_CLAIM"
   },
   "acceptance": [
     {
@@ -143,19 +155,19 @@
       "id": "F1",
       "test": "Type work -> export JSON -> clear",
       "pass": "Portable complete data and visible local-only clear semantics",
-      "observed_state": "HEADLESS_EXPORT_AND_CLEAR_PASSED__GLOBAL_DELETE_UNPROVEN"
+      "observed_state": "R4_HEADLESS_EXPORT_CLEAR_WHITESPACE_UNICODE_PASS__HUMAN_UX_PENDING"
     },
     {
       "id": "F2",
       "test": "Import export in a different browser/device offline",
       "pass": "Exact core field preservation, safe rendering and no identity tracking",
-      "observed_state": "SECOND_PROFILE_SAME_HOST_IMPORT_PASSED__SECOND_DEVICE_UNPROVEN"
+      "observed_state": "R4_IMPORT_REEXPORT_EXACT_AUTHORED_FIELDS_TWO_PROFILES_SAME_HOST__SECOND_DEVICE_PENDING"
     },
     {
       "id": "F3",
       "test": "Import malformed, oversized, foreign and forged ACK/authority file",
       "pass": "All rejected, original data not clobbered",
-      "observed_state": "FORGED_ACK_EXTRA_FIELD_AND_OVERSIZE_REJECTED_IN_HEADLESS_BROWSER__BROADER_SECURITY_REVIEW_PENDING"
+      "observed_state": "R4_FORGED_ACK_CONSENT_EXECUTION_PROTO_EXTRA_SIZE_AND_MARKUP_CASES_REJECTED_OR_INERT__INDEPENDENT_SECURITY_REVIEW_PENDING"
     },
     {
       "id": "F4",
@@ -185,8 +197,8 @@
   "elected_next_deed": {
     "id": "FU.PORTABLE_FIRSTUSE.INDEPENDENT_HOST_OR_HUMAN_UX_R1",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Repeat offline export/import/clear and hostile import against a physically independent device/browser and conduct keyboard/screen-reader first use; produce exact source and failure-domain receipts; no live effectful execution.",
-    "wake_condition": "INDEPENDENT_FAILURE_DOMAIN_READPROOF_OR_HUMAN_FIRST_USE_RESULT",
+    "action": "Verify the current FU source hash on a physically separate device, perform offline export/import and hostile-file rejection with receiver-origin readproof, and run human keyboard/screen-reader first-use. No automation, public deploy or model execution.",
+    "wake_condition": "SECOND_PHYSICAL_HOST_EXACT_SOURCE_AND_BROWSER_RECEIPT_OR_HUMAN_UX_RESULT",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
