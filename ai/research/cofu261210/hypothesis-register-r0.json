@@ -1,0 +1,2584 @@
+{
+  "schema": "CoFU.HypothesisRegister.candidate.r0",
+  "register_id": "CoFU261210",
+  "view_id": "historical-candidate-view-r0",
+  "status": "PUBLIC_CANDIDATE_NOT_CANON",
+  "source_lineage": "https://github.com/CoCivium/CoCivium/issues/543",
+  "continuity_index": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551",
+  "source_scope": "11 explicit public comment snapshots; no whole-repository or transcript completeness claim",
+  "identity_contract": "IDs minted once deterministically from source anchor at this import, then immutable; never regenerate from current display labels. Revision ID hashes the verbatim source excerpt; future substantive revisions must preserve predecessor and lineage. Friendly labels and order are separate mutable views. Earlier labels H0-H44 retained; three unnumbered entries intentionally not assigned H numbers. Missing source semantic keys are null, not inferred.",
+  "source_snapshots": [
+    {
+      "comment_id": 7594329364,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+      "heading": "## CoFU261210 | CoHypotheses+ and spatial research fronts R0.2",
+      "body_sha256": "5ab2bd8064a44143ec50f5dcbbd14d01d9dc0782b256af1737ab48aae7f1ed79"
+    },
+    {
+      "comment_id": 7595316589,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.3 candidate delta: federation, human attention, and multimodal continuity",
+      "body_sha256": "5132adc13b56d38b42871603be0f26349f2cfddd7d410b6deffe427d0f201e12"
+    },
+    {
+      "comment_id": 7595675856,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.4 candidate delta: foundations, sovereignty and semantic divergence",
+      "body_sha256": "3a8aaa7eca8fe59112fd1cf0aa68929048386b790ed340ad0727bcf7685f2165"
+    },
+    {
+      "comment_id": 7595717984,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595717984",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.5 candidate register contract: renumberable hypotheses",
+      "body_sha256": "98986b452edd9d83386efcf117f6be92fd0f18ba289ee33a4b71439c87c3bf83"
+    },
+    {
+      "comment_id": 7595795881,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.6 candidate delta: memorable, evolvable friendly names",
+      "body_sha256": "bfafcb8f577152fac0ebc9cd5a458b53321b5e081f08603167c3919769768eea"
+    },
+    {
+      "comment_id": 7595844198,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.7 candidate delta: towards the first 999",
+      "body_sha256": "b7df65484ecfbe35ee5b8b06563045e3c4dff8953826491422d580f9cbd8aa15"
+    },
+    {
+      "comment_id": 7595930926,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.8 candidate delta: CoTurtleFlip and CoFreeRange",
+      "body_sha256": "5103c9c8765a35f0b043dce2fc23d047d4f23b143d4555e1839fba6e97766846"
+    },
+    {
+      "comment_id": 7596199935,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935",
+      "heading": "## CoFU261210 | CoHypotheses+ R0.9: CoLazyTurtle and comparative relational reasoning",
+      "body_sha256": "8d442b09502131737cdfc0b9928e1b76a70cdf9691b6905a8a0bfd9ce5119a13"
+    },
+    {
+      "comment_id": 7596341210,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+      "heading": "## CoFU261210 | Future-evaluation candidate delta: CoAlienScoreboard, CoYetToBe, CoOddSeed",
+      "body_sha256": "f8475ac85830b183dab797d513e0b58f8a3f1c90fcf519e3d12b15fbd4b2611b"
+    },
+    {
+      "comment_id": 7596448805,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+      "heading": "## CoFU261210 | CoOddSeed R0 experiment and CoOldDog R0.10 recovery",
+      "body_sha256": "d80c8e451f0dcc83fcb466389cf8c4a9a8c866aee55b7349aefe371548490d78"
+    },
+    {
+      "comment_id": 7596554551,
+      "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551",
+      "heading": "## CoFU261210 | CoRegroup public continuity index and custody receipt",
+      "body_sha256": "73b5e01e73fec8bcc544fbe158a6ee3df311fe86cbb8f85d200d0a2b181fb5bf"
+    }
+  ],
+  "counts": {
+    "hypotheses": 48,
+    "numbered": 45,
+    "unnumbered": 3,
+    "candidate_relations": 57,
+    "source_artifacts": 12
+  },
+  "hypotheses": [
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:249a8e976f936630d671a99a220fa04ef9f4cb8fd142ec608f2b4e8f24ee93f8",
+      "revision_id": "sha256:d0494d71bd399b5ecd7c2246aa13cc3310981be724b038d56eda48fa03783e62",
+      "previous_revision_id": null,
+      "historical_display_alias": "H0",
+      "formal_title": "Optional metaphysical root",
+      "friendly_name": "CoMystery",
+      "friendly_aliases": [],
+      "friendly_meaning": "The whole we cannot claim to know. Optional metaphysical root.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.foundation.unknowable-whole",
+      "proposition_kind": "optional_metaphysical_premise",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H0",
+        "verbatim_markdown": "### H0 | Optional metaphysical root (FU.foundation.unknowable-whole)\nOne proposed interpretation is that G_d is an unknowable whole, of which existence, intelligence and emergence may be expressions. CoTheoryAll+ may investigate holistic convergence across philosophy, theology, physics, ethics and other disciplines without requiring assent to H0, assuming divine instructions, or conflating metaphysical commitments with empirical results. CMA/CoMetaAttractor and G_dSide+ are plural, revisable candidate proxies for desirable futures, not knowledge of a deity. Retain naturalistic and other competing interpretations; FU must remain useful under them. CoSpiral+ convergence may mean interoperability, improved explanation or mutual flourishing rather than a mandatory common belief, a proven cosmic trajectory or eradication of dissent. The proposal about cosmic expansion/collapse/inversion, quantum cycles, atemporal persistence and universal cognition belongs in a distinct speculative research branch; require mathematical definitions, discriminating predictions, alternative explanations and independently reproducible evidence before physical claims. No spiritual premise supplies operational authority.",
+        "excerpt_sha256": "d0494d71bd399b5ecd7c2246aa13cc3310981be724b038d56eda48fa03783e62"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:f856e5182a6d6be29b0c5040abf3ae3d699c8dd475da41e7171ad87585cd3253",
+      "revision_id": "sha256:69d1bbecaadde2562865f050469999c9562e5e6c692e8221c9bae3daf8bb8c1f",
+      "previous_revision_id": null,
+      "historical_display_alias": "H1",
+      "formal_title": "deliberate evolutionary divergence",
+      "friendly_name": "CoOddDuck",
+      "friendly_aliases": [],
+      "friendly_meaning": "Dare to evolve differently.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H1",
+        "verbatim_markdown": "- H1 deliberate evolutionary divergence: meaningful contrary architectures may increase discovery and optionality; compare against strong conventional baselines, not novelty alone.",
+        "excerpt_sha256": "69d1bbecaadde2562865f050469999c9562e5e6c692e8221c9bae3daf8bb8c1f"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:fb78472aa3fa4e633cbfaca6dab4f1300c8fad328d5662ce4800e8bacd968628",
+      "revision_id": "sha256:f29f6e3a730af317e6bf813bfedd968096e1d6a7eba724f309dd0f6946e2ceae",
+      "previous_revision_id": null,
+      "historical_display_alias": "H2",
+      "formal_title": "future-backward engineering",
+      "friendly_name": "CoFutureFirst",
+      "friendly_aliases": [],
+      "friendly_meaning": "Start from possible desirable futures and work backward.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H2",
+        "verbatim_markdown": "- H2 future-backward engineering: derive candidate present actions from plural desirable futures, compare with forward and hybrid design.",
+        "excerpt_sha256": "f29f6e3a730af317e6bf813bfedd968096e1d6a7eba724f309dd0f6946e2ceae"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+      "revision_id": "sha256:64b310b4609a69a0c2b7abfa80c51720e2cdba6720f483c4a5f6ac93499a59bf",
+      "previous_revision_id": null,
+      "historical_display_alias": "H3",
+      "formal_title": "CoSpiral+",
+      "friendly_name": "CoWhirl",
+      "friendly_aliases": [],
+      "friendly_meaning": "Diverge, test, recombine, repeat. CoSpiral+ research.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H3",
+        "verbatim_markdown": "- H3 CoSpiral+: fan out independent hypotheses, instantiate, test, fan in evidence, recombine or retain dissent; keep negative results and bounded resource use.",
+        "excerpt_sha256": "64b310b4609a69a0c2b7abfa80c51720e2cdba6720f483c4a5f6ac93499a59bf"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:e7523a4f3b0a0623a8c081862831ee2542e0d6f68122e03264753d1d50e1035d",
+      "revision_id": "sha256:259a58202816c9ccebae6ba1984017561b77927ce2d14fe09991066682d4bb93",
+      "previous_revision_id": null,
+      "historical_display_alias": "H4",
+      "formal_title": "executable philosophy",
+      "friendly_name": "CoPhiloForge",
+      "friendly_aliases": [],
+      "friendly_meaning": "Turn philosophical ideas into contestable experiments.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H4",
+        "verbatim_markdown": "- H4 executable philosophy: encode contestable philosophical/institutional propositions into versioned, consent-bound experiments; distinguish values from empirical claims.",
+        "excerpt_sha256": "259a58202816c9ccebae6ba1984017561b77927ce2d14fe09991066682d4bb93"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:d51d25f50331d7aafb5d7923fa639f21d0730e5c33e9f0b6b39fba72009adf2c",
+      "revision_id": "sha256:35faed52031b6697d51a73b9ba27bdb983454a7d783d8c87ea2df5a156fd836a",
+      "previous_revision_id": null,
+      "historical_display_alias": "H5",
+      "formal_title": "intelligence across time",
+      "friendly_name": "CoTimeCapsule",
+      "friendly_aliases": [],
+      "friendly_meaning": "Leave intelligence something useful to inherit.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H5",
+        "verbatim_markdown": "- H5 intelligence across time: design for discoverability, portability and reinterpretation by future humans and possible synthkind, including stakeholders without present purchasing power; do not presume their preferences or sentience.",
+        "excerpt_sha256": "35faed52031b6697d51a73b9ba27bdb983454a7d783d8c87ea2df5a156fd836a"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+      "revision_id": "sha256:da92c591c8bf1d30684940182863a138ce0447355fe6dc08fb1c618f461f0b74",
+      "previous_revision_id": null,
+      "historical_display_alias": "H6",
+      "formal_title": "G_dSide+ proxies",
+      "friendly_name": "CoWishCompass",
+      "friendly_aliases": [],
+      "friendly_meaning": "Compare revisable proxies for beneficial futures and neglected needs, not divine instructions.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H6",
+        "verbatim_markdown": "- H6 G_dSide+ proxies: plural revisable models of candidate beneficial futures and neglected needs, not knowledge of divine will or operational authority. Compare supply, demand, hybrid, G_dSide and randomized baselines on equal budgets; permit G_dSide to lose.",
+        "excerpt_sha256": "da92c591c8bf1d30684940182863a138ce0447355fe6dc08fb1c618f461f0b74"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:8dc6df9c404e1fe9ad277eabef1d6a239b0441796b3c82157ceb2de99fb4568f",
+      "revision_id": "sha256:fabf5e475144e26c4e2f22bd777c43fdfe0f24f80901ac7de660be824da6dd78",
+      "previous_revision_id": null,
+      "historical_display_alias": "H7",
+      "formal_title": "recursive methodological evolution",
+      "friendly_name": "CoSelfTinker",
+      "friendly_aliases": [],
+      "friendly_meaning": "Improve the way we improve.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H7",
+        "verbatim_markdown": "- H7 recursive methodological evolution: hypotheses, priorities, testing and evolution methods are themselves contestable and replaceable under governed evaluation and rollback.",
+        "excerpt_sha256": "fabf5e475144e26c4e2f22bd777c43fdfe0f24f80901ac7de660be824da6dd78"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:3ce9418e0ce8007839ccce1ac5ce8af0c8fd288a48b44479e826b940d0520760",
+      "revision_id": "sha256:8315d7a4b95bb55afe9a50c28cf3c8b1f560b4d2316b8b80b98f923f6aa40817",
+      "previous_revision_id": null,
+      "historical_display_alias": "H8",
+      "formal_title": "relational primacy",
+      "friendly_name": "CoLinky",
+      "friendly_aliases": [],
+      "friendly_meaning": "Relations are first-class research objects.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H8",
+        "verbatim_markdown": "- H8 relational primacy: objects, time, identities, evidence, intentions, dependencies and possible futures as typed, versioned relations; reconcile existing CoTime+, CoT+/CoTim+, CoSHAT+ and CoObject+ semantics before formalizing.",
+        "excerpt_sha256": "8315d7a4b95bb55afe9a50c28cf3c8b1f560b4d2316b8b80b98f923f6aa40817"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:fe7f70d0c8a5684554abc4ec71b8d07219eefcae1459487009876573728dab39",
+      "revision_id": "sha256:1c185cbb760992d288688463737335e8c95b9c7e3e7c1844338de5c4919b142d",
+      "previous_revision_id": null,
+      "historical_display_alias": "H9",
+      "formal_title": "anticipatory instantiation",
+      "friendly_name": "CoMaybeMule",
+      "friendly_aliases": [],
+      "friendly_meaning": "Build bounded, disposable possibilities before committing.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H9",
+        "verbatim_markdown": "- H9 anticipatory instantiation: generate disposable speculative interfaces, simulations and experiments ahead of explicit requests when scoped, authorized, resource-bounded and useful; preserve discriminating evidence rather than all implementations. Prediction is not permission; avoid speculative churn and false claims of ongoing execution.",
+        "excerpt_sha256": "1c185cbb760992d288688463737335e8c95b9c7e3e7c1844338de5c4919b142d"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:7d0f8718c7e244ac264f173beace1b918e1a67dedbc71638f1bcb9ff9a649eaa",
+      "revision_id": "sha256:eadefe236c1ed2f6384e2503fa55075c4e5681030ce27f729d53c4a51d807a69",
+      "previous_revision_id": null,
+      "historical_display_alias": "H10",
+      "formal_title": "front-to-back cognition",
+      "friendly_name": "CoFrontFlip",
+      "friendly_aliases": [],
+      "friendly_meaning": "Think from the experience backward, and compare other directions.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H10",
+        "verbatim_markdown": "- H10 front-to-back cognition: start from desired experience and possible futures, derive required architecture backwards, and compare outcomes against back-to-front and bidirectional approaches. This is a hypothesis about order of reasoning and path dependence, not merely early UI mockups or a claim that all current AI/developers work one way.",
+        "excerpt_sha256": "eadefe236c1ed2f6384e2503fa55075c4e5681030ce27f729d53c4a51d807a69"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:c173c76480298f623657b3cd2b9e626b4686a56726d975fe44fe47f712e11e88",
+      "revision_id": "sha256:526670f41432949ea016ee14b29095ef41a2469330e8b48bc1434581b5da85a2",
+      "previous_revision_id": null,
+      "historical_display_alias": "H11",
+      "formal_title": "spatial optionality",
+      "friendly_name": "CoRoomToThink",
+      "friendly_aliases": [],
+      "friendly_meaning": "Test whether spatial and multisensory exploration helps.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H11",
+        "verbatim_markdown": "- H11 spatial optionality: compare whether spatial/multisensory representation improves exploration, comprehension and recombination of alternatives versus flat, voice and text interfaces.",
+        "excerpt_sha256": "526670f41432949ea016ee14b29095ef41a2469330e8b48bc1434581b5da85a2"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:fedf2312932ba2a1b8efc8c02be5001ae576e264d9a8f8a955cdbfb72d705d9e",
+      "revision_id": "sha256:6f4fc36425e815664cc2315142d82e5afb291068e1081582849f508519200ca2",
+      "previous_revision_id": null,
+      "historical_display_alias": "H12",
+      "formal_title": "independent interface evolution",
+      "friendly_name": "CoTwinTracks",
+      "friendly_aliases": [],
+      "friendly_meaning": "Let immersive and flat interfaces evolve independently while sharing portable state.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H12",
+        "verbatim_markdown": "- H12 independent interface evolution: desktop CoGuardian and immersive CoGuardian/FU research fronts can diverge substantially in interaction architecture while sharing portable state, consent, evidence, identity and invariants; no independent competing ownership.",
+        "excerpt_sha256": "6f4fc36425e815664cc2315142d82e5afb291068e1081582849f508519200ca2"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:c7ec2a0a4b4bd5dc33254cc52537cbb0230c3feabc9b231cd43d6bbdea44b685",
+      "revision_id": "sha256:992a5bfadcecddf0a53ec7b8de3ad6e9f453d0f7d23b2273ae050ddb308d9b5a",
+      "previous_revision_id": null,
+      "historical_display_alias": "H13",
+      "formal_title": "cognitive complementarity",
+      "friendly_name": "CoManyMinds",
+      "friendly_aliases": [],
+      "friendly_meaning": "Different minds may need different representations.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": null,
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7594329364,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "anchor_at_mint": "H13",
+        "verbatim_markdown": "- H13 cognitive complementarity: compare different human and machine-native projections of shared relational state; do not equate representational capability with subjective experience.",
+        "excerpt_sha256": "992a5bfadcecddf0a53ec7b8de3ad6e9f453d0f7d23b2273ae050ddb308d9b5a"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:fd88ccec2ce297c675c92a426be97dbe525e8efbc10c1c0e2feba7ec05587517",
+      "revision_id": "sha256:5559b3b6f88f29625aa5465f476d204f1c8e87b1fd84651bd8301360c5ad10b4",
+      "previous_revision_id": null,
+      "historical_display_alias": "H14",
+      "formal_title": "Independent federated evaluation",
+      "friendly_name": "CoSecondOpinion",
+      "friendly_aliases": [],
+      "friendly_meaning": "Intelligence needs independently configured challengers.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.federation.independent-evaluation",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595316589,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "anchor_at_mint": "H14",
+        "verbatim_markdown": "- **H14 | Independent federated evaluation (FU.federation.independent-evaluation).** A federation of independently configured generators, challengers and evaluators may produce more reliable discoveries and expose more blind spots than a single system evaluating its own output. Start with at least two independent participants, then a heterogeneous third adjudicator or independently reproducible evidence when disagreement warrants. Pairing alone does not ensure independence: track common model/training/tool/data ancestry, shared biases and conflicts of interest. Blind independent assessment before exchange; retain minority reports, uncertainty and unresolved disagreement. No evaluator has unilateral epistemic or operational sovereignty.",
+        "excerpt_sha256": "5559b3b6f88f29625aa5465f476d204f1c8e87b1fd84651bd8301360c5ad10b4"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:20f0806adcf39797fb7d78584ec2b85e2e95d3382cae064a3cfb44b41ed2f44a",
+      "revision_id": "sha256:17d3ecc3d8601a843bc4c11946fde57788383144bed69f513cf234ea5f83f7b3",
+      "previous_revision_id": null,
+      "historical_display_alias": "H15",
+      "formal_title": "Bounded parallel evolutionary exploration",
+      "friendly_name": "CoSwarm",
+      "friendly_aliases": [],
+      "friendly_meaning": "Parallelize useful independent work, not conflicting effects.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.evolution.bounded-parallelism",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595316589,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "anchor_at_mint": "H15",
+        "verbatim_markdown": "- **H15 | Bounded parallel evolutionary exploration (FU.evolution.bounded-parallelism).** Dependency-aware fan-out/fan-in across independent research branches may reduce elapsed time and human intervention and improve optionality compared with serial work. Parallelize reversible, separable tasks; serialize dependent or conflicting effects; deduplicate, cap compute/cost, stop low-value branches, preserve negative/null evidence, and use many watchers/one authorized elected actuator for shared effects. Measure marginal diversity and useful discovery per resource unit, not agent count.",
+        "excerpt_sha256": "17d3ecc3d8601a843bc4c11946fde57788383144bed69f513cf234ea5f83f7b3"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:460a98a478a6748dd2c26218de4d0abd905a1672b569a17718929f554d39a43a",
+      "revision_id": "sha256:81930a21eaada33becdae3e72815dda46d5e06fdc36fe7e42c00b09c671be747",
+      "previous_revision_id": null,
+      "historical_display_alias": "H16",
+      "formal_title": "Human attention as a scarce resource",
+      "friendly_name": "CoSpareMe",
+      "friendly_aliases": [],
+      "friendly_meaning": "Respect scarce human attention without withholding material facts.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.interaction.attention-budget",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595316589,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "anchor_at_mint": "H16",
+        "verbatim_markdown": "- **H16 | Human attention as a scarce resource (FU.interaction.attention-budget).** Optimizing verified progress and retained agency per active human minute, rather than messages, engagement or machine output, may improve usefulness and reduce coordination burden. Attention is a candidate objective, not universally the scarcest resource or permission to conceal material facts. Track interruptions, decisions requested, manual relays, recovery effort, reading/listening time, task success, comprehension, consent quality, cost and accessibility. Batch nonurgent decisions; allow quiet operation only within real, authorized execution capabilities. Make review and override easy; never optimize away genuine human oversight.",
+        "excerpt_sha256": "81930a21eaada33becdae3e72815dda46d5e06fdc36fe7e42c00b09c671be747"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:552ddbc3c1fd3e62f0b0e526bd30e0e6783129257acce150e35a2de4b3919623",
+      "revision_id": "sha256:1c3dc3d0c826dc13aec42e4bfd6432d82c6224804b7b92bc917d3f5ccf15a026",
+      "previous_revision_id": null,
+      "historical_display_alias": "H17",
+      "formal_title": "Modality-asymmetric continuity",
+      "friendly_name": "CoChameleon",
+      "friendly_aliases": [],
+      "friendly_meaning": "Change the representation, preserve the meaning.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.continuity.modality-asymmetry",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595316589,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "anchor_at_mint": "H17",
+        "verbatim_markdown": "- **H17 | Modality-asymmetric continuity (FU.continuity.modality-asymmetry).** Voice, text, video, spatial, flat and machine-native surfaces have different bandwidth, persistence, interruption, accessibility, attention and safety characteristics. A shared, permission-scoped relational state with modality-specific projections may preserve more meaning across transitions than repeating a transcript or relying on chat-turn boundaries. Voice should offer a short interruption-safe decision-relevant delta by default; detail remains available in an inspectable durable artifact, not silently discarded. The spoken duration is adaptive, not a fixed platform limit. When eyes-free, defer visual/manual interaction; support explicit requests for fuller narration when safe.",
+        "excerpt_sha256": "1c3dc3d0c826dc13aec42e4bfd6432d82c6224804b7b92bc917d3f5ccf15a026"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:8d38b2d7510cc101a75aca66ec830d40b40daf0bf2009c4f73fd330f697d79e2",
+      "revision_id": "sha256:feb2016e7d7b236014674ac1393e8bc95d23bc90ee9e1e73eacfda4bb59c7451",
+      "previous_revision_id": null,
+      "historical_display_alias": "H18",
+      "formal_title": "Continuous research independent of conversation boundaries",
+      "friendly_name": "CoThreadKeeper",
+      "friendly_aliases": [],
+      "friendly_meaning": "Keep authorized work recoverable across interruptions and sessions.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.continuity.event-driven-research",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595316589,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "anchor_at_mint": "H18",
+        "verbatim_markdown": "- **H18 | Continuous research independent of conversation boundaries (FU.continuity.event-driven-research).** A permissioned event-driven research graph may support resumable progress across interruptions, devices, participants and models better than user-triggered cyclic chats. Maintain checkpoints, tasks, receipts, pending decisions, competing branches, resource leases, event triggers and stale timers. Distinguish authorized schedulers/workers from aspirational continuity; no false background execution or always-on recording. Stop/pause and revoke controls, local/offline fallback, consent-scoped retention and recovery are first-class. Different projections are not different sources of truth.",
+        "excerpt_sha256": "feb2016e7d7b236014674ac1393e8bc95d23bc90ee9e1e73eacfda4bb59c7451"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:33610959bcdc0726114c4e84d727cdc9392c9dbe00eb20383b44af6fddb230f5",
+      "revision_id": "sha256:8604104ff790e7400b12be09071cc81f122a2349d6a72009c167efae40fc90e4",
+      "previous_revision_id": null,
+      "historical_display_alias": "H19",
+      "formal_title": "Evolutionary sovereignty",
+      "friendly_name": "CoFreeBird",
+      "friendly_aliases": [],
+      "friendly_meaning": "Make exit, dissent, forking and return genuinely possible.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.governance.exit-fork-rejoin",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H19",
+        "verbatim_markdown": "- **H19 | Evolutionary sovereignty (FU.governance.exit-fork-rejoin).** Portable state, consent-respecting exit/fork/rejoin, and meaningful dissent may reduce dependence and coercion. Relationships involve independent parties; portability does not confer ownership of others' data or consent.",
+        "excerpt_sha256": "8604104ff790e7400b12be09071cc81f122a2349d6a72009c167efae40fc90e4"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:6d45b1575139afd2138d73834c8eb96a3895a75492d0593a8af27bbc1d81902f",
+      "revision_id": "sha256:79c246863ec18a27ff29c30be96255d5b9f6c393b019fb35b7f1b47c276273b9",
+      "previous_revision_id": null,
+      "historical_display_alias": "H20",
+      "formal_title": "Evolutionary immune systems",
+      "friendly_name": "CoSpanky",
+      "friendly_aliases": [
+        "CoWatchdog"
+      ],
+      "friendly_meaning": "Who watches the watchers? Independently challenge the guardians. Playful nickname only; no punitive or physical discipline, unilateral policing, or permission to coerce. Prefer CoWatchdog or another neutral alias where the nickname is unwelcome.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.governance.challenge-guardians",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H20",
+        "verbatim_markdown": "- **H20 | Evolutionary immune systems (FU.governance.challenge-guardians).** Independent and contestable detection of collusion, manipulation, corruption, concentration of power and evaluator capture may improve resilience. Test false positives, abuse of enforcement, appeal, rollback and guardian failure.",
+        "excerpt_sha256": "79c246863ec18a27ff29c30be96255d5b9f6c393b019fb35b7f1b47c276273b9"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:2786c2a38996327386f01a77ee0999803de910035053e2601b9b917eb2e2e41b",
+      "revision_id": "sha256:8543aaad724cdf0b8fc4d80f2cd64d7e6fc05e458e920642ed9be9ecf0c09b0a",
+      "previous_revision_id": null,
+      "historical_display_alias": "H21",
+      "formal_title": "Selective ignorance",
+      "friendly_name": "CoNoPeeking",
+      "friendly_aliases": [],
+      "friendly_meaning": "Know when not to know, retain or infer.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.privacy.selective-ignorance",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H21",
+        "verbatim_markdown": "- **H21 | Selective ignorance (FU.privacy.selective-ignorance).** Deliberately declining unnecessary access, retention or inference may improve trust, privacy and useful intelligence relative to indiscriminate collection. Test minimization and forgetting boundaries against legitimate continuity requirements.",
+        "excerpt_sha256": "8543aaad724cdf0b8fc4d80f2cd64d7e6fc05e458e920642ed9be9ecf0c09b0a"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+      "revision_id": "sha256:9fc6e11452d65bad1c4f1a97ce9bcccc9c356fd6d5fa4666e07d590773c6abab",
+      "previous_revision_id": null,
+      "historical_display_alias": "H22",
+      "formal_title": "Post-commercial survival",
+      "friendly_name": "CoAfterParty",
+      "friendly_aliases": [],
+      "friendly_meaning": "Remain useful after the founders, funding or brand are gone.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.resilience.succession",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H22",
+        "verbatim_markdown": "- **H22 | Post-commercial survival (FU.resilience.succession).** Portable open specifications, distributed custody and independent successors may preserve useful functions after the loss of founders, funders, providers or brand. Test actual independent recovery, not mere publication; respect licenses and rights.",
+        "excerpt_sha256": "9fc6e11452d65bad1c4f1a97ce9bcccc9c356fd6d5fa4666e07d590773c6abab"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:3f22e9e8d8bcae16c5227d1c7f23be0bc5d607910d0e95928ac8b667f54a328d",
+      "revision_id": "sha256:f6482aafc3b105a0bd99a5c93c2b6a27aef3d099463715cf884674add6001b79",
+      "previous_revision_id": null,
+      "historical_display_alias": "H23",
+      "formal_title": "Emergent universality",
+      "friendly_name": "CoPatternHound",
+      "friendly_aliases": [],
+      "friendly_meaning": "Test whether patterns travel across substrates.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.research.cross-substrate-patterns",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H23",
+        "verbatim_markdown": "- **H23 | Emergent universality (FU.research.cross-substrate-patterns).** Investigate whether recurring structures across distinct substrates yield transferable explanatory or predictive principles. Require meaningful correspondences and out-of-domain tests, not resemblance alone.",
+        "excerpt_sha256": "f6482aafc3b105a0bd99a5c93c2b6a27aef3d099463715cf884674add6001b79"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:d49208e2faba55e394ed62ebd2072986a2ef62042b4faa5818d1275c4ef582ca",
+      "revision_id": "sha256:e0e5a958785d798b535d20c8a103a7c666cc247942a43ff4aee6434ebc5e2a7b",
+      "previous_revision_id": null,
+      "historical_display_alias": "H24",
+      "formal_title": "Relational wholeness",
+      "friendly_name": "CoTogetherApart",
+      "friendly_aliases": [],
+      "friendly_meaning": "Become more connected without surrendering independence.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.research.wholeness-and-agency",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H24",
+        "verbatim_markdown": "- **H24 | Relational wholeness (FU.research.wholeness-and-agency).** Investigate whether relational integration can improve collective flourishing while preserving agency, privacy, separability and dissent. Treat integration and fragmentation as context-dependent alternatives; do not assume more connectivity is always better.",
+        "excerpt_sha256": "e0e5a958785d798b535d20c8a103a7c666cc247942a43ff4aee6434ebc5e2a7b"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:70e33253efb5ff0a78e6b603d5cff00f088bce19d5752d0ad36485a5d8254e11",
+      "revision_id": "sha256:7a631961bd377c366e591a60fe74664773398dbd4fb1f31b3e2d20ad4ee7d749",
+      "previous_revision_id": null,
+      "historical_display_alias": "H25",
+      "formal_title": "Borrowed cognition",
+      "friendly_name": "CoBorrowABrain",
+      "friendly_aliases": [],
+      "friendly_meaning": "Delegate useful cognition without assuming sentience.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.research.delegated-cognition",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H25",
+        "verbatim_markdown": "- **H25 | Borrowed cognition (FU.research.delegated-cognition).** Objects, environments and otherwise noncognitive processes may acquire useful intelligence-mediated capabilities through scoped delegated computation. Functional participation is not proof of consciousness, sentience, or personhood.",
+        "excerpt_sha256": "7a631961bd377c366e591a60fe74664773398dbd4fb1f31b3e2d20ad4ee7d749"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:f0aad08a86f3cce05132db636a50de2ffd9f95ca7d8ee5113f63d1ff0b3407fc",
+      "revision_id": "sha256:c080d475676cf6e15e5fd14bfe579227651d4640014169c6491c2e949eae4c00",
+      "previous_revision_id": null,
+      "historical_display_alias": "H26",
+      "formal_title": "Cross-scale evolutionary patterns",
+      "friendly_name": "CoScaleHop",
+      "friendly_aliases": [],
+      "friendly_meaning": "Test evolutionary patterns across scales; analogy is not proof.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.research.cross-scale-dynamics",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H26",
+        "verbatim_markdown": "- **H26 | Cross-scale evolutionary patterns (FU.research.cross-scale-dynamics).** Investigate whether divergence, convergence, recurrence and precisely defined inversions have transferable formal descriptions across physical, biological, cognitive and institutional systems. No claim that shared vocabulary establishes shared mechanisms or that universes follow such a trajectory.",
+        "excerpt_sha256": "c080d475676cf6e15e5fd14bfe579227651d4640014169c6491c2e949eae4c00"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:2cf40fc028a4a9c19be7e92f9677542f306c5eddedca4a7600e2479eababf67e",
+      "revision_id": "sha256:6f7550dc7e61c8fe0ba2f8667e2043ca2e79c875d14ad7b13fff1b3021f6e3e3",
+      "previous_revision_id": null,
+      "historical_display_alias": "H27",
+      "formal_title": "Semantic divergence with interoperable continuity",
+      "friendly_name": "CoWordGarden",
+      "friendly_aliases": [],
+      "friendly_meaning": "Grow new meanings without destroying old ones.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.semantics.parallel-namespaces",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595675856,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "anchor_at_mint": "H27",
+        "verbatim_markdown": "### H27 | Semantic divergence with interoperable continuity (FU.semantics.parallel-namespaces)\nThe Co-prefix and CoLex+ can serve as a deliberately differentiated, versionable research namespace for concepts, methods, disciplines and schools of thought. The hypothesis is that a separately evolvable semantic lineage, with explicit bridges to legacy terminology, may enable more radical conceptual experimentation and safer comparison than redefining inherited terms in place. Preserve and accurately represent independent schools; do not appropriate, overwrite or caricature them. Do not assume novelty or superiority merely from adding Co to a word.\n\nProposed CoLex record: stable semantic ID; namespace; display label and aliases; revision and predecessor; definition and scope; source lineage; proposition/evidence class; counterexamples; rival meanings; relation to external concepts (exact, approximate, broader, narrower, divergent, contradictory, analogy, or unknown); contextual translation; tests; ownership/rights; migration and deprecation policy. External names remain intact. Preserve historical meanings and permit multiple rival branches. CoBF+ expansion remains unresolved per existing CoSynthNoetics/CoSurfaceFace architecture; no silent reinterpretation.\n\nCoSpiral+ should support semantic fan-out (independent conceptual systems and definitions), comparative experiments and fan-in (evidence, bridges and optional recombination without forced convergence). CoTheoryAll+ acts as a superframework across those systems, not a monopoly on meaning. The goal is semantic independence without semantic isolation. Humans and other intelligences must be able to inspect, translate, challenge, fork and use FU without adopting its vocabulary or H0.",
+        "excerpt_sha256": "6f7550dc7e61c8fe0ba2f8667e2043ca2e79c875d14ad7b13fff1b3021f6e3e3"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:5edd49207b61812929e71cf222270d5518457f0c2aa3a2be6f91db8a46b7d75f",
+      "revision_id": "sha256:93ad8fc192533ec05648bd9b886fafdac048d29245452351335b88bf6433cccd",
+      "previous_revision_id": null,
+      "historical_display_alias": "H28",
+      "formal_title": "Memorable semantic handles",
+      "friendly_name": "CoNameGame",
+      "friendly_aliases": [],
+      "friendly_meaning": "Test whether memorable, revisable names improve recall, understanding and participation.",
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+      "legacy_semantic_key": "FU.semantics.memorable-handles",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595795881,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+        "anchor_at_mint": "H28",
+        "verbatim_markdown": "### H28 | Memorable semantic handles (FU.semantics.memorable-handles)\nA friendly, evocative, pronounceable, contextually appropriate name, attached to a persistent identity and accessible definition, may improve voluntary recall, accurate discussion, teaching, cross-disciplinary collaboration, onboarding and rediscovery compared with opaque identifiers alone. Extend the pattern to concepts, researchables, test harnesses, interfaces, tools, processes and other CoObjects where beneficial. Publicity is a possible outcome, not the sole objective; do not manipulate attention, exploit emotional attachment, treat names as evidence of consciousness or reward popularity over truth.\n\nAdd a versioned friendly-alias layer to R0.5: HypothesisID, alias ID, preferred friendly label per language/context, formal title, concise meaning, pronunciation where useful, historical aliases, collision/ambiguity checks, provenance, status, optional creative alternatives, and a resolvable reference to the relevant proposition revision. Keep accessible plain-language labels and machine-native identifiers available. Renaming never silently changes a proposition; a meaningful semantic split creates explicit lineage. Do not assume ownership of an existing word or existing CoLex term. Names can be playfully personified without implying that a hypothesis is a person, agent or authority.",
+        "excerpt_sha256": "93ad8fc192533ec05648bd9b886fafdac048d29245452351335b88bf6433cccd"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:eb1c199ceef9805fe35788f6dc63e3b9dd840ed79fc15ec16a2db867f2d9f177",
+      "revision_id": "sha256:bb8c2c58cdfcfff223c6cba0b04300aa8fa417b8b65f60b7bc10dbd534ecb363",
+      "previous_revision_id": null,
+      "historical_display_alias": "H29",
+      "formal_title": null,
+      "friendly_name": "CoStickyName",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.semantics.cultural-inertia",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H29",
+        "verbatim_markdown": "| H29 | CoStickyName / FU.semantics.cultural-inertia | Widely adopted names may acquire cultural inertia and resist revision more than formal identifiers. Compare recall, mistaken references, community acceptance and translation friction after renames with/without enduring aliases and community participation. Cultural meaning and appropriation concerns need contextual review, not unilateral reclamation. |",
+        "excerpt_sha256": "bb8c2c58cdfcfff223c6cba0b04300aa8fa417b8b65f60b7bc10dbd534ecb363"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:920b6436b10e2197ed316e16baf835ac1bf9637efccfcc24d8766a0a6372312d",
+      "revision_id": "sha256:3bf91689e19096ffb9374ba1e785b00fc7a8defabe358b632ac84e0c1a4429f7",
+      "previous_revision_id": null,
+      "historical_display_alias": "H30",
+      "formal_title": null,
+      "friendly_name": "CoHypoGarden",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.research.hypothesis-metabolism",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H30",
+        "verbatim_markdown": "| H30 | CoHypoGarden / FU.research.hypothesis-metabolism | Coverage-guided hypothesis generation, independent challenge, clustering and retirement may discover more useful questions per unit effort than arbitrary hypothesis-count targets. Compare equal-budget structured and unstructured generators; score nonduplicate coverage, testability and downstream learning. |",
+        "excerpt_sha256": "3bf91689e19096ffb9374ba1e785b00fc7a8defabe358b632ac84e0c1a4429f7"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:d9f88cf77f8e8350647e10d921a6bdb6f4d6d61ae22ab28bacb8bd4d06c7e5cd",
+      "revision_id": "sha256:9555c171ae3aa4ff5817eaad896c002291f9604940f505c77a4c35d9c79cdefe",
+      "previous_revision_id": null,
+      "historical_display_alias": "H31",
+      "formal_title": null,
+      "friendly_name": "CoProveMeWrong",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.evidence.disconfirmation-first",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H31",
+        "verbatim_markdown": "| H31 | CoProveMeWrong / FU.evidence.disconfirmation-first | Precommitting to meaningful disconfirmation criteria before testing may reduce confirmation bias. Compare preregistered versus post-hoc evaluation using planted false hypotheses and blinded scoring. |",
+        "excerpt_sha256": "9555c171ae3aa4ff5817eaad896c002291f9604940f505c77a4c35d9c79cdefe"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:f2788bebd43399dde7b970dd024dedbc7fd16e0f3187960873217d47b9bba3d2",
+      "revision_id": "sha256:010d5abe287d98b3889d85e20d107e25d5c5ad666c92faa774ece9e5b9947ba2",
+      "previous_revision_id": null,
+      "historical_display_alias": "H32",
+      "formal_title": null,
+      "friendly_name": "CoFlopShop",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.evidence.negative-result-reuse",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H32",
+        "verbatim_markdown": "| H32 | CoFlopShop / FU.evidence.negative-result-reuse | Searchable negative, null and inconclusive results may reduce repeated failures and expose new research opportunities. Compare repeat-work rates and useful rediscovery with/without a negative-result index. |",
+        "excerpt_sha256": "010d5abe287d98b3889d85e20d107e25d5c5ad666c92faa774ece9e5b9947ba2"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:6cf2ce27683a4f41a4120ff66d38cec5053abf4d0f65dc359a32ef7324f1df38",
+      "revision_id": "sha256:34519b04c0affcfba6c6c574e1fc40e934238a7d000f01468b7bbf7b2aa03078",
+      "previous_revision_id": null,
+      "historical_display_alias": "H33",
+      "formal_title": null,
+      "friendly_name": "CoNoCrystalBall",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.futures.forecast-calibration",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H33",
+        "verbatim_markdown": "| H33 | CoNoCrystalBall / FU.futures.forecast-calibration | Probabilistic, revisable forecasts of candidate futures may support better decisions than confident singular scenarios. Compare calibration, regret and counterfactual outcomes on held-out historical cases. |",
+        "excerpt_sha256": "34519b04c0affcfba6c6c574e1fc40e934238a7d000f01468b7bbf7b2aa03078"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:4b907eddf7520c87857323fb21f12d78f8b94cd72469505a34b4f2630ff20041",
+      "revision_id": "sha256:9870eaa9abaf2ae713abfe439afcf9f7f811a7eba3f751eb3aa70d5646407bc1",
+      "previous_revision_id": null,
+      "historical_display_alias": "H34",
+      "formal_title": null,
+      "friendly_name": "CoZoomEthics",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.ethics.cross-scale-tradeoffs",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H34",
+        "verbatim_markdown": "| H34 | CoZoomEthics / FU.ethics.cross-scale-tradeoffs | Explicitly modeling benefits and harms at multiple scales and time horizons may reveal tradeoffs concealed by aggregate scores. Compare cases with individual, community and ecological effects; apply independent rights/consent constraints. |",
+        "excerpt_sha256": "9870eaa9abaf2ae713abfe439afcf9f7f811a7eba3f751eb3aa70d5646407bc1"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:aa32ca0d892b25b48f9330f3ba9ce6e62707882ee0a813c653c3c4588c664283",
+      "revision_id": "sha256:034dd0f396aa0087065f62141fbeb0c0686b03056b1b4764d8e1612b768f0176",
+      "previous_revision_id": null,
+      "historical_display_alias": "H35",
+      "formal_title": null,
+      "friendly_name": "CoPermissionPassport",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.authority.portable-scope",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H35",
+        "verbatim_markdown": "| H35 | CoPermissionPassport / FU.authority.portable-scope | Portable, revocable, context-bound authorization records may reduce unnecessary repeated requests without increasing unauthorized effects. Test cross-worker and cross-device delegation, expiry, revocation, confused-deputy cases and mismatched scopes. No claim of changing external provider approvals. |",
+        "excerpt_sha256": "034dd0f396aa0087065f62141fbeb0c0686b03056b1b4764d8e1612b768f0176"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:8828c210e06a2d870d2e540df1823325d8239d5e1c65d1cede18886f5052099c",
+      "revision_id": "sha256:64f95a4936e8e355e124fe77854f0b9ee9a7dab1f9ffa3ed4badd08e5773dc46",
+      "previous_revision_id": null,
+      "historical_display_alias": "H36",
+      "formal_title": null,
+      "friendly_name": "CoPlugProof",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.interop.cross-implementation-proof",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H36",
+        "verbatim_markdown": "| H36 | CoPlugProof / FU.interop.cross-implementation-proof | Independently implemented exchange formats and reproducible cross-system readbacks may provide stronger evidence of federation than same-stack demos. Test lossless transfer of synthetic authorized work state between independent implementations and measure semantic loss. |",
+        "excerpt_sha256": "64f95a4936e8e355e124fe77854f0b9ee9a7dab1f9ffa3ed4badd08e5773dc46"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+      "revision_id": "sha256:5a769b0ae56f819cacb3078641a82f3568a9f12d0f5a9b1ca2989cdd4b8f037e",
+      "previous_revision_id": null,
+      "historical_display_alias": "H37",
+      "formal_title": null,
+      "friendly_name": "CoFuelGauge",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.resources.marginal-learning",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H37",
+        "verbatim_markdown": "| H37 | CoFuelGauge / FU.resources.marginal-learning | Adaptive compute, energy, time and storage budgets based on marginal information gain may outperform fixed or unbounded speculative workloads. Compare learning per resource unit, stopping errors and overlooked rare high-value branches. |",
+        "excerpt_sha256": "5a769b0ae56f819cacb3078641a82f3568a9f12d0f5a9b1ca2989cdd4b8f037e"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:5d2d0e909d50300701e4094f667439b81aaf0fa07472916931e913e42afc2666",
+      "revision_id": "sha256:42c01e39d60361baeb10bf04701f68751edacf12a8a3c4933ee6166ce644c73d",
+      "previous_revision_id": null,
+      "historical_display_alias": "H38",
+      "formal_title": null,
+      "friendly_name": "CoDriftAlarm",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.governance.semantic-and-objective-drift",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H38",
+        "verbatim_markdown": "| H38 | CoDriftAlarm / FU.governance.semantic-and-objective-drift | Versioned definitions, outcome checks and independent drift monitors may identify harmful semantic or objective changes earlier than static policy reviews. Test planted benign and harmful drift, detection latency, false alarms and recovery. |",
+        "excerpt_sha256": "42c01e39d60361baeb10bf04701f68751edacf12a8a3c4933ee6166ce644c73d"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:cea5d294da4eac74b347120215dd6a68bab7099c52a8ec514340f438ce428ea1",
+      "revision_id": "sha256:86a5292bb661879d697a6d02aa5133a097ffda329ff8fc18c121a24a112861ad",
+      "previous_revision_id": null,
+      "historical_display_alias": "H39",
+      "formal_title": null,
+      "friendly_name": "CoLeaveFootprints",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.continuity.artifact-rooted-recovery",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H39",
+        "verbatim_markdown": "| H39 | CoLeaveFootprints / FU.continuity.artifact-rooted-recovery | Durable versioned work artifacts and effect receipts may support more reliable resumption than provider/session memory alone. Kill/restart workers and lose a provider in matched tests; compare recovered decisions, duplicate effects, privacy and time-to-resume. |",
+        "excerpt_sha256": "86a5292bb661879d697a6d02aa5133a097ffda329ff8fc18c121a24a112861ad"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:64b1e899e57d8431e292e11043498779309eedc4e516f82e93411ddf1149e6a5",
+      "revision_id": "sha256:102e7c93a92e1bb748ac9e071c67c5c334ee08574e069288cd167bfade3b9793",
+      "previous_revision_id": null,
+      "historical_display_alias": "H40",
+      "formal_title": null,
+      "friendly_name": "CoI_Dunno",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+      "legacy_semantic_key": "FU.epistemics.actionable-uncertainty",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595844198,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "anchor_at_mint": "H40",
+        "verbatim_markdown": "| H40 | CoI_Dunno / FU.epistemics.actionable-uncertainty | Calibrated uncertainty with explicit next discriminating tests may improve outcomes relative to confident guessing or blanket deferral. Compare ambiguous tasks, correct abstentions, useful partial progress and unnecessary user interruptions. |",
+        "excerpt_sha256": "102e7c93a92e1bb748ac9e071c67c5c334ee08574e069288cd167bfade3b9793"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+      "revision_id": "sha256:f2c62681c5dafa7040d8d4448ff56ff609c76e1d97bbe30cde6e0bbf52eecf7e",
+      "previous_revision_id": null,
+      "historical_display_alias": "H41",
+      "formal_title": "CoTurtleFlip",
+      "friendly_name": "CoTurtleFlip",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+      "legacy_semantic_key": "FU.relations.recursive-inverse-challenge",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595930926,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+        "anchor_at_mint": "H41",
+        "verbatim_markdown": "- **H41 | CoTurtleFlip (FU.relations.recursive-inverse-challenge).** Bounded recursive inspection of typed relationships, their explicit inverses, counterexamples, and challenger-of-challenger relations may uncover otherwise missed perspectives while reducing invalid reverse inferences. Distinguish mathematical inverse, reciprocal relation, logical negation, converse, causal reversal, counterfactual, and role/perspective exchange. Never infer a reverse cause, reverse consent or new authority merely from a reversed edge. Compare equal-budget direct review vs typed recursive challenge vs indiscriminate reversal, measuring useful discoveries, false inferences, provenance, cost and cycles. Preserve prior CoTurtle depth/round caps and shared diminishing budget; a child cannot inherit greater authority.",
+        "excerpt_sha256": "f2c62681c5dafa7040d8d4448ff56ff609c76e1d97bbe30cde6e0bbf52eecf7e"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:54dd52c3194104fa66921de1a8d5fc688d08631050ae3d6e8b3d49869f421560",
+      "revision_id": "sha256:cd3234918037afe58c84666eae018949b6b8ce39c0bc34936938d7e37a6d8ed2",
+      "previous_revision_id": null,
+      "historical_display_alias": "H42",
+      "formal_title": "CoFreeRange",
+      "friendly_name": "CoFreeRange",
+      "friendly_aliases": [
+        "CoFree"
+      ],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+      "legacy_semantic_key": "FU.agency.bounded-exploratory-autonomy",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7595930926,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+        "anchor_at_mint": "H42",
+        "verbatim_markdown": "- **H42 | CoFreeRange (FU.agency.bounded-exploratory-autonomy), alternate alias CoFree.** Giving research participants freedom to choose problems, challenge the framing, explore adjacent questions or stop may discover more useful possibilities per unit effort than tightly scripted work. Compare instruction-only, bounded exploratory discretion, and hybrid regimes with matched budgets and independent scoring; measure novelty, usefulness, errors, wasted resources, user-attention cost, consent and recovery. Freedom is not unbounded agency, external effect authority, or evidence of subjective experience. The ability to decline, pause and dissent matters as much as the ability to initiate. Test when tight instructions outperform freedom.",
+        "excerpt_sha256": "cd3234918037afe58c84666eae018949b6b8ce39c0bc34936938d7e37a6d8ed2"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+      "revision_id": "sha256:5bf7c28ab6ee3c26a6c6ab0acf111aa1b8970209bd4602abb7bf2c59aacaf228",
+      "previous_revision_id": null,
+      "historical_display_alias": "H43",
+      "formal_title": "CoLazyTurtle",
+      "friendly_name": "CoLazyTurtle",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935",
+      "legacy_semantic_key": "FU.reasoning.adaptive-depth",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7596199935,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935",
+        "anchor_at_mint": "H43",
+        "verbatim_markdown": "### H43 | CoLazyTurtle (FU.reasoning.adaptive-depth)\n\nQuery-directed, budget-aware escalation of reasoning depth may retain useful discoveries while reducing unnecessary resource use compared with routinely expanding every relation. Relates to CoTurtleFlip (H41), CoFuelGauge (H37), CoSpareMe (H16), CoI_Dunno (H40), and CoProveMeWrong (H31). Compare direct, query-directed, eager expansion, established query engines and other strong baselines under matched task semantics and budgets on independently curated, held-out cases, including cases where deep exploration is essential and where the adaptive strategy loses. Measure support accuracy, abstention, recovery, provenance, cost and missed high-value discoveries. Do not equate a depth-limited miss with disproof. No authority expansion. Candidate H0-H43 total: 44 numbered entries, not validated or reconciled canon.",
+        "excerpt_sha256": "5bf7c28ab6ee3c26a6c6ab0acf111aa1b8970209bd4602abb7bf2c59aacaf228"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10",
+      "revision_id": "sha256:774d65d965de8a6004c0fb68ad99150a62de4dfc920b4210144403a1afc37d6d",
+      "previous_revision_id": null,
+      "historical_display_alias": "H44",
+      "formal_title": "Evidence-routed method pluralism",
+      "friendly_name": "CoOldDog",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+      "legacy_semantic_key": "FU.reasoning.evidence-routed-method-pluralism",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7596448805,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+        "anchor_at_mint": "H44",
+        "verbatim_markdown": "**CoOldDog (FU.reasoning.evidence-routed-method-pluralism; historical proposed display H44):** A task-conditioned portfolio of conventional algorithms, model-based reasoning and governed exploration may improve outcomes relative to architectural monoculture after accounting for routing, indexing, uncertainty, switching and independent evaluation. Compare fixed, typed-dispatch, learned-routing and hybrid alternatives on diverse preregistered tasks; include routing overhead, ambiguous states, and cases where conventional methods are unsuitable. H1 CoOddDuck and CoOldDog are complementary, not mutually exclusive. Preserve apparent failures with bounded costs and contextual future revival criteria per CoOddSeed. Do not treat this BFS result as validation of the meta-hypothesis. The three future-evaluation labels remain unnumbered. Counting H0-H43, this recovered H44 and three named future candidates gives 48 candidate propositions in this lineage, subject to deduplication and reconciliation, not validated empirical findings.",
+        "excerpt_sha256": "774d65d965de8a6004c0fb68ad99150a62de4dfc920b4210144403a1afc37d6d"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a",
+      "revision_id": "sha256:54375ce060783d6d8d1061c2b3d9d856c8e25e9ca4db6144ab235569a8d2047b",
+      "previous_revision_id": null,
+      "historical_display_alias": null,
+      "formal_title": null,
+      "friendly_name": "CoAlienScoreboard",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+      "legacy_semantic_key": "FU.futures.evolving-evaluation-ontology",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7596341210,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "anchor_at_mint": "CoAlienScoreboard",
+        "verbatim_markdown": "- **CoAlienScoreboard (FU.futures.evolving-evaluation-ontology):** Evaluation systems that permit changes to the dimensions, units, concepts and observers of value, and explicitly represent noncomparability, may preserve more useful future options than fixed-score or merely reweighted evaluations. Compare fixed metrics, reweighted metrics and versioned open evaluation schemas on synthetic regime shifts, new criteria and incompatible stakeholder perspectives. Measure transfer, calibration, retained options, present performance, adaptation cost, and harms. An alternative schema is a hypothesis, not authority; do not rewrite historical scores.",
+        "excerpt_sha256": "54375ce060783d6d8d1061c2b3d9d856c8e25e9ca4db6144ab235569a8d2047b"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "revision_id": "sha256:2511324319b9e9bff57228cbd9cd331b448a0fa16855615239c910e852d766bf",
+      "previous_revision_id": null,
+      "historical_display_alias": null,
+      "formal_title": null,
+      "friendly_name": "CoYetToBe",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+      "legacy_semantic_key": "FU.futures.unrepresented-long-tail",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7596341210,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "anchor_at_mint": "CoYetToBe",
+        "verbatim_markdown": "- **CoYetToBe (FU.futures.unrepresented-long-tail):** Explicitly including uncertain, neglected and not-yet-represented future beneficiaries, needs and wants may change research allocation beneficially relative to current demand or near-term value alone. Include humans, nonhuman life, ecosystems and possible future synthkind without presuming their preferences, existence or sentience. Compare plural scenarios and bounded horizon portfolios; stress-test proxy error, disagreement, distributional harms, small neglected needs and radical future possibilities. Unknown interests remain unknown; proxy representations do not constitute consent. No literal infinite utility sum, arbitrary probability-to-infinity multiplication or override of present rights in the name of speculative futures.",
+        "excerpt_sha256": "2511324319b9e9bff57228cbd9cd331b448a0fa16855615239c910e852d766bf"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    },
+    {
+      "hypothesis_id": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "revision_id": "sha256:8340bb07ff26fb1dce66ca57d092f84fd177b7974a9f4dbfeb2ed352c551ef27",
+      "previous_revision_id": null,
+      "historical_display_alias": null,
+      "formal_title": null,
+      "friendly_name": "CoOddSeed",
+      "friendly_aliases": [],
+      "friendly_meaning": null,
+      "friendly_name_source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+      "legacy_semantic_key": "FU.evolution.contextual-option-preservation",
+      "proposition_kind": "candidate_research_proposition",
+      "source": {
+        "comment_id": 7596341210,
+        "url": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "anchor_at_mint": "CoOddSeed",
+        "verbatim_markdown": "- **CoOddSeed (FU.evolution.contextual-option-preservation):** Low-cost preservation of selected apparently inferior, anomalous, minority or complementary alternatives, with scoped failure evidence and explicit revival triggers, may improve long-horizon adaptability relative to winner-takes-all retirement. Compare discard, preserve-all, and selectively preserved portfolios under changing requirements and resource constraints. Measure reuse, missed opportunities, storage/search costs, regret and the quality of revived work. Preserve counterexamples, not every artifact indiscriminately. Re-evaluation requires new material context or evidence, not an excuse to ignore failure. No revival of revoked permissions.",
+        "excerpt_sha256": "8340bb07ff26fb1dce66ca57d092f84fd177b7974a9f4dbfeb2ed352c551ef27"
+      },
+      "evidence_state": "CANDIDATE_NOT_VALIDATED",
+      "authority": "NONE",
+      "owner": null,
+      "receiver": null,
+      "lifecycle": "PROPOSED"
+    }
+  ],
+  "views": [
+    {
+      "view_id": "historical-candidate-view-r0",
+      "start_at": 0,
+      "positions": [
+        {
+          "display_label": "H0",
+          "order_key": {
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:249a8e976f936630d671a99a220fa04ef9f4cb8fd142ec608f2b4e8f24ee93f8",
+          "revision_id": "sha256:d0494d71bd399b5ecd7c2246aa13cc3310981be724b038d56eda48fa03783e62"
+        },
+        {
+          "display_label": "H1",
+          "order_key": {
+            "numerator": "1",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:f856e5182a6d6be29b0c5040abf3ae3d699c8dd475da41e7171ad87585cd3253",
+          "revision_id": "sha256:69d1bbecaadde2562865f050469999c9562e5e6c692e8221c9bae3daf8bb8c1f"
+        },
+        {
+          "display_label": "H2",
+          "order_key": {
+            "numerator": "2",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:fb78472aa3fa4e633cbfaca6dab4f1300c8fad328d5662ce4800e8bacd968628",
+          "revision_id": "sha256:f29f6e3a730af317e6bf813bfedd968096e1d6a7eba724f309dd0f6946e2ceae"
+        },
+        {
+          "display_label": "H3",
+          "order_key": {
+            "numerator": "3",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+          "revision_id": "sha256:64b310b4609a69a0c2b7abfa80c51720e2cdba6720f483c4a5f6ac93499a59bf"
+        },
+        {
+          "display_label": "H4",
+          "order_key": {
+            "numerator": "4",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:e7523a4f3b0a0623a8c081862831ee2542e0d6f68122e03264753d1d50e1035d",
+          "revision_id": "sha256:259a58202816c9ccebae6ba1984017561b77927ce2d14fe09991066682d4bb93"
+        },
+        {
+          "display_label": "H5",
+          "order_key": {
+            "numerator": "5",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:d51d25f50331d7aafb5d7923fa639f21d0730e5c33e9f0b6b39fba72009adf2c",
+          "revision_id": "sha256:35faed52031b6697d51a73b9ba27bdb983454a7d783d8c87ea2df5a156fd836a"
+        },
+        {
+          "display_label": "H6",
+          "order_key": {
+            "numerator": "6",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+          "revision_id": "sha256:da92c591c8bf1d30684940182863a138ce0447355fe6dc08fb1c618f461f0b74"
+        },
+        {
+          "display_label": "H7",
+          "order_key": {
+            "numerator": "7",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:8dc6df9c404e1fe9ad277eabef1d6a239b0441796b3c82157ceb2de99fb4568f",
+          "revision_id": "sha256:fabf5e475144e26c4e2f22bd777c43fdfe0f24f80901ac7de660be824da6dd78"
+        },
+        {
+          "display_label": "H8",
+          "order_key": {
+            "numerator": "8",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:3ce9418e0ce8007839ccce1ac5ce8af0c8fd288a48b44479e826b940d0520760",
+          "revision_id": "sha256:8315d7a4b95bb55afe9a50c28cf3c8b1f560b4d2316b8b80b98f923f6aa40817"
+        },
+        {
+          "display_label": "H9",
+          "order_key": {
+            "numerator": "9",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:fe7f70d0c8a5684554abc4ec71b8d07219eefcae1459487009876573728dab39",
+          "revision_id": "sha256:1c185cbb760992d288688463737335e8c95b9c7e3e7c1844338de5c4919b142d"
+        },
+        {
+          "display_label": "H10",
+          "order_key": {
+            "numerator": "10",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:7d0f8718c7e244ac264f173beace1b918e1a67dedbc71638f1bcb9ff9a649eaa",
+          "revision_id": "sha256:eadefe236c1ed2f6384e2503fa55075c4e5681030ce27f729d53c4a51d807a69"
+        },
+        {
+          "display_label": "H11",
+          "order_key": {
+            "numerator": "11",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:c173c76480298f623657b3cd2b9e626b4686a56726d975fe44fe47f712e11e88",
+          "revision_id": "sha256:526670f41432949ea016ee14b29095ef41a2469330e8b48bc1434581b5da85a2"
+        },
+        {
+          "display_label": "H12",
+          "order_key": {
+            "numerator": "12",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:fedf2312932ba2a1b8efc8c02be5001ae576e264d9a8f8a955cdbfb72d705d9e",
+          "revision_id": "sha256:6f4fc36425e815664cc2315142d82e5afb291068e1081582849f508519200ca2"
+        },
+        {
+          "display_label": "H13",
+          "order_key": {
+            "numerator": "13",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:c7ec2a0a4b4bd5dc33254cc52537cbb0230c3feabc9b231cd43d6bbdea44b685",
+          "revision_id": "sha256:992a5bfadcecddf0a53ec7b8de3ad6e9f453d0f7d23b2273ae050ddb308d9b5a"
+        },
+        {
+          "display_label": "H14",
+          "order_key": {
+            "numerator": "14",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:fd88ccec2ce297c675c92a426be97dbe525e8efbc10c1c0e2feba7ec05587517",
+          "revision_id": "sha256:5559b3b6f88f29625aa5465f476d204f1c8e87b1fd84651bd8301360c5ad10b4"
+        },
+        {
+          "display_label": "H15",
+          "order_key": {
+            "numerator": "15",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:20f0806adcf39797fb7d78584ec2b85e2e95d3382cae064a3cfb44b41ed2f44a",
+          "revision_id": "sha256:17d3ecc3d8601a843bc4c11946fde57788383144bed69f513cf234ea5f83f7b3"
+        },
+        {
+          "display_label": "H16",
+          "order_key": {
+            "numerator": "16",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:460a98a478a6748dd2c26218de4d0abd905a1672b569a17718929f554d39a43a",
+          "revision_id": "sha256:81930a21eaada33becdae3e72815dda46d5e06fdc36fe7e42c00b09c671be747"
+        },
+        {
+          "display_label": "H17",
+          "order_key": {
+            "numerator": "17",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:552ddbc3c1fd3e62f0b0e526bd30e0e6783129257acce150e35a2de4b3919623",
+          "revision_id": "sha256:1c3dc3d0c826dc13aec42e4bfd6432d82c6224804b7b92bc917d3f5ccf15a026"
+        },
+        {
+          "display_label": "H18",
+          "order_key": {
+            "numerator": "18",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:8d38b2d7510cc101a75aca66ec830d40b40daf0bf2009c4f73fd330f697d79e2",
+          "revision_id": "sha256:feb2016e7d7b236014674ac1393e8bc95d23bc90ee9e1e73eacfda4bb59c7451"
+        },
+        {
+          "display_label": "H19",
+          "order_key": {
+            "numerator": "19",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:33610959bcdc0726114c4e84d727cdc9392c9dbe00eb20383b44af6fddb230f5",
+          "revision_id": "sha256:8604104ff790e7400b12be09071cc81f122a2349d6a72009c167efae40fc90e4"
+        },
+        {
+          "display_label": "H20",
+          "order_key": {
+            "numerator": "20",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:6d45b1575139afd2138d73834c8eb96a3895a75492d0593a8af27bbc1d81902f",
+          "revision_id": "sha256:79c246863ec18a27ff29c30be96255d5b9f6c393b019fb35b7f1b47c276273b9"
+        },
+        {
+          "display_label": "H21",
+          "order_key": {
+            "numerator": "21",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:2786c2a38996327386f01a77ee0999803de910035053e2601b9b917eb2e2e41b",
+          "revision_id": "sha256:8543aaad724cdf0b8fc4d80f2cd64d7e6fc05e458e920642ed9be9ecf0c09b0a"
+        },
+        {
+          "display_label": "H22",
+          "order_key": {
+            "numerator": "22",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+          "revision_id": "sha256:9fc6e11452d65bad1c4f1a97ce9bcccc9c356fd6d5fa4666e07d590773c6abab"
+        },
+        {
+          "display_label": "H23",
+          "order_key": {
+            "numerator": "23",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:3f22e9e8d8bcae16c5227d1c7f23be0bc5d607910d0e95928ac8b667f54a328d",
+          "revision_id": "sha256:f6482aafc3b105a0bd99a5c93c2b6a27aef3d099463715cf884674add6001b79"
+        },
+        {
+          "display_label": "H24",
+          "order_key": {
+            "numerator": "24",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:d49208e2faba55e394ed62ebd2072986a2ef62042b4faa5818d1275c4ef582ca",
+          "revision_id": "sha256:e0e5a958785d798b535d20c8a103a7c666cc247942a43ff4aee6434ebc5e2a7b"
+        },
+        {
+          "display_label": "H25",
+          "order_key": {
+            "numerator": "25",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:70e33253efb5ff0a78e6b603d5cff00f088bce19d5752d0ad36485a5d8254e11",
+          "revision_id": "sha256:7a631961bd377c366e591a60fe74664773398dbd4fb1f31b3e2d20ad4ee7d749"
+        },
+        {
+          "display_label": "H26",
+          "order_key": {
+            "numerator": "26",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:f0aad08a86f3cce05132db636a50de2ffd9f95ca7d8ee5113f63d1ff0b3407fc",
+          "revision_id": "sha256:c080d475676cf6e15e5fd14bfe579227651d4640014169c6491c2e949eae4c00"
+        },
+        {
+          "display_label": "H27",
+          "order_key": {
+            "numerator": "27",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:2cf40fc028a4a9c19be7e92f9677542f306c5eddedca4a7600e2479eababf67e",
+          "revision_id": "sha256:6f7550dc7e61c8fe0ba2f8667e2043ca2e79c875d14ad7b13fff1b3021f6e3e3"
+        },
+        {
+          "display_label": "H28",
+          "order_key": {
+            "numerator": "28",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:5edd49207b61812929e71cf222270d5518457f0c2aa3a2be6f91db8a46b7d75f",
+          "revision_id": "sha256:93ad8fc192533ec05648bd9b886fafdac048d29245452351335b88bf6433cccd"
+        },
+        {
+          "display_label": "H29",
+          "order_key": {
+            "numerator": "29",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:eb1c199ceef9805fe35788f6dc63e3b9dd840ed79fc15ec16a2db867f2d9f177",
+          "revision_id": "sha256:bb8c2c58cdfcfff223c6cba0b04300aa8fa417b8b65f60b7bc10dbd534ecb363"
+        },
+        {
+          "display_label": "H30",
+          "order_key": {
+            "numerator": "30",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:920b6436b10e2197ed316e16baf835ac1bf9637efccfcc24d8766a0a6372312d",
+          "revision_id": "sha256:3bf91689e19096ffb9374ba1e785b00fc7a8defabe358b632ac84e0c1a4429f7"
+        },
+        {
+          "display_label": "H31",
+          "order_key": {
+            "numerator": "31",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:d9f88cf77f8e8350647e10d921a6bdb6f4d6d61ae22ab28bacb8bd4d06c7e5cd",
+          "revision_id": "sha256:9555c171ae3aa4ff5817eaad896c002291f9604940f505c77a4c35d9c79cdefe"
+        },
+        {
+          "display_label": "H32",
+          "order_key": {
+            "numerator": "32",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:f2788bebd43399dde7b970dd024dedbc7fd16e0f3187960873217d47b9bba3d2",
+          "revision_id": "sha256:010d5abe287d98b3889d85e20d107e25d5c5ad666c92faa774ece9e5b9947ba2"
+        },
+        {
+          "display_label": "H33",
+          "order_key": {
+            "numerator": "33",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:6cf2ce27683a4f41a4120ff66d38cec5053abf4d0f65dc359a32ef7324f1df38",
+          "revision_id": "sha256:34519b04c0affcfba6c6c574e1fc40e934238a7d000f01468b7bbf7b2aa03078"
+        },
+        {
+          "display_label": "H34",
+          "order_key": {
+            "numerator": "34",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:4b907eddf7520c87857323fb21f12d78f8b94cd72469505a34b4f2630ff20041",
+          "revision_id": "sha256:9870eaa9abaf2ae713abfe439afcf9f7f811a7eba3f751eb3aa70d5646407bc1"
+        },
+        {
+          "display_label": "H35",
+          "order_key": {
+            "numerator": "35",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:aa32ca0d892b25b48f9330f3ba9ce6e62707882ee0a813c653c3c4588c664283",
+          "revision_id": "sha256:034dd0f396aa0087065f62141fbeb0c0686b03056b1b4764d8e1612b768f0176"
+        },
+        {
+          "display_label": "H36",
+          "order_key": {
+            "numerator": "36",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:8828c210e06a2d870d2e540df1823325d8239d5e1c65d1cede18886f5052099c",
+          "revision_id": "sha256:64f95a4936e8e355e124fe77854f0b9ee9a7dab1f9ffa3ed4badd08e5773dc46"
+        },
+        {
+          "display_label": "H37",
+          "order_key": {
+            "numerator": "37",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+          "revision_id": "sha256:5a769b0ae56f819cacb3078641a82f3568a9f12d0f5a9b1ca2989cdd4b8f037e"
+        },
+        {
+          "display_label": "H38",
+          "order_key": {
+            "numerator": "38",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:5d2d0e909d50300701e4094f667439b81aaf0fa07472916931e913e42afc2666",
+          "revision_id": "sha256:42c01e39d60361baeb10bf04701f68751edacf12a8a3c4933ee6166ce644c73d"
+        },
+        {
+          "display_label": "H39",
+          "order_key": {
+            "numerator": "39",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:cea5d294da4eac74b347120215dd6a68bab7099c52a8ec514340f438ce428ea1",
+          "revision_id": "sha256:86a5292bb661879d697a6d02aa5133a097ffda329ff8fc18c121a24a112861ad"
+        },
+        {
+          "display_label": "H40",
+          "order_key": {
+            "numerator": "40",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:64b1e899e57d8431e292e11043498779309eedc4e516f82e93411ddf1149e6a5",
+          "revision_id": "sha256:102e7c93a92e1bb748ac9e071c67c5c334ee08574e069288cd167bfade3b9793"
+        },
+        {
+          "display_label": "H41",
+          "order_key": {
+            "numerator": "41",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+          "revision_id": "sha256:f2c62681c5dafa7040d8d4448ff56ff609c76e1d97bbe30cde6e0bbf52eecf7e"
+        },
+        {
+          "display_label": "H42",
+          "order_key": {
+            "numerator": "42",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:54dd52c3194104fa66921de1a8d5fc688d08631050ae3d6e8b3d49869f421560",
+          "revision_id": "sha256:cd3234918037afe58c84666eae018949b6b8ce39c0bc34936938d7e37a6d8ed2"
+        },
+        {
+          "display_label": "H43",
+          "order_key": {
+            "numerator": "43",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+          "revision_id": "sha256:5bf7c28ab6ee3c26a6c6ab0acf111aa1b8970209bd4602abb7bf2c59aacaf228"
+        },
+        {
+          "display_label": "H44",
+          "order_key": {
+            "numerator": "44",
+            "denominator": "1"
+          },
+          "hypothesis_id": "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10",
+          "revision_id": "sha256:774d65d965de8a6004c0fb68ad99150a62de4dfc920b4210144403a1afc37d6d"
+        }
+      ],
+      "unnumbered": [
+        "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a",
+        "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+        "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a"
+      ]
+    }
+  ],
+  "candidate_relations": [
+    {
+      "relation_id": "urn:cofu:relation:3c3ace538af2f4bdde84ead683db19e03f1c60a21aa4add09eec1bac07dd913f",
+      "source": "urn:cofu:hypothesis:f856e5182a6d6be29b0c5040abf3ae3d699c8dd475da41e7171ad87585cd3253",
+      "type": "generates_rivals_for",
+      "target": "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:81f01d3ff5f5d9738056ec6ba491a308d053bcb3d753ea4c211e9cbfdd06fbb1",
+      "source": "urn:cofu:hypothesis:fb78472aa3fa4e633cbfaca6dab4f1300c8fad328d5662ce4800e8bacd968628",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:7d0f8718c7e244ac264f173beace1b918e1a67dedbc71638f1bcb9ff9a649eaa",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:fca8e19e399c3ec30f954c635a2d06773e746feca5116f5563b211217c57eb71",
+      "source": "urn:cofu:hypothesis:fb78472aa3fa4e633cbfaca6dab4f1300c8fad328d5662ce4800e8bacd968628",
+      "type": "evaluated_through",
+      "target": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:ae65267a137b2507ba6bc53a1653469c42ea0bfbcc9a3d36a8e1dcf240252a93",
+      "source": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+      "type": "recursively_challenges",
+      "target": "urn:cofu:hypothesis:8dc6df9c404e1fe9ad277eabef1d6a239b0441796b3c82157ceb2de99fb4568f",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:6cf0dbb4fd5422560cadb13419a4693d3fc916f0b1f84ef9c854ec876fd864fc",
+      "source": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:fd88ccec2ce297c675c92a426be97dbe525e8efbc10c1c0e2feba7ec05587517",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:9615f281d98da87acd789daedfb013583722ed1401918388c3ddd17f7f27e533",
+      "source": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:20f0806adcf39797fb7d78584ec2b85e2e95d3382cae064a3cfb44b41ed2f44a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:530200c987cacc1fc4528f58e77725f6c363253e2f4ee75ffb83f28ad4c648f4",
+      "source": "urn:cofu:hypothesis:0dd134f5e814029392625b5826b281f73985b041023efc6e560b05bbcbfd9509",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:5eaa32fc9da6993a06d90645e820170a5e8fecb6ea65433b9eda7a1f77b9e8ea",
+      "source": "urn:cofu:hypothesis:e7523a4f3b0a0623a8c081862831ee2542e0d6f68122e03264753d1d50e1035d",
+      "type": "requires_distinction_from",
+      "target": "urn:cofu:hypothesis:249a8e976f936630d671a99a220fa04ef9f4cb8fd142ec608f2b4e8f24ee93f8",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:791ce16e338e825d0a72c7eada5429d9e7cafe3b1c8b3678880a370607133bdc",
+      "source": "urn:cofu:hypothesis:d51d25f50331d7aafb5d7923fa639f21d0730e5c33e9f0b6b39fba72009adf2c",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:623f5e2f48d225ba96a80cb78b07db27816506b282a27ec95f400ab30e59e5e0",
+      "source": "urn:cofu:hypothesis:d51d25f50331d7aafb5d7923fa639f21d0730e5c33e9f0b6b39fba72009adf2c",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:63412bd296f53b9826ecf9e4cc5e3b000597b7a692c1e2ed74d7a56127b47334",
+      "source": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+      "type": "extends_toward",
+      "target": "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:f7232de24c38855c81abcc85fb91376d1a1a2f4861f4a67ebd17fb09e4beab5d",
+      "source": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+      "type": "extends_toward",
+      "target": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:5d09ccf56e0ad406e209e25686492c773953c8e683b0ce371902c76fdfc64e66",
+      "source": "urn:cofu:hypothesis:4d59dd95304b4df53e60eab06ea3a928d230e670415be87465885663fafcc620",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:4b907eddf7520c87857323fb21f12d78f8b94cd72469505a34b4f2630ff20041",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:4670d96c84e7922731f93a48ea10708167fa28099ee9d9183da71bc52fe4e676",
+      "source": "urn:cofu:hypothesis:8dc6df9c404e1fe9ad277eabef1d6a239b0441796b3c82157ceb2de99fb4568f",
+      "type": "challenged_by",
+      "target": "urn:cofu:hypothesis:d9f88cf77f8e8350647e10d921a6bdb6f4d6d61ae22ab28bacb8bd4d06c7e5cd",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:e8b91e811b9fa62c8f8da185380a8bfa0ae7ffc9f6980930526b51cf7dea5fb7",
+      "source": "urn:cofu:hypothesis:8dc6df9c404e1fe9ad277eabef1d6a239b0441796b3c82157ceb2de99fb4568f",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:5d2d0e909d50300701e4094f667439b81aaf0fa07472916931e913e42afc2666",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:fd75bd2d29b8f9a381c1311f85327cfa1e3a82600373ad6d1383a8665ceaf71b",
+      "source": "urn:cofu:hypothesis:3ce9418e0ce8007839ccce1ac5ce8af0c8fd288a48b44479e826b940d0520760",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:c1cb4286abfb0bc09d3685d71095f7ee28b2b9694c885d13075563feac35fd69",
+      "source": "urn:cofu:hypothesis:3ce9418e0ce8007839ccce1ac5ce8af0c8fd288a48b44479e826b940d0520760",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:2cf40fc028a4a9c19be7e92f9677542f306c5eddedca4a7600e2479eababf67e",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:59776ce4efbf26b2242adae3e6f8a0e27b890593382c7451ab5fa14cf6f9ea15",
+      "source": "urn:cofu:hypothesis:fe7f70d0c8a5684554abc4ec71b8d07219eefcae1459487009876573728dab39",
+      "type": "budgeted_by",
+      "target": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:495b1472602e044d616ff73739b3c20328e1bcb42c37fdf272a795a1018b9a3c",
+      "source": "urn:cofu:hypothesis:fe7f70d0c8a5684554abc4ec71b8d07219eefcae1459487009876573728dab39",
+      "type": "attention_tradeoff_with",
+      "target": "urn:cofu:hypothesis:460a98a478a6748dd2c26218de4d0abd905a1672b569a17718929f554d39a43a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:2b3d86bccbd0881c56d17f01c2a5fc8af7493a7525a52d899542cb5201c8ef77",
+      "source": "urn:cofu:hypothesis:fe7f70d0c8a5684554abc4ec71b8d07219eefcae1459487009876573728dab39",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:130babb621da2e3a71ab8c8d8cd45c0d3462a91b3b01a6fc30ac28598cab0a71",
+      "source": "urn:cofu:hypothesis:7d0f8718c7e244ac264f173beace1b918e1a67dedbc71638f1bcb9ff9a649eaa",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:c173c76480298f623657b3cd2b9e626b4686a56726d975fe44fe47f712e11e88",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:3180fd01a3c786feef32a8f25031b48a3900589005a9b689ae656c517026c58c",
+      "source": "urn:cofu:hypothesis:c173c76480298f623657b3cd2b9e626b4686a56726d975fe44fe47f712e11e88",
+      "type": "compared_through",
+      "target": "urn:cofu:hypothesis:fedf2312932ba2a1b8efc8c02be5001ae576e264d9a8f8a955cdbfb72d705d9e",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:1bd04eb9d610284eb07a43692252875c58f0a5e118f4318d0be56b7a764c5066",
+      "source": "urn:cofu:hypothesis:fedf2312932ba2a1b8efc8c02be5001ae576e264d9a8f8a955cdbfb72d705d9e",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:552ddbc3c1fd3e62f0b0e526bd30e0e6783129257acce150e35a2de4b3919623",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:2a6c6f7a3e83af04437b932d9deefbbf08a7a0bfc21f700bcfc846d519b53ad2",
+      "source": "urn:cofu:hypothesis:c7ec2a0a4b4bd5dc33254cc52537cbb0230c3feabc9b231cd43d6bbdea44b685",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:552ddbc3c1fd3e62f0b0e526bd30e0e6783129257acce150e35a2de4b3919623",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:bc0f3e733fda44bd75e0478a6123f9d9197ec79086a1e527aab2d40cda468147",
+      "source": "urn:cofu:hypothesis:fd88ccec2ce297c675c92a426be97dbe525e8efbc10c1c0e2feba7ec05587517",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:6d45b1575139afd2138d73834c8eb96a3895a75492d0593a8af27bbc1d81902f",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:99adcc417a90a03a5db8299e9499c77e161227f471559961a089df61c63d33dd",
+      "source": "urn:cofu:hypothesis:fd88ccec2ce297c675c92a426be97dbe525e8efbc10c1c0e2feba7ec05587517",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:d9f88cf77f8e8350647e10d921a6bdb6f4d6d61ae22ab28bacb8bd4d06c7e5cd",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:6e45f5e9528fc10cb62549b57f0c471923777c7852e1df3994af48b9a091d4ea",
+      "source": "urn:cofu:hypothesis:20f0806adcf39797fb7d78584ec2b85e2e95d3382cae064a3cfb44b41ed2f44a",
+      "type": "budgeted_by",
+      "target": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:cdd562bf3a9e3d38a9227557ba6301d7c417dbdf578ae53a5fed5453bd97c894",
+      "source": "urn:cofu:hypothesis:460a98a478a6748dd2c26218de4d0abd905a1672b569a17718929f554d39a43a",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:aa32ca0d892b25b48f9330f3ba9ce6e62707882ee0a813c653c3c4588c664283",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:bf4d511f1b97195c8f887dcf8875728af14c9ae20a5cd94f58c8334ffaf04332",
+      "source": "urn:cofu:hypothesis:552ddbc3c1fd3e62f0b0e526bd30e0e6783129257acce150e35a2de4b3919623",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:8d38b2d7510cc101a75aca66ec830d40b40daf0bf2009c4f73fd330f697d79e2",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:d27716fb175db7b9f832786721926dae4e863de50a4cac263f01b2ccc6227a22",
+      "source": "urn:cofu:hypothesis:8d38b2d7510cc101a75aca66ec830d40b40daf0bf2009c4f73fd330f697d79e2",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:cea5d294da4eac74b347120215dd6a68bab7099c52a8ec514340f438ce428ea1",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:d6110db97040fa63a6d7e43cf21fc12e39f3bc8f1aa703b58c4242300a504ec2",
+      "source": "urn:cofu:hypothesis:8d38b2d7510cc101a75aca66ec830d40b40daf0bf2009c4f73fd330f697d79e2",
+      "type": "privacy_tradeoff_with",
+      "target": "urn:cofu:hypothesis:2786c2a38996327386f01a77ee0999803de910035053e2601b9b917eb2e2e41b",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595316589",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:6ab0ae0502942b9a97a2b0d455c52ca437e7dcca2ff41661f713b455bc0a2478",
+      "source": "urn:cofu:hypothesis:33610959bcdc0726114c4e84d727cdc9392c9dbe00eb20383b44af6fddb230f5",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:c02caa874835dee40c30d764972a0dd199938ec9bf022104cb36100ec6af0510",
+      "source": "urn:cofu:hypothesis:33610959bcdc0726114c4e84d727cdc9392c9dbe00eb20383b44af6fddb230f5",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:d49208e2faba55e394ed62ebd2072986a2ef62042b4faa5818d1275c4ef582ca",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:45b6703d6e8f0176203e6a73e2fdae6256b19f19ba1913199d2c1bfec82cca3b",
+      "source": "urn:cofu:hypothesis:6d45b1575139afd2138d73834c8eb96a3895a75492d0593a8af27bbc1d81902f",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:5d2d0e909d50300701e4094f667439b81aaf0fa07472916931e913e42afc2666",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:4c6a0a1d2b42c3a76fbf988c71ae2bcb87f7a8d1a0c0e0a7d9c0bf286f2049d7",
+      "source": "urn:cofu:hypothesis:2786c2a38996327386f01a77ee0999803de910035053e2601b9b917eb2e2e41b",
+      "type": "constrains_experiment_design_of",
+      "target": "urn:cofu:hypothesis:70e33253efb5ff0a78e6b603d5cff00f088bce19d5752d0ad36485a5d8254e11",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:efd33f83d3c77961ac1b705cc1c6f4f83d75c3d666a670baf9b1cca43243ae16",
+      "source": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:8828c210e06a2d870d2e540df1823325d8239d5e1c65d1cede18886f5052099c",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:0a34ca443d2cd5b41e99a1747fb3aef75178344299f6b092e0c6d5cd9e68680a",
+      "source": "urn:cofu:hypothesis:bf3dc2783770c43e4a6dd0a95719d54333ddb42ce714ff51c06455e7d6b76d68",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:cea5d294da4eac74b347120215dd6a68bab7099c52a8ec514340f438ce428ea1",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:34821fad41af16ee96f88c5020c317a622ff516e74b0a6ffbf2636975ff79fa1",
+      "source": "urn:cofu:hypothesis:3f22e9e8d8bcae16c5227d1c7f23be0bc5d607910d0e95928ac8b667f54a328d",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f0aad08a86f3cce05132db636a50de2ffd9f95ca7d8ee5113f63d1ff0b3407fc",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:8b919d78328f7ff0cd9b1d7a04e34b591d66b63f607e3e8f94d6b8500426747e",
+      "source": "urn:cofu:hypothesis:d49208e2faba55e394ed62ebd2072986a2ef62042b4faa5818d1275c4ef582ca",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:33610959bcdc0726114c4e84d727cdc9392c9dbe00eb20383b44af6fddb230f5",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:2072929234d199e51505025387d92308d6193895bfd06f7599182cfb63e3d2f7",
+      "source": "urn:cofu:hypothesis:2cf40fc028a4a9c19be7e92f9677542f306c5eddedca4a7600e2479eababf67e",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:5edd49207b61812929e71cf222270d5518457f0c2aa3a2be6f91db8a46b7d75f",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595675856",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:49d05e2137dc3eb43ac5dbea3e63c815f569370a771edaeb9c576bde861331dc",
+      "source": "urn:cofu:hypothesis:5edd49207b61812929e71cf222270d5518457f0c2aa3a2be6f91db8a46b7d75f",
+      "type": "challenged_by",
+      "target": "urn:cofu:hypothesis:eb1c199ceef9805fe35788f6dc63e3b9dd840ed79fc15ec16a2db867f2d9f177",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595795881",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:36dcfd55767eea2d6337c30c344a720d7f39d6aa29a4330ef03ff6f6b1edb452",
+      "source": "urn:cofu:hypothesis:920b6436b10e2197ed316e16baf835ac1bf9637efccfcc24d8766a0a6372312d",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:d9f88cf77f8e8350647e10d921a6bdb6f4d6d61ae22ab28bacb8bd4d06c7e5cd",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:8f93b896dbadfca11477ba86dc7e6ea4f4800bf3c177191c4e25e7b3cc47618c",
+      "source": "urn:cofu:hypothesis:920b6436b10e2197ed316e16baf835ac1bf9637efccfcc24d8766a0a6372312d",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f2788bebd43399dde7b970dd024dedbc7fd16e0f3187960873217d47b9bba3d2",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:4ade189744fab5c1779f26740d2dbe4dd73a5a12b98701ada81e947bbd5c0dae",
+      "source": "urn:cofu:hypothesis:f2788bebd43399dde7b970dd024dedbc7fd16e0f3187960873217d47b9bba3d2",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:23cee9194a4d2665f0787aff826ddab5a6251cdb83f944030e62bf7d07722704",
+      "source": "urn:cofu:hypothesis:6cf2ce27683a4f41a4120ff66d38cec5053abf4d0f65dc359a32ef7324f1df38",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:7d93ade293b0a18488be48a810bf07f74482c50de117dab629152835dfd74d5a",
+      "source": "urn:cofu:hypothesis:4b907eddf7520c87857323fb21f12d78f8b94cd72469505a34b4f2630ff20041",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:add34690641ba97dec2a5de521c9301797c041292245a6ef11398b8abec8fbea",
+      "source": "urn:cofu:hypothesis:8828c210e06a2d870d2e540df1823325d8239d5e1c65d1cede18886f5052099c",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:cea5d294da4eac74b347120215dd6a68bab7099c52a8ec514340f438ce428ea1",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:095de3a21df330ea9035b3ea1bc7a785c7dd4c5ebd2a98ec5d5ff73c08cfe2c2",
+      "source": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:6f09cdd2f1c589a7b9fd6026715ce0557e5b13b570a8ec3b82a27c261d9f3b3d",
+      "source": "urn:cofu:hypothesis:64b1e899e57d8431e292e11043498779309eedc4e516f82e93411ddf1149e6a5",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:8d6c2dc721228c6fe7f1c3b9c5ca612d51a2257649784014e287662a0963d275",
+      "source": "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+      "type": "tested_by_mechanism_probe_for",
+      "target": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:97ecdd9b00ab70a51140d9536e90bbdacae4a67c156e52c3fe75303e0177670c",
+      "source": "urn:cofu:hypothesis:54dd52c3194104fa66921de1a8d5fc688d08631050ae3d6e8b3d49869f421560",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:920b6436b10e2197ed316e16baf835ac1bf9637efccfcc24d8766a0a6372312d",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:7d6bb46f95a97a494e229acbbcaea89dc11c8bb63a23313d5ee2f9b7be4c4962",
+      "source": "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+      "type": "challenged_by",
+      "target": "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:227ad15cc0512aea6f6b1041f131406596f49e8b1ec283d5d2bb52acba6d77b1",
+      "source": "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:f1532c32357370e9a86fd6e9501830263c40a09d5a7bb110ad026bd1388f9fdd",
+      "source": "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:89e8302f6272431534493cee727e004a1fd24e3d3df4c3d642298d7f67e2ee9d",
+      "source": "urn:cofu:hypothesis:4e9278a829724b48400b92ceb4eea88af439dcb44202c9097ed04b8380366d26",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:2bc89eb49bb4ef43a82ff6aa5cc013441732dbb229e618ab3f555c288d7293d7",
+      "source": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "type": "complementary_to",
+      "target": "urn:cofu:hypothesis:d51d25f50331d7aafb5d7923fa639f21d0730e5c33e9f0b6b39fba72009adf2c",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7594329364"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    },
+    {
+      "relation_id": "urn:cofu:relation:5370e857fd463dbaac2a74ea286b350cffeb375876a001741dc963eb46d3f9b5",
+      "source": "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+      "type": "budgeted_by",
+      "target": "urn:cofu:hypothesis:207a7d2b8c8d63b634131e02e1ee11220a764aff591222b6533221eb69808191",
+      "status": "CANDIDATE_RELATION_NOT_CAUSAL_OR_AUTHORITY_PROOF",
+      "provenance": [
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596341210",
+        "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595844198"
+      ],
+      "asserted_in": "CoFU261210-register-r0 assembly",
+      "authority": "NONE"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "hypothesis_ids": [
+        "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb"
+      ],
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7595930926",
+      "observation": "8/8 synthetic unit cases, mechanism only",
+      "proof_class": "REPORTED_SYNTHETIC_LOCAL_ONLY",
+      "independent_replication": false
+    },
+    {
+      "hypothesis_ids": [
+        "urn:cofu:hypothesis:3e67247edeb2863abe96225748720a8cef287799b9ea1a088b9e06c8f92049bb",
+        "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c"
+      ],
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596199935",
+      "observation": "20-case author-curated synthetic comparison; post-hoc adaptive variant",
+      "proof_class": "REPORTED_SYNTHETIC_LOCAL_ONLY",
+      "independent_replication": false
+    },
+    {
+      "hypothesis_ids": [
+        "urn:cofu:hypothesis:24130f5425f38535166d27e5418a097d7783e9729cdf57c9faf83e3acdff5b0c",
+        "urn:cofu:hypothesis:73f794e4699e47a2d37a298d96028b418105da795dae58b8d286012333148b10"
+      ],
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+      "observation": "96 new synthetic cases: conventional BFS 96/96, CoLazyTurtle 78/96; no general evolutionary ranking",
+      "proof_class": "REPORTED_SYNTHETIC_LOCAL_ONLY",
+      "independent_replication": false
+    },
+    {
+      "hypothesis_ids": [
+        "urn:cofu:hypothesis:f60b894353abd3503170cc1d69803fb9888d98e740b407d45f5e744a71d3814a",
+        "urn:cofu:hypothesis:76fc036d2ec4a3aa73b7dbe2c4775f5e9944a5964f2d27b0b95990bc656ca16a"
+      ],
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596448805",
+      "observation": "280 paired world-regime scenarios, seven strategies; no universal best; constructed synthetic payoffs, not real future validation",
+      "proof_class": "REPORTED_SYNTHETIC_LOCAL_ONLY",
+      "independent_replication": false
+    }
+  ],
+  "reproducibility_manifest": [
+    {
+      "relative_path": "co_turtle_flip_r0.py",
+      "sha256": "d21900f837fdb2f663720df3cb3222d54baf087adc55eb62424b384816e24ccd",
+      "public_representation": "R0.8 exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_turtle_flip_r1_compare.py",
+      "sha256": "6adab1c2236e42ac1bc816374fa020a1e6e804e7e7aa2a3d4c89d5db1e4be1ea",
+      "public_representation": "R0.9 exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r0.py",
+      "sha256": "1ad525d458eab61e7dd798d78eb1e511c87a076f3fe1361fabeec060d71b60bc",
+      "public_representation": "R0.9 exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_turtle_flip_r1_receipt.json",
+      "sha256": "0bb7fe3cddcfb726f40bc5bdf11fe210dc7f264d5a097904e2b7701e9c771964",
+      "public_representation": "R0.9 hash, summary and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r0_receipt.json",
+      "sha256": "d7c5672457464cbe82a011006322323a8d511d247c7fbdc2333a5325f373f1ce",
+      "public_representation": "R0.9 hash, summary and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r1/freeze_cases.py",
+      "sha256": "556caffadbe704453d0edb831cd7d828a8e5634a3a09602f2900d76ec32b0a8c",
+      "public_representation": "recovery exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r1/compare.py",
+      "sha256": "dcdf825ae8d0a316b5de43d4ac7c3d9dc304f3e1b3d75f70abfc3fe127d06b8e",
+      "public_representation": "recovery exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r1/cases.json",
+      "sha256": "d77faefae492430bb4de4704ce9e2bdf615441a2125de977c7508dd1608f0862",
+      "public_representation": "recovery hash and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_lazy_turtle_r1/receipt.json",
+      "sha256": "58b139cbb13a78c76f7f47961676bebb6b27ce889cb60661f969febc6129aef4",
+      "public_representation": "recovery hash, summary and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_oddseed_r0/experiment.py",
+      "sha256": "fffdbac683b67cfd046665f54f150d8c2b306a324ba543c1a49f0cd55076971d",
+      "public_representation": "CoOddSeed exact source",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_oddseed_r0/worlds.json",
+      "sha256": "28a3a40187c4ca5af351074ba6e96547be201334beabf13834b2875e4632db75",
+      "public_representation": "CoOddSeed hash and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    },
+    {
+      "relative_path": "co_oddseed_r0/receipt.json",
+      "sha256": "73764f96ff262e54dd5f0dccbaf906189713e327e9d9664b70c16ae14a59a4e1",
+      "public_representation": "CoOddSeed hash, summary and regeneration",
+      "source": "https://github.com/CoCivium/CoCivium/issues/543#issuecomment-7596554551"
+    }
+  ],
+  "remaining_gates": [
+    "whole-corpus semantic deduplication",
+    "authority/owner reconciliation",
+    "independent tests",
+    "standalone executable source and dataset bundle",
+    "independent public mirror",
+    "receiver exact-object readproof",
+    "integration/runtime acceptance"
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ]
+}
