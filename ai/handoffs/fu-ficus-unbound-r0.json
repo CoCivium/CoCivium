@@ -44,11 +44,6 @@
       "role": "CoModelFabric model-router owner"
     },
     {
-      "kind": "private",
-      "url": "https://github.com/CoCivium/CoShareHub/issues/64",
-      "role": "existing sessionless continuity owner; DO NOT COPY PRIVATE BODY TO PUBLIC"
-    },
-    {
       "kind": "public",
       "url": "https://github.com/CoCivium/CoSteward/issues/160",
       "role": "brand relation and distinct entity marks"
@@ -186,6 +181,7 @@
     "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
     "HASHING_IS_NOT_SEMANTIC_INGESTION",
     "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
-    "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION"
+    "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION",
+    "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF"
   ]
 }
