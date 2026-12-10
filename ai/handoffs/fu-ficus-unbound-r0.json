@@ -1,0 +1,191 @@
+{
+  "schema": "CoCivium.CoFU.PublicSessionlessHandoff.R0",
+  "created_utc": "2026-12-10T14:37:39Z",
+  "status": "PUBLIC_REVIEW_CANDIDATE__NOT_PRODUCT_HEAD_OR_RUNTIME",
+  "work_id": "FU.FicusUnbound.PortableFirstUse.R0.20261210",
+  "goal": "Build a free-to-start, portable, permissioned, open-first Integrated Agency (IA) experience that makes humans free to walk away while preserving work.",
+  "names": {
+    "FU": "Ficus Unbound; approachable candidate product/portable IA identity",
+    "Ficus": "Portable IA identity; metaphor not biological life or authority",
+    "Focus": "Distinct evolving relational orientation; never product identity or sovereign objective",
+    "CoCivia": "Explicitly synthetic guide/experience projection",
+    "CoAll": "Optional shared typed relational substrate, not prerequisite for first use",
+    "CoCivium": "Public research/cooperative commons",
+    "IA": "Candidate class integrating deterministic tools, local/open models, specialist solvers and optional frontier adapters; not AGI/sentience claim"
+  },
+  "branch": "candidate/fu-ficus-unbound-portable-handoff-r0-20261210",
+  "repo": "CoCivium/CoCivium",
+  "public_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
+  "public_machine_path": "ai/handoffs/fu-ficus-unbound-r0.json",
+  "prototype_path": "examples/fu_portable_work_r0/index.html",
+  "prototype_readme_path": "examples/fu_portable_work_r0/README.md",
+  "source_references": [
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "docs/Onramp/COCIVIA_FIRST_USE_R0.md",
+      "role": "first-use UX precedent"
+    },
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "ai/index.json",
+      "role": "current public machine discovery index, unchanged"
+    },
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "SESSION_BOOTSTRAP.md",
+      "role": "session bootstrap precedent, unchanged"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoSteward/issues/277",
+      "role": "CoModelFabric model-router owner"
+    },
+    {
+      "kind": "private",
+      "url": "https://github.com/CoCivium/CoShareHub/issues/64",
+      "role": "existing sessionless continuity owner; DO NOT COPY PRIVATE BODY TO PUBLIC"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoSteward/issues/160",
+      "role": "brand relation and distinct entity marks"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoCivium/issues/377",
+      "role": "G_dSide candidate future/economic baseline"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoCivium/issues/403",
+      "role": "existing CoMVP proof gap"
+    }
+  ],
+  "product_invariants": [
+    "NO_ACCOUNT_REQUIRED_FOR_OFFLINE_FIRST_USE",
+    "NO_MANDATORY_REMOTE_STORAGE_OR_PAYMENT_FOR_BASIC_EXPORT",
+    "USER_AUTHORED_TEXT_SEPARATE_FROM_MODEL_SUGGESTIONS",
+    "EXPORT_IMPORT_READABLE_VERSIONED_FORMAT",
+    "LOCAL_CLEAR_DOES_NOT_CLAIM_REMOTE_ERASURE",
+    "REVOKABLE_SCOPED_CONSENT_BY_TASK_AND_RECIPIENT",
+    "ZERO_EFFECT_AUTHORITY_DEFAULT",
+    "PROVIDER_AND_MODEL_ARE_ADAPTERS_NOT_STATE_ROOTS",
+    "EXACT_SOURCE_AND_RECEIVER_ORIGIN_RECEIPT_FOR_ACCEPTANCE",
+    "INDEPENDENT_FAILURE_DOMAIN_BEFORE_FEDERATION_CLAIM",
+    "RIGHTS_AND_GUARDIAN_GATES_CANNOT_BE_SELF_GRANTED",
+    "TRANSPARENT_COST_ENERGY_AND_COMMONS_GOVERNANCE",
+    "NO_SENTIENCE_AGI_OR_THEORY_VALIDATION_CLAIM"
+  ],
+  "architecture_pipeline": [
+    "PORTABLE_WORK",
+    "RIGHTS_CONSENT_GUARD",
+    "RESOURCE_ROUTER",
+    "OPTIONAL_EXECUTOR",
+    "INDEPENDENT_VERIFIER",
+    "EXACT_RECEIPT",
+    "CHECKPOINT",
+    "NEXT_WAKE"
+  ],
+  "research_lenses": [
+    {
+      "label": "CoTheoryAll+",
+      "status": "hypothesis portfolio, falsifiable and source linked"
+    },
+    {
+      "label": "CoBF+",
+      "status": "candidate shared relation/inference family, no privileged truth"
+    },
+    {
+      "label": "CoUX+",
+      "status": "universal UX aspiration; measured first use, cognitive load, portability, access"
+    },
+    {
+      "label": "CoGuardian+",
+      "status": "rights/consent/state-truth/revocation constraints"
+    },
+    {
+      "label": "G_dSide+",
+      "status": "candidate future-priority lens alongside supply and demand; never moral/authority oracle"
+    }
+  ],
+  "current_evidence": {
+    "public_candidate_branch": "CREATED",
+    "human_brief": "CREATED_ON_REVIEW_BRANCH",
+    "prototype": "NOT_YET_VERIFIED_AS_THIS_RECORD_WAS_AUTHORED",
+    "receiver_pickup": "NOT_ESTABLISHED",
+    "independent_federation": "NOT_ESTABLISHED",
+    "trained_IA": "NOT_BUILT_BY_THIS_CANDIDATE",
+    "production_status": "NOT_DEPLOYED",
+    "public_persistence": "GITHUB_SINGLE_PROVIDER_ONLY__SECOND_PUBLIC_HOST_NOT_PROVEN"
+  },
+  "acceptance": [
+    {
+      "id": "F0",
+      "test": "Open single local HTML with network disabled and no registration",
+      "pass": "Useful first screen; no external request"
+    },
+    {
+      "id": "F1",
+      "test": "Type work -> export JSON -> clear",
+      "pass": "Portable complete data and visible local-only clear semantics"
+    },
+    {
+      "id": "F2",
+      "test": "Import export in a different browser/device offline",
+      "pass": "Exact core field preservation, safe rendering and no identity tracking"
+    },
+    {
+      "id": "F3",
+      "test": "Import malformed, oversized, foreign and forged ACK/authority file",
+      "pass": "All rejected, original data not clobbered"
+    },
+    {
+      "id": "F4",
+      "test": "Run one authorized actual WorkID through existing elected receiver",
+      "pass": "Verifier proof, receiver-origin exact object ACK and stoppable UX"
+    },
+    {
+      "id": "F5",
+      "test": "Kill first provider/device and recover elsewhere",
+      "pass": "No user as mailman, independent failure-domain receipts, no duplicate effects"
+    },
+    {
+      "id": "F6",
+      "test": "Revoke, export, delete, and switch implementation",
+      "pass": "No compelled continued identity/payment and independently verified scope"
+    },
+    {
+      "id": "F7",
+      "test": "Run actual commons workloads at scarce capacity",
+      "pass": "Transparent cost/energy/rights, inclusion and fair availability under adversarial evaluation"
+    }
+  ],
+  "elected_next_deed": {
+    "id": "FU.PORTABLE_FIRSTUSE.BROWSER_TEST_R0",
+    "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
+    "action": "Test static prototype in two offline browser contexts; verify no network; export/import/clear; reject forged ACK and oversized JSON; write hashable evidence with browser/version/observed effects.",
+    "wake_condition": "EXACT_SOURCE_READBACK_PLUS_INDEPENDENT_BROWSER_TEST_OR_OWNER_REVIEW",
+    "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
+    "RickAction": "NONE"
+  },
+  "bounded_reuse_policy": "Read this and exact source before authoring; challenge or amend in the same public review PR. Do not fork a second public FU head.",
+  "effect_authority": "NONE",
+  "receiver": null,
+  "no_external_send": true,
+  "nonclaims": [
+    "PUBLIC_BRANCH_NE_MERGED_MAIN",
+    "FILE_READ_NE_AUTOMATIC_SESSION_PICKUP",
+    "EXPORT_NE_REMOTE_ERASURE",
+    "DEMO_NE_TRAINED_IA",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION"
+  ]
+}
