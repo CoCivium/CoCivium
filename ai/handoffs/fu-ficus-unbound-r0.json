@@ -109,60 +109,84 @@
   "current_evidence": {
     "public_candidate_branch": "CREATED",
     "human_brief": "CREATED_ON_REVIEW_BRANCH",
-    "prototype": "NOT_YET_VERIFIED_AS_THIS_RECORD_WAS_AUTHORED",
+    "prototype": "SOURCE_COMMITTED__14_OF_14_X2_HEADLESS_EDGE_TESTS_ON_TWO_LOCAL_PROFILES",
     "receiver_pickup": "NOT_ESTABLISHED",
     "independent_federation": "NOT_ESTABLISHED",
     "trained_IA": "NOT_BUILT_BY_THIS_CANDIDATE",
     "production_status": "NOT_DEPLOYED",
-    "public_persistence": "GITHUB_SINGLE_PROVIDER_ONLY__SECOND_PUBLIC_HOST_NOT_PROVEN"
+    "public_persistence": "GITHUB_SINGLE_PROVIDER_ONLY__SECOND_PUBLIC_HOST_NOT_PROVEN",
+    "same_host_browser_proof": {
+      "status": "PASS_SCOPED_OFFLINE_BROWSER_CONTINUITY",
+      "tested_on": "X2 Edge headless, two distinct temporary profiles, one physical failure domain",
+      "receipt_path": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
+      "receipt_blob_sha1": "152a45d7e300e04613c22a546dff6a8b8ccfebc4",
+      "passed": 14,
+      "total": 14,
+      "forged_ack_rejected": true,
+      "import_preserved": true,
+      "no_remote_resources_observed": true
+    },
+    "public_anonymous_access": {
+      "status": "HTTP_200_FOR_PR_HANDOFF_AND_DEMO_RAW",
+      "method": "X2 PowerShell anonymous Invoke-WebRequest no credentials",
+      "limitations": "Single GitHub provider and one probing machine; no independent host availability SLA or second-provider mirror"
+    }
   },
   "acceptance": [
     {
       "id": "F0",
       "test": "Open single local HTML with network disabled and no registration",
-      "pass": "Useful first screen; no external request"
+      "pass": "Useful first screen; no external request",
+      "observed_state": "HEADLESS_LOCAL_EDGE_FILE_OPEN_PASSED__HUMAN_FIRST_USE_UNVERIFIED"
     },
     {
       "id": "F1",
       "test": "Type work -> export JSON -> clear",
-      "pass": "Portable complete data and visible local-only clear semantics"
+      "pass": "Portable complete data and visible local-only clear semantics",
+      "observed_state": "HEADLESS_EXPORT_AND_CLEAR_PASSED__GLOBAL_DELETE_UNPROVEN"
     },
     {
       "id": "F2",
       "test": "Import export in a different browser/device offline",
-      "pass": "Exact core field preservation, safe rendering and no identity tracking"
+      "pass": "Exact core field preservation, safe rendering and no identity tracking",
+      "observed_state": "SECOND_PROFILE_SAME_HOST_IMPORT_PASSED__SECOND_DEVICE_UNPROVEN"
     },
     {
       "id": "F3",
       "test": "Import malformed, oversized, foreign and forged ACK/authority file",
-      "pass": "All rejected, original data not clobbered"
+      "pass": "All rejected, original data not clobbered",
+      "observed_state": "FORGED_ACK_EXTRA_FIELD_AND_OVERSIZE_REJECTED_IN_HEADLESS_BROWSER__BROADER_SECURITY_REVIEW_PENDING"
     },
     {
       "id": "F4",
       "test": "Run one authorized actual WorkID through existing elected receiver",
-      "pass": "Verifier proof, receiver-origin exact object ACK and stoppable UX"
+      "pass": "Verifier proof, receiver-origin exact object ACK and stoppable UX",
+      "observed_state": "HOLD_NOT_PROVEN"
     },
     {
       "id": "F5",
       "test": "Kill first provider/device and recover elsewhere",
-      "pass": "No user as mailman, independent failure-domain receipts, no duplicate effects"
+      "pass": "No user as mailman, independent failure-domain receipts, no duplicate effects",
+      "observed_state": "HOLD_NOT_PROVEN"
     },
     {
       "id": "F6",
       "test": "Revoke, export, delete, and switch implementation",
-      "pass": "No compelled continued identity/payment and independently verified scope"
+      "pass": "No compelled continued identity/payment and independently verified scope",
+      "observed_state": "HOLD_NOT_PROVEN"
     },
     {
       "id": "F7",
       "test": "Run actual commons workloads at scarce capacity",
-      "pass": "Transparent cost/energy/rights, inclusion and fair availability under adversarial evaluation"
+      "pass": "Transparent cost/energy/rights, inclusion and fair availability under adversarial evaluation",
+      "observed_state": "HOLD_NOT_PROVEN"
     }
   ],
   "elected_next_deed": {
-    "id": "FU.PORTABLE_FIRSTUSE.BROWSER_TEST_R0",
+    "id": "FU.PORTABLE_FIRSTUSE.INDEPENDENT_HOST_OR_HUMAN_UX_R1",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Test static prototype in two offline browser contexts; verify no network; export/import/clear; reject forged ACK and oversized JSON; write hashable evidence with browser/version/observed effects.",
-    "wake_condition": "EXACT_SOURCE_READBACK_PLUS_INDEPENDENT_BROWSER_TEST_OR_OWNER_REVIEW",
+    "action": "Repeat offline export/import/clear and hostile import against a physically independent device/browser and conduct keyboard/screen-reader first use; produce exact source and failure-domain receipts; no live effectful execution.",
+    "wake_condition": "INDEPENDENT_FAILURE_DOMAIN_READPROOF_OR_HUMAN_FIRST_USE_RESULT",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
@@ -182,6 +206,8 @@
     "HASHING_IS_NOT_SEMANTIC_INGESTION",
     "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
     "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION",
-    "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF"
-  ]
+    "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF",
+    "TWO_EDGE_PROFILES_SAME_X2_NE_INDEPENDENT_NODE"
+  ],
+  "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
 }
