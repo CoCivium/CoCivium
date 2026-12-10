@@ -1,0 +1,158 @@
+{
+  "baseline_sha256": "58ba4ac418b7cc6fd34b9f20fd4170c2d734e307e2b1867d5dbf6db63ea7eb28",
+  "cold_matches": 9,
+  "controls": [
+    "NO_CLOBBER",
+    "ALTERED_BYTES",
+    "FORGED_CONCLUSION_WITH_NEW_DIGEST",
+    "AUTHORITY_INFLATION",
+    "INPUT_DIGEST_MISMATCH",
+    "CONFLICTING_RECEIPT_HOLD"
+  ],
+  "generator_sha256": "4b1a51f13f0ec436e1030e83cac435e61796dfc0d01f41b12b948e57e7e9fe79",
+  "new_matches": 9,
+  "prior_matches": 6,
+  "rows": [
+    {
+      "bundle_bytes": 14700,
+      "case": "prior/effects-action-id-reused-in-another-scope",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": [
+          "T-1042"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 1,
+      "prior_match": true,
+      "raw_input_bytes": 10545
+    },
+    {
+      "bundle_bytes": 10052,
+      "case": "prior/effects-receipt-delivered-twice",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": [
+          "T-1042"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 1,
+      "prior_match": true,
+      "raw_input_bytes": 7058
+    },
+    {
+      "bundle_bytes": 5416,
+      "case": "prior/effects-receipt-missing",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": null,
+        "effect": "unconfirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 1,
+      "prior_match": true,
+      "raw_input_bytes": 3585
+    },
+    {
+      "bundle_bytes": 7984,
+      "case": "prior/effects-ticket-id-changed",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": [
+          "T-2088"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 1,
+      "prior_match": true,
+      "raw_input_bytes": 5509
+    },
+    {
+      "bundle_bytes": 9227,
+      "case": "new/missing",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": null,
+        "effect": "unconfirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 2,
+      "prior_match": true,
+      "raw_input_bytes": 6433
+    },
+    {
+      "bundle_bytes": 10699,
+      "case": "new/once",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": [
+          "T-1042"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 2,
+      "prior_match": false,
+      "raw_input_bytes": 7534
+    },
+    {
+      "bundle_bytes": 12167,
+      "case": "new/twice",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": [
+          "T-1042"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 2,
+      "prior_match": false,
+      "raw_input_bytes": 8635
+    },
+    {
+      "bundle_bytes": 5139,
+      "case": "new/other_action_P1",
+      "cold_match": true,
+      "expected": {
+        "action": "P1",
+        "confirmed_tickets": null,
+        "effect": "unconfirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 2,
+      "prior_match": true,
+      "raw_input_bytes": 3367
+    },
+    {
+      "bundle_bytes": 5135,
+      "case": "new/other_action_P3",
+      "cold_match": true,
+      "expected": {
+        "action": "P3",
+        "confirmed_tickets": [
+          "T-2048"
+        ],
+        "effect": "confirmed"
+      },
+      "new_match": true,
+      "observed_attempts": 0,
+      "prior_match": false,
+      "raw_input_bytes": 3367
+    }
+  ],
+  "schema": "FU.research-exit-qualification.R0",
+  "scope": "Known-answer synthetic fixture tests; no runtime, model, network, authenticated authority, independent human review, or product acceptance. Cold process uses copied reader and bundle, not an independent actor. No performance advantage over ordinary file export established.",
+  "source_sha256": "1ac30c32cf0764e225be433b8ea5975e045767f58e760fc1a0c8635b7217115a"
+}
