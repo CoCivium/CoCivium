@@ -1,0 +1,38 @@
+{
+  "authority": "NONE",
+  "checks": {
+    "actual_deed": true,
+    "duplicate_attach_refused": true,
+    "evidence_disclosure": true,
+    "html_payload_escaped": true,
+    "input_restored": true,
+    "json_route_preserved": true,
+    "listener_stopped": true,
+    "missing_source_visible": true,
+    "no_memory_created": true,
+    "no_post": true,
+    "no_private_record": true,
+    "no_stale_content_on_tamper": true,
+    "private_configuration_refused": true,
+    "real_html": true,
+    "restore_exact": true,
+    "security_headers": true,
+    "source_bound_work": true
+  },
+  "frontdoor_sha256": "addb6725b41b6ee1a979e8f348ba201305da9c3d684d75fa1f63ebb6fd3d0e4b",
+  "live_integration": false,
+  "matched": 17,
+  "pins": {
+    "cold_reader.py": "4917be280a2fbff15a7c6058770174d0b0ed4bcd",
+    "fu_kernel.py": "02eb8f524092f737ad404a976e946dc2bd3a88ef",
+    "work.json": "e22b08050842440683e5c1ec920b69eb55d208ae",
+    "work_view.py": "316e24447e69158b84c5afc5839753572c8d7152"
+  },
+  "receiver_ack": false,
+  "state": "SCOPED_PUBLIC_FRONTDOOR_HTTP_OBSERVED",
+  "total": 17,
+  "exit": 0,
+  "scratch_removed": true,
+  "harness_sha256": "8c1dc129a925ef69321feaf3bd333d9232e0d321b7af42fbd3d3f3379d212bc3",
+  "observed_utc": "2026-12-11T21:27:29.787Z"
+}
