@@ -195,10 +195,30 @@
       "external_effects": 0,
       "human_first_use": "NOT_ESTABLISHED",
       "independent_receiver": "NOT_ESTABLISHED",
-      "merged_release": "NOT_ESTABLISHED"
+      "merged_release": "NOT_ESTABLISHED",
+      "cross_os_windows_smoke_checked": true,
+      "windows_checks_passed": 20
     },
     "current_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
-    "old_55_check_receipt_state": "HISTORICAL_PINNED_TO_FDA2_PRE_REPAIR__INDEPENDENT_55_REGRESSION_REPLAYED_ON_B7C4_CANDIDATE"
+    "old_55_check_receipt_state": "HISTORICAL_PINNED_TO_FDA2_PRE_REPAIR__INDEPENDENT_55_REGRESSION_REPLAYED_ON_B7C4_CANDIDATE",
+    "windows_edge_file_origin_smoke": {
+      "status": "PASS_SOURCE_BOUND_WINDOWS_EDGE_FILE_ORIGIN_SMOKE",
+      "passed": 20,
+      "total": 20,
+      "source_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "host": "X2 user-controlled Windows 11 machine, separate from the Linux cloud test container",
+      "browser": "Microsoft Edge headless, temporary isolated profile, file:/// local QA fixture",
+      "scope": "Test fixture appends instrumentation to an otherwise source-pinned copy; this is not unmodified index.html direct navigation or human first-use.",
+      "test_source_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WindowsEdge_FileOriginR0.cjs",
+      "test_source_git_blob_sha1": "3fd817135e161743b52e21c2800883775c2c0a35",
+      "receipt_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WINDOWS_EDGE_RECEIPT_R0.json",
+      "receipt_git_blob_sha1": "7310e4c950259e9e02a234b1f66cdb0e59d3a8ea",
+      "no_runtime_effects": true,
+      "no_external_requests_observed": true,
+      "independent_second_user_controlled_host": false,
+      "native_cobar_changes": false,
+      "worker_receiver_ack": false
+    }
   },
   "acceptance": [
     {
@@ -251,10 +271,10 @@
     }
   ],
   "elected_next_deed": {
-    "id": "FU.PORTABLE_FIRSTUSE.REVIEW_B7C4_HUMAN_RETENTION_AND_INDEPENDENT_DEVICE_R3",
+    "id": "FU.PORTABLE_FIRSTUSE.HUMAN_ACCESSIBILITY_AND_SECOND_OWNED_HOST_R4",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Independently verify current B7C4 FU source and test on a second user-controlled physical device; conduct keyboard/screen-reader first use and source/consent review before any merge, deploy or actual IA receiver authority.",
-    "wake_condition": "SECOND_OWNED_PHYSICAL_HOST_B7C4_EXACT_SOURCE_READPROOF_OR_HUMAN_FIRST_USE_RESULT",
+    "action": "Conduct real human keyboard/screen-reader first-use; verify original work is not lost during keep/replace, and run signed exact-source export/import on a second independently controlled physical device. Receiver-origin acknowledgment still required for effectful IA.",
+    "wake_condition": "HUMAN_QUALIFIED_FIRST_USE_RESULT_OR_SECOND_OWNED_PHYSICAL_HOST_ACCEPTANCE",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
@@ -277,7 +297,8 @@
     "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF",
     "TWO_EDGE_PROFILES_SAME_X2_NE_INDEPENDENT_NODE",
     "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
-    "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE"
+    "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE",
+    "X2_LOCAL_FILE_FIXTURE_PASS_NE_UNMODIFIED_SOURCE_NATIVE_NAVIGATION"
   ],
   "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
 }
