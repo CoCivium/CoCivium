@@ -20,14 +20,14 @@ jobs:
   schema-contract:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: python -m json.tool schemas/coqa-object-v0.1.schema.json >/dev/null
       - run: python scripts/validate_question_answer_schema_r0.py
 
   doctrine-rails:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - shell: bash
         run: |
           set -euo pipefail
@@ -40,7 +40,7 @@ jobs:
   predecessor-hold:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - shell: bash
         run: |
           set -euo pipefail
@@ -50,7 +50,7 @@ jobs:
   currentness-benefit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - shell: bash
         run: |
           set -euo pipefail
@@ -63,7 +63,7 @@ jobs:
     needs: [schema-contract, doctrine-rails, predecessor-hold, currentness-benefit]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - shell: bash
         run: |
           set -euo pipefail

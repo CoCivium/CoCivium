@@ -22,7 +22,7 @@ jobs:
   parse-contract:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Parse schema and all advisory fixtures
         shell: bash
         run: |
@@ -48,7 +48,7 @@ jobs:
           - examples/advisory/inferred-current.json
           - examples/advisory/counterfactual-current.json
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -68,7 +68,7 @@ jobs:
           - [examples/advisory/negative-unknown-regulatory-effect.json, UNKNOWN_REGULATORY_PROFILE_EFFECTFUL_ROUTE]
           - [examples/advisory/negative-trade-execution.json, TRADE_EXECUTION_NOT_DENIED]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -87,7 +87,7 @@ jobs:
     needs: [positive-matrix, negative-matrix]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Emit bounded CI receipt
         shell: bash
         run: |
