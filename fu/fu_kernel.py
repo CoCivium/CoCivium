@@ -157,7 +157,9 @@ BEAT_MIN = float(os.environ.get("FU_BEAT_MIN", "15"))
 
 def _get(path):
     try:
-        return httpx.get(COTOOLS + path, timeout=30).json()
+        response = httpx.get(COTOOLS + path, timeout=30)
+        response.raise_for_status()
+        return response.json()
     except Exception as e:
         return {"error": str(e)}
 
@@ -165,23 +167,61 @@ def _state():
     p = MEM / "heartbeat_state.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"seen_jobs": [], "not_ok": []}
 
+def health_observation(health, st):
+    """Project reported per-SLO results, not authenticated or continuous health."""
+    attempted = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    last = dict(st.get("health_last_scoped", {}))
+    # Legacy state had no per-SLO timestamp. Preserve breaches, not invented freshness.
+    for key in st.get("not_ok", []):
+        last.setdefault(key, {"result": "BREACH", "observed_utc": None})
+    current = {}
+    state = "UNAVAILABLE"
+    if isinstance(health, dict) and not health.get("error"):
+        state = "INVALID_REPORT"
+        lines = health.get("report")
+        if isinstance(lines, list) and 1 <= len(lines) <= 257 and all(
+                isinstance(line, str) and len(line) <= 256 for line in lines):
+            header = re.fullmatch(r"CoHealth SLO report: last ([1-9][0-9]{0,3})d, ([0-9]{1,12}) probes", lines[0])
+            if header:
+                probes = int(header.group(2))
+                state = "NO_SCOPED_SAMPLE" if len(lines) == 1 else "INVALID_REPORT"
+                if probes > 0 and len(lines) > 1:
+                    parsed = {}
+                    for line in lines[1:]:
+                        m = re.fullmatch(r"\s*([A-Za-z0-9_-]{1,64})\s+[0-9]{1,3}\.[0-9]{2}%\s+target [0-9]{1,3}\.[0-9]%\s+error budget used\s+[0-9]{1,3}%\s+(OK|BREACH)\s*", line)
+                        if not m or m.group(1) in parsed:
+                            break
+                        parsed[m.group(1)] = m.group(2)
+                    else:
+                        if len(set(last) | set(parsed)) <= 512:
+                            current = parsed
+                            state = "SCOPED_REPORT_PARSED"
+    for key, result in current.items():
+        last[key] = {"result": result, "observed_utc": attempted}
+    missing = sorted(set(last) - set(current))
+    breaches = sorted(key for key, value in last.items() if value["result"] == "BREACH")
+    return {"health_feed_state": state, "health_attempt_utc": attempted,
+            "health_last_scoped": last, "health_observed_keys": sorted(current),
+            "health_missing_keys": missing, "not_ok": breaches}
+
 def heartbeat_once():
     st, obs = _state(), []
-    health = _get("/health")
-    lines = health.get("report", []) if isinstance(health, dict) else []
-    not_ok = sorted(l.split()[0] for l in lines[1:] if l.strip() and not l.rstrip().endswith("OK"))
+    health = health_observation(_get("/health"), st)
+    not_ok = health["not_ok"]
     if not_ok != st["not_ok"]:
-        obs.append(f"health changed: not-OK now {not_ok or 'none'} (was {st['not_ok'] or 'none'})")
+        obs.append(f"last reported SLO breaches changed: {not_ok or 'none among recorded scopes'} (was {st['not_ok'] or 'none recorded'})")
+    if health["health_feed_state"] != st.get("health_feed_state") or health["health_missing_keys"] != st.get("health_missing_keys"):
+        obs.append(f"health observation: {health['health_feed_state']}; missing previously recorded scopes: {health['health_missing_keys']}")
     rec = _get("/receipts")
-    jobs = [r.get("job") for r in rec if isinstance(r, dict) and r.get("job")] if isinstance(rec, list) else []
+    jobs = list(dict.fromkeys(r["job"] for r in rec if isinstance(r, dict) and isinstance(r.get("job"), str) and 0 < len(r["job"]) <= 256)) if isinstance(rec, list) else []
     new = [j for j in jobs if j not in st["seen_jobs"]]
     if new and st["seen_jobs"]:
-        obs.append(f"{len(new)} new receipt(s): " + ", ".join(new[-8:]))
+        obs.append(f"{len(new)} newly observed job identifier(s): " + ", ".join(new[-8:]))
     elif new:
-        obs.append(f"first beat: {len(jobs)} recent receipts known")
+        obs.append(f"{len(jobs)} distinct recent job identifier(s) observed")
     if isinstance(rec, dict) and rec.get("error"):
         obs.append("cotools unreachable: " + rec["error"][:120])
-    st = {"seen_jobs": (st["seen_jobs"] + new)[-500:], "not_ok": not_ok, "last_beat": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    st = {"seen_jobs": (st["seen_jobs"] + new)[-500:], "last_beat": time.strftime("%Y-%m-%dT%H:%M:%S"), **health}
     with LOCK:
         (MEM / "heartbeat_state.json").write_text(json.dumps(st), encoding="utf-8")
         for o in obs:
@@ -191,7 +231,11 @@ def heartbeat_once():
         recent = [json.loads(l) for l in op.read_text(encoding="utf-8").splitlines()[-10:]] if op.exists() else []
         hist = "\n".join(f"- {r['ts']}: {r['obs']}" for r in recent) or "- (none yet)"
         now_line = "changed this beat" if obs else "quiet this beat"
-        (MEM / "world.md").write_text(f"Last heartbeat {st['last_beat']} ({now_line}).\nRecent observations, oldest first:\n{hist}\n", encoding="utf-8")
+        (MEM / "world.md").write_text(f"Last heartbeat {st['last_beat']} ({now_line}).\n"
+            f"Health feed: {st['health_feed_state']} (attempt {st['health_attempt_utc']}); "
+            f"reported scopes this beat: {st['health_observed_keys']}; missing prior scopes: {st['health_missing_keys']}.\n"
+            f"Last reported SLO results (not current health or authenticated recovery): {st['health_last_scoped']}.\n"
+            f"Recent observations, oldest first:\n{hist}\n", encoding="utf-8")
         write_receipt("beat", observations=len(obs))
         _git_commit(f"beat: {len(obs)} observation(s)")
     return obs
