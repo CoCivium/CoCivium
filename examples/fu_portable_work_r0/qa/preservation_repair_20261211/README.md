@@ -27,6 +27,11 @@ The exact [tested patch](repair.patch) was reconstructed and independently re-ap
 
 To rerun from a checkout, use Python 3 with installed Playwright and Chromium; run `python examples/fu_portable_work_r0/qa/preservation_repair_20261211/qa.py` and `python examples/fu_portable_work_r0/qa/preservation_repair_20261211/qa_legacy_regression.py`. The scripts resolve `../../index.html` from this directory, and the 30-check script pins the repaired source's SHA-256. A fresh headless result remains a test receipt, not a human acceptance.
 
+
+### Independent operating-system smoke
+
+On an authorized user-controlled Windows X2 device, the exact B7C4 HTML was source-pinned and a temporary Microsoft Edge headless **file:// QA fixture** ran **20/20** checks. It covered the same Keep/Replace/no-ACK behavior, conflicting imports and local clearing in a different browser/OS from the cloud Linux tests. See [source](X2_WindowsEdge_FileOriginR0.cjs) and [receiver-produced local test receipt](X2_WINDOWS_EDGE_RECEIPT_R0.json). This is a tester-origin QA file, **not** a WorkID receiver ACK. The fixture adds test code to the HTML and runs in a disposable profile; it does not prove unmodified `index.html` navigation, two user-controlled physical hosts, human accessibility or live product adoption. Do not treat the 30+55+20 overlapping checks as independent users or certification.
+
 ## Honest limitations and next election
 
 These are **same-cloud-environment** browser tests using `page.set_content` after file-URL restrictions in that sandbox. They do not prove first-use quality for a human, screen-reader navigation, an authorized second physical host, independent receiver ACK, deletion from exported/remote copies, security against all hostile clients, CoEx, canon or a product release.
