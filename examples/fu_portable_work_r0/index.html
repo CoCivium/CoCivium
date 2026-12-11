@@ -38,7 +38,7 @@ footer{color:#b6cbc4;padding-bottom:3rem}
 </head>
 <body>
 <header>
-<div class="eyebrow">Open research prototype · R0</div>
+<div class="eyebrow">Open research prototype � R0</div>
 <h1><span>FU</span> / Ficus Unbound</h1>
 <p class="lead">Bring one thing. Keep the work. Leave whenever you choose.</p>
 <p>No account. No network. No trained IA behind this screen. This is a deliberately small test of portable work and honest exit, not autonomous execution.</p>
@@ -67,9 +67,10 @@ footer{color:#b6cbc4;padding-bottom:3rem}
 </section>
 <section aria-labelledby="exit-title">
 <h2 id="exit-title">2. Take it with you</h2>
-<p class="muted">This browser holds only an in-memory draft. Close or reload without exporting and it disappears from this page.</p>
+<p class="muted">This browser holds only an in-memory draft and, if imported, its original bytes. Unchanged imports export exactly. Changed drafts must fit the same input limits. Close or reload without exporting and this page loses its copy.</p>
 <div class="controls">
 <button id="export" type="button">Export readable JSON</button>
+<button id="original" type="button" disabled>Export original import</button>
 <label class="file-button" for="import">Import JSON <input id="import" type="file" accept=".json,application/json" aria-label="Import a portable work JSON file"></label>
 <button id="forget" class="danger" type="button">Clear this local view</button>
 </div>
@@ -90,7 +91,7 @@ footer{color:#b6cbc4;padding-bottom:3rem}
 <p class="quiet">Research thesis: a useful IA should make correct, permissioned progress easier, while making export, correction, forgetting, and independent replacement practical. <a href="../../docs/Product/FU_FICUS_UNBOUND_R0_20261210.md">Read the public product brief</a> (the relative link works in the repository; for downloaded standalone HTML, open the brief separately).</p>
 </section>
 </main>
-<footer>Ficus Unbound R0 · public review candidate · no coercion, no corruption, no crowns, no capture by default.</footer>
+<footer>Ficus Unbound R0 � public review candidate � no coercion, no corruption, no crowns, no capture by default.</footer>
 <script>
 "use strict";
 (function(){
@@ -104,6 +105,37 @@ footer{color:#b6cbc4;padding-bottom:3rem}
   const form=document.getElementById("workform");
   let current=null;
   let rendered=null;
+  let original=null;
+  let intentEpoch=0;
+  const LIMIT=16000;
+  const encoder=new TextEncoder();
+  const decoder=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true});
+  const originalButton=document.getElementById("original");
+  const same=(a,b)=>!!a&&!!b&&keys.every(k=>a[k]===b[k]);
+  const pythonSpace=/^[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$/g;
+  const strip=v=>v.replace(pythonSpace,"");
+  const required=v=>!!strip(strip(v).replace(/^\ufeff+|\ufeff+$/g,""));
+  function clearOriginal(){original=null;originalButton.disabled=true;}
+  function scalarText(v){
+    for(let i=0;i<v.length;i++){
+      const c=v.charCodeAt(i);
+      if(c>=0xd800&&c<=0xdbff){const next=v.charCodeAt(++i);if(!(next>=0xdc00&&next<=0xdfff))return false;}
+      else if(c>=0xdc00&&c<=0xdfff)return false;
+    }
+    return true;
+  }
+  function exportBytes(o){
+    validate(o);
+    if(original&&same(o,original.record))return original.bytes;
+    const bytes=encoder.encode(JSON.stringify(o)+"\n");
+    if(bytes.byteLength>LIMIT)throw Error("Encoded draft exceeds 16 KB. Reduce its size; the original import remains exportable when present.");
+    return bytes;
+  }
+  function download(bytes,name){
+    const blob=new Blob([bytes],{type:"application/json"}),url=URL.createObjectURL(blob),link=document.createElement("a");
+    link.href=url;link.download=name;document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),2500);
+  }
   const readField=k=>current&&rendered&&fields[k].value===rendered[k]?current[k]:fields[k].value;
   const say=(s,err)=>{feedback.textContent=s;feedback.style.borderLeftColor=err?"#e2b67c":"#8bdfb1";};
   const object=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v);
@@ -115,25 +147,54 @@ footer{color:#b6cbc4;padding-bottom:3rem}
   }
   function collect(){
     const name=readField("name"),goal=readField("goal");
-    if(!name.trim()||!goal.trim())throw Error("Please provide the work name and desired outcome.");
+    if(!required(name)||!required(goal))throw Error("Please provide the work name and desired outcome.");
+    if(current&&Object.keys(fields).every(k=>readField(k)===current[k])){exportBytes(current);return current;}
+    const now=new Date().toISOString();
+    if(current&&now<=current.updated_utc)throw Error("Clock ordering is uncertain. The edited revision was not exported. Keep the original import or try again when the clock permits.");
     let created=current&&current.created_utc?current.created_utc:new Date().toISOString();
     let work_id=current&&current.work_id?current.work_id:id();
     let x={schema:SCHEMA,work_id,name,goal,context:readField("context"),
       source:readField("source"),next_deed:readField("next_deed"),
-      created_utc:created,updated_utc:new Date().toISOString(),
+      created_utc:created,updated_utc:now,
       state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
-    validate(x);
+    exportBytes(x);
     return x;
+  }
+  function parseFlatEnvelope(raw){
+    let i=0;
+    const out=Object.create(null);
+    const token=/"(?:[^"\\\u0000-\u001f]|\\(?:["\\/bfnrt]|u[0-9a-fA-F]{4}))*"/y;
+    const ws=()=>{while(i<raw.length&&" \t\r\n".includes(raw[i]))i++;};
+    const take=c=>{ws();if(raw[i]!==c)throw Error("Unsupported JSON structure.");i++;};
+    const str=()=>{ws();token.lastIndex=i;const m=token.exec(raw);if(!m)throw Error("Expected JSON string.");i=token.lastIndex;return JSON.parse(m[0]);};
+    take("{");ws();
+    if(raw[i]==="}"){i++;}
+    else{
+      for(;;){
+        const k=str();
+        if(Object.hasOwn(out,k))throw Error("Duplicate JSON property.");
+        take(":");ws();
+        if(raw[i]==='"')out[k]=str();
+        else if(raw.startsWith("true",i)){out[k]=true;i+=4;}
+        else if(raw.startsWith("false",i)){out[k]=false;i+=5;}
+        else throw Error("Unsupported JSON value in FU R0.");
+        ws();
+        if(raw[i]==="}"){i++;break;}
+        take(",");
+      }
+    }
+    ws();if(i!==raw.length)throw Error("Unexpected trailing JSON.");
+    return out;
   }
   function validate(o){
     if(!object(o)||Object.keys(o).length!==keys.length||keys.some(k=>!Object.hasOwn(o,k)))throw Error("The file is not a supported FU R0 work envelope.");
     if(o.schema!==SCHEMA||o.state!=="DRAFT"||o.authority!=="NONE"||o.consent!==false||o.receiver_ack!==false||o.execution!=="NOT_EXECUTED")throw Error("Authority, state or ACK was changed. No file imported.");
-    if(typeof o.work_id!=="string"||!/^[a-z0-9-]{8,90}$/.test(o.work_id)||!o.work_id.startsWith("fu-local-"))throw Error("WorkID is not a qualified local draft ID.");
+    if(typeof o.work_id!=="string"||(o.work_id.length<8||o.work_id.length>90||/[^a-z0-9-]/.test(o.work_id))||!o.work_id.startsWith("fu-local-"))throw Error("WorkID is not a qualified local draft ID.");
     for(const [k,limit] of Object.entries(max)){
-      if(typeof o[k]!=="string"||o[k].length>limit||((k==="name"||k==="goal")&&!o[k].trim()))throw Error("Missing or oversized "+k+".");
+      if(typeof o[k]!=="string"||!scalarText(o[k])||o[k].length>limit||((k==="name"||k==="goal")&&!required(o[k])))throw Error("Missing or oversized "+k+".");
     }
     for(const k of ["created_utc","updated_utc"]){
-      if(typeof o[k]!=="string"||o[k].length>35||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(o[k])||Number.isNaN(Date.parse(o[k])))throw Error("Unqualified timestamp: "+k);
+      if(typeof o[k]!=="string"||o[k].length>35||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(o[k])||Number.isNaN(Date.parse(o[k]))||o[k].startsWith("0000-")||new Date(o[k]).toISOString()!==o[k])throw Error("Unqualified timestamp: "+k);
     }
     if(Date.parse(o.updated_utc)<Date.parse(o.created_utc))throw Error("Update time precedes creation.");
     return o;
@@ -148,13 +209,14 @@ footer{color:#b6cbc4;padding-bottom:3rem}
     for(const k of Object.keys(fields))fields[k].value=o[k]||"";
     project(o);
   }
+  form.addEventListener("input",()=>{intentEpoch++;});
   form.addEventListener("submit",function(event){
-    event.preventDefault();
+    event.preventDefault();intentEpoch++;
     try{const o=collect();project(o);say("Local draft prepared. Export or clear it. No worker or receiver was called.");}
     catch(e){say(e.message,true);}
   });
   document.getElementById("example").addEventListener("click",function(){
-    current=null;fields.name.value="Can an IA reduce human follow-up?";
+    intentEpoch++;current=null;rendered=null;clearOriginal();fields.name.value="Can an IA reduce human follow-up?";
     fields.goal.value="Compare how many human corrections are needed per verified result.";
     fields.context.value="Offline first; no private data; include negative results.";
     fields.source.value="Public research question, not evidence of an answer.";
@@ -162,26 +224,34 @@ footer{color:#b6cbc4;padding-bottom:3rem}
     say("Synthetic example loaded. Prepare it to create an exportable draft.");
   });
   document.getElementById("export").addEventListener("click",function(){
+    intentEpoch++;
     try{
-      const o=collect();project(o);
-      const bytes=new Blob([JSON.stringify(o,null,2)+"\n"],{type:"application/json"});
-      const url=URL.createObjectURL(bytes),link=document.createElement("a");
-      link.href=url;link.download="fu-portable-work-r0.json";document.body.append(link);link.click();link.remove();
-      setTimeout(()=>URL.revokeObjectURL(url),2500);
+      const o=collect(),bytes=exportBytes(o);project(o);
+      download(bytes,"fu-portable-work-r0.json");
       say("JSON export requested. Check your browser downloads. The page has not sent it anywhere.");
     }catch(e){say(e.message,true);}
   });
+  originalButton.addEventListener("click",function(){
+    intentEpoch++;
+    if(!original)return;
+    download(original.bytes,"fu-original-import-r0.json");
+    say("Original import export requested. Pending edits are not included. Check downloads.");
+  });
   importEl.addEventListener("change",async function(){
     const file=importEl.files&&importEl.files[0];if(!file)return;
+    const epoch=++intentEpoch;importEl.value="";
     try{
-      if(file.size>16000)throw Error("File over 16 KB limit; no data imported.");
-      const raw=await file.text();const o=validate(JSON.parse(raw));
-      fill(o);say("Portable draft imported locally. It has no execution authority or receiver ACK.");
-    }catch(e){say("Import rejected: "+e.message,true);}
-    finally{importEl.value="";}
+      if(file.size>LIMIT)throw Error("File over 16 KB limit; no data imported.");
+      const bytes=new Uint8Array(await file.arrayBuffer());
+      if(epoch!==intentEpoch)return;
+      if(!bytes.byteLength||bytes.byteLength>LIMIT)throw Error("Unsupported input byte length.");
+      const o=validate(parseFlatEnvelope(decoder.decode(bytes)));
+      original={record:o,bytes};originalButton.disabled=false;fill(o);
+      say("Portable draft imported locally. It has no execution authority or receiver ACK.");
+    }catch(e){if(epoch===intentEpoch)say("Import rejected: "+e.message,true);}
   });
   document.getElementById("forget").addEventListener("click",function(){
-    form.reset();importEl.value="";current=null;output.textContent="Your portable draft will appear here.";
+    intentEpoch++;form.reset();importEl.value="";current=null;rendered=null;clearOriginal();output.textContent="Your portable draft will appear here.";
     say("The in-page work view was cleared. This does not delete exported or remote copies.");
   });
 })();

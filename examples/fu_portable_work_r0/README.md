@@ -30,3 +30,7 @@ Open [index.html](index.html) in a modern desktop/mobile browser after saving it
 **A successor session or AI:** Read the exact public branch source and compare source blob/commit IDs before commenting. If you cannot load a browser, report \`UX_TEST_NOT_RUN\`. A GitHub file being present is not proof of a worker's ACK.
 
 **Nonclaims:** \`SINGLE_PROVIDER_GITHUB_NE_FEDERATION\` | \`LOCAL_CLEAR_NE_GLOBAL_ERASURE\` | \`BROWSER_ONLY_NE_AGENTIC_IA\` | \`PUBLIC_CANDIDATE_NE_PRODUCT_RELEASE\`.
+
+## Current review delta: exact exit and import ordering
+
+The [exit-closure composition](qa/EXIT_CLOSURE_R0.md) adds exact unchanged-import export, an explicit original-import copy, strict shared reader validation and late-import fencing. Recorded 36/36 synthetic browser/cold-reader checks. This extends the existing field-fidelity repair. Prior R3/R4 receipts remain historical. Draft review only; independent host and human acceptance remain open.
