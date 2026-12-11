@@ -27,3 +27,11 @@ Each session that uses CoBreath may add one line to "Lessons" below (dated, sign
 
 ## Lessons
 - 2026-12-05 (CoTestSession261129, Claude): parallel sessions did the same job minutes apart (SWH webhooks); checking live state before acting avoided duplicates. Always re-check right before a shared change.
+
+### Lessons from CoTestSession261129 (2026-12-11)
+- Human bandwidth is the binding constraint: cap asks of the human steward (at most 3 a week, one list) and park the rest as held packets, each with a written trigger.
+- Check every place the human acts before drafting (for example both Sent folders, and other sessions' tracks). Mail forwarding does not cover sent mail.
+- Parallel sessions coordinate through the shared handoff file, naming one owner per thread or artefact: never two live drafts or two tracks to the same contact.
+- Leftovers belong to their owner: a breath check reports other sessions' worktrees and PRs; it does not clean them up.
+- Create folders before writing, and run scripts from files rather than inline commands: still the two most common mechanical failures.
+- A "failing" scheduled task may be a disabled legacy task with a stale code: check its state and last run before alarming anyone.
