@@ -1,0 +1,16 @@
+{
+  "bytes": 9187,
+  "coex": false,
+  "cross_provider_sync": false,
+  "exactly_once_effect_handoff": false,
+  "http_status": 200,
+  "observed_at": "2026-11-10T00:36:47.681591+00:00",
+  "qualification": "BASELINE_ONLY",
+  "receiver_ack": false,
+  "schema": "CoAll.CoPre.Seed24hObservation.R0",
+  "sha256": "58f8c722bfbfc34cac41189c072d2effe4b19dbbe8a37be4f8687344d6b00b9a",
+  "source_commit": "63b41ead8797e5a781699f32bcbc77b78bdbd7af",
+  "source_url": "https://raw.githubusercontent.com/CoCivium/CoCivium/63b41ead8797e5a781699f32bcbc77b78bdbd7af/CoPre.md",
+  "state": "PINNED_SOURCE_MATCH",
+  "workflow_run_id": "42729597075"
+}

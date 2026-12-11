@@ -1,0 +1,19 @@
+{
+  "schema": "CoCivium.EvidenceProvenance.R0",
+  "file": "copre-seed24h-observation.json",
+  "file_sha256": "80f2096973e34b65f89e0a78f2a308fab19229f02fc22c336d43deca258124d2",
+  "original_run_id": "42729597075",
+  "original_artifact": "copre-seed24h-observation",
+  "original_status": "EXPIRED (GitHub default 30-day artifact retention; pulse failing since 2026-12-10)",
+  "recovered_from": {
+    "run_id": "48403340645",
+    "artifact_id": "16333638807",
+    "artifact_name": "copre-seed24h-recheck-48403340645-a1",
+    "artifact_digest": "sha256:6cff90cd1c2f3239faf2567c03d1ab4aa60547a1f845a58512b66509ef08f702",
+    "path_in_artifact": "prior/copre-seed24h-observation.json"
+  },
+  "validated": "all 7 assertions of the pulse workflow pass on this file (2026-12-11)",
+  "recovered_by": "CoSteward (Claude) under Rick delegation",
+  "recovered_at": "2026-12-11",
+  "nonclaims": "This is a byte copy recovered from a later run artifact, not a fresh download of the original artifact; the workflow labels which path it used."
+}

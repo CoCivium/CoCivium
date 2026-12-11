@@ -215,7 +215,7 @@ jobs:
             rebound-report.json
             schedule-audit.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
       - name: Fail closed when source tests failed
         if: steps.tests.outcome != 'success'
         run: exit 1
@@ -277,7 +277,7 @@ jobs:
           name: cogoall-pulse-readback-${{ github.run_id }}-${{ github.run_attempt }}
           path: out/cogoall/pulse-receiver/
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
   seed24h-qualification:
     # Reuse the existing hourly pulse. This observes historical source bytes,
@@ -298,8 +298,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p out/copre-seed24h/prior
-          gh run download 42729597075 --repo "${{ github.repository }}" \
-            --name copre-seed24h-observation --dir out/copre-seed24h/prior
+          if gh run download 42729597075 --repo "${{ github.repository }}" \
+               --name copre-seed24h-observation --dir out/copre-seed24h/prior; then
+            echo "BASELINE_SOURCE=ORIGINAL_ARTIFACT"
+          else
+            # Original artifact expired (30-day retention). Use the committed byte copy ONLY if its hash matches.
+            echo "80f2096973e34b65f89e0a78f2a308fab19229f02fc22c336d43deca258124d2  evidence/copre-seed24h/copre-seed24h-observation.json" | sha256sum -c -
+            cp evidence/copre-seed24h/copre-seed24h-observation.json out/copre-seed24h/prior/
+            echo "BASELINE_SOURCE=DURABLE_COPY_HASH_VERIFIED (see evidence/copre-seed24h/PROVENANCE.json)"
+          fi
           python - <<'PY'
           import json, pathlib
           from scripts.copre_seed_24h_canary_r0 import SCHEMA, PINNED_COMMIT, EXPECTED_SHA256
@@ -343,4 +350,4 @@ jobs:
             out/copre-seed24h/current.json
             out/copre-seed24h/prior/copre-seed24h-observation.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 90
