@@ -53,7 +53,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate advisory evidence rails
-        run: python scripts/validate_cotime_advisory_evidence_r0.py "\${{ matrix.fixture }}"
+        run: python scripts/validate_cotime_advisory_evidence_r0.py "${{ matrix.fixture }}"
 
   negative-matrix:
     needs: parse-contract
@@ -76,12 +76,12 @@ jobs:
         shell: bash
         run: |
           set +e
-          out="$(python scripts/validate_cotime_advisory_evidence_r0.py "\${{ matrix.fixture[0] }}" 2>&1)"
+          out="$(python scripts/validate_cotime_advisory_evidence_r0.py "${{ matrix.fixture[0] }}" 2>&1)"
           rc=$?
           set -e
           printf '%s\n' "$out"
           test "$rc" -ne 0
-          printf '%s' "$out" | grep -q "FAIL_CLOSED__\${{ matrix.fixture[1] }}"
+          printf '%s' "$out" | grep -q "FAIL_CLOSED__${{ matrix.fixture[1] }}"
 
   bounded-fanin:
     needs: [positive-matrix, negative-matrix]
