@@ -13,6 +13,8 @@ and built to differ at the root from today's AI products. See [ROOT_ASSUMPTIONS.
   factual answers end with what FU has *not* observed or verified.
 - **OpenAI-compatible channel** on `127.0.0.1:4200` (model `fu`), so tools such as Open WebUI can talk to it.
 
+- **Proposals, never actions** (roots R13, R17): when FU notices something actionable (service down, SLO breach, discovery spike, a CI workflow failing its last 2 runs on main) it writes a proposal with reason and evidence; a human approves or declines it via `/fu/proposals/{id}/decide`; nothing executes.
+
 ## What does not exist yet
 Acting on the world, tools beyond read-only observation, self-change, federation between nodes, a face.
 FU's reasoning is only as strong as the open model under it (default `qwen3:14b` via Ollama).
