@@ -280,18 +280,22 @@
       "related_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
       "related_exemplar_path": "examples/fu_portable_work_r0/index.html",
       "related_browser_receipt": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/FU_REPAIR_BROWSER_RECEIPT_R1.json",
-      "claim_boundary": "PUBLIC_DRAFT_PR_NOT_MERGED | EXACT_UNMODIFIED_FILE_URL_CDP_PASS_NE_HUMAN_UX | ONE_X2_HOST_NE_INDEPENDENT_PHYSICAL_RECEIVER",
+      "claim_boundary": "DRAFT_PR_NOT_MERGED | REAL_ESCAPE_CDP_PASS_NE_HUMAN_SCREENREADER_ACCEPTANCE | ONE_X2_MACHINE_NE_SECOND_PHYSICAL_DEVICE_OR_FEDERATION | NO_WORKID_RECEIVER_ACK",
       "previous_browser_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
-      "current_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
-      "current_proof": "B7C4 FU: 24/24 direct unmodified Windows Edge file:// CDP controls on X2; previous Linux 30/30 retention +55/55 import regression and 20/20 injected-file fixture QA retained as historical. Human evaluation, second independently controlled physical host, and live IA receiver ACK unproven.",
-      "related_review": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/README.md",
+      "current_app_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
+      "current_proof": "Exact 0D911 FU candidate source: 30/30 actual Windows Edge file:// CDP keyboard checks including Escape-to-Keep; pre-change baseline 27/30 with 3 Escape failures; 27/27 two-profile export/import and hostile-input regression. One X2 machine; human first use and independent device unproven.",
+      "related_review": "examples/fu_portable_work_r0/qa/escape_keep_20261211/README.md",
       "source_and_test_reproducibility": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/repair.patch",
       "historical_x2_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json",
       "historical_cross_environment_receipt": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Receipt_R1_20261211.json",
       "related_windows_receipt": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WINDOWS_EDGE_RECEIPT_R0.json",
       "related_windows_harness": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WindowsEdge_FileOriginR0.cjs",
       "current_file_origin_receipt": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_UNMODIFIED_CDP_RECEIPT_R1.json",
-      "current_file_origin_reproducer": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_Unmodified_File_Origin_CDP_R1.cjs"
+      "current_file_origin_reproducer": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_Unmodified_File_Origin_CDP_R1.cjs",
+      "previous_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "current_escape_keep_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_CANDIDATE_RECEIPT_R0.json",
+      "previous_escape_baseline_failure": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_BASELINE_RECEIPT_R0.json",
+      "current_portability_regression": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_REGRESSION_R2.json"
     }
   ],
   "navigation": {
