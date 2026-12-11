@@ -280,14 +280,16 @@
       "related_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
       "related_exemplar_path": "examples/fu_portable_work_r0/index.html",
       "related_browser_receipt": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/FU_REPAIR_BROWSER_RECEIPT_R1.json",
-      "claim_boundary": "PUBLIC_CANDIDATE_BRANCH_NE_MERGE_OR_RELEASE | HEADLESS_REPLACEMENT_PASS_NE_HUMAN_ACCEPTANCE | SAME_CLOUD_ENV_NE_INDEPENDENT_DEVICE",
+      "claim_boundary": "UNMERGED_PUBLIC_CANDIDATE | LINUX_CLOUD_PLUS_X2_WINDOWS_QA_NE_TWO_USER_CONTROLLED_DEVICES | FILE_FIXTURE_NE_UNMODIFIED_NAVIGATION | 105_OVERLAPPING_CHECKS_NE_HUMAN_APPROVAL",
       "previous_browser_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
       "current_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
-      "current_proof": "Patched FU source B7C4: 30/30 work-retention review plus 55/55 portability and hostile-import regression in one cloud Linux Chromium execution environment. Human UX, independently controlled device and actual IA runtime unproven.",
+      "current_proof": "B7C4 FU source: 30/30 keep/replace browser checks + 55/55 hostile import/portability regression on cloud Linux; 20/20 real Windows Edge file:// QA fixture checks on X2. All scoped; no human UX, second independently owned physical device, IA runtime or receiver ACK.",
       "related_review": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/README.md",
       "source_and_test_reproducibility": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/repair.patch",
       "historical_x2_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json",
-      "historical_cross_environment_receipt": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Receipt_R1_20261211.json"
+      "historical_cross_environment_receipt": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Receipt_R1_20261211.json",
+      "related_windows_receipt": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WINDOWS_EDGE_RECEIPT_R0.json",
+      "related_windows_harness": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WindowsEdge_FileOriginR0.cjs"
     }
   ],
   "navigation": {
