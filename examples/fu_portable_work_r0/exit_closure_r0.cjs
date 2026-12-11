@@ -20,7 +20,7 @@ function cold(file,prior){
  if(z.error)throw z.error;
  return {exit:z.status,...JSON.parse(z.stdout)};
 }
-const work={schema:"CoCivium.FU.PortableWork.R0",work_id:"fu-local-exit-fixture",name:"  Fictional ?? study  ",goal:"Compare correction",context:"  alpha\r\nbeta  ",source:"Source A\r\nSource B",next_deed:"  Review\r\n",created_utc:"2026-01-01T00:00:00.000Z",updated_utc:"2026-01-01T00:00:01.000Z",state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
+const work={schema:"CoCivium.FU.PortableWork.R0",work_id:"fu-local-exit-fixture",name:"  Fictional 🧪 study  ",goal:"Compare correction",context:"  alpha\r\nbeta  ",source:"Source A\r\nSource B",next_deed:"  Review\r\n",created_utc:"2026-01-01T00:00:00.000Z",updated_utc:"2026-01-01T00:00:01.000Z",state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
 const json=o=>Buffer.from(JSON.stringify(o,null,2)+"\n");
 const info=p=>p.$eval("#feedback",e=>e.textContent);
 const view=p=>p.$eval("#output",e=>e.textContent);
@@ -84,7 +84,7 @@ function sameFields(a,b){return Object.keys(work).filter(k=>k!=="updated_utc").e
   forged_ack:json({...work,receiver_ack:true}),
   forged_authority:json({...work,authority:"EXECUTE"}),
   extra_field:json({...work,other:"not supported"}),
-  over_utf16_limit:json({...work,name:"??".repeat(81)}),
+  over_utf16_limit:json({...work,name:"😀".repeat(81)}),
   oversized_input:Buffer.alloc(16001,32)
  };
  for(const [n,b] of Object.entries(bads)){
