@@ -217,8 +217,27 @@
       "no_external_requests_observed": true,
       "independent_second_user_controlled_host": false,
       "native_cobar_changes": false,
-      "worker_receiver_ack": false
-    }
+      "worker_receiver_ack": false,
+      "role": "HISTORICAL_20_OF_20_INSTRUMENTED_QA_FIXTURE"
+    },
+    "windows_edge_unmodified_file_origin_cdp": {
+      "status": "PASS_UNMODIFIED_FILE_ORIGIN_CDP",
+      "tested_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "tested_app_bytes": 19938,
+      "passed": 24,
+      "total": 24,
+      "actual_navigation": "file:/// original source on X2, no test source inserted into the HTML",
+      "testing_mechanism": "External CDP actions against a temporary isolated Microsoft Edge profile",
+      "QA_source": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_Unmodified_File_Origin_CDP_R1.cjs",
+      "QA_source_blob_sha1": "8c0f0f024d205db7bb5127111632750a3c97ff00",
+      "QA_receipt": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_UNMODIFIED_CDP_RECEIPT_R1.json",
+      "QA_receipt_blob_sha1": "7ad9696583c6879cc05a5c687e82b22d42842ef4",
+      "QA_readme": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/README.md",
+      "no_http_requests_observed": true,
+      "live_runtime_unchanged": true,
+      "qualification": "Only X2 Windows host; not human usability, new independent physical host, external IA receiver acceptance, CoEx or release"
+    },
+    "active_source_pin": "b7c41c132db55f2d045a63286fd6633ea13c2cbd"
   },
   "acceptance": [
     {
@@ -271,10 +290,10 @@
     }
   ],
   "elected_next_deed": {
-    "id": "FU.PORTABLE_FIRSTUSE.HUMAN_ACCESSIBILITY_AND_SECOND_OWNED_HOST_R4",
+    "id": "FU.PORTABLE_FIRSTUSE.SECOND_OWNED_HOST_AND_HUMAN_ACCESSIBILITY_R5",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Conduct real human keyboard/screen-reader first-use; verify original work is not lost during keep/replace, and run signed exact-source export/import on a second independently controlled physical device. Receiver-origin acknowledgment still required for effectful IA.",
-    "wake_condition": "HUMAN_QUALIFIED_FIRST_USE_RESULT_OR_SECOND_OWNED_PHYSICAL_HOST_ACCEPTANCE",
+    "action": "Independently source-pin exact FU B7C4 HTML on a second user-controlled physical host, perform offline file navigation/export/import/clear with honest receiver-origin readproof, and conduct real keyboard/screen-reader first-use evaluation. No worker promotion without consent and CoGuardian gates.",
+    "wake_condition": "SECOND_OWNED_DEVICE_COLD_READPROOF_OR_REAL_HUMAN_ACCESSIBILITY_FEEDBACK",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
@@ -298,7 +317,8 @@
     "TWO_EDGE_PROFILES_SAME_X2_NE_INDEPENDENT_NODE",
     "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
     "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE",
-    "X2_LOCAL_FILE_FIXTURE_PASS_NE_UNMODIFIED_SOURCE_NATIVE_NAVIGATION"
+    "X2_LOCAL_FILE_FIXTURE_PASS_NE_UNMODIFIED_SOURCE_NATIVE_NAVIGATION",
+    "UNMODIFIED_FILE_ORIGIN_CDP_PASS_NE_HUMAN_OR_WORKID_RECEIVER_ACCEPTANCE"
   ],
   "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
 }
