@@ -197,9 +197,10 @@
       "independent_receiver": "NOT_ESTABLISHED",
       "merged_release": "NOT_ESTABLISHED",
       "cross_os_windows_smoke_checked": true,
-      "windows_checks_passed": 20
+      "windows_checks_passed": 20,
+      "historical_for_pre_escape_source": true
     },
-    "current_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+    "current_app_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
     "old_55_check_receipt_state": "HISTORICAL_PINNED_TO_FDA2_PRE_REPAIR__INDEPENDENT_55_REGRESSION_REPLAYED_ON_B7C4_CANDIDATE",
     "windows_edge_file_origin_smoke": {
       "status": "PASS_SOURCE_BOUND_WINDOWS_EDGE_FILE_ORIGIN_SMOKE",
@@ -235,22 +236,49 @@
       "QA_readme": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/README.md",
       "no_http_requests_observed": true,
       "live_runtime_unchanged": true,
-      "qualification": "Only X2 Windows host; not human usability, new independent physical host, external IA receiver acceptance, CoEx or release"
+      "qualification": "Only X2 Windows host; not human usability, new independent physical host, external IA receiver acceptance, CoEx or release",
+      "historical_for_pre_escape_source": true
     },
-    "active_source_pin": "b7c41c132db55f2d045a63286fd6633ea13c2cbd"
+    "active_source_pin": "0d911b97d625d0422f3a7552f4824eab27d79040",
+    "escape_keep_keyboard_repair": {
+      "status": "PASS_SCOPED_EDGE_UNMODIFIED_FILE_ORIGIN_REAL_ESCAPE_KEY_AND_TWO_PROFILE_REGRESSION",
+      "source_git_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
+      "source_sha256": "4410151be80427cab2491c3f49a2d5f801cacdf8f274fa95cd82b0a1e2802a1f",
+      "review_path": "examples/fu_portable_work_r0/qa/escape_keep_20261211/README.md",
+      "preimage_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "baseline_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_BASELINE_RECEIPT_R0.json",
+      "baseline_receipt_blob_sha1": "8e91cd34125426ea20c091d16635bdd580e800b0",
+      "baseline_passed": 27,
+      "baseline_total": 30,
+      "baseline_escape_failed": 3,
+      "candidate_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_CANDIDATE_RECEIPT_R0.json",
+      "candidate_receipt_blob_sha1": "3c121b1f666c1d446b7a6a7d5851c7d6d4062375",
+      "candidate_passed": 30,
+      "candidate_total": 30,
+      "regression_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_REGRESSION_R2.json",
+      "regression_receipt_blob_sha1": "ec9a518969943eb7f76b01196df8a86433bce533",
+      "regression_passed": 27,
+      "regression_total": 27,
+      "behavior": "Escape while replacement review is open follows existing Keep path: preserves pending edit, restores triggering button focus, announces Keep; Escape without pending replacement is inert.",
+      "origin": "X2 Windows Edge real file:// current source, actual CDP Escape key down/up; additional two-profile headless Edge regression",
+      "independent_physical_devices": 1,
+      "human_screen_reader_acceptance": "NOT_ESTABLISHED",
+      "model_or_receiver_effects": 0,
+      "public_release": "NOT_MERGED_OR_DEPLOYED"
+    }
   },
   "acceptance": [
     {
       "id": "F0",
       "test": "Open single local HTML with network disabled and no registration",
       "pass": "Useful first screen; no external request",
-      "observed_state": "B7C4_PATCHED_FIRST_USE_SOURCE_READABLE__EXPLICIT_KEEP_REPLACE_CHOICES__NO_HUMAN_UX_ACCEPTANCE"
+      "observed_state": "CURRENT_0D911_SOURCE_DIRECT_FILE_URL_KEYBOARD_ESCAPE_FIX_30_OF_30_WITH_REAL_CDP_KEYS__HUMAN_FIRST_USE_UNPROVEN"
     },
     {
       "id": "F1",
       "test": "Type work -> export JSON -> clear",
       "pass": "Portable complete data and visible local-only clear semantics",
-      "observed_state": "B7C4_SOURCE_30_REPLACEMENT_TESTS_AND_55_PORTABILITY_REGRESSION_PASS__ORIGINAL_BYTES_RETAINED__REMOTE_DELETE_UNPROVEN"
+      "observed_state": "CURRENT_0D911_SOURCE_ESCAPE_TO_KEEP_UNSAVED_EDIT__27_OF_27_EXPORT_IMPORT_HOSTILE_REGRESSION_PASS__REMOTE_ERASURE_UNPROVEN"
     },
     {
       "id": "F2",
@@ -290,10 +318,10 @@
     }
   ],
   "elected_next_deed": {
-    "id": "FU.PORTABLE_FIRSTUSE.SECOND_OWNED_HOST_AND_HUMAN_ACCESSIBILITY_R5",
+    "id": "FU.PORTABLE_FIRSTUSE.HUMAN_DISCOVERABILITY_AND_SECOND_DEVICE_R6",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Independently source-pin exact FU B7C4 HTML on a second user-controlled physical host, perform offline file navigation/export/import/clear with honest receiver-origin readproof, and conduct real keyboard/screen-reader first-use evaluation. No worker promotion without consent and CoGuardian gates.",
-    "wake_condition": "SECOND_OWNED_DEVICE_COLD_READPROOF_OR_REAL_HUMAN_ACCESSIBILITY_FEEDBACK",
+    "action": "Test actual human keyboard/screen-reader discoverability of Keep, Escape, export and local clear; verify exact current 0D911 source on second independent owned device; do not infer model/work receiver acceptance or deployment.",
+    "wake_condition": "HUMAN_ACCESSIBILITY_FEEDBACK_OR_SECOND_PHYSICAL_HOST_COLD_READPROOF",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
@@ -318,7 +346,8 @@
     "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
     "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE",
     "X2_LOCAL_FILE_FIXTURE_PASS_NE_UNMODIFIED_SOURCE_NATIVE_NAVIGATION",
-    "UNMODIFIED_FILE_ORIGIN_CDP_PASS_NE_HUMAN_OR_WORKID_RECEIVER_ACCEPTANCE"
+    "UNMODIFIED_FILE_ORIGIN_CDP_PASS_NE_HUMAN_OR_WORKID_RECEIVER_ACCEPTANCE",
+    "ESCAPE_CDP_PASS_NE_HUMAN_SCREENREADER_UX_ACCEPTANCE"
   ],
   "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
 }
