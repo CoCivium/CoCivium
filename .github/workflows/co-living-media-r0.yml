@@ -53,7 +53,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Verify source-backed browser view and pinned public donors
         run: python3 -B examples/colensmedia/build.py --check --check-donors
       - name: Check CoVisual source-to-CoLens one-object bridge
