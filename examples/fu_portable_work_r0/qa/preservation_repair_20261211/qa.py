@@ -2,7 +2,7 @@ import hashlib, json, pathlib, tempfile, os
 from playwright.sync_api import sync_playwright
 
 HERE=pathlib.Path(__file__).resolve().parent
-raw=(HERE/'examples/fu_portable_work_r0/index.html').read_bytes()
+raw=(HERE.parents[1]/'index.html').read_bytes()
 if hashlib.sha256(raw).hexdigest()!='ae43be4280f5417450289c73f5fef69e7102c79cafdde20faf8d6e6833780c3a':
     raise SystemExit('source mismatch')
 
