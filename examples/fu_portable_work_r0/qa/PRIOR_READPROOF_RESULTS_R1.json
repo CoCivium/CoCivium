@@ -1,0 +1,31 @@
+{
+  "schema": "CoCivium.FU.PriorReadproofReview.R1",
+  "base_commit": "3b2288501d98bb5951f738feabbfc347d1a01db3",
+  "original_review_commit": "fcb69a2c32f44724516f8c74cda7eb6ce7924dc5",
+  "reader_git_blob_unchanged": "4917be280a2fbff15a7c6058770174d0b0ed4bcd",
+  "reader_source_sha256": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+  "candidate_reader_sha256": "e8b8bf64be1a3df098f3864524e76042d9e3dcf0faeb277cda54ba0a25fe1e38",
+  "baseline_counterexample": {
+    "two_prior_semantic_hashes": [
+      "0e8798d83e76f11526bee4b90e6a635be3e93a8844dfacf98832e5815f444087",
+      "0ba4492078b87dd6ab58beade0727059f0fc4ee1f80b1f6cdb59e34e2acfcd7f"
+    ],
+    "observations_identical": true,
+    "comparison": "NEWER_CLAIM_REVIEW_REQUIRED",
+    "meaning": "Missing predecessor evidence, not incorrect comparison or authority escalation"
+  },
+  "regression_methods": 8,
+  "incumbent_predicates": 24,
+  "modes": [
+    "normal",
+    "optimized"
+  ],
+  "repeated_modes_not_independent_replications": true,
+  "dropped_overlap": "The incumbent HTML changed during review to compose exit closure/import ordering. Our earlier parallel HTML proposal was not published or applied. This change preserves the new incumbent HTML and all its receipts.",
+  "known_pin_gate": "Existing exit_closure_r0.cjs pins the old cold-reader hash and must HOLD on this candidate. Its owner must requalify and update that pin with fresh browser evidence before integration; this PR does not relabel old browser results.",
+  "authority": "NONE",
+  "receiver_ack": false,
+  "runtime_deployment": false,
+  "source_authentication": false,
+  "independent_host_acceptance": false
+}
