@@ -35,3 +35,16 @@ Each session that uses CoBreath may add one line to "Lessons" below (dated, sign
 - Leftovers belong to their owner: a breath check reports other sessions' worktrees and PRs; it does not clean them up.
 - Create folders before writing, and run scripts from files rather than inline commands: still the two most common mechanical failures.
 - A "failing" scheduled task may be a disabled legacy task with a stale code: check its state and last run before alarming anyone.
+
+## Archive-safe signal
+People running many manual sessions need to know which ones they can close or archive without losing anything.
+At the end of every breath, a session states one line in plain words:
+- **ARCHIVE-SAFE: yes** - everything it knows is on file (handoff, receipts, repos); nothing depends on this session staying open.
+- **ARCHIVE-SAFE: not yet, because ...** - name the one thing that still lives only here, and fix it if possible.
+Typical blockers: reminders that deliver back into this session, unpushed branches, drafts only described in chat, decisions not yet written down.
+A session that cannot reach archive-safe should say what would get it there.
+
+## Vendor-neutral wake-ups
+Wake conditions (reminders, follow-ups, deadlines) live on the steward's own machine (for example Windows Task Scheduler or cron), not in one AI vendor's scheduler.
+The local wake-up writes a short plain-text note the human sees (desktop note, notification) and names the file any AI session should read next.
+Vendor schedulers may be used as an optional extra, never as the only record. This keeps momentum portable: any vendor's session, or none, can pick up from the note.
