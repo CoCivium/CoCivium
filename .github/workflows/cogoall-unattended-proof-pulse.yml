@@ -195,7 +195,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 90
           name: cogoall-proof-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             proof-receipt.json
@@ -216,7 +215,7 @@ jobs:
             rebound-report.json
             schedule-audit.json
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
       - name: Fail closed when source tests failed
         if: steps.tests.outcome != 'success'
         run: exit 1
@@ -275,11 +274,10 @@ jobs:
       - name: Upload independently generated CI-scoped readback
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 90
           name: cogoall-pulse-readback-${{ github.run_id }}-${{ github.run_attempt }}
           path: out/cogoall/pulse-receiver/
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
   seed24h-qualification:
     # Reuse the existing hourly pulse. This observes historical source bytes,
@@ -347,10 +345,9 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          retention-days: 90
           name: copre-seed24h-recheck-${{ github.run_id }}-a${{ github.run_attempt }}
           path: |
             out/copre-seed24h/current.json
             out/copre-seed24h/prior/copre-seed24h-observation.json
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 90
