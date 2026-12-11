@@ -78,7 +78,7 @@ footer{color:#b6cbc4;padding-bottom:3rem}
 <div id="replace-review" hidden role="group" aria-labelledby="replace-title" aria-describedby="replace-detail" class="status">
 <h2 id="replace-title">Keep or replace this work?</h2>
 <p id="replace-detail"></p>
-<p class="quiet">Keep this work if you want to export or finish editing before replacing it. Nothing has been replaced yet.</p>
+<p class="quiet">Keep this work if you want to export or finish editing before replacing it. Press Escape to keep your current work. Nothing has been replaced yet.</p>
 <div class="controls"><button id="keep-work" type="button">Keep current work</button><button id="replace-work" type="button" class="danger">Replace work</button></div>
 </div>
 <h2>Current local projection</h2>
@@ -171,6 +171,12 @@ footer{color:#b6cbc4;padding-bottom:3rem}
     if(!pendingReplacement)return;
     const origin=pendingReplacement.origin;
     beginIntent();say("Current work kept. No replacement made.");origin.focus();
+  });
+  // Escape is a reversible Keep action when a replacement decision is open.
+  document.addEventListener("keydown",function(event){
+    if(event.key!=="Escape" || review.hidden || !pendingReplacement)return;
+    event.preventDefault();
+    keepButton.click();
   });
   replaceButton.addEventListener("click",()=>{
     const p=pendingReplacement;
