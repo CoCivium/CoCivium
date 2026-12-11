@@ -165,7 +165,8 @@
       "review_path": "examples/fu_portable_work_r0/qa/cross_environment_20261211/README.md",
       "receiver_origin_acceptance": "NOT_ESTABLISHED",
       "human_ux_acceptance": "NOT_ESTABLISHED",
-      "independent_user_controlled_physical_host": "NOT_ESTABLISHED"
+      "independent_user_controlled_physical_host": "NOT_ESTABLISHED",
+      "historical_for_prior_source": true
     },
     "keyboard_smoke": {
       "result": "10_OF_10_AUTOMATED_LINUX_CHROMIUM_PASS",
@@ -173,32 +174,56 @@
       "focus_order": "name,goal,context,source,next,prepare,example,export,import,forget,output",
       "viewport": "390px",
       "human_accessibility": "NOT_ESTABLISHED"
-    }
+    },
+    "human_work_preservation_repair": {
+      "status": "PASS_SCOPED_PATCHED_CHROMIUM_QA__PUBLIC_REVIEW_BRANCH_ONLY",
+      "source_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "source_sha256": "ae43be4280f5417450289c73f5fef69e7102c79cafdde20faf8d6e6833780c3a",
+      "source_size": 19938,
+      "review_receipt_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/FU_REPAIR_BROWSER_RECEIPT_R1.json",
+      "review_receipt_blob_sha1": "7ea1531f4e01a44855ea86a4263d14b62dc954cc",
+      "patch_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/repair.patch",
+      "patch_sha256": "b1993dfc8204f44ea8cfe0a68cab90dacdf82adc4a48c5e94b9689419e6d7db3",
+      "checks": {
+        "replacement_and_clock": 30,
+        "older_import_security_and_portability": 55,
+        "total": 85,
+        "passed": 85
+      },
+      "scope": "Same cloud Linux container, synthetic data, two overlapping automated test families; not independent human or physical-device acceptance",
+      "implementation": "Explicit Keep current work / Replace work review when populated draft would be lost. Same WorkID older and conflicting creation/timestamp is warned but can be deliberately chosen. Fresh first creation samples one wall clock instant.",
+      "external_effects": 0,
+      "human_first_use": "NOT_ESTABLISHED",
+      "independent_receiver": "NOT_ESTABLISHED",
+      "merged_release": "NOT_ESTABLISHED"
+    },
+    "current_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+    "old_55_check_receipt_state": "HISTORICAL_PINNED_TO_FDA2_PRE_REPAIR__INDEPENDENT_55_REGRESSION_REPLAYED_ON_B7C4_CANDIDATE"
   },
   "acceptance": [
     {
       "id": "F0",
       "test": "Open single local HTML with network disabled and no registration",
       "pass": "Useful first screen; no external request",
-      "observed_state": "CLOUD_LINUX_HEADLESS_SOURCE_UI_LOADED_USING_SET_CONTENT__FILE_NAVIGATION_BLOCKED__HUMAN_PENDING"
+      "observed_state": "B7C4_PATCHED_FIRST_USE_SOURCE_READABLE__EXPLICIT_KEEP_REPLACE_CHOICES__NO_HUMAN_UX_ACCEPTANCE"
     },
     {
       "id": "F1",
       "test": "Type work -> export JSON -> clear",
       "pass": "Portable complete data and visible local-only clear semantics",
-      "observed_state": "SOURCE_PINNED_CLOUD_CHROMIUM_EXPORT_CLEAR_AND_ORIGINAL_BYTE_FIDELITY_PASS__REMOTE_DELETION_UNPROVEN"
+      "observed_state": "B7C4_SOURCE_30_REPLACEMENT_TESTS_AND_55_PORTABILITY_REGRESSION_PASS__ORIGINAL_BYTES_RETAINED__REMOTE_DELETE_UNPROVEN"
     },
     {
       "id": "F2",
       "test": "Import export in a different browser/device offline",
       "pass": "Exact core field preservation, safe rendering and no identity tracking",
-      "observed_state": "SOURCE_PINNED_CLOUD_CHROMIUM_IMPORT_REEXPORT_TWO_CONTEXTS_PASS__SECOND_USER_CONTROLLED_HOST_UNPROVEN"
+      "observed_state": "B7C4_PATCHED_BROWSER_OLDER_SAMEID_REVISION_REVIEW_ACCEPT_OR_KEEP__SECOND_USER_CONTROLLED_HOST_PENDING"
     },
     {
       "id": "F3",
       "test": "Import malformed, oversized, foreign and forged ACK/authority file",
       "pass": "All rejected, original data not clobbered",
-      "observed_state": "55_CROSS_ENVIRONMENT_CHROMIUM_CHECKS_PASS__AUTHORITY_ACK_CONSENT_AND_MALFORMED_IMPORT_FAIL_CLOSED__SECURITY_REVIEW_PENDING"
+      "observed_state": "B7C4_PATCHED_BROWSER_55_NEGATIVE_IMPORT_AND_SCHEMA_REGRESSION_CHECKS_PASS__SECURITY_REVIEW_PENDING"
     },
     {
       "id": "F4",
@@ -226,10 +251,10 @@
     }
   ],
   "elected_next_deed": {
-    "id": "FU.PORTABLE_FIRSTUSE.SECOND_OWNED_HOST_AND_HUMAN_UX_R2",
+    "id": "FU.PORTABLE_FIRSTUSE.REVIEW_B7C4_HUMAN_RETENTION_AND_INDEPENDENT_DEVICE_R3",
     "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
-    "action": "Verify exact FU app Git blob on a second user-controlled physical device and run offline file opening/export/import/revoke plus keyboard/screen-reader first use; collect independent receiver-origin proof. Do not silently deploy or expand authority.",
-    "wake_condition": "SECOND_USER_CONTROLLED_PHYSICAL_HOST_SOURCE_READPROOF_OR_HUMAN_ACCESSIBILITY_FINDING",
+    "action": "Independently verify current B7C4 FU source and test on a second user-controlled physical device; conduct keyboard/screen-reader first use and source/consent review before any merge, deploy or actual IA receiver authority.",
+    "wake_condition": "SECOND_OWNED_PHYSICAL_HOST_B7C4_EXACT_SOURCE_READPROOF_OR_HUMAN_FIRST_USE_RESULT",
     "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
     "RickAction": "NONE"
   },
@@ -251,7 +276,8 @@
     "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION",
     "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF",
     "TWO_EDGE_PROFILES_SAME_X2_NE_INDEPENDENT_NODE",
-    "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE"
+    "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
+    "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE"
   ],
   "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
 }
