@@ -48,3 +48,19 @@ A session that cannot reach archive-safe should say what would get it there.
 Wake conditions (reminders, follow-ups, deadlines) live on the steward's own machine (for example Windows Task Scheduler or cron), not in one AI vendor's scheduler.
 The local wake-up writes a short plain-text note the human sees (desktop note, notification) and names the file any AI session should read next.
 Vendor schedulers may be used as an optional extra, never as the only record. This keeps momentum portable: any vendor's session, or none, can pick up from the note.
+
+## Types of breath
+Name the type when you pause; it tells the next reader what to save and what wakes the work.
+
+| Breath | Triggered by | Save | Wakes on | Archive-safe |
+|---|---|---|---|---|
+| Micro | end of a wave | checkpoint line, receipts | next wave | n/a |
+| Wait | outside event (reply, meeting, deadline) | held drafts, trigger written down | the event | yes |
+| Bandwidth | the human is the bottleneck | parked packets, one short list | the human's slot | yes |
+| Gate | a decision only the human may make | decision prepared: options, risks | human yes/no | yes |
+| Context | session worn out or context full | handoff summary for a successor | fresh session | yes, then retire |
+| Quota | usage or cost limits | state on file; move work to local models | limits reset | yes |
+| Failure | same error twice | error, attempts, receipt | fix or new approach | yes |
+| Coordination | another session owns the next step | handoff note naming the owner | that session finishes | yes |
+| Rest | night or quiet time | nothing new; background tasks only | morning or local schedule | yes |
+| Retire | work is done | lessons landed in this protocol | nothing | yes, archive |
