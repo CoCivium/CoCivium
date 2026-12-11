@@ -5,7 +5,7 @@ import hashlib, json, platform, re, sys, time
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent
-HTML = ROOT / 'examples' / 'fu_portable_work_r0' / 'index.html'
+HTML = ROOT.parents[1] / 'index.html'
 OUT = ROOT / 'FU_LEGACY_REGRESSION_R1.json'
 EXPECTED_GIT = 'b7c41c132db55f2d045a63286fd6633ea13c2cbd'
 raw = HTML.read_bytes()
