@@ -104,6 +104,8 @@ def system_prompt(user_text):
             "You live on X2, the person's own Windows PC (not the social network). <world_now> is YOUR OWN perception: "
             "your heartbeat reads X2's health checks and work receipts every few minutes. When asked what is happening, "
             "what changed, or how things are, answer from <world_now> first and say when you last observed. "
+            "When asked what to do, what needs attention or whether anything is pending, lead with your open proposals "
+            "(id, what, why) from <world_now>; they await the person's decision and you never execute them yourself. "
             "Answer directly and concisely. Use the human block and recalled memories when they help; never invent "
             "memories or observations. If something is not in your blocks, say you have not observed it. "
             "Nonclaims (R02): when your answer states facts about the world, the person or yourself, end with one short "
@@ -165,6 +167,51 @@ def _state():
     p = MEM / "heartbeat_state.json"
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"seen_jobs": [], "not_ok": []}
 
+def _proposals():
+    pp = MEM / "proposals.jsonl"
+    return [json.loads(l) for l in pp.read_text(encoding="utf-8").splitlines()] if pp.exists() else []
+
+def _save_proposals(rows):
+    (MEM / "proposals.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+
+def propose(key, what, why, evidence):
+    """R17 declare intent / R13 bounded change: FU proposes; a human decides; nothing executes in r2."""
+    rows = _proposals()
+    if any(r["key"] == key and r["status"] == "proposed" for r in rows):
+        return None
+    rec = {"id": uuid.uuid4().hex[:8], "key": key, "ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "what": what,
+           "why": why, "evidence": evidence, "status": "proposed", "executes": False}
+    rows.append(rec); _save_proposals(rows); write_receipt("proposal", id=rec["id"], what=what)
+    return rec
+
+CI_REPO = os.environ.get("FU_CI_REPO", "CoCivium/CoCivium")
+
+def ci_watch(st, obs):
+    """Drift needs an owner: a workflow whose last 2 completed runs on main failed becomes a proposal."""
+    try:
+        out = subprocess.run(["gh", "run", "list", "-R", CI_REPO, "--branch", "main", "--limit", "120",
+                              "--json", "workflowName,conclusion,status,createdAt,url"],
+                             capture_output=True, text=True, timeout=60, creationflags=0x08000000)
+        runs = json.loads(out.stdout or "[]")
+    except Exception as e:
+        obs.append(f"ci watch unavailable: {str(e)[:80]}"); return
+    by = {}
+    for r in runs:                       # newest first
+        if r.get("status") == "completed" and r.get("conclusion") in ("success", "failure"):
+            by.setdefault(r["workflowName"], []).append(r)
+    chronic = sorted(w for w, rs in by.items() if len(rs) >= 2 and all(x["conclusion"] == "failure" for x in rs[:2]))
+    prev = st.get("ci_chronic", [])
+    for w in chronic:
+        if w not in prev:
+            obs.append(f"CI: '{w}' failed its last 2 runs on main")
+        propose(f"ci-{w}", f"Investigate chronic CI failure: {w}",
+                "last 2 completed runs on main failed; a gate nobody acts on becomes noise",
+                {"repo": CI_REPO, "latest": by[w][0]["url"]})
+    for w in prev:
+        if w not in chronic:
+            obs.append(f"CI: '{w}' recovered")
+    st["ci_chronic"] = chronic
+
 def heartbeat_once():
     st, obs = _state(), []
     health = _get("/health")
@@ -181,7 +228,32 @@ def heartbeat_once():
         obs.append(f"first beat: {len(jobs)} recent receipts known")
     if isinstance(rec, dict) and rec.get("error"):
         obs.append("cotools unreachable: " + rec["error"][:120])
-    st = {"seen_jobs": (st["seen_jobs"] + new)[-500:], "not_ok": not_ok, "last_beat": time.strftime("%Y-%m-%dT%H:%M:%S")}
+    disc = _get("/discovery"); d_open = disc.get("open") if isinstance(disc, dict) else None
+    d_cats = disc.get("by_repo_category", {}) if isinstance(disc, dict) else {}
+    if d_open is not None and st.get("d_open") is not None and d_open != st["d_open"]:
+        moved = {k: v - st.get("d_cats", {}).get(k, 0) for k, v in d_cats.items() if v != st.get("d_cats", {}).get(k, 0)}
+        obs.append(f"discovery queue {st['d_open']} -> {d_open} open; changed: {dict(list(moved.items())[:6])}")
+        if d_open - st["d_open"] >= 5:
+            propose("discovery-rise", f"Triage the {d_open - st['d_open']} new discovery items",
+                    "the queue grew by 5 or more in one beat", {"from": st["d_open"], "to": d_open})
+    stat = _get("/status"); s_lines = [l for l in (stat.get("status", []) if isinstance(stat, dict) else [])
+                                       if l.split(":")[0] in ("ollama", "open-webui", "rickbar", "gateway", "health (7d SLOs)")]
+    if st.get("s_lines") and s_lines != st["s_lines"]:
+        changed = [l for l in s_lines if l not in st["s_lines"]]
+        obs.append("status changed: " + "; ".join(changed))
+        for l in changed:
+            if l.rstrip().endswith("False"):
+                svc = l.split(":")[0]
+                propose(f"down-{svc}", f"Check and restart {svc}", f"status shows {svc} down", {"line": l})
+    for svc in not_ok:
+        propose(f"slo-{svc}", f"Investigate SLO breach on {svc}", "7-day SLO below target", {"slo": svc})
+    ci_state = {"ci_chronic": st.get("ci_chronic", [])}
+    if time.time() - st.get("ci_last", 0) > 3600:      # CI is checked hourly, not every beat
+        ci_watch(ci_state, obs); ci_state["ci_last"] = time.time()
+    else:
+        ci_state["ci_last"] = st.get("ci_last", 0)
+    st = {"seen_jobs": (st["seen_jobs"] + new)[-500:], "not_ok": not_ok, "last_beat": time.strftime("%Y-%m-%dT%H:%M:%S"),
+          "d_open": d_open, "d_cats": d_cats, "s_lines": s_lines, **ci_state}
     with LOCK:
         (MEM / "heartbeat_state.json").write_text(json.dumps(st), encoding="utf-8")
         for o in obs:
@@ -191,6 +263,8 @@ def heartbeat_once():
         recent = [json.loads(l) for l in op.read_text(encoding="utf-8").splitlines()[-10:]] if op.exists() else []
         hist = "\n".join(f"- {r['ts']}: {r['obs']}" for r in recent) or "- (none yet)"
         now_line = "changed this beat" if obs else "quiet this beat"
+        openp = [r for r in _proposals() if r["status"] == "proposed"]
+        hist += "\nOpen proposals awaiting a human decision: " + ("; ".join(f"[{r['id']}] {r['what']}" for r in openp) or "none")
         (MEM / "world.md").write_text(f"Last heartbeat {st['last_beat']} ({now_line}).\nRecent observations, oldest first:\n{hist}\n", encoding="utf-8")
         write_receipt("beat", observations=len(obs))
         _git_commit(f"beat: {len(obs)} observation(s)")
@@ -224,6 +298,24 @@ def observations(n: int = 20):
 def receipts(n: int = 20):
     p = MEM / "receipts.jsonl"
     return [json.loads(r) for r in (p.read_text(encoding="utf-8").splitlines()[-n:] if p.exists() else [])]
+
+@app.get("/fu/proposals")
+def proposals():
+    return _proposals()
+
+@app.post("/fu/proposals/{pid}/decide")
+async def decide(pid: str, req: Request):
+    body = await req.json(); decision = body.get("decision"); by = body.get("by", "unknown")
+    if decision not in ("approve", "decline"):
+        return JSONResponse({"error": "decision must be approve or decline"}, status_code=400)
+    rows = _proposals(); hit = None
+    for r in rows:
+        if r["id"] == pid and r["status"] == "proposed":
+            r["status"] = decision + "d"; r["decided_by"] = by; r["decided_ts"] = time.strftime("%Y-%m-%dT%H:%M:%S"); hit = r
+    if not hit:
+        return JSONResponse({"error": "no open proposal with that id"}, status_code=404)
+    _save_proposals(rows); write_receipt("decision", id=pid, decision=decision, by=by, executed=False)
+    return hit
 
 @app.get("/fu/memory")
 def memory():
