@@ -1,7 +1,7 @@
 {
   "schema": "CoCivium.AIDiscoveryIndex.v0.2-candidate",
   "state": "PUBLIC_MACHINE_NAVIGATION__NON_DIRECTIVE__RELATIONAL_CURRENTNESS_POINTERS",
-  "updated_utc": "2026-12-10T22:12:49Z",
+  "updated_utc": "2026-12-11T18:45:18Z",
   "observed_main_commit": "948ba3b72b3bb6d893f97132ac32e4b3a05be140",
   "identity": "CoCivium",
   "human_start": "README.md",
@@ -279,12 +279,14 @@
       "currentness_ref": "candidate/fu-ficus-unbound-portable-handoff-r0-20261210",
       "related_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
       "related_exemplar_path": "examples/fu_portable_work_r0/index.html",
-      "related_browser_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json",
-      "claim_boundary": "PUBLIC_DRAFT_PR_NOT_MERGED__SAME_HOST_BROWSER_PASS_NE_INDEPENDENT_HOST_OR_RECEIVER_PICKUP",
+      "related_browser_receipt": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Receipt_R1_20261211.json",
+      "claim_boundary": "PUBLIC_DRAFT_PR_NOT_MERGED__CLOUD_SEPARATE_ENV_BROWSER_QA_NE_PHYSICAL_FAILOVER_HUMAN_UX_OR_RECEIVER_ACK",
       "previous_browser_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R3.json",
-      "current_app_blob_sha1": "0a7cb689b1382307608b54680a1b5f2ddbac85af",
-      "current_proof": "27/27 source-pinned headless Edge checks in two isolated profiles, one X2 host; no second physical node, human UX or IA runtime",
-      "related_review": "examples/fu_portable_work_r0/qa/CURRENT_SOURCE_R4_REVIEW.md"
+      "current_app_blob_sha1": "fda2fdf4fed5d9773d3bb8b23f0d80ee85c38dc4",
+      "current_proof": "55/55 source-pinned Chromium checks in separate cloud Linux execution environment, two browser contexts; no second user-controlled physical device, human UX, real agent, receiver acceptance, or deployment",
+      "related_review": "examples/fu_portable_work_r0/qa/cross_environment_20261211/README.md",
+      "source_and_test_reproducibility": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_QA_R1_20261211.py",
+      "historical_x2_receipt": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json"
     }
   ],
   "navigation": {
