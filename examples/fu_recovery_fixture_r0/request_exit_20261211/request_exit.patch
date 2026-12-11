@@ -1,0 +1,83 @@
+--- a/fu/fu_kernel.py
++++ b/fu/fu_kernel.py
+@@ -233,31 +233,71 @@
+ @app.post("/v1/chat/completions")
+ async def chat(req: Request):
+     body = await req.json()
++    if type(body) is not dict:
++        return JSONResponse({"error": {"message": "Expected request object."}}, status_code=400)
++    memory_free = body.get("fu_retention") == "NONE"
++    if "fu_retention" in body and not memory_free:
++        return JSONResponse({"error": {"message": "Unsupported fu_retention. Omit for legacy behavior or use NONE."}}, status_code=400)
++    if memory_free:
++        supplied = body.get("messages")
++        if (type(supplied) is not list or not 1 <= len(supplied) <= 12
++                or any(type(m) is not dict or m.get("role") not in ("user", "assistant")
++                       or type(m.get("content")) is not str for m in supplied)
++                or supplied[-1]["role"] != "user"
++                or not supplied[-1]["content"].strip()
++                or ("stream" in body and type(body["stream"]) is not bool)):
++            return JSONResponse({"error": {"message": "Memory-free requests need 1-12 text user/assistant messages, ending in a nonempty user message."}}, status_code=400)
++        try:
++            total = sum(len(m["content"].encode("utf-8")) for m in supplied)
++        except UnicodeError:
++            return JSONResponse({"error": {"message": "Invalid text encoding."}}, status_code=400)
++        if total > 16000:
++            return JSONResponse({"error": {"message": "Memory-free request exceeds 16000 UTF-8 bytes."}}, status_code=400)
+     msgs = [m for m in body.get("messages", []) if m.get("role") in ("user", "assistant")]
+     user_text = next((m["content"] for m in reversed(msgs) if m["role"] == "user"), "")
+     if isinstance(user_text, list):
+         user_text = " ".join(p.get("text", "") for p in user_text if isinstance(p, dict))
+-    convo = [{"role": "system", "content": system_prompt(user_text)}] + [
++    prompt = ("Answer from the supplied messages only. No FU memory was loaded for this request. "
++              "Distinguish claims from verified evidence. This request grants no effect authority. "
++              "Do not claim that the inference backend retains nothing."
++              if memory_free else system_prompt(user_text))
++    convo = [{"role": "system", "content": prompt}] + [
+         {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
+     reply = ollama_chat(CHAT_MODEL, convo)
+-    log_turn("user", user_text); log_turn("assistant", reply)
+-    import hashlib
+-    write_receipt("reply", model=CHAT_MODEL, q_sha=hashlib.sha256(user_text.encode()).hexdigest()[:16],
+-                  a_sha=hashlib.sha256(reply.encode()).hexdigest()[:16],
+-                  world_seen=_read("world.md", "").split("\n", 1)[0], nonclaims="Not claimed:" in reply)
+-    threading.Thread(target=learn, args=(user_text, reply), daemon=True).start()
++    extra = {}
++    if memory_free:
++        import hashlib
++        encoded = json.dumps(convo, ensure_ascii=True, sort_keys=True, separators=(",", ":")).encode("ascii")
++        extra["fu_receipt"] = {
++            "schema": "CoCivium.FU.RequestObservation.R0",
++            "state": "RESPONSE_ONLY_NOT_PERSISTED_BY_THIS_ROUTE",
++            "model": CHAT_MODEL,
++            "prompt_projection_sha256": hashlib.sha256(encoded).hexdigest(),
++            "response_sha256": hashlib.sha256(reply.encode("utf-8")).hexdigest(),
++            "fu_memory": "NOT_READ_OR_WRITTEN_BY_THIS_ROUTE",
++            "backend_retention": "UNKNOWN",
++            "authority": "NONE",
++            "receiver_ack": False
++        }
++    else:
++        log_turn("user", user_text); log_turn("assistant", reply)
++        import hashlib
++        write_receipt("reply", model=CHAT_MODEL, q_sha=hashlib.sha256(user_text.encode()).hexdigest()[:16],
++                      a_sha=hashlib.sha256(reply.encode()).hexdigest()[:16],
++                      world_seen=_read("world.md", "").split("\n", 1)[0], nonclaims="Not claimed:" in reply)
++        threading.Thread(target=learn, args=(user_text, reply), daemon=True).start()
+     cid, now = "chatcmpl-" + uuid.uuid4().hex[:16], int(time.time())
+     if body.get("stream"):
+         def sse():
+             yield "data: " + json.dumps({"id": cid, "object": "chat.completion.chunk", "created": now, "model": "fu",
+                 "choices": [{"index": 0, "delta": {"role": "assistant", "content": reply}, "finish_reason": None}]}) + "\n\n"
+             yield "data: " + json.dumps({"id": cid, "object": "chat.completion.chunk", "created": now, "model": "fu",
+-                "choices": [{"index": 0, "delta": {}, "finish_reason": "stop"}]}) + "\n\n"
++                "choices": [{"index": 0, "delta": {}, "finish_reason": "stop"}], **extra}) + "\n\n"
+             yield "data: [DONE]\n\n"
+         return StreamingResponse(sse(), media_type="text/event-stream")
+     return JSONResponse({"id": cid, "object": "chat.completion", "created": now, "model": "fu",
+         "choices": [{"index": 0, "message": {"role": "assistant", "content": reply}, "finish_reason": "stop"}],
+-        "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}})
++        "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}, **extra})
+ 
+ if __name__ == "__main__":
+     import uvicorn
