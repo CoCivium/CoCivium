@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'examples/fu_portable_work_r0/guest_service*.py'
+      - 'examples/fu_portable_work_r0/qa/static_guest_browser_r0.cjs'
       - 'examples/fu_portable_work_r0/qa/comystery_source_review_r0.py'
       - 'examples/fu_portable_work_r0/index.html'
       - 'examples/fu_portable_work_r0/work*.py'
@@ -19,7 +20,7 @@ permissions:
 jobs:
   guest-http:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,3 +40,13 @@ jobs:
       - name: Complete pinned portable CoMystery source review
         run: |
           "$RUNNER_TEMP/fu-guest/bin/python" -I -B examples/fu_portable_work_r0/qa/comystery_source_review_r0.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Cold Chromium portability of exact CoAcademy static candidate
+        run: |
+          set -e
+          export FU_CHROME="$(command -v google-chrome || command -v google-chrome-stable)"
+          test -x "$FU_CHROME"
+          npm install --prefix "$RUNNER_TEMP/fu-browser" --no-save --package-lock=false --ignore-scripts --no-audit --no-fund playwright-core@1.56.0
+          NODE_PATH="$RUNNER_TEMP/fu-browser/node_modules" node examples/fu_portable_work_r0/qa/static_guest_browser_r0.cjs
