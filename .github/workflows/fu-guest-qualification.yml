@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'examples/fu_portable_work_r0/guest_service*.py'
+      - 'examples/fu_portable_work_r0/qa/comystery_source_review_r0.py'
       - 'examples/fu_portable_work_r0/index.html'
       - 'examples/fu_portable_work_r0/work*.py'
       - 'examples/fu_portable_work_r0/work.json'
@@ -35,3 +36,6 @@ jobs:
       - name: Exercise exact checkout inputs and real loopback HTTP
         run: |
           "$RUNNER_TEMP/fu-guest/bin/python" -I -B examples/fu_portable_work_r0/guest_service_qa_r0.py --http-only --checkout-inputs
+      - name: Complete pinned portable CoMystery source review
+        run: |
+          "$RUNNER_TEMP/fu-guest/bin/python" -I -B examples/fu_portable_work_r0/qa/comystery_source_review_r0.py
