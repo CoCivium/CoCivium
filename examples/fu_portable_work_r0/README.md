@@ -34,3 +34,30 @@ Open [index.html](index.html) in a modern desktop/mobile browser after saving it
 ## Current review delta: exact exit and import ordering
 
 The [exit-closure composition](qa/EXIT_CLOSURE_R0.md) adds exact unchanged-import export, an explicit original-import copy, strict shared reader validation and late-import fencing. Recorded 36/36 synthetic browser/cold-reader checks. This extends the existing field-fidelity repair. Prior R3/R4 receipts remain historical. Draft review only; independent host and human acceptance remain open.
+
+## Public-source integration review map (2026-12-12)
+
+The static first-use page above is still a browser-only prototype. This draft now also contains executable research adapters and qualification harnesses for the existing local-first FU kernel. These are separate proof scopes, not a second resident service or an implemented combined runtime. See [public-first policy #566](https://github.com/CoCivium/CoCivium/pull/566), the [incumbent kernel](../../fu/README.md), and [integration owner #541](https://github.com/CoCivium/CoCivium/issues/541).
+
+| Review surface | Recorded result and scope |
+| --- | --- |
+| [Public work view](work_view.py), [front door](work_frontdoor.py), [bootstrap](public_work_bootstrap.py) | 17/17 isolated HTTP checks; public-only projection, no inherited authority. |
+| [Exact public fixture](work.json), [cold reader](cold_reader.py) | Fixture source restored to the public draft; exact identities and public-only reproduction recorded in [#544](https://github.com/CoCivium/CoCivium/pull/544#issuecomment-7656841196). |
+| [Selective import](selective_import.py) | 28/28 synthetic/public-source preview checks; caller-supplied consent and identity are not authentication, storage, sharing or revocation. |
+| [Startup transition harness](qa/public_startup_transition_r0.py) and [receipt](qa/public-startup-transition-8efb9694bbf216c4.json) | 46/46 recorded predicates; four disposable loopback child processes, exact predecessor rollback; explicit startup hook, not production main or heartbeat. |
+| [Lifecycle gate reference](lifecycle_gate_r0.py) and [receipt](qa/drain-reference-a69ad8baf26a0440.json) | 26/26 recorded predicates; demonstrates loss of unfinished fictional daemon work and cooperative drain behavior. Quiescence is not durable checkpoint or successor authority. |
+
+### Reproduce without touching an incumbent service
+
+Use a disposable checkout of this draft and an isolated Python environment with the kernel's documented dependencies (Python 3.12, fastapi, uvicorn, httpx, numpy). Review code before execution. The following two reference harnesses retrieve exact public commit-pinned inputs over HTTPS; do not run the production kernel main, heartbeat, personal-memory import or start a second resident service.
+
+```sh
+python -I -B examples/fu_portable_work_r0/qa/public_startup_transition_r0.py
+python -I -B examples/fu_portable_work_r0/lifecycle_gate_r0.py
+```
+
+These commands are intended for a checkout root with network access to public GitHub raw files. They use temporary test inputs; their historical receipts are from the same Windows host, not independently verified failure domains. Preserve fresh output, source pins, environment and errors. Do not treat the counts as additive unique product requirements. For the 17/28-check pair, follow the pinned flattened-directory instructions in [the public reproduction receipt](https://github.com/CoCivium/CoCivium/pull/544#issuecomment-7656841196).
+
+### Next acceptance boundary
+
+Review convergence of the adapters with the incumbent, durable job-level checkpoint/failure propagation, admission closure, controlled launch/stop ownership, independently verified recovery, and a useful first task with a consenting human. Keep the existing exit/correction and personal-state privacy gates. The public draft, source tests, and recorded receipts do not establish live deployment, merge, canon, independent host acceptance, or subjective aliveness. No live integration is authorized by this README.
