@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "declared_freshness_not_live_ack": true,
+    "future_source_age_unknown": true,
+    "missing_source_age_unknown": true,
+    "new_R2_schema": true,
+    "not_green_due_to_recent_ui": true,
+    "old_source_age_displayed_not_hidden": true,
+    "render_age_visible": true,
+    "source_contract_not_invented": true,
+    "ui_tick_separate_from_source_age": true
+  },
+  "coTime_receiver_ack": "NOT_ESTABLISHED",
+  "native_tray_runtime_modified": false,
+  "no_external_effects": true,
+  "observed_utc": "2026-11-30T16:19:41.442007+00:00",
+  "passed": 9,
+  "real_source_cadence_proven": false,
+  "schema": "CoCivium.CoSingleTray.StatusTruth.R2.SourceAgeQA",
+  "state": "PASS_SOURCE_AGE_SEPARATION_TESTS",
+  "total": 9
+}

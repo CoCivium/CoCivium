@@ -1,0 +1,14 @@
+{
+  "schema": "CoCivium.CoGuardian.R7.CorrectedTaskAction.R1",
+  "state": "PASS_REBOUND_EXISTING_GUARDIAN_TASK_TO_CORRECTED_R5",
+  "utc": "2026-11-30T14:28:30.3780715+00:00",
+  "task": "CoGuardianTrayWatchdogR0",
+  "backup": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0\\task_before_r5_20261130T1428297761Z.xml",
+  "backup_sha256": "65e776f3850000985f268055d409696fd137217c53422bca4be4c0c2539bb8fc",
+  "old_wrapper_sha256": "996d82070a907e233001e272e7e34beba45c15ae2dd3eba9ea430d55291987f6",
+  "new_wrapper_sha256": "0c9cfd9bff91333b4ac1e416ab71151c8b4a813229d0026f907800314fbdaa1b",
+  "reversion": "NOT_NEEDED",
+  "new_task": 0,
+  "new_scheduler": 0,
+  "note": "Previous R4 recovery failed safely on zero-element Get-BarProcesses; R5 uses R2 helper with array coercion."
+}

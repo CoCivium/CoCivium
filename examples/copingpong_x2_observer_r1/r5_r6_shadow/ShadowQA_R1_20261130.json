@@ -1,0 +1,43 @@
+{
+  "schema": "CoCivium.CoBarR5.CoObserveR6.ShadowQA.R1",
+  "observed_utc": "2026-11-30T13:11:35.1112851+00:00",
+  "state": "PASS_BOUNDED_SOURCE_ADAPTER_SHADOW",
+  "tests": {
+    "exact_source_pass": true,
+    "isolated_r6_readback": true,
+    "live_r5_ack_remains_false": true,
+    "human_acceptance_remains_false": true,
+    "no_runtime_or_sends": true,
+    "four_pinned_objects": true,
+    "utc_output": true,
+    "historical_has_age": true,
+    "no_fake_currentness": true,
+    "future_evidence_rejected": true,
+    "missing_receiver_rejected": true,
+    "tampered_ack_rejected": true,
+    "source_unchanged_RECEIVER_ACK_R6.json": true,
+    "source_unchanged_FINAL_READBACK_R6.json": true,
+    "source_unchanged_RECEIPT_R6.json": true,
+    "source_unchanged_ISOLATED_COBAR_PROJECTION_R6.html": true
+  },
+  "passed": 16,
+  "total": 16,
+  "source_scope": "EXACT_LOCAL_R6_ONLY",
+  "receiver_origin": "TEST_PROCESS_NOT_LIVE_COBAR_R5",
+  "original_r5_source_mutated": false,
+  "incumbent_r5_runtime_mutated": false,
+  "new_scheduler": false,
+  "external_sends": 0,
+  "isolated_r6_source_readback": true,
+  "live_cobar_r5_receiver_ack": false,
+  "ux_state": "UX_ACCEPTANCE_UNPROVEN",
+  "next_deed": "ELECT_EXISTING_LIVE_R5_OWNER_FOR_READ_ONLY_SOURCE_ADAPTER_WITH_ROLLBACK",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "active_rickBar_restarted": false,
+  "active_rickBar_source_edited": false,
+  "adapter_sha256": "290b055926ee7759ade43caf6b7f61c36f5dc2f1b428d9c78ee9578a27fee0ff",
+  "external_models_called": 0,
+  "failures": [],
+  "new_scheduler": 0,
+  "nonclaims": [
+    "ADAPTER_TEST_NE_LIVE_RICKBAR_TURN",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T17:29:09.111120+00:00",
+  "passed": 14,
+  "schema": "CoCivium.CoCrossSurfaceHereNow.RickBarAdapterQA.R0",
+  "snap_HEAD_sha256": "7ae2b39bdc32444fad0bb8c6ca091f7661bd00826da0aa65841bdc8d00d90728",
+  "state": "PASS_SOURCE_BOUND_ADAPTER_NEGATIVE_CONTROLS",
+  "test_scope": "SOURCE_ONLY_SIMULATED_PREAMBLE_BINDING",
+  "total": 14
+}

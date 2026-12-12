@@ -1,0 +1,168 @@
+{
+  "schema": "CoAll.CoPingPong.AutoPickupProofSummary.R0",
+  "created_utc": "2026-11-30T12:17:12.885236+00:00",
+  "work_id": "CoPingPong.X2.AutoPickup.20261130T121626374442Z",
+  "source_host": "X2",
+  "scope": "PRIVATE_LOCAL_COFARM_BOUNDED_ONE_SHOT",
+  "state": "PASS_BOUNDED_AUTOMATIC_LOCAL_RECEIVER_PICKUP",
+  "source_path": "D:\\CoCivium\\CoFarm\\CoParallelModelBench_20261130_R1\\QA_READBACK_R0.json",
+  "source_sha256": "1f09be3822fe252dc4ec98201af665c8908277cb897b05b0697d2436bab5c3a3",
+  "run_root": "D:\\CoCivium\\CoFarm\\CoPingPong_AutoPickup_20261130_R0\\runs\\20261130T121626374442Z",
+  "lifecycle": "PICKED_UP_LOCAL_BOUNDED_RECEIVER_ONLY",
+  "evidence": [
+    {
+      "name": "run_receipt.json",
+      "sha256": "154e674b76706fd7f2f9ac037bc4973e6dca05485c6f30958d44a781f29aecf8",
+      "state": "LOCAL_VERIFIED"
+    },
+    {
+      "name": "verifier_receipt.json",
+      "sha256": "e8da6207977db4c807664f1c37166d499b8601fbe1ad3fb43d5c51433f3b15bb",
+      "state": "LOCAL_VERIFIED"
+    },
+    {
+      "name": "outbox/pong_ack.json",
+      "sha256": "cf887b208858f15913770cd935d2045634f768589f85b958b223f8ecc23bfbcf",
+      "state": "LOCAL_RECEIVER_ACK_OBSERVED"
+    },
+    {
+      "name": "inbox/message.json",
+      "sha256": "85a19976fcad4f2ee3305a13e95146e1f5d7532d82b1ae0c7909f4c5dd47d36d",
+      "state": "EXACT_RECEIVER_READPROOF"
+    },
+    {
+      "name": "outbox/pong_response.json",
+      "sha256": "c64a659eab964bec4fc590b72a636217c0a8793488bc9ddcd0088ae534da41bb",
+      "state": "LOCAL_VERIFIED"
+    },
+    {
+      "name": "sender_readproof.json",
+      "sha256": "3f6960895a4af9b55c681c4a605f60ca6ce698d4c74e21ee76c807f6b5e6320b",
+      "state": "EXACT_SENDER_ACK_READPROOF"
+    },
+    {
+      "name": "replay_suppressed.json",
+      "sha256": "12518112540ef8918e152ca86784a92d8e7965855cf77a38a5daa12120515917",
+      "state": "DUPLICATE_SUPPRESSION_OBSERVED"
+    },
+    {
+      "name": "CoOrb_proof.html",
+      "sha256": "7d012856eec574fc21a40ae479469fd9afac017981b52bb9894aef61360177f0",
+      "state": "LOCAL_STATIC_RENDER_ONLY"
+    },
+    {
+      "name": "independent_qa_receipt_R1.json",
+      "sha256": "9324fd0fcd21a61bb8d29b799c8d81834a93f1857c48f38065dc836bfe364244",
+      "state": "LOCAL_VERIFIED"
+    }
+  ],
+  "receiver": {
+    "identity": "X2_Local_GemmaPong",
+    "process_id": 13252,
+    "sender_process_id": 34792,
+    "verifier_process_id": 33596,
+    "accepted_count": 1,
+    "ack_origin": "SECOND_OS_PROCESS_SAME_HOST"
+  },
+  "model_workers": [
+    {
+      "model": "qwen3:4b",
+      "family": "Qwen",
+      "role": "sender",
+      "response_tokens": 95
+    },
+    {
+      "model": "gemma3:12b",
+      "family": "Gemma",
+      "role": "receiver",
+      "response_tokens": 82
+    }
+  ],
+  "timing": {
+    "end_to_end_seconds": 8.29,
+    "qwen_ms": 2790.5,
+    "gemma_ms": 4904.1
+  },
+  "checks": {
+    "transport_pass": 13,
+    "transport_total": 13,
+    "duplicate_suppression": true,
+    "tamper_rejection": true,
+    "wrong_receiver_rejection": true
+  },
+  "model_content_quality": {
+    "state": "HOLD_POSSIBLY_TRUNCATED_QWEN_REPLY",
+    "reason": "Qwen reached its 95-token cap and the response ended mid-sentence; transport success is not content acceptance."
+  },
+  "ux": {
+    "state": "UX_ACCEPTANCE_UNPROVEN",
+    "rendered_static_html": true,
+    "render_tests": [
+      {
+        "label": "desktop_1360",
+        "screenshot_sha256": "90b5e4462e3f44adbd7b776fe82a3eec0e7a0cc08d1d253ae147d3619942c94d"
+      },
+      {
+        "label": "narrow_500",
+        "screenshot_sha256": "cf768c2c3b572efc699e8062fde07b9ee2896bc93c796eed1c53bc4c4ff8f259"
+      }
+    ],
+    "live_native_CoBar": false
+  },
+  "effects": {
+    "new_schedulers": 0,
+    "external_sends": 0,
+    "hosted_vendor_sessions": 0,
+    "task_mutations": 0,
+    "foreground_UI_mutations": 0,
+    "public_release": false
+  },
+  "missing_relations": [
+    {
+      "from": "existing_machine_wake",
+      "to": "automated_receiver_prestart",
+      "reason": "Receiver was started for bounded test by parent harness, not a durable agent or existing event source"
+    },
+    {
+      "from": "hosted_vendor_endpoint_1",
+      "to": "hosted_vendor_endpoint_2",
+      "reason": "Both models were served by local X2 Ollama"
+    },
+    {
+      "from": "local_CoOrb_snapshot",
+      "to": "user_facing_CoBar_receiver",
+      "reason": "Actual live desktop integration and user ACK were not observed"
+    },
+    {
+      "from": "local_process_receipt",
+      "to": "independent_off_host_cold_recovery",
+      "reason": "One failure domain"
+    }
+  ],
+  "custody": {
+    "coverage": "ONE_BOUNDED_RUN_AND_HISTORIC_PREDECESSOR_LINK__NOT_FULL_COFARM_HISTORY",
+    "semantic_coverage": "MODEL_OUTPUT_REVIEWED_FOR_TRUNCATION_ONLY__NO_BENEFIT_PROOF",
+    "lifecycle_evidence": "EXACT_RECEIVER_READPROOF_LOCAL__NOT_INTEGRATION_OR_COEX",
+    "eligible_next_transitions": [
+      "BIND_APPROVED_EXISTING_MACHINE_WAKE",
+      "MODEL_CONTENT_GATE_AND_RETRY_WITH_RECEIPTS",
+      "CURRENTNESS_AWARE_COBAR_SHADOW"
+    ],
+    "blocked_transitions": [
+      "ENABLE_LEGACY_SCHEDULER_WITHOUT_AUTHORITY",
+      "CLAIM_HOSTED_CROSS_VENDOR_SESSION_ACK",
+      "CLAIM_FOREGROUND_UX_ACCEPTANCE"
+    ],
+    "ux_summary": "Static X2 browser rendering inspected; human/real CoBar UX not tested."
+  },
+  "next_elected_deed": "Rebind one already-authorized machine wake to a dedicated, isolated local receiver with lease/expiry and restart recovery, plus content-quality rejection, without adding a competing scheduler.",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "ONE_SHOT_RECEIVER_PICKUP_NE_24_HOUR_AUTONOMY"
+  ]
+}

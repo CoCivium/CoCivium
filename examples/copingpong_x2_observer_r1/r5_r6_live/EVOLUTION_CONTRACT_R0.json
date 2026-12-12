@@ -1,0 +1,137 @@
+{
+  "schema": "CoAll.CoEvoAll.CoObjectSelfRevisionPolicy.R0",
+  "created_utc": "2026-11-30",
+  "state": "CANDIDATE_GOVERNING_CONTRACT__NOT_AUTONOMOUS_WORKER_OR_SCHEDULER",
+  "evidence_binding": {
+    "work_id": "CoObserve.IsolatedReceiver.20261130.R6",
+    "current_front": "CoBarR5.WorkPad.R4.LocalX2",
+    "current_front_pid_at_proof": 54816,
+    "source_class": "HISTORICAL_ISOLATED_R6_TEST_RESULT",
+    "evidence": [
+      "cutover_receipt_20261130T133101862Z.json",
+      "live_r5_r6_uia_receipt_r1.json",
+      "r5_r6_receiver_ack_54816.json",
+      "PostCutoverIndependent_20261130T133137740482Z.json"
+    ],
+    "exact_receiver_transition": "PICKED_UP_BY_LIVE_R5_NATIVE_WORKPAD",
+    "integration_scope": "SINGLE_LOCAL_R5_WORKPAD_READ_COMMAND",
+    "human_ux_acceptance": "UNPROVEN",
+    "coex": "UNPROVEN"
+  },
+  "objects_eligible_for_revision": [
+    "WORK_ID",
+    "RECEIVER_ADAPTER",
+    "COST_MODEL",
+    "SOURCE_PROVENANCE",
+    "UI_PROJECTION",
+    "RELATION_SCHEMA",
+    "PROOF_GATE",
+    "QUESTION_GENERATOR",
+    "MODEL_SELECTION",
+    "TEST_GENERATOR",
+    "ROLLBACK_PROCEDURE",
+    "CANDIDATE_OBJECT_DISCOVERY_RULE"
+  ],
+  "selected_update_cycle": [
+    "DISCOVER_MATERIAL_DELTA",
+    "RECALL_PREDECESSORS_AND_EXACT_PINS",
+    "GENERATE_COUNTERMODELS_NULLS_ORTHOGONALS",
+    "DEDUPLICATE_AND_GROUP_COLLISION_DOMAINS",
+    "ESTIMATE_MARGINAL_VERIFIED_RECEIVER_VALUE_AND_TOTAL_COST",
+    "RUN_PARALLEL_READ_ONLY_CHECKS_AND_NEGATIVE_CONTROLS",
+    "ELECT_ONE_WRITER_PER_COLLISION_DOMAIN",
+    "PREVIEW_EFFECT_AUTHORITY_RECOVERY",
+    "EXECUTE_ONLY_IF_ALREADY_AUTHORIZED",
+    "RECEIVER_AUTHORED_EXACT_READPROOF",
+    "COMPARE_USEFULNESS_AND_ERROR_BUDGET",
+    "PRESERVE_PREDECESSOR_OR_RETIRE_WITH_PROOF"
+  ],
+  "change_triggers": [
+    {
+      "kind": "NEW_SOURCE_RECEIPT",
+      "source": "authorized existing work receiver",
+      "behavior": "assess scoped currentness and version changes"
+    },
+    {
+      "kind": "SOURCE_DECAY",
+      "source": "source age > authorized TTL",
+      "behavior": "downgrade freshness; do not alter source"
+    },
+    {
+      "kind": "CONTENT_QUALITY_HOLD",
+      "source": "token truncation, hallucinated WorkID, bad semantic provenance",
+      "behavior": "retain transport ACK; reject semantic adoption"
+    },
+    {
+      "kind": "UI_NOISE_OR_FOCUS_REGRESSION",
+      "source": "authorized bounded UI test or user feedback",
+      "behavior": "rollback candidate; preserve old live front"
+    },
+    {
+      "kind": "RECEIVER_LOST",
+      "source": "elected owner process or ACK missing",
+      "behavior": "HOLD; prove no competing owner; request authorized wake"
+    },
+    {
+      "kind": "BETTER_ALTERNATIVE",
+      "source": "countermodel or negative control",
+      "behavior": "compare option value; do not erase productive differences"
+    },
+    {
+      "kind": "HUMAN_REQUEST",
+      "source": "consent-scoped input",
+      "behavior": "propose if within scope; otherwise hold"
+    }
+  ],
+  "guardrails": {
+    "logical_parallelism": "MANY_PROPOSERS_ONE_ELECTED_EFFECT_ACTUATOR",
+    "concurrent_os_writers": 1,
+    "user_session_heartbeat": "NEVER_REQUIRED_BY_DESIGN",
+    "long_running_watcher_existence": "NOT_VERIFIED_FOR_THIS_CONTRACT",
+    "repeated_manual_chat_node": "MEASURE_AS_LEARNING_DEBT_NOT_AS_PERMISSION",
+    "private_data": "LOCAL_ONLY_UNLESS_SPECIFIC_AUTHORIZED_RECEIVER",
+    "public_posts_emails_credentials_finance_governance": "REQUIRES_SOURCE_SPECIFIC_AUTHORITY_AND_RECEIPTS",
+    "no_clobber": true,
+    "source_lineage_required": true,
+    "shadow_canary_first": true,
+    "crash_safe_lease": "NOT_IMPLEMENTED",
+    "no_claimed_ai_consciousness_or_personhood": true
+  },
+  "quality_controls": [
+    "SHA256_MATCH_DOES_NOT_ESTABLISH_TRUTH",
+    "MODEL_RESPONSE_TRUNCATED_NE_CONTENT_ACCEPTED",
+    "EXACT_PICKUP_NE_USEFUL_END_USER_OUTCOME",
+    "LOCAL_SYNTHETIC_SESSIONS_NE_HOSTED_PROVIDER_INTEROP",
+    "UIA_PASS_NE_HUMAN_ACCEPTANCE",
+    "SOURCE_AGE_STALE_NE_LIVE_HEALTH"
+  ],
+  "metrics": [
+    "VERIFIED_RECEIVER_TRANSITIONS_PER_HOUR",
+    "MANUAL_RELAY_EVENTS_PER_ACCEPTED_WORK_ID",
+    "HUMAN_ATTENTION_SECONDS_PER_USEFUL_OUTCOME",
+    "RECOVERY_TIME_AFTER_CLEAN_STOP_OR_FAULT",
+    "DUPLICATE_EFFECTS",
+    "FALSE_SUCCESS_CLAIMS",
+    "COST_PER_VERIFIED_BENEFIT",
+    "ACCESSIBILITY_READABILITY",
+    "USER_OPT_OUT_SUCCESS"
+  ],
+  "status_ceiling": "R5_LOCAL_SOURCE_PICKUP_VERIFIED__HUMAN_UX_AND_CROSS_VENDOR_AUTONOMY_UNPROVEN",
+  "one_next_elected_deed": "QUALIFY_EXISTING_COTIDAL_WAKE_FOR_READ_ONLY_SOURCE_STATUS_AND_FAULT_RECOVERY_WITHOUT_NEW_SCHEDULER_OR_DUPLICATE_OWNER",
+  "blocked_transitions": [
+    "AUTO_MERGE_PUBLIC_PR",
+    "AUTO_POST_SUBSTACK",
+    "AUTO_MESSAGE_THIRD_PARTY",
+    "AUTO_RESTART_NEW_CO_BAR_WITHOUT_REQUALIFIED_LEASE",
+    "AUTO_DECLARE_COEX_CANON_INDEPENDENT_PERSONHOOD"
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SELF_EVOLUTION_DESIGN_NE_LIVE_EVOLUTION_RUNTIME"
+  ]
+}
