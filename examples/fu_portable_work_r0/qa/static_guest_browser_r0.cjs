@@ -74,11 +74,11 @@ async function main(){
     ck("original_copy_exact_bytes",orig.equals(work));
     const forged={...original,receiver_ack:true};
     await importBytes(p,Buffer.from(JSON.stringify(forged)));
-    await waitText(p,"feedback","Import rejected:");
+    await waitText(p,"feedback","Authority, state or ACK was changed.");
     ck("forged_ack_rejected_without_replacement",await p.locator("#output").textContent().then(s=>s.includes(original.work_id)&&s.includes("RECEIVER ACK: FALSE")));
     const duplicate=work.toString("utf8").trimEnd().replace(/}\s*$/,',"authority":"NONE"}');
     await importBytes(p,Buffer.from(duplicate));
-    await waitText(p,"feedback","Import rejected:");
+    await waitText(p,"feedback","Duplicate JSON property.");
     ck("duplicate_field_rejected",await p.locator("#feedback").textContent().then(s=>/duplicate/i.test(s)));
     await p.locator("#example").click();
     await p.locator("#keep-work").waitFor({state:"visible"});
