@@ -59,6 +59,25 @@ with tempfile.TemporaryDirectory(prefix="fu-guest-qa-") as d:
         ck("honest_guest_health",state["private_memory"] is False and state["model"] is False and state["authority"]=="NONE")
         w=json.loads(req(port,"/fu/work")[2]);ck("public_work",w["state"]=="SOURCE_MATCH" and len(w["work"])==1 and w["receiver_ack"] is False and w["external_effects"] is False)
         ck("human_work_view",req(port,"/fu/work/view")[0]==200)
+        # An independent standard-library HTTP reader validates the public
+        # advertisement rather than importing the service's internal constants.
+        status,ch,raw_caps=req(port,"/fu/capabilities")
+        caps=json.loads(raw_caps)
+        ck("discoverable_from_home",b"href='/fu/capabilities'" in body)
+        ck("capability_schema",status==200 and caps["schema"]=="CoCivium.FU.GuestCapabilities.R0" and caps["profile_revision"]=="R0.1")
+        ck("capability_no_grant",caps["authority"]=="NONE" and caps["receiver_ack"] is False and caps["execution"]=="NOT_EXECUTED")
+        entries=caps["available"]
+        paths={x["path"] for x in entries}
+        ck("capability_unique_ids",len(entries)==len({x["id"] for x in entries})==7)
+        ck("capability_exact_routes",paths=={"/","/fu/source","/fu/work","/fu/work/view","/health","/fu/capabilities","/docs/Product/FU_FICUS_UNBOUND_R0_20261210.md"})
+        ck("capability_get_only",all(x["method"]=="GET" and x["path"].startswith("/") and not x["path"].startswith("//") for x in entries))
+        ck("capability_media_readback",all((lambda r,t:r[0]==200 and r[1]["content-type"].split(";")[0]==t)(req(port,x["path"]),x["media_type"]) for x in entries))
+        source_entry=next(x for x in entries if x["id"]=="fu.guest.source.r0")
+        ck("capability_exact_source",source_entry["sha256"]==hashlib.sha256(req(port,source_entry["path"])[2]).hexdigest())
+        ck("capability_explicit_absence",set(caps["not_available"])=={"model_inference","server_side_user_storage","private_memory","protected_effects","autonomous_execution","federated_worker_exchange"})
+        ck("capability_unknown_holds",caps["compatibility"]["unknown_capability"]=="NOT_QUALIFIED" and caps["compatibility"]["unknown_schema"]=="REVIEW_REQUIRED")
+        ck("capability_no_store",ch["cache-control"]=="no-store")
+        ck("capability_post_denied",req(port,"/fu/capabilities","POST")[0]==405)
         for path in ("/fu/memory","/fu/receipts","/fu/proposals","/v1/chat/completions","/v1/models","/openapi.json","/docs","/memory/human.md"):
             ck("denied_"+path,req(port,path)[0]==404)
         ck("post_not_admitted",req(port,"/","POST")[0]==405 and req(port,"/fu/work","POST")[0]==405)
