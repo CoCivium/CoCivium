@@ -90,3 +90,19 @@ shortlist is curated by judgment. Status of every row: **candidate** (to be test
 - Sources to add: public CoCivium repos, CoLex definitions, CoBF/CoStrawBe material, the drained ChatGPT archive (local-only, private).
 - A stronger classifier is needed to separate "new" from "rephrased" (larger embedding model or pairwise judging).
 - Extrapolate each surviving root 10 and 100 years out, and look for roots that conflict: conflicts are where design choices live.
+
+## Prior art (logged 2026-12-11, IA landscape scan)
+| Project | Overlap | FU differs on purpose | Action |
+|---|---|---|---|
+| Letta (ex-MemGPT, letta-ai/letta-code) | A2 identity = memory; A3 memory in git (core + archival blocks; git-backed memory files) | FU adds receipts, nonclaims and a heartbeat loop; memory is owned by the person, not the agent server | Compare FU memory kernel against Letta's block/archival model; borrow or fork rather than rebuild (open) |
+| EXO Labs (exo-explore/exo) | A6 federation: devices pooled into one local cluster | FU federates identity and memory, not just inference | Trial on X2 as a two-node test (open) |
+| Nous Psyche, Prime Intellect | Open model supply (A7) | FU consumes models; it does not train | Watch |
+Source scan: https://claude.ai/artifact/LdHds6W7NBphcQPxxvUJFw
+
+## Letta comparison (2026-12-11, agent review of fu_kernel.py r1)
+- Already borrowed from Letta (credited): editable core blocks (persona.md, human.md) + archival memory (archival.jsonl, embeddings), git-backed.
+- FU adds beyond Letta: hash-linked receipts (R01), nonclaims line (R02), heartbeat observing X2, proposals the person decides (never self-executed), auto fact extraction into human.md.
+- **GAP vs A3 (top proposal):** no correct/forget path in the API. /fu/memory is read-only; the person can only fix memory by hand-editing files. A3 promises 'correct, take away or fork'. Proposal P-A3-1: add POST /fu/memory/correct and /fu/memory/forget (by fact id or text), each writing a receipt and a git commit with the reason; show the person what was learned after each turn (opt-out of auto-learning).
+- Risk to watch: learn() writes facts the person never approved (auto-extraction). Consider 'pending facts' the person confirms, matching CoCivium's own memory norms.
+- Worth borrowing next from Letta: shared memory blocks across agents (for A6 federation); background 'sleep-time' consolidation of archival memory.
+- Not adopting: Letta server-held state (conflicts with A3 person-owned files).

@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Test fail-closed synthetic benchmark validation
         run: python3 -B -m unittest discover -s tests -p 'test_benchmark_evo_r0.py' -v
       - name: Validate sample and show PASS FAIL HOLD counts

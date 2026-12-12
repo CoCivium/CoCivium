@@ -24,7 +24,7 @@ jobs:
       matrix:
         lane: [rickbar-native,nickbar-projection,coeyes,cotime,cobenefit,cooomph,route-health,update-rollback,privacy-authority,accessibility,evidence-currentness,successor-close]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Validate registry
         run: python scripts/validate_participant_edge_evolution_r0.py
       - name: Prove lane exists
@@ -44,6 +44,6 @@ jobs:
     needs: lane-matrix
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Serial fan-in validation
         run: python scripts/validate_participant_edge_evolution_r0.py

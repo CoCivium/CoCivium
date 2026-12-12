@@ -54,15 +54,27 @@ with tempfile.TemporaryDirectory(prefix="fu_health_observation_") as td:
  g["httpx"]=Client();g["COTOOLS"]="http://unused.invalid"
  need(g["_get"]("/health")=={"error":"synthetic HTTP error"},"http error not interpreted as report")
  resp={"/health":report(row("disk","BREACH")),"/receipts":[{"job":"A"},{"job":"A"},{"job":123}]}
+ proposals=[]; ci_calls=[]
+ g["propose"]=lambda *args:proposals.append(args)
+ g["_proposals"]=lambda:[]
+ g["ci_watch"]=lambda st,obs:ci_calls.append(True)
+ resp.update({"/discovery":{"open":0,"by_repo_category":{}},"/status":{"status":["ollama: True"]}})
  g["_get"]=lambda p:resp[p]
  obs=g["heartbeat_once"]();st=g["_state"]()
  need(st["seen_jobs"]==["A"] and any("1 distinct recent job identifier" in o for o in obs),"unique job identities not receipt count")
+ need(len(proposals)==1 and proposals[0][0]=="slo-disk","observed breach proposes once in fixture")
  resp["/health"]={"error":"fictional"}
  resp["/receipts"]=[]
  obs=g["heartbeat_once"]();st=g["_state"]();world=(root/"world.md").read_text()
  need(st["not_ok"]==["disk"] and st["health_feed_state"]=="UNAVAILABLE" and "Health feed: UNAVAILABLE" in world and "missing prior scopes: ['disk']" in world,"persist and display missing feed")
+ need(len(proposals)==1,"unavailable retained breach cannot propose")
+ resp["/health"]=report(row("gateway","OK"))
+ g["heartbeat_once"]()
+ need(g["_state"]()["not_ok"]==["disk"] and len(proposals)==1,"omitted retained breach cannot propose")
  resp["/health"]=report(row("disk","OK"))
  g["heartbeat_once"]();st=g["_state"]()
  need(st["not_ok"]==[] and st["health_feed_state"]=="SCOPED_REPORT_PARSED","explicit later same-scope recovery")
- need(len((root/"receipts.jsonl").read_text().splitlines())==3,"existing beat receipts retained")
+ need(len((root/"receipts.jsonl").read_text().splitlines())==4,"existing beat receipts retained")
+ need(len(proposals)==1 and len(ci_calls)==1,"recovery does not propose; hourly CI path preserved")
+ need(g["_state"]()["d_open"]==0 and g["_state"]()["s_lines"]==["ollama: True"],"r2 discovery and status state retained")
 print(json.dumps({"schema":"fu.heartbeat_observation.synthetic.v1","checks":checks,"passed":len(checks),"source_sha256":hashlib.sha256(source).hexdigest(),"live_effects":0},sort_keys=True))

@@ -22,7 +22,7 @@ jobs:
   parse-contract:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Parse schema and all advisory fixtures
         shell: bash
         run: |
@@ -48,12 +48,12 @@ jobs:
           - examples/advisory/inferred-current.json
           - examples/advisory/counterfactual-current.json
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Validate advisory evidence rails
-        run: python scripts/validate_cotime_advisory_evidence_r0.py "\${{ matrix.fixture }}"
+        run: python scripts/validate_cotime_advisory_evidence_r0.py "${{ matrix.fixture }}"
 
   negative-matrix:
     needs: parse-contract
@@ -68,7 +68,7 @@ jobs:
           - [examples/advisory/negative-unknown-regulatory-effect.json, UNKNOWN_REGULATORY_PROFILE_EFFECTFUL_ROUTE]
           - [examples/advisory/negative-trade-execution.json, TRADE_EXECUTION_NOT_DENIED]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -76,18 +76,18 @@ jobs:
         shell: bash
         run: |
           set +e
-          out="$(python scripts/validate_cotime_advisory_evidence_r0.py "\${{ matrix.fixture[0] }}" 2>&1)"
+          out="$(python scripts/validate_cotime_advisory_evidence_r0.py "${{ matrix.fixture[0] }}" 2>&1)"
           rc=$?
           set -e
           printf '%s\n' "$out"
           test "$rc" -ne 0
-          printf '%s' "$out" | grep -q "FAIL_CLOSED__\${{ matrix.fixture[1] }}"
+          printf '%s' "$out" | grep -q "FAIL_CLOSED__${{ matrix.fixture[1] }}"
 
   bounded-fanin:
     needs: [positive-matrix, negative-matrix]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Emit bounded CI receipt
         shell: bash
         run: |

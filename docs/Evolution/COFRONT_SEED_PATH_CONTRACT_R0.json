@@ -3,7 +3,7 @@
   "status": "public_design_contract_not_runtime_integration",
   "generated_utc": "2026-11-09",
   "source_manifest": "docs/Evolution/COPREGENERIC_SESSION_POINTERS_R0.json",
-  "source_manifest_blob_sha": "00b7faf5584bef9eb8883b39179c90327b3a15f2",
+  "source_manifest_blob_sha": "1b5ad717fbd9c1b4bd1d75357bd02deb0ab99c07",
   "intent": "Allow independently operating CoFronts and CoPreGeneric consumers to discover, verify, challenge, reuse and project public evidence without inventing cross-session synchronization.",
   "co_seed": {
     "required": [

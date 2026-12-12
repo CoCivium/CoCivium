@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Run deterministic fail-closed tests
         run: python3 -m unittest discover -s scripts -p 'test_coinverse_receiver.py' -v
       - name: Fetch pinned public sources and emit receipt
