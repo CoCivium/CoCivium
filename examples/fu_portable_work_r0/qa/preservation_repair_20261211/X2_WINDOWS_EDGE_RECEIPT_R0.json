@@ -1,0 +1,46 @@
+{
+  "schema": "CoCivium.CoFU.WindowsEdgeFileOriginRepairTest.R0",
+  "observed_utc": "2026-12-11T20:21:15.231Z",
+  "source_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+  "source_bytes": 19938,
+  "source_file": "D:\\CoCivium\\CoFarm\\FU_Repair_WindowsFileOrigin_20261211_R0\\index.html",
+  "browser": "Microsoft Edge headless, actual file:/// fixture on user-controlled Windows X2",
+  "profile_isolated": true,
+  "checks": {
+    "source_rendered": true,
+    "no_network_scripts": true,
+    "first_no_login": true,
+    "clean_example_no_review": true,
+    "draft_prepared": true,
+    "editing_shows_stale_projection": true,
+    "replacement_prompt_visible": true,
+    "default_focus_keep": true,
+    "unsaved_text_still_present": true,
+    "keep_preserves_edit": true,
+    "replace_is_explicit": true,
+    "projection_not_stale_after_replacement": true,
+    "export_draft_no_authority": true,
+    "timestamps_single_sample": true,
+    "same_timestamp_conflict_requires_review": true,
+    "existing_state_not_overwritten": true,
+    "reject_stays_on_current": true,
+    "forged_authority_rejected": true,
+    "clear_works": true,
+    "no_remote_resource_entries": true
+  },
+  "passed": 20,
+  "total": 20,
+  "result": "PASS_SOURCE_BOUND_WINDOWS_EDGE_FILE_ORIGIN_SMOKE",
+  "effects": {
+    "live_cobar_changes": 0,
+    "new_schedulers": 0,
+    "external_sends": 0,
+    "model_calls": 0
+  },
+  "nonclaims": [
+    "INJECTED_TEST_FIXTURE_NE_UNMODIFIED_APP_FILE_DIRECT_NAVIGATION",
+    "X2_WINDOWS_QA_NE_INDEPENDENT_SECOND_OWNED_DEVICE",
+    "HEADLESS_NE_HUMAN_FIRST_USE",
+    "NO_RECEIVER_ACK_RUNTIME_COEX_OR_RELEASE"
+  ]
+}
