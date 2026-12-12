@@ -1,0 +1,21 @@
+# FU personal memory-free browser client review R3 (2026-12-12)
+
+Additive visible client component, not another kernel, server, guest-service release or competing product. Reuse [R2 API qualification](../README.md) and preserve the peer [command-line client](../ephemeral_client.py) with its [26-check receipt](../client-qualification-r0.json). Both use the same dedicated endpoint and explicit selection. Personal loopback origin only.
+
+## Participant choice
+Every question requires an explicit checkbox selection. Send consumes that choice. The client fixes the dedicated path and both request markers, rejects redirects and does not fall back or automatically retry. It checks the prompt projection and reply digests and required witness fields before displaying the result. It offers an optional witness-only JSON download, not automatic persistence. Clear or new input invalidates earlier responses; abort stops the browser wait, not necessarily server execution. Text is rendered as text. No Web Storage writes by this component. Backend retention is UNKNOWN. Do not use this fixture for confidential data; witness digests can also be sensitive.
+
+## Actual test
+45/45 checks on Edge 157.0.4341.60 (390px) and Firefox 160.0.1 (1440px), same X2 host, separate disposable profiles, actual loopback TCP to exact extracted R2 FastAPI routes, with synthetic inference and memory helpers. 15 ephemeral HTTP requests, 11 synthetic model-helper calls, zero legacy requests, zero fixture memory files and zero observed external page requests. Actual witness download; Unicode prompt projection parity; missing or changed witness, redirect, HTTP 404, overlarge/malformed reply and delayed responses tested. No real inference or personal FU process touched.
+
+The first run stopped on Firefox's unsupported POST-body inspection; a second harness revision had an indentation error; the next run passed 44/45 but Firefox reported a blocked automatic favicon under CSP. The final revision uses a data-only favicon, retains external-resource restrictions and passes all 45. Earlier failures remain in local custody; no perfect-first-run claim. Exact final receipt SHA256 9cccb550169b22bf620c6c7f4136d82cc251ebe00672f701e8bea9a152876909.
+
+## Reproduce
+Obtain the exact R2 donor inputs and run its documented qualify.py with --emit in a fresh directory. Retain its exact qualification.json (the browser runner pins the prior recorded receipt as well as candidate and qualification source). Candidate SHA256 553579896b87f4d8053fed79dbda331cb4d572387683cc55404c7bfb80522de1; prior qualify.py SHA256 c8f3340deff3865e6d260f5fe91e452adc00c9d334bc1903d38c86f12ed95aa6; receipt SHA256 01df34d5e6823f09a77d00166570faf7a2876f112a266750672849a534cab9de. In an existing compatible environment with FastAPI, HTTPX, Uvicorn, Node, Puppeteer, Edge and Firefox, inspect the three source files. Set FU_EDGE_EXE and FU_FIREFOX_EXE, optionally FU_NODE and FU_PUPPETEER, then run:
+
+`python -I -B qualify_client.py PATH_TO_R2_DIRECTORY`
+
+Use a fresh browser_client directory since the harness writes qualification.json create-only. Preserve the published receipt separately. The harness starts and stops a disposable loopback fixture. Do not run it as the personal kernel or expose it publicly.
+
+## Limits / owner gate
+This is a browser review donor, not integration with the existing personal FU face or public guest. It deliberately handles one text question with JSON, not arbitrary multi-turn or SSE. Unlike the peer CLI, the browser uses JSON.parse for the response and does not reject duplicate decoded response keys; align strict response parsing and media-type handling before production admission. It has an explicit local clear/abort, not a timed automatic request cutoff. No server authentication, unique-attempt identity, real inference, backend-retention assurance, independent human/host acceptance, screen-reader evaluation, OS-wide network isolation or production deployment. Origin restrictions are not a complete local service authentication policy. No automatic inference retry, new scheduler or main mutation. Never infer that a missing witness means an admitted request had no effect. Existing owner to converge both clients and qualify actual full personal-kernel access boundary.

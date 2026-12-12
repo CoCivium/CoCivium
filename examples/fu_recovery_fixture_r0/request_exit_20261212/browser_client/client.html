@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FU | Memory-free request</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;font:16px/1.55 system-ui,sans-serif}
+body{max-width:48rem;margin:auto;padding:1rem}h1{font-size:1.6rem;line-height:1.2}
+textarea{display:block;box-sizing:border-box;width:100%;min-height:9rem;font:inherit;padding:.65rem}
+button{font:inherit;min-height:44px;padding:.55rem .8rem;margin:.3rem .25rem .3rem 0}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #5288d5;outline-offset:3px}
+fieldset{border:1px solid GrayText;padding:.9rem;margin:1rem 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid GrayText;padding:.8rem}
+label{display:block}input[type=checkbox]{width:1.15rem;height:1.15rem;vertical-align:middle}
+.small{font-size:.9rem}#status{min-height:3em}
+</style></head>
+<body>
+<main>
+<h1>FU | A request without FU memory</h1>
+<p>Personal-kernel client review component. This is not the public guest service.</p>
+<p>This mode requests no FU memory reads, turn logging or automatic learning. Your text still goes to the configured inference backend. Its retention is unknown. Do not rely on this mode for confidential data.</p>
+<form id="request">
+<label for="question">Your question (one text request)</label>
+<textarea id="question" required autocomplete="off" spellcheck="false" aria-describedby="limit"></textarea>
+<p class="small" id="limit">Up to 16,000 UTF-8 bytes. Only the text in this box is sent.</p>
+<fieldset><legend>Choose retention for this request</legend>
+<label><input type="checkbox" id="none"> Use the dedicated memory-free FU route</label>
+<p class="small">No retaining-mode fallback. For retaining interaction, use your existing personal FU client separately.</p>
+</fieldset>
+<button type="submit" id="send" disabled>Send memory-free request</button>
+<button type="button" id="clear">Clear this page</button>
+</form>
+<p role="status" aria-live="polite" id="status">Choose the mode and enter a question. Nothing sent.</p>
+<section aria-labelledby="answer-label"><h2 id="answer-label">Response</h2><pre id="answer">No response retained here.</pre></section>
+<section aria-labelledby="receipt-label"><h2 id="receipt-label">Request witness</h2>
+<pre id="witness">No validated witness.</pre>
+<button id="save" disabled type="button">Export witness JSON</button>
+<p class="small">Export is optional. The witness contains digests and backend identity, not the question or answer text. Digests can still be sensitive. It is a route-reported observation, not proof of backend deletion or server identity. Clearing does not erase earlier exports or stop an already admitted server request.</p>
+</section></main>
+<script>
+"use strict";
+(()=>{
+ const route="/fu/v1/ephemeral/chat/completions";
+ const prompt="Answer from the supplied messages only. No FU memory was loaded for this request. Distinguish claims from verified evidence. This request grants no effect authority. Do not claim that the inference backend retains nothing.";
+ const $=id=>document.getElementById(id),form=$("request"),q=$("question"),mode=$("none"),send=$("send"),save=$("save");
+ const encoder=new TextEncoder();let epoch=0,active=null,witness=null;
+ // Python json.dumps(..., ensure_ascii=True, sort_keys=True, separators=(",",":"))
+ // for this fixed projection shape. Unicode code units match Python escapes.
+ function asciiString(s){
+  return JSON.stringify(s).replace(/[\u007f-\uffff]/g,c=>"\\u"+c.charCodeAt(0).toString(16).padStart(4,"0"));
+ }
+ function projection(text){
+  return '[{"content":'+asciiString(prompt)+',"role":"system"},{"content":'+asciiString(text)+',"role":"user"}]';
+ }
+ const digest=async text=>Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",encoder.encode(text))),b=>b.toString(16).padStart(2,"0")).join("");
+ function scalar(s){
+  for(let i=0;i<s.length;i++){
+   const c=s.charCodeAt(i);
+   if(c>=0xd800&&c<=0xdbff){const n=s.charCodeAt(++i);if(!(n>=0xdc00&&n<=0xdfff))return false;}
+   else if(c>=0xdc00&&c<=0xdfff)return false;
+  }return true;
+ }
+ const isLoopback=location.protocol==="http:"&&["127.0.0.1","localhost","[::1]"].includes(location.hostname);
+ // This review component is deliberately loopback only; no remote destination
+ // or personal-kernel access from the public guest page.
+ const allowed=isLoopback&&!!globalThis.crypto?.subtle;
+ function say(s){$("status").textContent=s;}
+ function controls(){send.disabled=!allowed||!!active||!mode.checked||!q.value.trim()||!scalar(q.value)||encoder.encode(q.value).length>16000;save.disabled=!witness;}
+ function drop(){
+  ++epoch;if(active){active.abort();active=null;}
+  witness=null;$("answer").textContent="No response retained here.";$("witness").textContent="No validated witness.";controls();
+ }
+ function check(o,text,reply){
+  const keys=["schema","requested_retention","state","model","prompt_projection_sha256","response_sha256","fu_memory","backend_retention","authority","receiver_ack"];
+  if(!o||typeof o!=="object"||Array.isArray(o)||Object.keys(o).sort().join("|")!==keys.sort().join("|")||
+   o.schema!=="CoCivium.FU.RequestObservation.R0"||o.requested_retention!=="NONE"||
+   o.state!=="RESPONSE_ONLY_NOT_PERSISTED_BY_THIS_ROUTE"||o.fu_memory!=="NOT_READ_OR_WRITTEN_BY_THIS_ROUTE"||
+   o.backend_retention!=="UNKNOWN"||o.authority!=="NONE"||o.receiver_ack!==false||
+   typeof o.model!=="string"||!o.model||o.model.length>200||
+   !/^[0-9a-f]{64}$/.test(o.prompt_projection_sha256)||!/^[0-9a-f]{64}$/.test(o.response_sha256)||
+   typeof reply!=="string"||!scalar(reply))throw Error("Unverified witness");
+  return Promise.all([digest(projection(text)),digest(reply)]).then(([a,b])=>{
+   if(a!==o.prompt_projection_sha256||b!==o.response_sha256)throw Error("Witness digest mismatch");
+   return o;
+  });
+ }
+ async function boundedJson(r){
+  if(!r.body)throw Error("Missing response");
+  const reader=r.body.getReader();let size=0;const pieces=[];
+  try{for(;;){const x=await reader.read();if(x.done)break;size+=x.value.byteLength;
+   if(size>262144){await reader.cancel();throw Error("Response exceeds client limit");}pieces.push(x.value);
+  }}finally{reader.releaseLock();}
+  const data=new Uint8Array(size);let at=0;for(const part of pieces){data.set(part,at);at+=part.byteLength;}
+  return JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(data));
+ }
+ q.addEventListener("input",()=>{drop();mode.checked=false;controls();say("Question changed. Prior displayed result discarded; choose retention again.");});
+ mode.addEventListener("change",()=>{if(active){drop();say("Selection changed. Local wait stopped; server may still finish.");}controls();});
+ $("clear").addEventListener("click",()=>{drop();form.reset();controls();say("Cleared here. Earlier exports remain; a server may still finish an admitted request.");});
+ form.addEventListener("submit",async event=>{
+  event.preventDefault();controls();if(send.disabled)return;
+  const text=q.value;drop();const ticket=epoch;const controller=new AbortController();active=controller;
+  mode.checked=false;controls();say("Request sent to the dedicated route. Waiting for a matching witness.");
+  try{
+   const r=await fetch(route,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+    body:JSON.stringify({model:"fu-ephemeral",fu_retention:"NONE",stream:false,messages:[{role:"user",content:text}]}),
+    credentials:"omit",cache:"no-store",redirect:"error",signal:controller.signal});
+   if(!r.ok||r.redirected||new URL(r.url).origin!==location.origin||new URL(r.url).pathname!==route||
+      !r.headers.get("content-type")?.toLowerCase().startsWith("application/json"))throw Error("Route response unavailable");
+   const j=await boundedJson(r);
+   const c=j?.choices?.[0];if(j?.object!=="chat.completion"||j.model!=="fu"||j.choices.length!==1||c.index!==0||
+     c.finish_reason!=="stop"||c.message?.role!=="assistant")throw Error("Unexpected completion");
+   const reply=c.message.content,verified=await check(j.fu_receipt,text,reply);
+   if(ticket!==epoch)return;
+   witness={schema:"CoCivium.FU.ClientWitness.R0",route,request_retention:"NONE",route_report:verified,
+    client_checks:"PROMPT_PROJECTION_AND_RESPONSE_DIGESTS_MATCH",authenticated:false};
+   $("answer").textContent=reply;$("witness").textContent=JSON.stringify(witness,null,2);
+   say("Response and witness match this request. Backend retention is unknown.");
+  }catch(e){if(ticket===epoch)say("HOLD: response or witness unverified. No fallback or automatic retry. The server may have received the request.");}
+  finally{if(ticket===epoch){active=null;controls();}}
+ });
+ save.addEventListener("click",()=>{
+  if(!witness)return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify(witness,null,2)+"\n"],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="fu-request-witness.json";document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);say("Witness export requested. Check downloads.");
+ });
+ if(!allowed)say("HOLD: this component requires a personal loopback HTTP origin with Web Crypto. No request will be sent.");
+ controls();
+})();
+</script></body></html>
