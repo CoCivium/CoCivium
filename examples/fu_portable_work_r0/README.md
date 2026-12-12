@@ -18,7 +18,7 @@ Open [index.html](index.html) in a modern desktop/mobile browser after saving it
 - Importing untrusted data does **not** grant authority or run instructions. User text is rendered only via \`textContent\`.
 - The exported JSON is readable and versioned. It is **not signed or cryptographically attested**; its locally generated WorkID is not a security credential. No source or receiver identity is implied by its existence.
 - Clear erases current *in-page* memory and fields, but cannot attest to browser caches, operating-system copies, downloads, remote servers, or another user's device.
-- The prototype has not been demonstrated through a separate independently verified failure domain. It is **not CoFU runtime**, CoBar admission, autonomous evolution, a global federation, or an invitation to share confidential information.
+- The exact static hosting derivative has been qualified in X2 and an independent Linux CI host (see current review delta below). Separate-site live operation and independent human acceptance remain unproven. It is **not CoFU runtime**, CoBar admission, autonomous evolution, a global federation, or an invitation to share confidential information.
 - “Free to start” is a design target. No unlimited hosting/compute/energy commitment or special legal/publication rights are implied. Check the repository's governing license rather than assuming license terms from this page.
 
 ## Future acceptance work
@@ -33,7 +33,7 @@ Open [index.html](index.html) in a modern desktop/mobile browser after saving it
 
 ## Current review delta: exact exit and import ordering
 
-The [exit-closure composition](qa/EXIT_CLOSURE_R0.md) adds exact unchanged-import export, an explicit original-import copy, strict shared reader validation and late-import fencing. Recorded 36/36 synthetic browser/cold-reader checks. This extends the existing field-fidelity repair. Prior R3/R4 receipts remain historical. Draft review only; independent host and human acceptance remain open.
+The [exit-closure composition](qa/EXIT_CLOSURE_R0.md) adds exact unchanged-import export, an explicit original-import copy, strict shared reader validation and late-import fencing. Recorded 36/36 synthetic browser/cold-reader checks. This extends the existing field-fidelity repair. Prior R3/R4 receipts remain historical. Historical scope of this earlier receipt: draft review only. Subsequent independent-host qualification is recorded below; human acceptance remains open.
 
 ## Public-source integration review map (2026-12-12)
 
@@ -61,3 +61,14 @@ These commands are intended for a checkout root with network access to public Gi
 ### Next acceptance boundary
 
 Review convergence of the adapters with the incumbent, durable job-level checkpoint/failure propagation, admission closure, controlled launch/stop ownership, independently verified recovery, and a useful first task with a consenting human. Keep the existing exit/correction and personal-state privacy gates. The public draft, source tests, and recorded receipts do not establish live deployment, merge, canon, independent host acceptance, or subjective aliveness. No live integration is authorized by this README.
+
+## Latest review delta: independent host, portable work continuation, release review
+
+- [Static guest hosting candidate](https://github.com/CoCivium/CoAcademy/pull/18), exact page revision 09ec8e1e6061b4e3d36bca56dba90fd8740d1bcb, is ready for review (not merged or deployed). Existing site files unchanged; three additive files under docs/fu.
+- [Independent browser receipt](qa/static-guest-linux-49027464051.json): 19/19 actual Chromium checks on Linux, exact public X2-origin work bytes retained across two cold contexts; no authority, ACK, model execution or page-data upload. The test covered a temporary loopback page, not served HTTPS or human acceptance.
+- [Same CI run](https://github.com/CoCivium/CoCivium/actions/runs/49027464051): 37/37 dynamic guest HTTP checks and 16/16 scoped public CoMystery source-review checks also matched. Counts overlap other historical receipts; do not sum as distinct product capabilities.
+- [Scoped checkpoint reference](checkpoint_reference_r0.py), [provider recovery reference](qa/provider_recovery_reference_r0.py): isolated reference tests, not incumbent lifecycle or durable writer-lease integration.
+- [Portable work result](qa/comystery-source-review-linux-49019910569.json) and [subsequent CoTermForge continuation](qa/comystery-continuation-cotermforge-r0.json): source-review progress is retained separately from the unchanged original work envelope. The latter record contains connector-derived source review and a prepared next instruction, not independently executed semantic adjudication or CoLex acceptance.
+- [Guest service](guest_service_r0.py): public-only read-only profile, separate from the incumbent private FU. Capability declaration is not federation or model access.
+
+The immediate release gate for the static guest remains the hosting owner's scoped decision, followed by actual HTTPS/served-byte/interaction readback and rollback qualification. Do not make that bounded release contingent on unrelated private kernel repairs or foundational research. General autonomous work admission, durable checkpointing, live multi-provider operation and independent human experience remain separate open gates.
