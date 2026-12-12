@@ -118,9 +118,26 @@ Return JSON: {"facts": ["...", ...]} (empty list if none).
 
 MESSAGE: %s"""
 
+_LAST_LEARN_SIG = None   # signature of memory right after FU's own last learning write
+
+def _mem_sig():
+    """Signature of the memory a person can edit by hand (human block + archival)."""
+    import hashlib
+    h = hashlib.sha256()
+    for name in ("human.md", "archival.jsonl"):
+        q = MEM / name
+        h.update(name.encode() + b"\0" + (q.read_bytes() if q.exists() else b"") + b"\0")
+    return h.hexdigest()
+
 def learn(user_text, reply):
-    """Background: extract durable facts, store them archivally and fold them into the human block."""
+    """Background: extract durable facts, store them archivally and fold them into the human block.
+    R21 fence: extraction runs outside the lock and can be slow. If the person edits memory by hand
+    (correction or removal) while it runs, the older extraction is discarded instead of resurrecting
+    what they removed. FU's own concurrent learning writes do not trigger the fence."""
+    global _LAST_LEARN_SIG
     try:
+        with LOCK:
+            sig0 = _mem_sig()
         facts = []
         explicit = re.match(r"\s*remember(?: that)?[:,]?\s+(.+)", user_text, re.I)
         if explicit:
@@ -140,6 +157,12 @@ def learn(user_text, reply):
         if not facts:
             return
         with LOCK:
+            now = _mem_sig()
+            if now != sig0 and now != _LAST_LEARN_SIG:
+                (MEM / "errors.log").open("a", encoding="utf-8").write(
+                    f"{time.ctime()} learn fenced: memory edited during extraction; {len(facts)} pending fact(s) discarded\n")
+                write_receipt("learn_fenced", pending=len(facts))
+                return
             human = _read("human.md", DEFAULT_HUMAN)
             if human.strip() == DEFAULT_HUMAN:
                 human = ""
@@ -149,6 +172,7 @@ def learn(user_text, reply):
                     human += f"\n- {f}"
             (MEM / "human.md").write_text(human.strip()[-CORE_LIMIT:] + "\n", encoding="utf-8")
             _git_commit(f"learn: {len(facts)} fact(s)")
+            _LAST_LEARN_SIG = _mem_sig()
     except Exception as e:
         (MEM / "errors.log").open("a", encoding="utf-8").write(f"{time.ctime()} learn: {e}\n")
 
