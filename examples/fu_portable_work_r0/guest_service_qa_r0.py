@@ -19,6 +19,10 @@ if len(sys.argv)>1 and sys.argv[1]=="child":
     sys.exit(0)
 BROWSER="const pp=require(process.env.FU_PUPPETEER||\"puppeteer\"),fs=require(\"fs\"),path=require(\"path\");\n(async()=>{let b;try{\nconst root=process.env.FU_TEST_DIR,url=process.env.FU_TEST_URL;\nb=await pp.launch({headless:true,executablePath:process.env.FU_EDGE_EXE,userDataDir:path.join(root,\"edge\"),args:[\"--disable-background-networking\",\"--disable-sync\",\"--no-first-run\"]});\nconst p=await b.newPage();await p.setViewport({width:390,height:900});\nconst errors=[],requests=[],checks={};p.on(\"pageerror\",e=>errors.push(String(e)));p.on(\"request\",r=>requests.push(r.url()));\nconst ck=(n,v)=>{if(!v)throw Error(n);checks[n]=true};\nawait p.goto(url,{waitUntil:\"load\"});const start=Date.now();\nck(\"mobile_layout\",await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));\nawait p.click(\"#example\");await p.click(\"#prepare\");\nawait p.waitForFunction(()=>document.querySelector(\"#output\").textContent.includes(\"WORK ID:\"));\nck(\"real_interaction_csp\",await p.$eval(\"#output\",e=>e.textContent.includes(\"AUTHORITY: NONE\")));\nconst target=path.join(root,\"export\");fs.mkdirSync(target);\nconst cdp=await p.target().createCDPSession();await cdp.send(\"Page.setDownloadBehavior\",{behavior:\"allow\",downloadPath:target});\nawait p.click(\"#export\");const filename=path.join(target,\"fu-portable-work-r0.json\");\nfor(let i=0;i<100&&!fs.existsSync(filename);i++)await new Promise(r=>setTimeout(r,50));\nconst exported=JSON.parse(fs.readFileSync(filename,\"utf8\"));ck(\"actual_download\",exported.authority===\"NONE\"&&exported.receiver_ack===false&&exported.execution===\"NOT_EXECUTED\");\nconst elapsed=Date.now()-start;\nawait p.click(\"#forget\");if(await p.$eval(\"#replace-review\",e=>!e.hidden))await p.click(\"#replace-work\");\nck(\"clear\",await p.$eval(\"#name\",e=>e.value===\"\"));\nck(\"no_editor_upload\",requests.every(u=>u===url||u===url+\"favicon.ico\"||u.startsWith(\"blob:\")));\nck(\"no_js_errors\",errors.length===0);\nconsole.log(JSON.stringify({checks,version:await b.version(),synthetic_elapsed_ms:elapsed,scripted_user_clicks_before_export:3,requests:requests.length,not_human_attention_measure:true}));\n}catch(e){console.error(String(e));process.exitCode=1}finally{if(b)await b.close()}})();"
 g=load();checks={}
+flags=set(sys.argv[1:])
+if flags-{"--http-only","--checkout-inputs"}:raise RuntimeError("UNKNOWN_FLAG")
+http_only="--http-only" in flags
+browser=None
 def ck(n,v):
     if not v:raise RuntimeError("HOLD "+n)
     checks[n]=True
@@ -31,7 +35,18 @@ def req(port,path,method="GET",headers=None):
     finally:c.close()
 with tempfile.TemporaryDirectory(prefix="fu-guest-qa-") as d:
     temp=pathlib.Path(d);root=temp/"public"
-    g.prepare(root);raw=g.verified(root)
+    if "--checkout-inputs" in flags:
+        root.mkdir()
+        checkout=P.parents[1]
+        for name,(relative,pin) in g.PINS.items():
+            src=checkout/relative
+            if not src.is_file() or src.is_symlink():raise RuntimeError("INPUT_TYPE_"+name)
+            with src.open("rb") as stream: data=stream.read(g.LIMIT+1)
+            if not 0<len(data)<=g.LIMIT or g.blob(data)!=pin:raise RuntimeError("CHECKOUT_PIN_"+name)
+            with (root/name).open("xb") as stream:stream.write(data)
+    else:
+        g.prepare(root)
+    raw=g.verified(root)
     ck("seven_public_source_pins",len(raw)==7)
     original=raw["index.html"]
     # A damaged executable source must stop app creation before importing any adapter.
@@ -83,14 +98,15 @@ with tempfile.TemporaryDirectory(prefix="fu-guest-qa-") as d:
         ck("post_not_admitted",req(port,"/","POST")[0]==405 and req(port,"/fu/work","POST")[0]==405)
         ck("wrong_host",req(port,"/",headers={"Host":"untrusted.invalid"})[0]==400)
         # Browser-based first-use test: separate temporary profile, no private content.
-        js=temp/"browser.cjs"
-        js.write_text(BROWSER,encoding="utf-8")
-        env["FU_TEST_URL"]="http://127.0.0.1:"+str(port)+"/"
-        env["FU_TEST_DIR"]=str(temp)
-        z=subprocess.run(["node",str(js)],capture_output=True,text=True,timeout=60,env=env)
-        if z.returncode:raise RuntimeError("BROWSER_HOLD "+z.stderr[-1400:])
-        browser=json.loads(z.stdout)
-        for k,v in browser["checks"].items():ck("browser_"+k,v)
+        if not http_only:
+            js=temp/"browser.cjs"
+            js.write_text(BROWSER,encoding="utf-8")
+            env["FU_TEST_URL"]="http://127.0.0.1:"+str(port)+"/"
+            env["FU_TEST_DIR"]=str(temp)
+            z=subprocess.run(["node",str(js)],capture_output=True,text=True,timeout=60,env=env)
+            if z.returncode:raise RuntimeError("BROWSER_HOLD "+z.stderr[-1400:])
+            browser=json.loads(z.stdout)
+            for k,v in browser["checks"].items():ck("browser_"+k,v)
         # Source drift is exposed as HOLD, never accepted as a new work object.
         (root/"work.json").write_bytes(b'{}')
         changed=json.loads(req(port,"/fu/work")[2]);ck("source_drift_visible",changed["state"]=="HOLD_SOURCE")
@@ -104,9 +120,13 @@ with tempfile.TemporaryDirectory(prefix="fu-guest-qa-") as d:
             child.kill();child.wait();raise RuntimeError("HOLD child shutdown")
     ck("graceful_child_exit",rc==0)
 ck("scratch_removed",not temp.exists())
+if len(checks)!=(37 if http_only else 43):raise RuntimeError("CHECK_COUNT")
+import platform, importlib.metadata
 print(json.dumps({"state":"FU_GUEST_SERVICE_REHEARSAL","utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),
                   "source_commit":g.REF,"service_blob":g.blob((P/"guest_service_r0.py").read_bytes()),
                   "harness_blob":g.blob(pathlib.Path(__file__).read_bytes()),
                   "matched":len(checks),"checks":checks,"browser":browser,
-                  "scope":"Real temporary loopback HTTP and browser; pinned public inputs only; no model or incumbent memory, no public deployment or human acceptance.",
+                  "browser_executed":not http_only,"input_mode":"CHECKOUT" if "--checkout-inputs" in flags else "PUBLIC_FETCH",
+                  "environment":{"os":platform.system(),"python":platform.python_version(),"dependencies":{x:importlib.metadata.version(x) for x in ("fastapi","uvicorn","starlette","pydantic","anyio")}},
+                  "scope":("Real temporary loopback HTTP; browser NOT RUN." if http_only else "Real temporary loopback HTTP and browser.")+" Pinned public inputs only; no model or incumbent memory, no public deployment or human acceptance.",
                   "authority":"NONE","public_deployed":False,"receiver_ack":False},sort_keys=True))
