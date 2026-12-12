@@ -1,0 +1,78 @@
+{
+  "schema": "CoCivium.CoEvoMetaSelectionReplay.R0.candidate",
+  "state": "FROZEN_PUBLIC_SOURCE_ROLES__COUNTERFACTUAL_NO_EFFECTS",
+  "observed_utc": "2026-11-30T13:35:26Z",
+  "work_id": "COEVO.METASELECTION.CO_RECOGNITION_FANIN.R0",
+  "collision_domain": "CO_RECOGNITION_EDITORIAL_STAGE",
+  "unknown_metrics": [
+    "actual_human_attention_saved",
+    "real_receiver_value",
+    "electricity_cost",
+    "operational_latency",
+    "cross_vendor_worker_count",
+    "actual_runtime_duplicate_effects"
+  ],
+  "inputs": [
+    {
+      "id": "PR510",
+      "role": "candidate",
+      "source_ref": "https://github.com/CoCivium/CoCivium/pull/510",
+      "source_blob": "ff405ef47a4582ad71aa48c2abf5bb40b588d912",
+      "description": "response-mode and no-praise selector",
+      "integration_fit": "STANDALONE_POLICY_DONOR",
+      "independent_ci": "UNKNOWN",
+      "permitted_effects": "NONE"
+    },
+    {
+      "id": "PR511",
+      "role": "candidate",
+      "source_ref": "https://github.com/CoCivium/CoCivium/pull/511",
+      "source_blob": "df01d859312c1a8f604e40182ec11dc341c361b4",
+      "description": "stage and newly observed event editorial filter",
+      "integration_fit": "STANDALONE_EDITORIAL_DONOR",
+      "independent_ci": "UNKNOWN",
+      "permitted_effects": "NONE"
+    },
+    {
+      "id": "PR512",
+      "role": "candidate",
+      "source_ref": "https://github.com/CoCivium/CoCivium/pull/512",
+      "source_blob": "302ea610316c56f43e3fc6f8c789371f0c77711c",
+      "description": "actual existing CoLUE stage-gate integration",
+      "integration_fit": "EXISTING_OWNER_INTEGRATION",
+      "independent_ci": "SOURCE_SCOPED_PASS",
+      "permitted_effects": "NONE"
+    },
+    {
+      "id": "PR514",
+      "role": "dependency",
+      "source_ref": "https://github.com/CoCivium/CoCivium/pull/514",
+      "source_commit": "8f76504901805eaca93142a12d93b95e4d975160",
+      "description": "source-currentness repair",
+      "integration_fit": "DEPENDENCY",
+      "independent_ci": "SOURCE_SCOPED_PASS",
+      "permitted_effects": "NONE"
+    },
+    {
+      "id": "PR515",
+      "role": "composition",
+      "source_ref": "https://github.com/CoCivium/CoCivium/pull/515",
+      "source_commit": "b1b84de27576fd3b88cee6cfdb199080357e086c",
+      "actions_run": "https://github.com/CoCivium/CoCivium/actions/runs/46425812271",
+      "description": "draft composition and integrated source CI",
+      "integration_fit": "REVIEW_PROOF_ONLY",
+      "independent_ci": "SOURCE_SCOPED_PASS",
+      "permitted_effects": "NONE"
+    }
+  ],
+  "strategy_a": "NAIVE_SELECT_ALL_CANDIDATES_FOR_IMPLEMENTATION_REVIEW",
+  "strategy_b": "SOURCE_AWARE_ELECT_ONE_INTEGRATION_OWNER_KEEP_ALL_DONORS_AND_DEPENDENCIES",
+  "nonclaims": [
+    "COUNTERFACTUAL_WRITER_COUNT_NE_ACTUAL_SERVICE_COUNT",
+    "CI_SOURCE_PASS_NE_RECEIVER_VALUE",
+    "DONOR_PRESERVED_NE_DONOR_ADOPTED",
+    "ONE_SELECTED_REVIEW_OWNER_NE_SELF_AUTHORITY",
+    "UNKNOWN_COST_NE_ZERO",
+    "NO_REAL_MAIL_OR_EFFECT"
+  ]
+}
