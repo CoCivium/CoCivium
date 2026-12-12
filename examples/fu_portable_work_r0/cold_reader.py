@@ -102,11 +102,25 @@ def compare(old, new):
         return "HOLD_SAME_TIME_CONFLICT"
     return "NEWER_CLAIM_REVIEW_REQUIRED"
 
-def observe(raw, o, prior=None):
+def observe(raw, o, prior=None, *, prior_raw=None):
+    # Additive receipt binding, not authentication or ancestry verification.
+    # Object-only callers retain the existing API and explicitly unknown bytes.
+    require(prior is not None or prior_raw is None, "PRIOR_RAW_WITHOUT_OBJECT")
+    prior_input = dict(present=prior is not None, raw_sha256=None,
+                       semantic_sha256=semantic(prior) if prior is not None else None,
+                       work_id=prior["work_id"] if prior is not None else None,
+                       raw_binding="OBJECT_ONLY_RAW_UNKNOWN" if prior is not None
+                       else "NO_PRIOR_SUPPLIED")
+    if prior_raw is not None:
+        require(type(prior_raw) is bytes, "PRIOR_RAW_TYPE")
+        parsed_prior = parse(prior_raw)
+        require(semantic(parsed_prior) == semantic(prior), "PRIOR_RAW_OBJECT_MISMATCH")
+        prior_input.update(raw_sha256=sha(prior_raw), raw_binding="MATCHED_PARSED_PRIOR")
     return dict(schema="CoCivium.FU.ColdReaderObservation.R0",
                 state="VALID_DRAFT_OBSERVED", raw_sha256=sha(raw),
                 semantic_sha256=semantic(o), browser_blob_reference=BROWSER_BLOB,
                 comparison=compare(prior, o) if prior is not None else None,
+                prior_input=prior_input,
                 authority="NONE", receiver_ack=False, executed=False,
                 automatic_adoption=False, source_truth_verified=False,
                 independent_host_verified=False, secure_deletion=False)
@@ -173,7 +187,8 @@ def main():
         else:
             require(a.file is not None and not a.self_test, "INPUT_REQUIRED")
             raw, obj = load(a.file)
-            result = observe(raw, obj, load(a.prior)[1] if a.prior else None)
+            prior_raw, prior = load(a.prior) if a.prior else (None, None)
+            result = observe(raw, obj, prior, prior_raw=prior_raw)
         print(json.dumps(result, sort_keys=True, indent=2))
         return 0
     except (ValueError, OSError) as e:
