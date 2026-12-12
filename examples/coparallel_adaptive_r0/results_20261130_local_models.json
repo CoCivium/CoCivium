@@ -1,0 +1,84 @@
+{
+  "schema": "CoAll.CoParallel.LocalInferenceScalingReadback.R0",
+  "date_utc": "2026-11-30",
+  "claim": "Two pairs of Qwen3:4b and Gemma3:12b on X2 yielded no reliable concurrency speedup at 115 or 320 output tokens",
+  "scope": "X2_SINGLE_HOST_OLLAMA_LOOPBACK_TWO_LOCAL_MODEL_FAMILIES",
+  "hosted_provider_session_count": 0,
+  "short_output": {
+    "num_predict": 115,
+    "trial_count": 2,
+    "model_calls_in_matched_stages": 8,
+    "warmup_ms": {
+      "qwen3_4b": 59139.01,
+      "gemma3_12b": 2716.43
+    },
+    "serial_ms": [
+      1810.62,
+      1682.23
+    ],
+    "parallel_ms": [
+      1720.45,
+      1706.16
+    ],
+    "mean_serial_ms": 1746.42,
+    "mean_parallel_ms": 1713.31,
+    "mean_ratio_serial_over_parallel": 1.0193,
+    "benchmark_sha256": "b11a6c865f83ded99d08045fa9e5d4d79150665474a4d6d52f7b60f5ede1026d",
+    "script_sha256": "8471b587bb242a0a829c73da53abcdc0476b54056edd927dc8c70ab651657149"
+  },
+  "long_output": {
+    "num_predict": 320,
+    "trial_count": 2,
+    "model_calls_in_matched_stages": 8,
+    "warmup_ms": {
+      "qwen3_4b": 286.59,
+      "gemma3_12b": 82.03
+    },
+    "serial_ms": [
+      4651,
+      4632.36
+    ],
+    "parallel_ms": [
+      4778.74,
+      4806.09
+    ],
+    "mean_serial_ms": 4641.68,
+    "mean_parallel_ms": 4792.41,
+    "mean_ratio_serial_over_parallel": 0.9685,
+    "min_generated_tokens_per_call": 320,
+    "benchmark_sha256": "fba61cf5b9643ec88f0dc570c8efb38342c33661adf37a068246213554bb6cf7",
+    "script_sha256": "1853e734b103be167f1a9afa504520c972b3007a3d2749e7b7ae6ff5058efe22"
+  },
+  "verification": {
+    "same_host_independent_python_process": "PASS_INDEPENDENT_SAME_HOST_READBACK_2_RUNS",
+    "readback_receipt_sha256": "1f09be3822fe252dc4ec98201af665c8908277cb897b05b0697d2436bab5c3a3",
+    "asserts": [
+      "source_script_sha256",
+      "benchmark_sha256",
+      "two_complete_matched_trials_each",
+      "8_completed_inference_calls_each",
+      "zero_claimed_external_effects",
+      "negative_tamper_checks",
+      "min_320_tokens_in_long_output"
+    ],
+    "independent_failure_domain": false,
+    "receiver_acceptance": false
+  },
+  "effects": {
+    "external_sends": 0,
+    "scheduler_mutations": 0,
+    "hosted_provider_session_mutations": 0,
+    "user_input": 0,
+    "model_downloads": 0
+  },
+  "recommended_next": "Keep current CoTidal configuration; benchmark distinct hosts and actual receiver-to-receiver handoff with resource, latency and cost measures before changing inference scheduler width.",
+  "status": "CANDIDATE_SOURCE_BRANCH_ONLY__X2_LOCAL_RUN_VERIFIED__NO_LIVE_SCHEDULER_CHANGE",
+  "nonclaims": [
+    "N_2_PER_WORKLOAD_NE_STATISTICAL_SIGNIFICANCE",
+    "TWO_LOCAL_MODELS_NE_TWO_INDEPENDENT_PROVIDERS",
+    "WARM_START_OBSERVATION_NE_RESTART_SURVIVAL",
+    "LOCAL_HASH_ACK_NE_CROSS_HOST_RECEIVER_ACK",
+    "INFERENCE_COMPLETED_NE_OUTPUT_USEFUL",
+    "GITHUB_PR_NE_DEPLOYED_RUNTIME"
+  ]
+}
