@@ -68,7 +68,8 @@ def create_app(root):
     require(original.count("</header>")==1, "HEADER_SEAM")
     nav = ("<nav aria-label='Public research'><p><a href='/fu/work/view'>"
            "Explore a real public research question</a> | <a href='/fu/work'>"
-           "Machine-readable work</a> | <a href='/fu/source'>"
+           "Machine-readable work</a> | <a href='/fu/capabilities'>"
+           "Capability discovery</a> | <a href='/fu/source'>"
            "Take this offline interface with you</a></p></nav>"
            "<p class='quiet'>Guest web edition: this page is fetched from a server. "
            "The editor does not send its contents; the host can still observe ordinary web request metadata. "
@@ -117,7 +118,40 @@ def create_app(root):
         return JSONResponse({"profile":"FU_PUBLIC_GUEST_R0","source_revision":REF,
                              "private_memory":False,"model":False,"authority":"NONE",
                              "execution":"NOT_EXECUTED"})
-    expected={"/","/fu/source","/fu/work","/fu/work/view","/health",
+    @app.get("/fu/capabilities",include_in_schema=False)
+    def capabilities():
+        # Descriptive capability advertisement, never a grant or receiver receipt.
+        # Paths are relative to this same origin, not arbitrary adapter destinations.
+        return JSONResponse({
+            "schema":"CoCivium.FU.GuestCapabilities.R0",
+            "profile":"FU_PUBLIC_GUEST_R0",
+            "profile_revision":"R0.1",
+            "public_input_revision":REF,
+            "available":[
+                {"id":"fu.guest.editor.r0","path":"/","method":"GET","media_type":"text/html",
+                 "meaning":"Browser-local draft preparation, correction, export and clear.",
+                 "work_schema":"CoCivium.FU.PortableWork.R0"},
+                {"id":"fu.guest.source.r0","path":"/fu/source","method":"GET","media_type":"text/html",
+                 "sha256":sha(contents["index.html"])},
+                {"id":"fu.public-work.r0","path":"/fu/work","method":"GET","media_type":"application/json",
+                 "response_schema":"CoCivium.FU.ReadOnlyWorkView.R0"},
+                {"id":"fu.public-work-human.r0","path":"/fu/work/view","method":"GET","media_type":"text/html"},
+                {"id":"fu.guest.health.r0","path":"/health","method":"GET","media_type":"application/json"},
+                {"id":"fu.guest.capabilities.r0","path":"/fu/capabilities","method":"GET","media_type":"application/json"},
+                {"id":"fu.guest.brief.r0","path":"/docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
+                 "method":"GET","media_type":"text/plain"}
+            ],
+            "not_available":["model_inference","server_side_user_storage","private_memory",
+                             "protected_effects","autonomous_execution","federated_worker_exchange"],
+            "authority":"NONE","receiver_ack":False,"execution":"NOT_EXECUTED",
+            "compatibility":{"unknown_capability":"NOT_QUALIFIED",
+                             "unknown_schema":"REVIEW_REQUIRED",
+                             "unknown_fields":"DO_NOT_INFER_PERMISSION",
+                             "source_match":"NOT_SEMANTIC_ACCEPTANCE",
+                             "advertisement":"NOT_AUTHENTICATION_OR_AUTHORIZATION"},
+            "meaning":"Describes this guest profile only; independent clients must validate schema, origin, actual behavior and their own permissions."
+        })
+    expected={"/","/fu/source","/fu/work","/fu/work/view","/health","/fu/capabilities",
               "/docs/Product/FU_FICUS_UNBOUND_R0_20261210.md"}
     require({r.path for r in app.routes}==expected and
             all(r.methods=={"GET"} for r in app.routes),"ROUTE_ALLOWLIST")
