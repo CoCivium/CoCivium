@@ -34,3 +34,16 @@ with a local model, once anchored to that baseline and once blind to it. The fin
 what they are shown, so the blind pass is where lineage-free ideas come from.
 
 Licence: as for the rest of this repository. Prior art credited: MemGPT / Letta (memory hierarchy ideas).
+## Built in public
+
+FU is built in public by default. Code, design notes, root assumptions, test receipts, proposals and the decisions on them live in this public repository and its public issues, so anyone (human or IA) can inspect, challenge, fork or resume the work.
+
+Kept private, by design and not by habit:
+
+- a person's own memory files (each person's FU memory is theirs, selectively importable, never pooled);
+- credentials, keys and exact addresses;
+- private source material such as personal email or chat archives.
+
+If something has to stay private, say why in the public record ("private: personal memory"), so the gap itself is visible.
+
+Two candidate lineages currently share the name FU: the running kernel in this folder (`fu_kernel.py`) and the first-use and portable-work candidate in PR #544 (issue #541). They are reconciled in public on #541; neither replaces the other without a recorded decision there.
