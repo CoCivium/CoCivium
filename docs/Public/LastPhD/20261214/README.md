@@ -16,3 +16,8 @@ Separate observed results, reported results, hypotheses, philosophical speculati
 
 ## Edition boundary
 This is a source-repository entrance, not a deployed standalone site or integrated FU experience. Preserve cited editions; proposals for changes belong on the existing research rail. Broader outreach and Substack release remain held.
+
+## Portable inquiry and handoff
+- [Machine-readable reader seed](reader-seed-r0.json)
+- [Bounded synthetic execution receipt](reader-seed-canary-r0.json): same-environment serialization only, no FU or independent-host proof.
+- Next receiver: incumbent FU coordination [#541](https://github.com/CoCivium/CoCivium/issues/541), for an owner-approved portable-work compatibility test. Research coordination remains [#570](https://github.com/CoCivium/CoCivium/issues/570). No receiver acceptance inferred.
