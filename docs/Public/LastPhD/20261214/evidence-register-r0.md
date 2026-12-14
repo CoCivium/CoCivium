@@ -1,4 +1,6 @@
 # Evidence register R0 — 2026-12-14
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 Primary records reopened this wave. Not a systematic review.
 | ID | Source | Supported claim | Boundary |
 |---|---|---|---|
