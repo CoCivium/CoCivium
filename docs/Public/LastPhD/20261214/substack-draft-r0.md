@@ -1,4 +1,6 @@
 # The Last PhD
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 ## What are we educating people to become?
 
 Editorial working draft for a future Substack post. Not published on Substack.
