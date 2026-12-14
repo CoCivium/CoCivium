@@ -1,5 +1,7 @@
 # Research bridges: from extended minds to evolving relationships
 
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
+
 A selective reading map, not a systematic review or a claim of originality.
 
 ## Four conversations already underway
