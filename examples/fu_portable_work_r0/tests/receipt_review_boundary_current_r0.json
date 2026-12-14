@@ -1,0 +1,122 @@
+{
+  "schema": "CoFU.Ficus.R0.ReplacementBoundaryQA.v1",
+  "created_utc": "2026-12-14T17:49:00.091Z",
+  "source_html_blob": "0d911b97d625d0422f3a7552f4824eab27d79040",
+  "source_reader_blob": "4917be280a2fbff15a7c6058770174d0b0ed4bcd",
+  "checks": [
+    {
+      "name": "exact_html_git_blob",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "exact_python_reader_git_blob",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "python_accepts_original",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "python_accepts_replacement",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "python_holds_forged_ack",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "browser_loaded_offline",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "initial_import_accepted",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "import_does_not_inherit_authority",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "original_export_available",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "replacement_prompts_not_silent",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "replacement_review_notes_same_workid",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "keep_leaves_work_exact",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "review_reappears_after_keep",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "escape_is_keep",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "review_required_again",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "explicit_replace_changes_work",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "authority_still_zero_after_replace",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "forged_ack_rejected_without_clobber",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "clear_removes_projection",
+      "pass": true,
+      "notes": null
+    },
+    {
+      "name": "no_app_http_requests",
+      "pass": true,
+      "notes": null
+    }
+  ],
+  "external_requests": [],
+  "nonclaims": [
+    "ONE_X2_HOST_ONLY",
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_AUTHORITY_OR_ACK",
+    "NO_INDEPENDENT_RECEIVER",
+    "NO_RUNTIME_COEX_CANON_OR_PRODUCT_RELEASE"
+  ],
+  "source_html_sha256": "4410151be80427cab2491c3f49a2d5f801cacdf8f274fa95cd82b0a1e2802a1f",
+  "source_reader_sha256": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+  "state": "PASS_BOUNDED_EXPLICIT_REPLACEMENT_GUARD",
+  "finished_utc": "2026-12-14T17:49:01.240Z",
+  "check_count": 20,
+  "passed_checks": 20
+}
