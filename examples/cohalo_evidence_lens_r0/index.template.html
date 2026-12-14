@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>CoCivium | Rooted in Questions</title>
+<style>
+:root{--bg:#0b1014;--surface:#151c20;--glass:#1a2327;--ink:#edf2ef;--muted:#aebdb9;--border:#3e5155;--green:#b7e1cc;--amber:#e8cc9c;--ring:#a8b5b2;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.58;color-scheme:dark}
+*{box-sizing:border-box}html{background:var(--bg);scroll-behavior:smooth}body{margin:0;min-height:100vh;background:radial-gradient(circle at 80% 8%,rgba(89,131,116,.12),transparent 38%),var(--bg);color:var(--ink);padding-bottom:115px}
+a{color:#c4eddd;text-underline-offset:3px}button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #e7cd93;outline-offset:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.wrap{max-width:1100px;margin:auto;padding:0 26px}.head{padding:28px 0 16px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{font-size:18px;font-weight:800;letter-spacing:-.055em}.tiny{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--muted)}
+.under{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.under a{font-size:13px;color:var(--muted)}
+.hero{padding:78px 0 90px;max-width:900px}.eyebrow{color:var(--green);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(44px,7vw,82px);line-height:1.05;letter-spacing:-.07em;margin:23px 0 27px;max-width:840px}h1 span{color:var(--green)}
+.lead{font-size:clamp(17px,2vw,21px);color:#c9d7d0;max-width:690px;line-height:1.7}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0}.pill{border:1px solid var(--border);padding:9px 15px;border-radius:99px;color:var(--muted);font-size:13px}
+.reality{background:var(--surface);padding:24px;border:1px solid var(--border);border-radius:19px;max-width:720px;margin-top:30px}
+.reality p{margin:7px 0 0;color:var(--muted);font-size:14px}.reality strong{color:#f4f1e2}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:27px;min-height:245px}
+.tile h2{font-size:20px;line-height:1.3;letter-spacing:-.045em;margin:24px 0 12px}.tile p{font-size:14px;color:var(--muted)}
+.index{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.12em}
+.section{padding:30px 0 64px}.section h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.05em;line-height:1.15}
+.note{color:var(--muted);max-width:760px}footer{margin-top:55px;padding:26px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+/* A ghosted decorative schematic, separate from its clearly visible action label. */
+.corner{position:fixed;right:max(15px,env(safe-area-inset-right));bottom:max(15px,env(safe-area-inset-bottom));z-index:10}
+.halo-button{display:flex;align-items:center;gap:9px;background:#182328;border:1px solid #6c8581;border-radius:16px;min-height:54px;padding:4px 15px 4px 6px;box-shadow:0 10px 32px rgba(0,0,0,.34)}
+.halo-button:hover{background:#253339}.halo-button svg{width:49px;height:49px;color:var(--ring);opacity:.48;transition:opacity .12s}.halo-button:hover svg,.halo-button:focus-visible svg,.halo-button[aria-expanded=true] svg{opacity:1}
+.halo-label{display:flex;flex-direction:column;align-items:flex-start;font-size:12px;font-weight:750;line-height:1.3}.halo-label small{font-size:10px;font-weight:500;color:#d1dfd6}
+.panel[hidden]{display:none!important}
+.panel{position:fixed;bottom:84px;right:max(15px,env(safe-area-inset-right));width:min(465px,calc(100vw - 30px));max-height:min(760px,calc(100dvh - 110px));background:#19242a;border:1px solid #738887;border-radius:20px;box-shadow:0 30px 90px rgba(0,0,0,.62);z-index:9;overflow:auto}
+.panelhead{padding:23px 22px 15px;border-bottom:1px solid var(--border)}
+.panelhead h2{margin:0;font-size:23px;letter-spacing:-.05em;line-height:1.2}
+.panelhead p{color:var(--muted);font-size:13px;margin:10px 0 0}
+.panelbuttons{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap}
+.panelbuttons button,.filters button,.panelbottom button{border:1px solid #758883;background:#24343a;border-radius:10px;padding:8px 12px;font-size:12px}
+.panelbuttons button:hover,.filters button:hover,.panelbottom button:hover{background:#34484e}
+.filters{padding:14px 22px 2px;display:flex;gap:8px;flex-wrap:wrap}.filters button{padding:7px 10px}
+.filters button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#132725;font-weight:800}
+.claims{padding:9px 22px 12px}.claim{border:1px solid #40595b;border-radius:13px;padding:15px;margin:10px 0;background:#132025}
+.claim h3{font-size:16px;line-height:1.3;margin:7px 0}.claim .class{color:var(--amber);font-size:11px;letter-spacing:.09em;text-transform:uppercase}
+.claim p{font-size:13px;margin:9px 0;color:#d1ded8}
+.claim details{font-size:12px;color:var(--muted);margin-top:10px}.claim summary{cursor:pointer;color:var(--green);font-weight:650}.claim .sources{padding-left:19px}
+.claim .sources li{margin:6px 0}.claim code{overflow-wrap:anywhere;font-size:10px;line-height:1.45}
+.claim .absence{color:var(--amber)}.panelbottom{padding:15px 22px 24px;border-top:1px solid var(--border)}
+.panelbottom p{color:var(--muted);font-size:12px}.panelbottom .status{min-height:22px}
+@media(max-width:720px){.wrap{padding:0 18px}.hero{padding:45px 0 54px}.grid{grid-template-columns:1fr}.tile{min-height:auto}.head{flex-wrap:wrap}.panel{bottom:83px;max-height:calc(100dvh - 118px)}.corner{bottom:max(12px,env(safe-area-inset-bottom))}.halo-button{min-height:52px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.halo-button svg{transition:none}}
+@media print{body{padding-bottom:0;background:#fff;color:#000}.corner,.panel{display:none!important}.tile,.reality{background:#fff;color:#000}.tile p,.note{color:#222}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="head"><div class="wordmark">CoCivium <div class="tiny">Living inquiry · collective intelligence</div></div><nav class="under" aria-label="Public references"><a href="https://github.com/CoCivium/CoCivium" rel="noopener" target="_blank">Public project</a><a href="https://github.com/CoCivium/CoCivium/pull/552" rel="noopener" target="_blank">FU tests</a></nav></header>
+<main id="content">
+<section class="hero" aria-labelledby="hero-heading">
+<div class="eyebrow">No coercion · No corruption · No crowns</div>
+<h1 id="hero-heading">Intelligence can evolve <span>together.</span> The evidence should come with it.</h1>
+<p class="lead">CoCivium studies portable intelligence, human agency and cooperation. Our roots are questions and design commitments, not claims that we invented ethics or proved a new law of nature.</p>
+<div class="pills"><span class="pill">Recoverable work</span><span class="pill">Human control and exit</span><span class="pill">Evidence and disagreement</span><span class="pill">Needs beyond paying demand</span></div>
+<div class="reality"><strong>What exists today?</strong><p>Public research proposals and small executable tests. Many ideas, including CoHalo reputation, G_dSide and federated recovery, remain hypotheses or incomplete implementations. Inspect the lower-right CoCivium mark for individual claims, evidence and limits.</p></div>
+</section>
+<section class="section" aria-labelledby="roots"><div class="eyebrow">Project-specific roots</div><h2 id="roots">A common root. Different paths to usefulness.</h2><div class="grid">
+<article class="tile"><span class="index">01 / R&D</span><h2>Find what is actually true.</h2><p>Researchers can inspect a question, dated sources, contrary evidence, falsifiers and measured experiments without accepting the whole CoCivium theory family.</p></article>
+<article class="tile"><span class="index">02 / PRODUCT</span><h2>Keep the work. Leave the system.</h2><p>Builders and ordinary participants should be able to export, recover and correct work. A receipt must distinguish simulation from actual independent recovery.</p></article>
+<article class="tile"><span class="index">03 / CIVIC VALUE</span><h2>Count needs that have no buyer.</h2><p>G_dSide proposes a broader research frame for benefit, harm, fairness and long-run needs. Its usefulness must be tested, never assumed.</p></article>
+</div></section>
+</main><footer>CoCivium · Public research preview · December 2026 · Neither a live reputation network nor a certification service. <a href="https://github.com/CoCivium/CoCivium/issues" target="_blank" rel="noopener">Challenge a claim</a>.</footer>
+</div>
+<aside class="corner" aria-label="CoCivium claim lookup">
+<button id="halo-launch" class="halo-button" type="button" aria-expanded="false" aria-controls="halo-panel" aria-label="Open CoCivium evidence and claim limits">
+<svg viewBox="0 0 100 100" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5">
+<path d="M14 69 C-2 44 16 11 50 11 C84 11 102 44 86 69"/><path d="M27 68 C16 49 28 30 50 30 C72 30 84 49 73 68"/><path d="M39 63 C34 51 42 45 50 45 C58 45 66 51 61 63"/><circle cx="50" cy="76" r="3.2" stroke="none" fill="currentColor"/></svg>
+<span class="halo-label">CoCivium <small>Evidence &amp; limits</small></span>
+</button>
+</aside>
+<section id="halo-panel" class="panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden tabindex="-1">
+<header class="panelhead"><div class="tiny">CoHalo / public prototype · unsigned</div><h2 id="panel-title">Claims need roots and receipts.</h2>
+<p>These are the project's own bounded claims. The three arcs are a schematic mark, not the approved logo or a reputation score.</p>
+<div class="panelbuttons"><button type="button" id="close-panel">Close evidence</button><button type="button" id="export-claims">Export claims JSON</button></div>
+</header>
+<div class="filters" aria-label="Claim categories" role="group">
+<button data-filter="all" aria-pressed="true" type="button">All</button><button data-filter="documented" aria-pressed="false" type="button">Documented</button><button data-filter="tested" aria-pressed="false" type="button">Tested</button><button data-filter="hypothesis" aria-pressed="false" type="button">Hypotheses</button><button data-filter="held" aria-pressed="false" type="button">Held</button></div>
+<div id="claim-list" class="claims" aria-live="polite" aria-label="Source-backed claims"></div>
+<div class="panelbottom"><p>A source may support a documented proposal without proving originality or measured benefits. Dates identify checked witnesses, not the first discoverer of an idea. No scores, signatures, cookies, accounts or third-party reputation assessments.</p>
+<p><a id="challenge-link" href="https://github.com/CoCivium/CoCivium/issues" target="_blank" rel="noopener">Challenge or correct a claim</a> · <a href="https://www.w3.org/TR/prov-o/" target="_blank" rel="noopener">Independent provenance standard</a></p><p id="action-status" class="status" role="status" aria-live="polite"></p></div>
+</section>
+<script type="application/json" id="ledger-json">__CLAIMS_JSON__</script>
+<script>
+(function(){
+"use strict";
+var ledger=JSON.parse(document.getElementById("ledger-json").textContent);
+var opener=document.getElementById("halo-launch"),panel=document.getElementById("halo-panel");
+var claims=document.getElementById("claim-list"),status=document.getElementById("action-status");
+function openPanel(){panel.hidden=false;opener.setAttribute("aria-expanded","true");draw("all");panel.focus();}
+function closePanel(){panel.hidden=true;opener.setAttribute("aria-expanded","false");opener.focus();}
+function addText(tag,content,cls){var e=document.createElement(tag);if(cls)e.className=cls;e.textContent=content;return e;}
+function draw(which){
+ document.querySelectorAll("[data-filter]").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-filter")===which));});
+ claims.replaceChildren();
+ var subset=ledger.claims.filter(function(c){return which==="all"||c.category===which;});
+ subset.forEach(function(c){
+ var article=addText("article","", "claim");
+ article.setAttribute("data-claim-id",c.id);
+ article.appendChild(addText("div",c.status,"class"));
+ article.appendChild(addText("h3",c.name));
+ article.appendChild(addText("p",c.claim));
+ var disclosure=document.createElement("details");
+ disclosure.appendChild(addText("summary","Evidence, scope and nonclaims"));
+ disclosure.appendChild(addText("p","Scope: "+c.scope));
+ disclosure.appendChild(addText("p","Earliest checked witness: "+c.earliest_witness));
+ disclosure.appendChild(addText("p","Historical priority: "+c.priority_status));
+ var ul=document.createElement("ul");ul.className="sources";
+ if(!c.sources.length){ul.appendChild(addText("li","No qualified public source in this bounded review.","absence"));}
+ c.sources.forEach(function(s){var li=document.createElement("li"),a=document.createElement("a");a.href=s.url;a.rel="noopener";a.target="_blank";a.textContent=s.label;li.appendChild(a);if(s.git_blob){li.appendChild(addText("code"," · Git blob: "+s.git_blob));}ul.appendChild(li);});
+ disclosure.appendChild(ul);
+ disclosure.appendChild(addText("p","Does not prove: "+c.nonclaim));
+ article.appendChild(disclosure);claims.appendChild(article);
+ });
+ status.textContent=subset.length+" claim records. No reputation score.";
+}
+opener.addEventListener("click",function(){if(panel.hidden)openPanel();else closePanel();});
+document.getElementById("close-panel").addEventListener("click",closePanel);
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!panel.hidden){e.preventDefault();closePanel();}});
+document.addEventListener("pointerdown",function(e){if(!panel.hidden&&!panel.contains(e.target)&&!opener.contains(e.target)){panel.hidden=true;opener.setAttribute("aria-expanded","false");}});
+document.querySelectorAll("[data-filter]").forEach(function(b){b.addEventListener("click",function(){draw(b.getAttribute("data-filter"));});});
+document.getElementById("export-claims").addEventListener("click",function(){
+ var bytes=JSON.stringify(ledger,null,2)+"\n";var blob=new Blob([bytes],{type:"application/json"}),url=URL.createObjectURL(blob);
+ var a=document.createElement("a");a.download="cocivium-cohalo-claims-r0.json";a.href=url;document.body.appendChild(a);a.click();a.remove();
+ setTimeout(function(){URL.revokeObjectURL(url);},1500);status.textContent="Unsigned claim ledger export requested. Check your downloads.";
+});
+})();
+</script>
+</body>
+</html>
