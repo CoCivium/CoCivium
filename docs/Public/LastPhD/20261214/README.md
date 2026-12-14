@@ -21,3 +21,8 @@ This is a source-repository entrance, not a deployed standalone site or integrat
 - [Machine-readable reader seed](reader-seed-r0.json)
 - [Bounded synthetic execution receipt](reader-seed-canary-r0.json): same-environment serialization only, no FU or independent-host proof.
 - Next receiver: incumbent FU coordination [#541](https://github.com/CoCivium/CoCivium/issues/541), for an owner-approved portable-work compatibility test. Research coordination remains [#570](https://github.com/CoCivium/CoCivium/issues/570). No receiver acceptance inferred.
+
+## Further research and challenges
+- [Golden Braid manuscript R1](golden-braid-r1.md)
+- [Evidence register](evidence-register-r0.md) — preliminary, source audit remains open.
+- [Claim and challenge register](claim-challenge-register-r0.json) — five open hypotheses and proposed tests, not completed experiments.
