@@ -5,6 +5,10 @@ Welcome. If you arrived through rick's invitation to an Intelligence Breakfast C
 
 [Read the introductory article on Substack](https://rickpublic.substack.com/p/the-last-phd).
 
+[**FUBar | Think · Discover · Challenge · Evolve**](fubar-r0.md)
+
+*Explore beyond this surface with your own AI or independently. Portable inquiry; no live FU runtime required.*
+
 ## What might we discover together?
 
 Imagine that intelligence is not merely something possessed by individuals or machines, but something that can develop through their relationships. What would that mean for education, research, creativity and institutions? Could greater collective capability also enlarge individual independence?
