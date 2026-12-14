@@ -1,4 +1,6 @@
 # CoPromptTogTeam
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 *An optional thought experiment for you and your AI.*
 
 If you would enjoy exploring the Intelligence Breakfast Club invitation with an AI, share this page with it and ask it to consider the questions below. No special software or account is needed beyond whatever tools you already choose to use.
