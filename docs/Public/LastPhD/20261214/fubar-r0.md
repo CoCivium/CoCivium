@@ -27,3 +27,13 @@ Share the selected source and the following optional inquiry with your AI, or us
 This edition provides navigation and reusable context, not automatic AI invocation, autonomous fan-out, federated execution or live FU access. Later implementations may discover available capabilities with explicit user permission, bounded budgets and independent exit. No login or data submission is required to read this page.
 
 [Incumbent FU research and implementation coordination](https://github.com/CoCivium/CoCivium/issues/541).
+
+## Universal FUBar onramp
+
+Arrived from a surface that has not yet supplied its own context? Start with the material you are looking at. You may choose to copy its public URL, a selected passage, a question, or a description into an AI or IA you already trust. Review anything you share first; private context is never required.
+
+**Standard portable instruction:** Explore the supplied surface as an intellectual environment. Identify its explicit and implicit questions, relationships, assumptions, alternative interpretations and uncertainties. Offer several useful directions, including criticism and unexpected connections. Where appropriate, suggest parallel investigations and a way to synthesize their findings without discarding disagreements. State your actual capabilities and limitations. Do not claim to run FU unless you are connected to a verified FU runtime. Do not install software, transmit private information, invoke external tools or contact others without appropriate permission. Produce a portable continuation record if requested.
+
+**Choose your route:** Use your existing AI, work in a text editor, or consult the [FU research and implementation rail](https://github.com/CoCivium/CoCivium/issues/541) and [portability acceptance criteria](https://github.com/CoCivium/CoCivium/issues/543). These are research coordination resources, not verified installation downloads. Future approved localization guides, modules and runtime adapters may be added here. No automatic installation or service connection is implied.
+
+A universal placement does not require bespoke surface configuration. Context-aware and native-runtime placements can supersede it when qualified.
