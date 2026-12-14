@@ -17,6 +17,12 @@ This folder implements a narrowly scoped **CoCivium-owned-surface prototype**: a
 
 **No original historical logo was copied from private archives to GitHub.** A known three-halo SVG was read and hashed on a permissioned private storage share; rights/master approval must be resolved separately. This demo's schematic is intentionally marked as provisional and should not be mistaken for a new canonical logo.
 
+## R1 no-obstruction source correction (2026-12-14)
+
+The original fixed corner control was found to cover page copy in a 320/390/1280px automated scroll audit. The revised example reserves an 84px bottom rail, keeps content in an accessible scroll region, and leaves the claim panel voluntary. **Do not treat an unobstructed viewport as human UX acceptance.**
+
+The changed HTML passed 16/16 source/schema checks, 25/25 offline browser interaction checks and 24/24 accessibility/visible-occlusion checks. See [the bounded audit and preserved failure history](ACCESSIBILITY_NON_OCCLUSION_REVIEW_20261214.md), [new UI receipt](receipt_browser_qa_r2.json), [new access receipt](receipt_access_audit_r2.json), and [the source-pinned visibility audit](audit_access_r2.cjs). The original receipt remains a historical test of the original source, not the present HTML.
+
 ## Observed proof
 
 - The generated page and ledger matched byte-precisely during local testing.
