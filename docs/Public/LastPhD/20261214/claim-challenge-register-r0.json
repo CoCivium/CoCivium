@@ -1,0 +1,57 @@
+{
+  "schema": "last-phd-claim-challenge-r0",
+  "coordination": "https://github.com/CoCivium/CoCivium/issues/570",
+  "claims": [
+    {
+      "id": "LP-APP-001",
+      "hypothesis": "Assisted production may improve without corresponding independent learning.",
+      "rival": "Well-designed delegation can improve independent learning.",
+      "test": "Delayed unaided transfer and explanation quality under matched practice.",
+      "evidence": "LP-E01, LP-E02",
+      "status": "OPEN_HYPOTHESIS",
+      "disposition": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-BRAID-001",
+      "hypothesis": "Human, synthetic and institutional capabilities may change one another's development trajectories.",
+      "rival": "Conventional institutional adaptation explains the observations without a new framework.",
+      "test": "Longitudinal comparison against conventional adaptation models.",
+      "evidence": "No direct evidence yet",
+      "status": "OPEN_HYPOTHESIS",
+      "disposition": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-IA-001",
+      "hypothesis": "Portable local intelligence may coexist with useful federation.",
+      "rival": "Federation introduces complexity and dependency exceeding its benefits.",
+      "test": "Independent exit, useful task completion, privacy and cost against standalone baselines.",
+      "evidence": "FU #541, bounded recovery only",
+      "status": "OPEN_HYPOTHESIS",
+      "disposition": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-TOG-001",
+      "hypothesis": "Creative perturbations may improve research hypothesis diversity.",
+      "rival": "Random or artistic stimuli generate distracting novelty without useful gains.",
+      "test": "Blinded comparison against ordinary prompts under equal budgets.",
+      "evidence": "No direct evidence yet",
+      "status": "OPEN_HYPOTHESIS",
+      "disposition": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-EVO-001",
+      "hypothesis": "Improving evaluation methods may improve research evolution.",
+      "rival": "Meta-optimization overfits evaluators or consumes more resources than it returns.",
+      "test": "Frozen holdouts, seeded errors, cost and independent review across versions.",
+      "evidence": "No direct evidence yet",
+      "status": "OPEN_HYPOTHESIS",
+      "disposition": "UNQUALIFIED"
+    }
+  ],
+  "authority": {
+    "human_research": false,
+    "external_outreach": false,
+    "automatic_promotion": false
+  },
+  "note": "Tests proposed; none executed. Do not infer truth from schema validation."
+}
