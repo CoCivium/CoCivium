@@ -1,0 +1,29 @@
+{
+  "schema": "last-phd-reader-seed-r0",
+  "work_id": "last-phd-apprenticeship-r0",
+  "source": "https://github.com/CoCivium/CoCivium/blob/f37f1b43c3bf118fd87246df99ed82b1a9f8a9d1/docs/Public/LastPhD/20261214/essay-r0.md",
+  "claim": {
+    "id": "LP-APP-001",
+    "status": "hypothesis",
+    "text": "Delegating intellectual production can improve output without developing the corresponding human capability."
+  },
+  "rival": "Delegation can free time for deeper apprenticeship and improve independent judgment.",
+  "prompt": "Choose a non-sensitive example. State what you would delegate, what you would practice independently, and how to compare the two. Identify confounders, a disconfirming result, and missing evidence. Distinguish evidence from speculation. Do not invent sources or send data externally.",
+  "human_only": "Write your answer in any text editor without an AI.",
+  "response_fields": [
+    "example",
+    "delegated_capability",
+    "retained_capability",
+    "rival",
+    "comparison",
+    "disconfirming_result",
+    "uncertainties",
+    "source_edition"
+  ],
+  "authority": {
+    "external_actions": false,
+    "personal_data_required": false,
+    "automatic_submission": false
+  },
+  "exit": "Save the seed and response as ordinary UTF-8 text; reopen independently. FU is optional; compatibility not yet tested."
+}
