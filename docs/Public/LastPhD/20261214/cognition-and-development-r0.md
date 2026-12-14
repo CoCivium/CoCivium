@@ -1,5 +1,7 @@
 # Where does intelligence develop?
 
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
+
 A supplementary reading path for the Intelligence Breakfast Club.
 
 ## From individual minds to intellectual environments
