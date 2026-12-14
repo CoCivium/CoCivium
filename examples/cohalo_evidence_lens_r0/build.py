@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Build CoHalo offline page from a sole source ledger; no network, no source clobber."""
 from pathlib import Path
+from validate_ledger import load_ledger,validate_claims
 import json,hashlib
 HERE=Path(__file__).resolve().parent
 MARKER="__CLAIMS_JSON__"
 def main():
  template=(HERE/"index.template.html").read_text(encoding="utf-8")
  raw=(HERE/"claims.json").read_bytes()
- claims=json.loads(raw.decode("utf-8"))
+ claims=load_ledger(HERE/"claims.json")
+ validate_claims(claims)
  if claims.get("schema")!="CoCivium.CoLineage.CoHalo.PublicClaimLedger.R0":raise ValueError("BAD_SCHEMA")
  if template.count(MARKER)!=1:raise ValueError("MARKER_NOT_EXACTLY_ONCE")
  safe=json.dumps(claims,ensure_ascii=True,sort_keys=True,separators=(",",":"))
