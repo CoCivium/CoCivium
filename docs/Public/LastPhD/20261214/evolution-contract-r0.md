@@ -1,4 +1,6 @@
 # Last PhD — evolutionary publication contract R0
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 Working research design, 2026-12-14. Not an operating CI system or delegated release authority.
 Coordination: https://github.com/CoCivium/CoCivium/issues/570
 Baseline essay: https://github.com/CoCivium/CoCivium/blob/f37f1b43c3bf118fd87246df99ed82b1a9f8a9d1/docs/Public/LastPhD/20261214/essay-r0.md
