@@ -1,0 +1,30 @@
+{
+  "work_id": "last-phd-apprenticeship-r0",
+  "seed_commit": "440771d7e216a20833baa834f4c1b8ee9c96a4d8",
+  "seed_blob": "b170bdfe86f454667f36fb2f4d4524e266f39ba2",
+  "execution": "Single assistant constructed a synthetic response; JavaScript JSON serialize/parse roundtrip in the same tool invocation. No FU, independent host, human subject, or model comparison.",
+  "response": {
+    "example": "Learning to debug a small program",
+    "delegated_capability": "Generate candidate test inputs after I independently identify the expected behavior.",
+    "retained_capability": "Explain the failure, predict outputs, and locate the faulty assumption without an assistant.",
+    "rival": "Delegation can free time for deeper apprenticeship and improve independent judgment.",
+    "comparison": "Randomly assign consenting learners to matched practice with answer-first assistance or hints and independent prediction; compare delayed unaided debugging on novel tasks, controlling for prior experience and practice time.",
+    "disconfirming_result": "Answer-first learners perform at least as well on delayed unaided transfer under a predeclared equivalence margin.",
+    "uncertainties": "Task difficulty, prior programming experience, motivation, time-on-task, tool familiarity; no data collected.",
+    "source_edition": "https://github.com/CoCivium/CoCivium/blob/f37f1b43c3bf118fd87246df99ed82b1a9f8a9d1/docs/Public/LastPhD/20261214/essay-r0.md"
+  },
+  "checks": {
+    "all_required_fields": true,
+    "roundtrip": true,
+    "source_pinned": true,
+    "rival_retained": true,
+    "no_external_action": true,
+    "no_personal_data_required": true
+  },
+  "nonclaims": [
+    "No learning outcome",
+    "No independent recovery",
+    "No FU integration",
+    "No automated CI"
+  ]
+}
