@@ -1,0 +1,151 @@
+{
+  "schema": "CoCivium.CoLineage.CoHalo.PublicClaimLedger.R0",
+  "version": "0.1.0",
+  "observed_date": "2026-12-14",
+  "issuer": "CoCivium public review candidate (self-description, not independent verifier)",
+  "identity": "CoCivium",
+  "visual": "SCHEMATIC_THREE_ARCS_NOT_APPROVED_LOGO",
+  "signed": false,
+  "issued_credential": false,
+  "reputation_score": null,
+  "live_service": false,
+  "evidence_scope": "BOUNDED_PUBLIC_DOCS_AND_SOURCE_PINNED_TEST_PR",
+  "public_challenge_url": "https://github.com/CoCivium/CoCivium/issues",
+  "privacy": "PUBLIC_INFORMATION_ONLY__NO_USER_TRACKING",
+  "no_global_priority_claim": true,
+  "claims": [
+    {
+      "id": "project-root",
+      "name": "A CoCivium project root",
+      "category": "documented",
+      "status": "Documented project direction",
+      "claim": "CoCivium and FU explore portable, inspectable intelligence with participant exit, correction, consent and evidence.",
+      "scope": "This project's declared design and research direction, not the origin of those ideas in world history.",
+      "earliest_witness": "2026-12-10 (dated public research note, not a global first date)",
+      "priority_status": "NOT_ASSESSED",
+      "sources": [
+        {
+          "label": "IA/FU public research handoff",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/docs/Public/IA_FU_RESEARCH_HANDOFF_20261210_R0.md",
+          "git_blob": "cade1132ac3b3048bdb6458123f37f35238ef129"
+        },
+        {
+          "label": "FU root assumptions",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/fu/ROOT_ASSUMPTIONS.md",
+          "git_blob": "7c0cbf034e4ab436e6cd697712f3640ccad186cb"
+        }
+      ],
+      "nonclaim": "No scientific proof of emergent ethics, independent real-world adoption or earliest invention."
+    },
+    {
+      "id": "cohalo",
+      "name": "CoHalo: inspectable reputation proposal",
+      "category": "documented",
+      "status": "Documented research direction",
+      "claim": "CoHalo has been proposed as opt-in evidence of contributions and as a health/currentness/boundary projection.",
+      "scope": "Two related descriptions of a research/UI family, not an operating reputation network.",
+      "earliest_witness": "2026-10-23 (dated checked public note)",
+      "priority_status": "NOT_ASSESSED",
+      "sources": [
+        {
+          "label": "Public field note: opt-in CoHalo",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/docs/Outreach/AI_WARS_YOU_WERE_NEVER_SUPPOSED_TO_BE_THE_OPERATING_SYSTEM_R1.md",
+          "git_blob": "d01d1ff74820c86d0f1ec88f1e78f1d7d4eb58a1"
+        },
+        {
+          "label": "CoCopy projection specification",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/docs/Architecture/COCOPY_COACKREWISE_DAILY_CONTINUITY_R0_20261026.md",
+          "git_blob": "c0604230cb052bb3d3b639e3c8dc5abd0235594f"
+        }
+      ],
+      "nonclaim": "No trust score, verifiable credential, independent assessment or guarantee of ethical conduct."
+    },
+    {
+      "id": "gdside",
+      "name": "G_dSide: needs beyond paying demand",
+      "category": "hypothesis",
+      "status": "Research hypothesis",
+      "claim": "One research direction considers needs lacking buyers and compares long-run utility, harms, rights and possible future outcomes.",
+      "scope": "Exploratory value/economics model and decision metaphor, not a demonstrated physical law.",
+      "earliest_witness": "Undetermined by this narrow historical scan",
+      "priority_status": "NOT_ASSESSED",
+      "sources": [
+        {
+          "label": "CoFuturePull / G_dSide proposal",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/docs/Evolution/COFUTUREPULL_GDSIDE_R0.md",
+          "git_blob": "ca80842148aeb526955bd3e46b4857c0d7cf5d6a"
+        },
+        {
+          "label": "FU needs-count-without-buyers assumption",
+          "kind": "PROJECT_SOURCE",
+          "url": "https://github.com/CoCivium/CoCivium/blob/195245a8767d6742664cad2bff95a2f80f612e08/fu/ROOT_ASSUMPTIONS.md",
+          "git_blob": "7c0cbf034e4ab436e6cd697712f3640ccad186cb"
+        }
+      ],
+      "nonclaim": "No verified future causation, universally valid ethics, or confirmed social impact."
+    },
+    {
+      "id": "portable-work",
+      "name": "FU: portable-work browser evidence",
+      "category": "tested",
+      "status": "Bounded local engineering evidence",
+      "claim": "Source-pinned automated browser tests exercised work portability, explicit keep/replace review and forged-ACK rejection.",
+      "scope": "Synthetic tests executed on X2 for specific historical versions; test counts cannot be conflated with product adoption.",
+      "earliest_witness": "2026-12-10 to 2026-12-12 (bounded public test receipts)",
+      "priority_status": "NOT_ASSESSED",
+      "sources": [
+        {
+          "label": "FU draft test PR #552",
+          "kind": "ASSISTANT_TEST_EVIDENCE",
+          "url": "https://github.com/CoCivium/CoCivium/pull/552",
+          "git_blob": null
+        }
+      ],
+      "nonclaim": "No independent-machine recovery, first-time user acceptance, trained agent, CoEx or production deployment."
+    },
+    {
+      "id": "cotog",
+      "name": "CoTog: togetherness",
+      "category": "held",
+      "status": "Origin and definition held",
+      "claim": "Togetherness is under consideration as a relational ethical/project theme.",
+      "scope": "A candidate term supplied in project discussions; no publicly verified origin genealogy in this bounded scan.",
+      "earliest_witness": "NOT_VERIFIED",
+      "priority_status": "INSUFFICIENT_EVIDENCE",
+      "sources": [],
+      "nonclaim": "No claimed discovery date, published canonical definition or demonstrated emergent ethical mechanism."
+    },
+    {
+      "id": "priority",
+      "name": "World-first theory priority",
+      "category": "held",
+      "status": "Do not claim historical first",
+      "claim": "No demonstrated basis here to say CoCivium invented ethics, coexistence, cooperation or provenance before all predecessors.",
+      "scope": "Explicit guard against global novelty or temporal superiority in marketing.",
+      "earliest_witness": "NOT_APPLICABLE",
+      "priority_status": "INSUFFICIENT_EVIDENCE",
+      "sources": [
+        {
+          "label": "PROV-O: derivation and attribution are distinct",
+          "kind": "EXTERNAL_PRECEDENT",
+          "url": "https://www.w3.org/TR/prov-o/",
+          "git_blob": null
+        }
+      ],
+      "nonclaim": "A project's dated publication does not establish the earliest discoverer worldwide."
+    }
+  ],
+  "nonclaims": [
+    "NO_INDEPENDENT_CERTIFICATION",
+    "NO_HISTORICAL_GLOBAL_FIRST",
+    "NO_PUBLIC_ORIGINAL_LOGO_RIGHTS_VERIFIED",
+    "NO_COEX_CANON_RUNTIME_OR_INTEGRATION",
+    "NO_USER_REPUTATION_SCORING",
+    "NO_RECEIVER_ACK_WITHOUT_RECEIVER_PROOF"
+  ]
+}
