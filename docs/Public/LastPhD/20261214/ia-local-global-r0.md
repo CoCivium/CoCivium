@@ -1,4 +1,6 @@
 # Integrated intelligence: local independence, global reach
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 Research sampler R0, 2026-12-14. Candidate distinctions, not canonical definitions or deployed federation.
 
 An IA need not contain all the intelligence it makes available. FU is an experimental local front surface and potential participant in plural federations of capability, rather than a synonym for a model or a claim to superintelligence. CME and OE remain broader enabling-environment research concepts whose original definitions require reconciliation. The architectural question is whether individuals can participate in increasingly capable intellectual environments without transferring ownership of their work, identity or authority.
