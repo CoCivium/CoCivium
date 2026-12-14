@@ -375,8 +375,25 @@ async def chat(req: Request):
         "choices": [{"index": 0, "message": {"role": "assistant", "content": reply}, "finish_reason": "stop"}],
         "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}})
 
+def _fu_public_work_startup():
+    # Public-only optional projection. Private memory remains untouched.
+    import hashlib, sys
+    try:
+        root = ROOT / "public_work_r0"
+        with (root / "bootstrap.py").open("rb") as f:
+            raw = f.read(262145)
+        if hashlib.sha256(raw).hexdigest() != "d5147c67e8a075385c6d1a3a064376246fed19c0ac54e0e073cd472bd3948f0e":
+            raise ValueError("PUBLIC_BOOTSTRAP_PIN")
+        ns = {"__name__": "_fu_public_bootstrap", "__file__": str(root / "bootstrap.py")}
+        exec(compile(raw, ns["__file__"], "exec"), ns)
+        return ns["attach"](app, root)
+    except Exception as exc:
+        print("FU_PUBLIC_WORK_HOLD: "+type(exc).__name__, file=sys.stderr)
+        return False
+
 if __name__ == "__main__":
     import uvicorn
+    _fu_public_work_startup()
     MEM.mkdir(exist_ok=True)
     _read("persona.md", DEFAULT_PERSONA); _read("human.md", DEFAULT_HUMAN)
     threading.Thread(target=heartbeat_loop, daemon=True).start()
