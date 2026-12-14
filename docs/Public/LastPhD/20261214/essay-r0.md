@@ -1,4 +1,6 @@
 # The Last PhD
+
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
 *What becomes of the human mind when civilization acquires increasingly capable intellectual infrastructure?*
 
 Working narrative edition, 14 December 2026. Open for criticism; not peer reviewed, not a prediction, and not a claim that doctoral degrees are obsolete.
