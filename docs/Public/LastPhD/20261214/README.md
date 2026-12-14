@@ -21,6 +21,10 @@ A single question, objection or unexpected association is a worthwhile beginning
 
 If you would like to explore this with your own AI, here is an [optional companion prompt](coprompt-togteam-r0.md). It invites independent criticism and imagination, not persuasion.
 
+## Research bridges
+
+[Explore the scholarly literature, CoPriMath+ and conceptual diagrams](research-bridges-r0.md). A deeper route into extended cognition, collective intelligence, learning and epistemic diversity.
+
 ## Wander further
 
 - [Research prospectus and open discussion](https://github.com/CoCivium/CoCivium/issues/570)
