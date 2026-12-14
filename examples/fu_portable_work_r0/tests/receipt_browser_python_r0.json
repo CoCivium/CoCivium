@@ -1,0 +1,309 @@
+{
+  "schema": "CoCivium.FU.TwoBrowserFirstUseReceipt.R0",
+  "source_commit": "3b2288501d98bb5951f738feabbfc347d1a01db3",
+  "source_blob": "fda2fdf4fed5d9773d3bb8b23f0d80ee85c38dc4",
+  "created_utc": "2026-12-11T16:46:42.267Z",
+  "evidence": "EXECUTED_SYNTHETIC_BROWSER_TEST",
+  "checks": [
+    {
+      "name": "exact_github_source_git_blob",
+      "pass": true,
+      "detail": "fda2fdf4fed5d9773d3bb8b23f0d80ee85c38dc4"
+    },
+    {
+      "name": "source_no_remote_scripts",
+      "pass": true,
+      "detail": "inline-only"
+    },
+    {
+      "name": "source_no_network_fetch_or_beacon",
+      "pass": true,
+      "detail": "static lint"
+    },
+    {
+      "name": "independent_browser_processes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "both_contexts_load_offline",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "mobile_viewport_no_horizontal_overflow",
+      "pass": true,
+      "detail": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      }
+    },
+    {
+      "name": "initial_empty_browser_b",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "prepare_creates_draft_with_zero_authority",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "export_exact_schema",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "export_readable_and_nonauthorizing",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "work_id_not_token",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_independently_reads_actual_browser_export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_hashes_exact_browser_export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_does_not_infer_authority_or_ack",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_reader_exact_semantic_replay",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "local_clear_resets_page_but_keeps_export",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "browser_b_independent_import",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "browser_b_no_inherited_authority",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_forged_ack",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_forged_authority",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_unknown_field",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_foreign_schema",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_missing_required_field",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_oversized_field",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_timestamp_reversal",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_forged_execution",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "negative_prototype_key_injection",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "file_size_limit_rejects_without_clobber",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "browser_rejects_duplicate_json_without_clobber",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_rejects_duplicate_json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_rejects_forged_ack",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "cross_browser_byte_exact_export_after_import",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "python_reader_cross_browser_semantic_replay",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "second_browser_preserves_work_id",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "second_browser_preserves_all_user_fields",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no_later_privilege_escalation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "browser_a_can_restore_browser_b_output",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no_automatic_persistence_after_reload",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "no_page_outbound_network_requests",
+      "pass": true,
+      "detail": {
+        "blockedA": 0,
+        "blockedB": 0
+      }
+    },
+    {
+      "name": "no_app_cookies_or_localstorage_keys",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "forged_ack",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "forged_authority",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "unknown_field",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "foreign_schema",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "missing_required_field",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "oversized_field",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "timestamp_reversal",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "forged_execution",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "prototype_key_injection",
+      "rejected": true,
+      "intact": true
+    },
+    {
+      "name": "file_over_16kb",
+      "rejected": true,
+      "intact": true
+    }
+  ],
+  "browser_a": {
+    "version": "Edg/157.0.4341.60",
+    "pid_distinct_from_b": true
+  },
+  "browser_b": {
+    "version": "Edg/157.0.4341.60",
+    "viewport_css_px": 390,
+    "distinct_profile": true
+  },
+  "nonclaims": [
+    "NO_REAL_USER_FIRST_USE",
+    "NO_INDEPENDENT_MACHINE_FAILURE_DOMAIN",
+    "NO_LIVE_IA_OR_AGENT",
+    "NO_RECEIVER_ACK_OR_AUTHORITY",
+    "NO_NETWORK_PROOF_OUTSIDE_APP_PAGE",
+    "NO_GLOBAL_DATA_ERASURE",
+    "NO_PRODUCT_RELEASE_OR_CANON_OR_COEX"
+  ],
+  "source_sha256": "035a92d0d9142ebc6cb14d27a6b8d1e2b7f3c579a20dc7ee16ecae8f46479ff3",
+  "export_sha256": "1d0e6461ad2e3bfb7fc0c6c871ce9577c5542d38951bb4178ef5b18a2b4c68d2",
+  "python_reader": {
+    "exit": 0,
+    "state": "VALID_DRAFT_OBSERVED",
+    "browser_blob_reference": "43509b80c4bad08814352ba30b20b4c99dcbb07c",
+    "raw_sha256": "1d0e6461ad2e3bfb7fc0c6c871ce9577c5542d38951bb4178ef5b18a2b4c68d2",
+    "semantic_sha256": "9ecafa82bc05713814197d117635d367be53bbb27dac2d2bf7fbf20c7155262f",
+    "no_authority": true
+  },
+  "reader_pin_relation": "STALE_HISTORICAL_BROWSER_REFERENCE__NOT_SOURCE_ATTESTATION",
+  "browser_b_export_sha256": "1d0e6461ad2e3bfb7fc0c6c871ce9577c5542d38951bb4178ef5b18a2b4c68d2",
+  "mobile_screenshot_sha256": "7dc49f2015d2ec3511590a9080b096b42f05a1da2284dd7b98b14640e175d01f",
+  "measured": {
+    "distinct_browser_processes": 2,
+    "negative_controls": 10,
+    "outbound_page_requests": 0,
+    "source_export_bytes": 595,
+    "second_export_bytes": 595
+  },
+  "state": "PASS_BEHAVIOR__HOLD_READER_SOURCE_REFERENT",
+  "finished_utc": "2026-12-11T16:46:44.944Z",
+  "total_checks": 40,
+  "passed_checks": 40
+}
