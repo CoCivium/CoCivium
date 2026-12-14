@@ -1,0 +1,51 @@
+# CoCivium CoRoot / CoHalo evidence lens R0
+
+**Public draft review / no service deployed / not approved brand master / no certification.**
+
+This folder implements a narrowly scoped **CoCivium-owned-surface prototype**: a quiet bottom-right three-halo schematic opens an evidence panel in which visitors can see what CoCivium claims, source links, nonclaims, held priority claims and a correction route. It is not a general reputation database.
+
+## Files
+
+- [index.html](index.html): entirely offline, single-file interactive demonstrator. Open directly in a browser; no server, app account, model or network required. External source links open only when selected by a person.
+- [claims.json](claims.json): sole source for six machine-readable, project-specific claim records; includes explicit unsupported novelty/priority cases. No secret user data or signatures.
+- [index.template.html](index.template.html) and [build.py](build.py): deterministic source embedding. Build only in a fresh empty target directory; the build deliberately refuses to clobber index.html.
+- [test_contract.py](test_contract.py): deterministic Python contract/unit checks of the ledger and generated page.
+- [test_browser_r1.cjs](test_browser_r1.cjs): exact-source-pinned Edge + Puppeteer desktop/mobile interaction test, 25 bounded checks. Isolated temporary profile and offline mode.
+- [receipt_browser_qa_20261214_r1.json](receipt_browser_qa_20261214_r1.json): original actual X2 passing receipt. An earlier failed browser test was retained **privately** because its only failure was a bad key-order assertion, not an app misbehavior.
+- [halo_schematic_r0.svg](halo_schematic_r0.svg): schematic gray three-arc stand-in only. Not an approved logo, certified seal, verified-credential issuer, or substitute for the historically sourced CoCivium master.
+- [COCIVIUM_COROOT_COHALO_BRAND_CONTRACT_R0.md](../../docs/Brand/COCIVIUM_COROOT_COHALO_BRAND_CONTRACT_R0_20261214.md): root/derivative priority and attribution semantics, audiences, rights, nonclaims and existing public references.
+
+**No original historical logo was copied from private archives to GitHub.** A known three-halo SVG was read and hashed on a permissioned private storage share; rights/master approval must be resolved separately. This demo's schematic is intentionally marked as provisional and should not be mistaken for a new canonical logo.
+
+## Observed proof
+
+- The generated page and ledger matched byte-precisely during local testing.
+- 16/16 Python source and schema checks passed.
+- 25/25 headless Microsoft Edge offline UI checks passed on X2 with the R1 test after a test-harness key-order error was corrected.
+- Verified six claim cards and category filters, opening/closing, keyboard Enter/Escape, evidence links, structurally equal JSON export, no cookies/localStorage, no observed page HTTP(S), mobile 390 CSS-pixel fit, and visual screenshots.
+- Screenshot files and raw X2 workstation evidence remain in the private CoFarm proof root, not released as public user-acceptance claims.
+- No human study, site deployment, independent-host reproduction, third-party reputation scoring, licensed original mark, VC signature, or status promotion occurred.
+
+## Run the available checks
+
+Use Python 3 to run the static source/claim checks:
+
+    python3 test_contract.py
+
+The existing Node + Puppeteer harness requires an installed Edge browser and Puppeteer module, e.g. on Windows PowerShell with preexisting dependencies:
+
+    $env:FU_PUPPETEER_MODULE_PATH = 'C:\path\to\puppeteer'
+    $env:FU_EDGE_EXECUTABLE = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
+    node test_browser_r1.cjs
+
+The browser harness is pinned to the historical index.html SHA-256 shown in its source, refuses source drift, and creates a local receipt exclusively. Run from a fresh, disposable copy if you need to repeat it, because the prototype intentionally does not overwrite prior receipt files. This is not a cross-platform or cross-browser acceptance claim.
+
+## Core distinction
+
+The three halos give the project a **recognizable visual signature**, while the panel provides a *falsifiable claim grammar*. A Halo must not imply endorsement, universal trust, origin priority, proof of merit, or control over someone else's identity.
+
+W3C PROV-O supplies useful external derivation and attribution vocabulary. W3C Verifiable Credentials 2.0 is a possible future standard for independently verifiable attestations; this example contains **none**.
+
+**Next safe action:** incumbent design owner reviews mark fidelity/rights and the case for default surfaces; independent first-time users then test evidence comprehension and whether the badge obstructs work. Preserve their negative results.
+
+Status: PUBLIC_SOURCE_CANDIDATE, UX_ACCEPTANCE_UNPROVEN, ORIGINAL_LOGO_RELEASE_HELD, NO_REPUTATION_CERTIFICATION, NO_CANON_COEX_RUNTIME_INFERENCE.
