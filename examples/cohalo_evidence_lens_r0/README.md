@@ -36,6 +36,16 @@ Run from this directory with Python 3 and public internet available:
 
 Use new, unique receipt paths; both commands fail closed and refuse overwrites. The source-only results do **not** establish historical first discovery, a scientific theory, semantic truth, independent researchers' endorsement, human first-use, or a production CoHalo service. See [source-lineage scope and limitations](SOURCE_LINEAGE_AUDIT_20261214.md).
 
+## Parallel R0 expansion: antecedents, builder integrity, uncoached first use
+
+Three independent, bounded lanes were qualified on 2026-12-14, with **one GitHub draft-branch writer**. See [the external-antecedent crosswalk](EXTERNAL_ANTECEDENTS_R0.md) (eight primary-source examples; 13/13 schema checks, no global novelty claim), [the builder safety preflight](BUILD_PREFLIGHT_REVIEW_20261214.md) (17/17 unit controls and 7/7 real builder-process controls; valid index.html regenerated **byte-identically**), and [the independent first-use study protocol](FIRST_USE_CHALLENGE_PROTOCOL_R0.md).
+
+The study now has a [plain-text evidence-link comparator](baseline_plain_evidence_link_r0.html), a [deterministic generator](make_baseline_portable.py), [machine-readable tasks](FIRST_USE_TASKS_R0.json), and a [43/43 source-bound offline browser comparison](90_COMPARATOR_QA_R0.json) tested using [this runnable harness](test_comparator_r0.cjs). **Zero real humans were enrolled or tested.** Functional equivalence does not show whether an icon improves comprehension or merely consumes attention.
+
+The normal build.py now calls validate_ledger.py to reject unsafe evidence-link schemes, duplicate keys/claims, false signature or reputation metadata, and unearned promotions of HELD historical-priority claims. It does not certify the page. The actual generated candidate HTML remains unchanged and prior UI receipts remain valid for that exact source.
+
+**Next owner gate:** external research credit challenge, brand-owner logo review, and a consenting independent first-use comparison. No automatic website publication, CI resource spending, brand mandate, provider authority, or CoEx inferred.
+
 ## Observed proof
 
 - The generated page and ledger matched byte-precisely during local testing.
