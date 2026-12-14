@@ -1,0 +1,18 @@
+{
+  "schema": "CoCivium.FU.PublicSourceProjection.R0",
+  "scope": "Two exact public excerpts extracted from source-pinned repository files; not full corpus or independent receiver proof.",
+  "source_A": {
+    "blob": "b0dc1f12faebf6397c055fb31adf6b6d10fd0c66",
+    "commit": "2744b3b1709a80360bae568e4c4b18ac19d5bb46",
+    "excerpt": "- **CoMystery**: unresolved high-value questions with clues and tests.",
+    "path": "docs/Architecture/COQA_QUESTION_COMMONS_R0.md"
+  },
+  "source_B": {
+    "blob": "f3e446bbd54bd55ba4f63e6ad071e22b462e4b68",
+    "commit": "e8f2f2baa4e36ea5893166d2d1072749dcf02dfe",
+    "excerpt": "### H0 | Optional metaphysical root (FU.foundation.unknowable-whole)\nOne proposed interpretation is that G_d is an unknowable whole, of which existence, intelligence and emergence may be expressions. CoTheoryAll+ may investigate holistic convergence across philosophy, theology, physics, ethics and other disciplines without requiring assent to H0, assuming divine instructions, or conflating metaphysical commitments with empirical results. CMA/CoMetaAttractor and G_dSide+ are plural, revisable candidate proxies for desirable futures, not knowledge of a deity. Retain naturalistic and other competing interpretations; FU must remain useful under them. CoSpiral+ convergence may mean interoperability, improved explanation or mutual flourishing rather than a mandatory common belief, a proven cosmic trajectory or eradication of dissent. The proposal about cosmic expansion/collapse/inversion, quantum cycles, atemporal persistence and universal cognition belongs in a distinct speculative research branch; require mathematical definitions, discriminating predictions, alternative explanations and independently reproducible evidence before physical claims. No spiritual premise supplies operational authority.",
+    "path": "ai/research/cofu261210/hypothesis-register-r0.json",
+    "revision": "sha256:d0494d71bd399b5ecd7c2246aa13cc3310981be724b038d56eda48fa03783e62"
+  },
+  "work_id": "fu-local-comystery-20261210-r0"
+}

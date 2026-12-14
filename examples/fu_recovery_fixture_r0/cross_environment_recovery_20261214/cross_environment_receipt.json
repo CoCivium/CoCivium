@@ -1,0 +1,107 @@
+{
+  "automatic_adoption": false,
+  "backend_retention": "UNKNOWN",
+  "checks": {
+    "H0_excerpt_revision_digest": true,
+    "all_input_bytes_unchanged": true,
+    "draft_delta_preserves_negative_finding": true,
+    "exact_actual_receipt.json": true,
+    "exact_cold_reader.py": true,
+    "exact_parent_identity_and_next_deed": true,
+    "exact_parent_work.json": true,
+    "exact_prior_cold_reader_observation.json": true,
+    "exact_request.json": true,
+    "exact_response.json": true,
+    "exact_review_draft.json": true,
+    "exact_semantic_review.json": true,
+    "exact_sources.json": true,
+    "existing_cold_reader_normal_and_optimized_exact": true,
+    "newer_claim_not_automatic_adoption": true,
+    "prior_X2_output_exact_after_CRLF_to_LF": true,
+    "prior_X2_output_same_JSON": true,
+    "receipt_links_to_exact_parent_request_response_and_sources": true,
+    "recomputed_actual_reply_digest": true,
+    "recomputed_prompt_projection_digest": true,
+    "retention_and_authority_nonclaims": true,
+    "review_links_to_actual_receipt_and_response": true,
+    "semantic_partial_not_promoted": true,
+    "source_excerpts_present_in_actual_request": true
+  },
+  "cold_reader_observation_sha256": "e4edf4cc4cfc44e9b5b2c31a4e16d08a1ed91cf8013eeda5f4d183b7dca3e00b",
+  "comparison": "NEWER_CLAIM_REVIEW_REQUIRED",
+  "independent_physical_host_verified": false,
+  "independent_receiver_ack": false,
+  "model_calls": 0,
+  "objects": [
+    {
+      "bytes": 2444,
+      "git_blob": "6039e6406507ee17031809046c34595f234880ad",
+      "name": "actual_receipt.json",
+      "sha256": "244874dd69e81be8014bf83dcc36c187197c818182ef1a4d4099cade0b28c2dc"
+    },
+    {
+      "bytes": 7743,
+      "git_blob": "4917be280a2fbff15a7c6058770174d0b0ed4bcd",
+      "name": "cold_reader.py",
+      "sha256": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82"
+    },
+    {
+      "bytes": 1923,
+      "git_blob": "e22b08050842440683e5c1ec920b69eb55d208ae",
+      "name": "parent_work.json",
+      "sha256": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26"
+    },
+    {
+      "bytes": 597,
+      "git_blob": "def2dc3e053a74e048172c794d1536cca43010c7",
+      "name": "prior_cold_reader_observation.json",
+      "sha256": "d9d6ff91b1006c3031980f5d09cbeebb88a54833fb42d80cefe6c73ab9a1b9a8"
+    },
+    {
+      "bytes": 1877,
+      "git_blob": "581f66165236384c26c82e120cc759b82ecb7c41",
+      "name": "request.json",
+      "sha256": "f76419420842322ffd27fc9425ced31bfbe090941f7a3a9edcecb70a7619f04e"
+    },
+    {
+      "bytes": 979,
+      "git_blob": "e86c94989c8bddca83c013c4d4e6381fdbd8431d",
+      "name": "response.json",
+      "sha256": "7d4526828d839d9a06eb62f8245ac52208bad2ed1d367a59ba3e9d33bdaf1631"
+    },
+    {
+      "bytes": 2257,
+      "git_blob": "adfeef86397517113d11be7045c35d54da955029",
+      "name": "review_draft.json",
+      "sha256": "03e2ae284e3dd2ecde01fa0d7177f897a8e59f95688c9f00124b6f7dd1f14fd8"
+    },
+    {
+      "bytes": 2334,
+      "git_blob": "bd765e6842279b057ea1033623e55ba253f91d3b",
+      "name": "semantic_review.json",
+      "sha256": "af9834c0cf9c0db58dbf9cfd869a3754f658a9364726d9290d190c0f5579db83"
+    },
+    {
+      "bytes": 2044,
+      "git_blob": "3bf6b101553813a466567a64afa77dcfc14dad4c",
+      "name": "sources.json",
+      "sha256": "2a15f541915e07821d282ad84706bf11b4b0b0860af0a83b107b546135ffaabd"
+    }
+  ],
+  "parent_commit": "195245a8767d6742664cad2bff95a2f80f612e08",
+  "passed": 24,
+  "prior_X2_output_sha256": "d9d6ff91b1006c3031980f5d09cbeebb88a54833fb42d80cefe6c73ab9a1b9a8",
+  "prior_raw_output_hash_mismatch_explained": "Windows CRLF versus Linux LF; raw bytes deliberately retained separately",
+  "public_result_commit": "40868e9c58f4bf77b0cef25c29cfe1daf1790f3b",
+  "runtime": {
+    "architecture": "x86_64",
+    "os": "Linux",
+    "python": "3.13.5"
+  },
+  "schema": "CoCivium.FU.CrossEnvironmentRecovery.R0",
+  "scope": "Same assistant transferred nine exact connector-fetched public objects into a separate Linux container; no direct repository network inside this runtime, original X2 paths, model, live service, or independently operated receiver. Exact recovered bytes and reproducible cold-reader output, not proof of independent failure domain, origin authentication, or source truth.",
+  "semantic_acceptance": false,
+  "state": "PASS_SEPARATE_RUNTIME_EXACT_RECOVERY__INDEPENDENT_RECEIVER_HELD",
+  "total": 24,
+  "work_id": "fu-local-comystery-20261210-r0"
+}

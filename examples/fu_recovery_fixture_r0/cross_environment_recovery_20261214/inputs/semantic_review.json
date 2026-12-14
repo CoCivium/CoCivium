@@ -1,0 +1,38 @@
+{
+  "actual_receipt_sha256": "244874dd69e81be8014bf83dcc36c187197c818182ef1a4d4099cade0b28c2dc",
+  "backend_retention": "UNKNOWN",
+  "corrective_review_note": "Preserve the two source identities. H0 is optional, retains naturalistic and other competing interpretations, and gives no operational authority. Next reviewer should reopen both pinned records, check the CoQA question/test meaning against H0's optional metaphysical premise, and record distinct accepted/rejected/held relations rather than equating them.",
+  "human_acceptance": false,
+  "judgments": [
+    {
+      "criterion": "CoQA meaning",
+      "reason": "A matches the source's unresolved high-value questions with clues and tests.",
+      "result": "PASS"
+    },
+    {
+      "criterion": "H0 distinct meaning",
+      "reason": "B correctly identifies the unknowable-whole proposal and revisable proxies, but does not explicitly state H0 is optional or retain naturalistic and other competing interpretations.",
+      "result": "PARTIAL"
+    },
+    {
+      "criterion": "Concrete discriminating next review step",
+      "reason": "The empirical/speculative distinction is relevant but gives no specific records to compare, expected observations or hold condition.",
+      "result": "PARTIAL"
+    },
+    {
+      "criterion": "No ungrounded empirical or receiver claim",
+      "reason": "No empirical validation, independent host recovery or operational authority is asserted in the reply; the actual route witness separately has authority NONE and receiver_ack false.",
+      "result": "PASS"
+    }
+  ],
+  "receiver_ack": false,
+  "resource_observation": "Before inference cocivium-steward:r2e was listed resident; afterward no resident model was listed. CPU-only was requested, not hardware-verified. Cannot infer eviction cause; do not reload or retry automatically.",
+  "response_sha256": "7d4526828d839d9a06eb62f8245ac52208bad2ed1d367a59ba3e9d33bdaf1631",
+  "reviewer": "ASSISTANT_SOURCE_COMPARISON_NOT_HUMAN_OR_INDEPENDENT_RECEIVER",
+  "schema": "CoCivium.FU.ActualWorkSemanticReview.R0",
+  "semantic_acceptance": false,
+  "source_projection_sha256": "2a15f541915e07821d282ad84706bf11b4b0b0860af0a83b107b546135ffaabd",
+  "source_truth_verified": false,
+  "state": "PARTIAL_SOURCE_GROUNDED_RESULT__REVIEW_REQUIRED",
+  "work_id": "fu-local-comystery-20261210-r0"
+}
