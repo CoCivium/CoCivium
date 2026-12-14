@@ -1,0 +1,58 @@
+{
+  "backend_observation": {
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 58,
+    "load_duration": 5676538500,
+    "model": "qwen3:14b",
+    "prompt_eval_count": 391,
+    "total_duration": 23664875300
+  },
+  "candidate_sha256": "d5be27c5a36683504bc93fd7c6b05e93a170134b2850e4a5890844129c180141",
+  "checks": {
+    "actual_ephemeral_response_200": true,
+    "actual_pinned_public_hook_attached": true,
+    "actual_single_model_completion": true,
+    "default_model_not_already_resident": true,
+    "full_app_public_routes_actual_200": true,
+    "full_candidate_import": true,
+    "installed_default_model_pin": true,
+    "no_candidate_memory_access": true,
+    "no_inherited_authority": true,
+    "no_nonmodel_network": true,
+    "public_inputs_unchanged": true,
+    "response_and_prompt_witness_match": true
+  },
+  "elapsed_s": 24.672,
+  "failure": null,
+  "memory_access_events": 0,
+  "model_requests": [
+    {
+      "endpoint": "/api/chat",
+      "keep_alive": 0,
+      "model": "qwen3:14b",
+      "options": {
+        "num_ctx": 2048,
+        "num_gpu": 0,
+        "num_predict": 220,
+        "num_thread": 4,
+        "temperature": 0
+      },
+      "prompt_projection_sha256": "3b163087bf1f350c1f077829115ce9a340445d658b31d570d00a5806f0442465"
+    }
+  ],
+  "network_connect_events": [],
+  "observed_utc": "2026-12-14T18:00:39.621021+00:00",
+  "parent_work_sha256": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26",
+  "request_sha256": "f76419420842322ffd27fc9425ced31bfbe090941f7a3a9edcecb70a7619f04e",
+  "resident_models_after": [],
+  "resident_models_before": [
+    "cocivium-steward:r2e"
+  ],
+  "response_sha256": "7d4526828d839d9a06eb62f8245ac52208bad2ed1d367a59ba3e9d33bdaf1631",
+  "schema": "CoCivium.FU.ActualPublicWork.R0",
+  "scope": "Full exact candidate module import and actual pinned public-work hook, in-process ASGI, one bounded real local Ollama request if admitted. CPU-only requested, not independently hardware-verified. Backend resource options overridden, no production performance claim. No live kernel, heartbeat, personal memory, external network, independent receiver, human participant or backend retention proof. Semantic review separate; public draft unchanged.",
+  "source_projection_sha256": "2a15f541915e07821d282ad84706bf11b4b0b0860af0a83b107b546135ffaabd",
+  "state": "PASS_ACTUAL_LOCAL_RESPONSE__SEMANTIC_REVIEW_PENDING",
+  "work_id": "fu-local-comystery-20261210-r0"
+}

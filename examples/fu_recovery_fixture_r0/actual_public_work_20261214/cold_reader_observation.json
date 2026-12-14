@@ -1,0 +1,15 @@
+{
+  "authority": "NONE",
+  "automatic_adoption": false,
+  "browser_blob_reference": "43509b80c4bad08814352ba30b20b4c99dcbb07c",
+  "comparison": "NEWER_CLAIM_REVIEW_REQUIRED",
+  "executed": false,
+  "independent_host_verified": false,
+  "raw_sha256": "03e2ae284e3dd2ecde01fa0d7177f897a8e59f95688c9f00124b6f7dd1f14fd8",
+  "receiver_ack": false,
+  "schema": "CoCivium.FU.ColdReaderObservation.R0",
+  "secure_deletion": false,
+  "semantic_sha256": "ee7ef9a2d2d4ec24781f4f73fc67ae93bfcc2f7b369c6f4ca2aa1b1e17e943fc",
+  "source_truth_verified": false,
+  "state": "VALID_DRAFT_OBSERVED"
+}
