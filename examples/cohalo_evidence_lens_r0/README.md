@@ -23,6 +23,19 @@ The original fixed corner control was found to cover page copy in a 320/390/1280
 
 The changed HTML passed 16/16 source/schema checks, 25/25 offline browser interaction checks and 24/24 accessibility/visible-occlusion checks. See [the bounded audit and preserved failure history](ACCESSIBILITY_NON_OCCLUSION_REVIEW_20261214.md), [new UI receipt](receipt_browser_qa_r2.json), [new access receipt](receipt_access_audit_r2.json), and [the source-pinned visibility audit](audit_access_r2.cjs). The original receipt remains a historical test of the original source, not the present HTML.
 
+## R2 actual cited-source verification (2026-12-14)
+
+The public six-claim ledger cites five distinct project documents through six source-reference edges. A new [source lineage verifier](verify_claim_sources.py) checks the actual content bytes and Git blob hashes at their immutable source commit, rather than merely checking for a 40-character hash. It also requires bounded literal witness terms and retains explicit no-priority/noncertification gates.
+
+**Executed X2 results:** 5/5 exact project-source bytes and 6/6 source-reference edges PASS both from offline fixtures and from fresh anonymous GitHub retrieval. [Offline source receipt](receipt_source_lineage_offline_r0.json) and [fresh public-fetch source receipt](receipt_source_lineage_direct_r0.json). The [reproducible seven-control harness](test_lineage_negative_public.py) passed 7/7 in both [offline](receipt_lineage_negative_offline_r0.json) and [public-fetch](receipt_lineage_negative_direct_r0.json) modes. It rejects changed bytes, forged hashes, moving URLs, unearned priority, fraudulent signature status and foreign attribution.
+
+Run from this directory with Python 3 and public internet available:
+
+    python3 verify_claim_sources.py --ledger claims.json --online --receipt my_source_check.json
+    python3 test_lineage_negative_public.py --ledger claims.json --online --receipt my_negative_check.json
+
+Use new, unique receipt paths; both commands fail closed and refuse overwrites. The source-only results do **not** establish historical first discovery, a scientific theory, semantic truth, independent researchers' endorsement, human first-use, or a production CoHalo service. See [source-lineage scope and limitations](SOURCE_LINEAGE_AUDIT_20261214.md).
+
 ## Observed proof
 
 - The generated page and ledger matched byte-precisely during local testing.
