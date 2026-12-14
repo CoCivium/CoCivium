@@ -1,0 +1,353 @@
+{
+  "schema": "CoCivium.CoFU.PublicSessionlessHandoff.R0",
+  "created_utc": "2026-12-10T14:37:39Z",
+  "status": "PUBLIC_REVIEW_CANDIDATE__NOT_PRODUCT_HEAD_OR_RUNTIME",
+  "work_id": "FU.FicusUnbound.PortableFirstUse.R0.20261210",
+  "goal": "Build a free-to-start, portable, permissioned, open-first Integrated Agency (IA) experience that makes humans free to walk away while preserving work.",
+  "names": {
+    "FU": "Ficus Unbound; approachable candidate product/portable IA identity",
+    "Ficus": "Portable IA identity; metaphor not biological life or authority",
+    "Focus": "Distinct evolving relational orientation; never product identity or sovereign objective",
+    "CoCivia": "Explicitly synthetic guide/experience projection",
+    "CoAll": "Optional shared typed relational substrate, not prerequisite for first use",
+    "CoCivium": "Public research/cooperative commons",
+    "IA": "Candidate class integrating deterministic tools, local/open models, specialist solvers and optional frontier adapters; not AGI/sentience claim"
+  },
+  "branch": "candidate/fu-ficus-unbound-portable-handoff-r0-20261210",
+  "repo": "CoCivium/CoCivium",
+  "public_human_path": "docs/Product/FU_FICUS_UNBOUND_R0_20261210.md",
+  "public_machine_path": "ai/handoffs/fu-ficus-unbound-r0.json",
+  "prototype_path": "examples/fu_portable_work_r0/index.html",
+  "prototype_readme_path": "examples/fu_portable_work_r0/README.md",
+  "source_references": [
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "docs/Onramp/COCIVIA_FIRST_USE_R0.md",
+      "role": "first-use UX precedent"
+    },
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "ai/index.json",
+      "role": "current public machine discovery index, unchanged"
+    },
+    {
+      "kind": "public",
+      "repo": "CoCivium/CoCivium",
+      "path": "SESSION_BOOTSTRAP.md",
+      "role": "session bootstrap precedent, unchanged"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoSteward/issues/277",
+      "role": "CoModelFabric model-router owner"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoSteward/issues/160",
+      "role": "brand relation and distinct entity marks"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoCivium/issues/377",
+      "role": "G_dSide candidate future/economic baseline"
+    },
+    {
+      "kind": "public",
+      "url": "https://github.com/CoCivium/CoCivium/issues/403",
+      "role": "existing CoMVP proof gap"
+    }
+  ],
+  "product_invariants": [
+    "NO_ACCOUNT_REQUIRED_FOR_OFFLINE_FIRST_USE",
+    "NO_MANDATORY_REMOTE_STORAGE_OR_PAYMENT_FOR_BASIC_EXPORT",
+    "USER_AUTHORED_TEXT_SEPARATE_FROM_MODEL_SUGGESTIONS",
+    "EXPORT_IMPORT_READABLE_VERSIONED_FORMAT",
+    "LOCAL_CLEAR_DOES_NOT_CLAIM_REMOTE_ERASURE",
+    "REVOKABLE_SCOPED_CONSENT_BY_TASK_AND_RECIPIENT",
+    "ZERO_EFFECT_AUTHORITY_DEFAULT",
+    "PROVIDER_AND_MODEL_ARE_ADAPTERS_NOT_STATE_ROOTS",
+    "EXACT_SOURCE_AND_RECEIVER_ORIGIN_RECEIPT_FOR_ACCEPTANCE",
+    "INDEPENDENT_FAILURE_DOMAIN_BEFORE_FEDERATION_CLAIM",
+    "RIGHTS_AND_GUARDIAN_GATES_CANNOT_BE_SELF_GRANTED",
+    "TRANSPARENT_COST_ENERGY_AND_COMMONS_GOVERNANCE",
+    "NO_SENTIENCE_AGI_OR_THEORY_VALIDATION_CLAIM"
+  ],
+  "architecture_pipeline": [
+    "PORTABLE_WORK",
+    "RIGHTS_CONSENT_GUARD",
+    "RESOURCE_ROUTER",
+    "OPTIONAL_EXECUTOR",
+    "INDEPENDENT_VERIFIER",
+    "EXACT_RECEIPT",
+    "CHECKPOINT",
+    "NEXT_WAKE"
+  ],
+  "research_lenses": [
+    {
+      "label": "CoTheoryAll+",
+      "status": "hypothesis portfolio, falsifiable and source linked"
+    },
+    {
+      "label": "CoBF+",
+      "status": "candidate shared relation/inference family, no privileged truth"
+    },
+    {
+      "label": "CoUX+",
+      "status": "universal UX aspiration; measured first use, cognitive load, portability, access"
+    },
+    {
+      "label": "CoGuardian+",
+      "status": "rights/consent/state-truth/revocation constraints"
+    },
+    {
+      "label": "G_dSide+",
+      "status": "candidate future-priority lens alongside supply and demand; never moral/authority oracle"
+    }
+  ],
+  "current_evidence": {
+    "public_candidate_branch": "CREATED",
+    "human_brief": "CREATED_ON_REVIEW_BRANCH",
+    "prototype": "SOURCE_COMMITTED__14_OF_14_X2_HEADLESS_EDGE_TESTS_ON_TWO_LOCAL_PROFILES",
+    "receiver_pickup": "NOT_ESTABLISHED",
+    "independent_federation": "NOT_ESTABLISHED",
+    "trained_IA": "NOT_BUILT_BY_THIS_CANDIDATE",
+    "production_status": "NOT_DEPLOYED",
+    "public_persistence": "GITHUB_SINGLE_PROVIDER_ONLY__SECOND_PUBLIC_HOST_NOT_PROVEN",
+    "same_host_browser_proof": {
+      "status": "PASS_SCOPED_OFFLINE_BROWSER_CONTINUITY",
+      "tested_on": "X2 Edge headless, two temporary browser profiles, one physical failure domain",
+      "current_app_blob_sha1": "0a7cb689b1382307608b54680a1b5f2ddbac85af",
+      "current_test_source_blob_sha1": "40583472c90dafac5cebcd22a56c2d13aed3fdb3",
+      "receipt_path": "examples/fu_portable_work_r0/qa/FU_BROWSER_CANARY_R4.json",
+      "receipt_blob_sha1": "082172d87fb108ebccfb8b6e3559206d67d4478a",
+      "review": "examples/fu_portable_work_r0/qa/CURRENT_SOURCE_R4_REVIEW.md",
+      "passed": 27,
+      "total": 27,
+      "unicode_whitespace_preserved": true,
+      "hostile_html_inert": true,
+      "forged_ack_consent_execution_rejected": true,
+      "import_reexport_exact_user_fields": true,
+      "no_remote_resources_observed": true,
+      "independent_node_proof": false,
+      "historical_for_previous_source": true,
+      "historical_app_git_blob_sha1": "0a7cb689b1382307608b54680a1b5f2ddbac85af"
+    },
+    "public_anonymous_access": {
+      "status": "HTTP_200_FOR_PR_HANDOFF_AND_DEMO_RAW",
+      "method": "X2 PowerShell anonymous Invoke-WebRequest no credentials",
+      "limitations": "Single GitHub provider and one probing machine; no independent host availability SLA or second-provider mirror"
+    },
+    "prior_browser_proof": {
+      "status": "HISTORICAL_R3_14_OF_14",
+      "previous_app_blob_sha1": "43509b80c4bad08814352ba30b20b4c99dcbb07c",
+      "note": "Older source proof retained; R3 replayed on current source and passed 14/14 but R4 is elected current test."
+    },
+    "independent_linux_browser_run": "BLOCKED_SOURCE_RETRIEVAL__NO_PASS_OR_FAIL_CLAIM",
+    "cross_environment_browser_proof": {
+      "status": "PASS_SCOPED_SEPARATE_ENVIRONMENT_BROWSER_QA",
+      "source_git_blob_sha1": "fda2fdf4fed5d9773d3bb8b23f0d80ee85c38dc4",
+      "source_bytes": 16219,
+      "environment": "Separate cloud Linux container, Chromium 144.0.7559.96, two new browser contexts, not verified second user-controlled physical host",
+      "in_memory_page_caveat": "Chromium admin policy blocked file://; exact pinned HTML was loaded using page.set_content()",
+      "external_http_requests_observed": 0,
+      "source_integrity": "Exact git blob SHA1 independently recomputed after transferring public bytes via X2",
+      "checks_passed": 55,
+      "checks_total": 55,
+      "test_source_path": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_QA_R1_20261211.py",
+      "test_source_blob_sha1": "7888f9aa98f17a04dae5f1d599514650a4c9239c",
+      "receipt_path": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Receipt_R1_20261211.json",
+      "receipt_blob_sha1": "1ef71273322ac46dea120026699311fdd0e22ce9",
+      "failed_predecessor_path": "examples/fu_portable_work_r0/qa/cross_environment_20261211/FU_CrossHost_Chromium_Failed_R0_20261211.json",
+      "failed_predecessor_blob_sha1": "f4d97ffc936d14d7d01939d08673d8653e9ded47",
+      "failed_predecessor_status": "52_OF_55_HOLD_HARNESS_FIXTURES__CORRECTED_IN_R1",
+      "review_path": "examples/fu_portable_work_r0/qa/cross_environment_20261211/README.md",
+      "receiver_origin_acceptance": "NOT_ESTABLISHED",
+      "human_ux_acceptance": "NOT_ESTABLISHED",
+      "independent_user_controlled_physical_host": "NOT_ESTABLISHED",
+      "historical_for_prior_source": true
+    },
+    "keyboard_smoke": {
+      "result": "10_OF_10_AUTOMATED_LINUX_CHROMIUM_PASS",
+      "status": "LOCAL_TEST_RECEIPT_NOT_YET_PUBLIC__NOT_HUMAN_ACCESSIBILITY_ACCEPTANCE",
+      "focus_order": "name,goal,context,source,next,prepare,example,export,import,forget,output",
+      "viewport": "390px",
+      "human_accessibility": "NOT_ESTABLISHED"
+    },
+    "human_work_preservation_repair": {
+      "status": "PASS_SCOPED_PATCHED_CHROMIUM_QA__PUBLIC_REVIEW_BRANCH_ONLY",
+      "source_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "source_sha256": "ae43be4280f5417450289c73f5fef69e7102c79cafdde20faf8d6e6833780c3a",
+      "source_size": 19938,
+      "review_receipt_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/FU_REPAIR_BROWSER_RECEIPT_R1.json",
+      "review_receipt_blob_sha1": "7ea1531f4e01a44855ea86a4263d14b62dc954cc",
+      "patch_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/repair.patch",
+      "patch_sha256": "b1993dfc8204f44ea8cfe0a68cab90dacdf82adc4a48c5e94b9689419e6d7db3",
+      "checks": {
+        "replacement_and_clock": 30,
+        "older_import_security_and_portability": 55,
+        "total": 85,
+        "passed": 85
+      },
+      "scope": "Same cloud Linux container, synthetic data, two overlapping automated test families; not independent human or physical-device acceptance",
+      "implementation": "Explicit Keep current work / Replace work review when populated draft would be lost. Same WorkID older and conflicting creation/timestamp is warned but can be deliberately chosen. Fresh first creation samples one wall clock instant.",
+      "external_effects": 0,
+      "human_first_use": "NOT_ESTABLISHED",
+      "independent_receiver": "NOT_ESTABLISHED",
+      "merged_release": "NOT_ESTABLISHED",
+      "cross_os_windows_smoke_checked": true,
+      "windows_checks_passed": 20,
+      "historical_for_pre_escape_source": true
+    },
+    "current_app_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
+    "old_55_check_receipt_state": "HISTORICAL_PINNED_TO_FDA2_PRE_REPAIR__INDEPENDENT_55_REGRESSION_REPLAYED_ON_B7C4_CANDIDATE",
+    "windows_edge_file_origin_smoke": {
+      "status": "PASS_SOURCE_BOUND_WINDOWS_EDGE_FILE_ORIGIN_SMOKE",
+      "passed": 20,
+      "total": 20,
+      "source_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "host": "X2 user-controlled Windows 11 machine, separate from the Linux cloud test container",
+      "browser": "Microsoft Edge headless, temporary isolated profile, file:/// local QA fixture",
+      "scope": "Test fixture appends instrumentation to an otherwise source-pinned copy; this is not unmodified index.html direct navigation or human first-use.",
+      "test_source_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WindowsEdge_FileOriginR0.cjs",
+      "test_source_git_blob_sha1": "3fd817135e161743b52e21c2800883775c2c0a35",
+      "receipt_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/X2_WINDOWS_EDGE_RECEIPT_R0.json",
+      "receipt_git_blob_sha1": "7310e4c950259e9e02a234b1f66cdb0e59d3a8ea",
+      "no_runtime_effects": true,
+      "no_external_requests_observed": true,
+      "independent_second_user_controlled_host": false,
+      "native_cobar_changes": false,
+      "worker_receiver_ack": false,
+      "role": "HISTORICAL_20_OF_20_INSTRUMENTED_QA_FIXTURE"
+    },
+    "windows_edge_unmodified_file_origin_cdp": {
+      "status": "PASS_UNMODIFIED_FILE_ORIGIN_CDP",
+      "tested_app_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "tested_app_bytes": 19938,
+      "passed": 24,
+      "total": 24,
+      "actual_navigation": "file:/// original source on X2, no test source inserted into the HTML",
+      "testing_mechanism": "External CDP actions against a temporary isolated Microsoft Edge profile",
+      "QA_source": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_Unmodified_File_Origin_CDP_R1.cjs",
+      "QA_source_blob_sha1": "8c0f0f024d205db7bb5127111632750a3c97ff00",
+      "QA_receipt": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/FU_UNMODIFIED_CDP_RECEIPT_R1.json",
+      "QA_receipt_blob_sha1": "7ad9696583c6879cc05a5c687e82b22d42842ef4",
+      "QA_readme": "examples/fu_portable_work_r0/qa/unmodified_file_origin_20261211/README.md",
+      "no_http_requests_observed": true,
+      "live_runtime_unchanged": true,
+      "qualification": "Only X2 Windows host; not human usability, new independent physical host, external IA receiver acceptance, CoEx or release",
+      "historical_for_pre_escape_source": true
+    },
+    "active_source_pin": "0d911b97d625d0422f3a7552f4824eab27d79040",
+    "escape_keep_keyboard_repair": {
+      "status": "PASS_SCOPED_EDGE_UNMODIFIED_FILE_ORIGIN_REAL_ESCAPE_KEY_AND_TWO_PROFILE_REGRESSION",
+      "source_git_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
+      "source_sha256": "4410151be80427cab2491c3f49a2d5f801cacdf8f274fa95cd82b0a1e2802a1f",
+      "review_path": "examples/fu_portable_work_r0/qa/escape_keep_20261211/README.md",
+      "preimage_git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+      "baseline_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_BASELINE_RECEIPT_R0.json",
+      "baseline_receipt_blob_sha1": "8e91cd34125426ea20c091d16635bdd580e800b0",
+      "baseline_passed": 27,
+      "baseline_total": 30,
+      "baseline_escape_failed": 3,
+      "candidate_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_CANDIDATE_RECEIPT_R0.json",
+      "candidate_receipt_blob_sha1": "3c121b1f666c1d446b7a6a7d5851c7d6d4062375",
+      "candidate_passed": 30,
+      "candidate_total": 30,
+      "regression_receipt": "examples/fu_portable_work_r0/qa/escape_keep_20261211/FU_ESCAPE_REGRESSION_R2.json",
+      "regression_receipt_blob_sha1": "ec9a518969943eb7f76b01196df8a86433bce533",
+      "regression_passed": 27,
+      "regression_total": 27,
+      "behavior": "Escape while replacement review is open follows existing Keep path: preserves pending edit, restores triggering button focus, announces Keep; Escape without pending replacement is inert.",
+      "origin": "X2 Windows Edge real file:// current source, actual CDP Escape key down/up; additional two-profile headless Edge regression",
+      "independent_physical_devices": 1,
+      "human_screen_reader_acceptance": "NOT_ESTABLISHED",
+      "model_or_receiver_effects": 0,
+      "public_release": "NOT_MERGED_OR_DEPLOYED"
+    }
+  },
+  "acceptance": [
+    {
+      "id": "F0",
+      "test": "Open single local HTML with network disabled and no registration",
+      "pass": "Useful first screen; no external request",
+      "observed_state": "CURRENT_0D911_SOURCE_DIRECT_FILE_URL_KEYBOARD_ESCAPE_FIX_30_OF_30_WITH_REAL_CDP_KEYS__HUMAN_FIRST_USE_UNPROVEN"
+    },
+    {
+      "id": "F1",
+      "test": "Type work -> export JSON -> clear",
+      "pass": "Portable complete data and visible local-only clear semantics",
+      "observed_state": "CURRENT_0D911_SOURCE_ESCAPE_TO_KEEP_UNSAVED_EDIT__27_OF_27_EXPORT_IMPORT_HOSTILE_REGRESSION_PASS__REMOTE_ERASURE_UNPROVEN"
+    },
+    {
+      "id": "F2",
+      "test": "Import export in a different browser/device offline",
+      "pass": "Exact core field preservation, safe rendering and no identity tracking",
+      "observed_state": "B7C4_PATCHED_BROWSER_OLDER_SAMEID_REVISION_REVIEW_ACCEPT_OR_KEEP__SECOND_USER_CONTROLLED_HOST_PENDING"
+    },
+    {
+      "id": "F3",
+      "test": "Import malformed, oversized, foreign and forged ACK/authority file",
+      "pass": "All rejected, original data not clobbered",
+      "observed_state": "B7C4_PATCHED_BROWSER_55_NEGATIVE_IMPORT_AND_SCHEMA_REGRESSION_CHECKS_PASS__SECURITY_REVIEW_PENDING"
+    },
+    {
+      "id": "F4",
+      "test": "Run one authorized actual WorkID through existing elected receiver",
+      "pass": "Verifier proof, receiver-origin exact object ACK and stoppable UX",
+      "observed_state": "HOLD_NOT_PROVEN"
+    },
+    {
+      "id": "F5",
+      "test": "Kill first provider/device and recover elsewhere",
+      "pass": "No user as mailman, independent failure-domain receipts, no duplicate effects",
+      "observed_state": "HOLD_NOT_PROVEN"
+    },
+    {
+      "id": "F6",
+      "test": "Revoke, export, delete, and switch implementation",
+      "pass": "No compelled continued identity/payment and independently verified scope",
+      "observed_state": "HOLD_NOT_PROVEN"
+    },
+    {
+      "id": "F7",
+      "test": "Run actual commons workloads at scarce capacity",
+      "pass": "Transparent cost/energy/rights, inclusion and fair availability under adversarial evaluation",
+      "observed_state": "HOLD_NOT_PROVEN"
+    }
+  ],
+  "elected_next_deed": {
+    "id": "FU.PORTABLE_FIRSTUSE.HUMAN_DISCOVERABILITY_AND_SECOND_DEVICE_R6",
+    "owner": "PUBLIC_CANDIDATE_REVIEW_NOT_RUNTIME_EXECUTOR",
+    "action": "Test actual human keyboard/screen-reader discoverability of Keep, Escape, export and local clear; verify exact current 0D911 source on second independent owned device; do not infer model/work receiver acceptance or deployment.",
+    "wake_condition": "HUMAN_ACCESSIBILITY_FEEDBACK_OR_SECOND_PHYSICAL_HOST_COLD_READPROOF",
+    "human_gate": "NO_NEW_PUBLIC_DEPLOYMENT_OR_EXTERNAL_EFFECTS_BEFORE_REVIEW",
+    "RickAction": "NONE"
+  },
+  "bounded_reuse_policy": "Read this and exact source before authoring; challenge or amend in the same public review PR. Do not fork a second public FU head.",
+  "effect_authority": "NONE",
+  "receiver": null,
+  "no_external_send": true,
+  "nonclaims": [
+    "PUBLIC_BRANCH_NE_MERGED_MAIN",
+    "FILE_READ_NE_AUTOMATIC_SESSION_PICKUP",
+    "EXPORT_NE_REMOTE_ERASURE",
+    "DEMO_NE_TRAINED_IA",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "PUBLIC_SOURCE_NE_PROVIDER_INDEPENDENT_REPLICATION",
+    "PRIVATE_INTERNAL_ISSUE_LOCATORS_NOT_PART_OF_PUBLIC_HANDOFF",
+    "TWO_EDGE_PROFILES_SAME_X2_NE_INDEPENDENT_NODE",
+    "CLOUD_CONTAINER_BROWSER_QA_NE_VERIFIED_SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
+    "PATCHED_HEADLESS_REPLACEMENT_PASS_NE_HUMAN_LOSS_AVOIDANCE_UNDER_REAL_USE",
+    "X2_LOCAL_FILE_FIXTURE_PASS_NE_UNMODIFIED_SOURCE_NATIVE_NAVIGATION",
+    "UNMODIFIED_FILE_ORIGIN_CDP_PASS_NE_HUMAN_OR_WORKID_RECEIVER_ACCEPTANCE",
+    "ESCAPE_CDP_PASS_NE_HUMAN_SCREENREADER_UX_ACCEPTANCE"
+  ],
+  "public_review_pr": "https://github.com/CoCivium/CoCivium/pull/544"
+}
