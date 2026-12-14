@@ -1,5 +1,7 @@
 # The Golden Braid — manuscript passage R1
 
+[**FUBar | Beyond the surface**](fubar-r0.md#universal-fubar-onramp) · Explore with your own AI or independently; no live FU runtime required.
+
 A civilization might become more intelligent while its citizens become less capable of independent judgment. Its instruments could answer increasingly difficult questions while its inhabitants become less able to recognize a bad answer. Its institutions could produce increasingly impressive scholarship while becoming less able to distinguish discovery from fluent imitation.
 
 The opposite future is possible too. Intellectual infrastructure could enable people to develop capacities that previously required exceptional circumstances, and make independent inquiry accessible to those historically excluded from it.
