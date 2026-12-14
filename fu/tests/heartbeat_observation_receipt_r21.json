@@ -1,0 +1,49 @@
+{
+  "base_commit": "195245a8767d6742664cad2bff95a2f80f612e08",
+  "base_kernel_blob": "3dfc9197d39f05a1968bc485bb40a6c62f9ea25e",
+  "candidate_git_blob": "4005fc7406e740c3bc6cfceda7edb8ccdf947e20",
+  "changed_existing_functions": [
+    "_get",
+    "heartbeat_once"
+  ],
+  "checks": [
+    "initial reported breach",
+    "unreachable",
+    "missing report",
+    "empty report",
+    "zero probes",
+    "zero probes contradictory rows",
+    "empty nonzero report",
+    "wrong type",
+    "invalid row",
+    "duplicate scope",
+    "unsupported status",
+    "malformed header",
+    "mixed error and rows",
+    "omitted failing scope retained",
+    "explicit same-scope report clears breach",
+    "legacy evidence not promoted",
+    "http error not interpreted as report",
+    "unique job identities not receipt count",
+    "observed breach proposes once in fixture",
+    "persist and display missing feed",
+    "unavailable retained breach cannot propose",
+    "omitted retained breach cannot propose",
+    "explicit later same-scope recovery",
+    "existing beat receipts retained",
+    "recovery does not propose; hourly CI path preserved",
+    "r2 discovery and status state retained"
+  ],
+  "live_effects": 0,
+  "new_functions": [
+    "health_observation"
+  ],
+  "normal_optimized_exact": true,
+  "passed": 26,
+  "schema": "fu.heartbeat_observation.synthetic.v1",
+  "scope": "Exact source transplant; existing 26 synthetic predicates rerun on current main composition. Preserved unrelated top-level AST, including R21 and public-work startup; did not execute their independent suites in this check. No live service or effects, independent acceptance or runtime claim.",
+  "source_sha256": "a9a3568c3df8a7a370c7efae39d7086f5c787c836cd46226d021527b31e49274",
+  "test_sha256": "90958be416a50c488809824f9967ddfbc6fc8ad57e2881c2038882c9f93d0915",
+  "unchanged_other_top_level_statements": true,
+  "utc": "2026-12-14T17:44:52.300963+00:00"
+}
