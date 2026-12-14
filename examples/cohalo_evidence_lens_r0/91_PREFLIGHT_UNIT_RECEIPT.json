@@ -1,0 +1,37 @@
+{
+  "count": 17,
+  "execution_host": "X2",
+  "execution_mode": "PYTHON_STD_LIBRARY",
+  "exit_code": 0,
+  "nonclaims": [
+    "NO_INDEPENDENT_TESTER",
+    "NO_PRODUCTION_SECURITY_CERTIFICATION",
+    "NO_COEX_CANON_RUNTIME"
+  ],
+  "observed_at": "2026-12-14T21:18:37.589620+00:00",
+  "schema": "CoCivium.CoHalo.BuilderPreflightUnitReceipt.R0",
+  "sources": {
+    "test_ledger_preflight_py_sha256": "4bec96760d1388957d7f6feda9ce4432f0497faa71dd5ebd7658b4a8d350b43b",
+    "validate_ledger_py_sha256": "1d682bd2dc1efd706fb2cb62077d05e8ac2da907fe08e4b2f10c1cfccac27b87"
+  },
+  "state": "PASS_X2_SEVENTEEN_UNIT_CONTROLS",
+  "tests": [
+    "test_allowed_https",
+    "test_credentials_in_url_rejected",
+    "test_data_link_rejected",
+    "test_duplicate_claim_id_rejected",
+    "test_duplicate_json_key",
+    "test_false_live_service_rejected",
+    "test_false_reputation_score_rejected",
+    "test_false_signed_rejected",
+    "test_held_priority_promotion_rejected",
+    "test_javascript_link_rejected",
+    "test_original_valid",
+    "test_other_port_rejected",
+    "test_scheme_relative_rejected",
+    "test_script_text_escaped_can_be_allowed",
+    "test_source_hash_missing_rejected",
+    "test_url_backslash_rejected",
+    "test_url_space_rejected"
+  ]
+}
