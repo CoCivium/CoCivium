@@ -25,6 +25,8 @@ If you would like to explore this with your own AI, here is an [optional compani
 
 [Explore the scholarly literature, CoPriMath+ and conceptual diagrams](research-bridges-r0.md). A deeper route into extended cognition, collective intelligence, learning and epistemic diversity.
 
+[Where does intelligence develop?](cognition-and-development-r0.md) — a supplementary reading path and mathematical challenge.
+
 ## Wander further
 
 - [Research prospectus and open discussion](https://github.com/CoCivium/CoCivium/issues/570)
