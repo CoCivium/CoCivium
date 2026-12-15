@@ -1,0 +1,98 @@
+{
+  "schema": "CoAllAccess.inquiry-fixture.r0",
+  "source": {
+    "commit": "c755f351b386cdbb38617c83797d609087c16ed2",
+    "path": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+    "blob": "6df8dd8bc8fa448def08317b524d073867061eaa"
+  },
+  "scope": "Assistant-derived paraphrases of one public candidate document, not historical dialogue transcripts or training authorization.",
+  "records": [
+    {
+      "id": "q1",
+      "kind": "question",
+      "text": "Does preserving the history of inquiry support different forms of reasoning?",
+      "section": "Origin and hypothesis",
+      "evidence_state": "derived_question",
+      "relations": [],
+      "source_locator": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "source_version": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "access_class": "public_candidate"
+    },
+    {
+      "id": "h1",
+      "kind": "hypothesis",
+      "text": "Inquiry lineage may offer a different developmental environment from a collection of conclusions.",
+      "section": "Book seed: AI, IA and Alien Intelligence",
+      "evidence_state": "unverified_hypothesis",
+      "relations": [
+        {
+          "type": "responds_to",
+          "target": "q1"
+        }
+      ],
+      "source_locator": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "source_version": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "access_class": "public_candidate"
+    },
+    {
+      "id": "c1",
+      "kind": "counterquestion",
+      "text": "Does unusual terminology alone demonstrate novel intelligence?",
+      "section": "First experiment",
+      "evidence_state": "derived_question",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "h1"
+        }
+      ],
+      "source_locator": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "source_version": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "access_class": "public_candidate"
+    },
+    {
+      "id": "d1",
+      "kind": "decision",
+      "text": "Compare four retrieval conditions with matched budgets and blinded review.",
+      "section": "First experiment",
+      "evidence_state": "proposed_method",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "h1"
+        }
+      ],
+      "source_locator": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "source_version": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "access_class": "public_candidate"
+    },
+    {
+      "id": "b1",
+      "kind": "decision",
+      "text": "Private access remains capability-scoped; discovery does not authorize mutation.",
+      "section": "CoAllAccess+ contract",
+      "evidence_state": "proposed_boundary",
+      "relations": [
+        {
+          "type": "constrains",
+          "target": "d1"
+        }
+      ],
+      "source_locator": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "source_version": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "access_class": "public_candidate"
+    }
+  ],
+  "conditions": [
+    "no_retrieval",
+    "ordinary_document",
+    "coall_document",
+    "coall_inquiry_lineage"
+  ],
+  "held": [
+    "rights_review_for_training",
+    "independent_historical_dialogue_sample",
+    "model_execution",
+    "blind_review"
+  ]
+}
