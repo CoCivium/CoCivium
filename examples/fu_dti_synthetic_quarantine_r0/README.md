@@ -62,6 +62,20 @@ The probe does not use or claim to implement a full JSON Schema 2020-12 engine. 
 - All metadata is source-bound and testable. A hash is proof of bytes, NOT of participant identity, consent, scientific truth or earliest invention.
 - No model, plugin, outgoing mail, provider API, work executor or account connectivity exists in the core.
 
+## R1 interruption recovery (2026-12-15)
+
+**New negative proof:** The R0 two-output write is not an atomic transaction. A deliberately injected error between writing a packet and its receipt leaves an **orphan packet**. That is incomplete evidence, not a completed transfer. The original R0 writer has **not** been silently rewritten.
+
+The [read-only receipt-pair reconciler](reconcile_pair_r1.py) marks orphan, missing, corrupted, forged or byte-inconsistent evidence **HOLD**, without deleting, repairing, overwriting or promoting any object. The [23-case recovery test](test_reconcile_pair_r1.py) includes the injected failure. The [source-pinned disposable replay](verify_recovery_coldstart_r1.py) reruns both R0 and R1 suites on an isolated copy.
+
+Executed X2 proof: **49 original + 23 recovery tests = 72/72 PASS**, plus two exact receipt-pair verifications. These passed in offline and explicitly public-schema-fetch modes, then in a [fresh public Git checkout](95_PUBLIC_COLD_RECOVERY_REPLAY_R1.json). The [failure audit](RECOVERY_FAILURE_AUDIT_R1.md) preserves the observed non-atomic write limitation and the checker/test-author mistakes that were corrected.
+
+Preferred command from a clean public checkout (Python 3, no personal data):
+
+    python -B verify_recovery_coldstart_r1.py --source . --online --receipt NEW_UNUSED_PRIVATE_OUTPUT.json
+
+Only the upstream pinned public schema is fetched when --online is explicit. An offline --local-schema alternative is supported. No existing Git file or receipt is overwritten. **This is a read-only recovery gate, not a crash-atomic writer, a receiver ACK, an independent machine test or a real-data importer.**
+
 ## Files and next step
 
 fu_dti_quarantine_r0.py implements the narrow profile and byte-exact packet recovery. test_fu_dti_quarantine.py has 49 unit and adversarial checks. fetch_pinned_dti_schema.py obtains the immutable public schema only under explicit --online permission. synthetic_conversation.json contains invented messages only. 90_TEST_RECEIPT.json and SOURCE_GAP_AND_NEXT_R0.md preserve execution evidence, limitations and the distinction from FU work.
