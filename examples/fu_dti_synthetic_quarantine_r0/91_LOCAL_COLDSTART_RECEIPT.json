@@ -1,0 +1,41 @@
+{
+  "assertions_passed": 50,
+  "authority": "NONE",
+  "consent": false,
+  "execution": "NOT_EXECUTED",
+  "network_scope": "EXPLICIT_PINNED_PUBLIC_SCHEMA_ONLY",
+  "nonclaims": [
+    "NO_FULL_DTI_STANDARDS_CONFORMANCE",
+    "NO_REAL_PROVIDER_IMPORT",
+    "NO_FU_WORK_ITEM",
+    "NO_INDEPENDENT_MACHINE",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_PRODUCT_RELEASE"
+  ],
+  "public_schema_sha256": "851ff33a252296f22d2464263319573b0fe7cb96cc083e9c6cc16bbceed7737b",
+  "real_participants": 0,
+  "receiver_ack": false,
+  "recorded_utc": "2026-12-15T17:55:10.903104+00:00",
+  "schema": "CoCivium.FU.DTI.PublicFreshColdReplay.R0",
+  "scope": "FRESH_DISPOSABLE_COPY_ON_INVOCATION_HOST_NOT_OFFHOST_RECEIVER",
+  "source_checkout_modified": false,
+  "source_commit": "73b687c8e9707fe50aff49c278b9f0ccdbc0300b",
+  "source_git_blob_sha1": "02bcf48ecc4d412fa27bbaab4af45f886db791be",
+  "source_pin_checked": true,
+  "state": "PASS_SYNTHETIC_FRESH_COPY_REPLAY",
+  "test_results": [
+    {
+      "passed": 49,
+      "test": "SOURCE_BOUND_UNIT_AND_REFUSAL",
+      "total": 49
+    },
+    {
+      "passed": 1,
+      "restored_sha256": "cdbda024a73760b782e045d3744e01be8a544ae6358362b00797bf7d89894564",
+      "source_sha256": "cdbda024a73760b782e045d3744e01be8a544ae6358362b00797bf7d89894564",
+      "test": "SYNTHETIC_3_MESSAGE_BYTE_EXACT_QUARANTINE_RESTORE",
+      "total": 1
+    }
+  ],
+  "tested_program_sha256": "94d421288be0040af77787af78e99d042bb9905bfc3799a29667410447b8f608",
+  "user_data": "NONE_SYNTHETIC_ONLY"
+}
