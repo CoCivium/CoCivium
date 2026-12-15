@@ -50,8 +50,9 @@
     "public_external_research": "docs/Public/COEXTERNAL_ANTECDENTS_AND_DTI_20261215_R0.md",
     "public_prior_manifest": "examples/cohalo_evidence_lens_r0/S1_PARALLEL_WAVE_MANIFEST.json",
     "public_replay_tool": "examples/cohalo_evidence_lens_r0/verify_cold_replay_r0.py",
-    "private_X2_recovery_root": "D:\\CoCivium\\CoFarm\\CoFreezeRescue261215-S1",
-    "raw_X2_replay_receipts_public": false
+    "private_X2_recovery_root": "PRIVATE_X2_LOCAL_RECEIPT_ROOT__NOT_PUBLICLY_LOCATABLE",
+    "raw_X2_replay_receipts_public": false,
+    "private_receipt_boundary": "Exact local storage paths are intentionally not a public lookup or permission grant."
   },
   "last_bounded_wave": {
     "source_tests": "16/16",
