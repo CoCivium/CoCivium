@@ -47,3 +47,12 @@ Kept private, by design and not by habit:
 If something has to stay private, say why in the public record ("private: personal memory"), so the gap itself is visible.
 
 Two candidate lineages currently share the name FU: the running kernel in this folder (`fu_kernel.py`) and the first-use and portable-work candidate in PR #544 (issue #541). They are reconciled in public on #541; neither replaces the other without a recorded decision there.
+
+
+## Front-door scaffold R1 (candidate)
+
+[Inspect the static navigation scaffold](public_work_r0/frontdoor-scaffold-r1.html). Save the single HTML file and open locally if GitHub shows its markup. It reuses the existing local FU work view, local workspace, public FUBar research entrance and portable guest-package lineage. Unconnected capabilities are explicitly non-interactive; no script, automatic network request, model invocation, installer, scheduler or authority change is introduced. Local loopback adapters require an independently qualified installation.
+
+One X2 local projection linked the already-installed offline guest bundle and was read back at its exact content hash; desktop and Start-menu shortcut targets were verified. Browser interaction, restart survival, actual user acceptance and independent cloud operation remain untested. The previous guest bundle and legacy access remain available. This is a source and local projection candidate, not a public runtime or released installer.
+
+Source: [FU implementation coordination #541](https://github.com/CoCivium/CoCivium/issues/541) and [existing public convergence PR #572](https://github.com/CoCivium/CoCivium/pull/572). Extend the incumbent UI/receiver when qualified, do not create a competing kernel or tray owner.
