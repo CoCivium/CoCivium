@@ -37,9 +37,7 @@
       "id": "05",
       "title": "continuous execution",
       "priority": "P0",
-      "promotion_dependencies": [
-        "04"
-      ],
+      "promotion_dependencies": [],
       "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
     },
     {
@@ -58,8 +56,8 @@
     },
     {
       "id": "08",
-      "title": "distributed workers",
-      "priority": "P1",
+      "title": "portable FUBE and distributed local/cloud workers",
+      "priority": "P0",
       "promotion_dependencies": [],
       "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
     },
@@ -156,7 +154,9 @@
     "Manual continuation remains valid until verified successor automation.",
     "Bind incumbent work IDs before execution; no competing scheduler.",
     "No material delta: park with wake condition.",
-    "Preserve exact receipts and unresolved gates."
+    "Preserve exact receipts and unresolved gates.",
+    "Cloud execution and local FU qualification proceed independently; routing changes require qualified endpoints, authorization and rollback.",
+    "No single frontend, host or provider is the continuity authority."
   ],
   "nonclaims": [
     "NO_LIVE_QUEUE",
