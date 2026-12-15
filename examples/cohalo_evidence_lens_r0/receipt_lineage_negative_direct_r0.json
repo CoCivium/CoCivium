@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "control": "exact_source_positive",
+      "error_prefix": null,
+      "observed": "PASS",
+      "passed": true
+    },
+    {
+      "control": "single_byte_source_tamper",
+      "error_prefix": "SOURCE_CONTENT_HASH_MISMATCH",
+      "observed": "HOLD",
+      "passed": true
+    },
+    {
+      "control": "fake_well_formed_git_blob",
+      "error_prefix": "SOURCE_CONTENT_HASH_MISMATCH",
+      "observed": "HOLD",
+      "passed": true
+    },
+    {
+      "control": "moving_unpinned_source_url",
+      "error_prefix": "UNPINNED_OR_FOREIGN_SOURCE_URL",
+      "observed": "HOLD",
+      "passed": true
+    },
+    {
+      "control": "silent_held_priority_promotion",
+      "error_prefix": "PRIORITY_HELD_DOWNGRADED_SILENTLY",
+      "observed": "HOLD",
+      "passed": true
+    },
+    {
+      "control": "false_credential_flag",
+      "error_prefix": "LEDGER_MISREPRESENTS_AUTHORITY",
+      "observed": "HOLD",
+      "passed": true
+    },
+    {
+      "control": "foreign_repository_attribution",
+      "error_prefix": "UNPINNED_OR_FOREIGN_SOURCE_URL",
+      "observed": "HOLD",
+      "passed": true
+    }
+  ],
+  "ledger_sha256": "d2370c9b275c504c10008dcfffc08cb431e75bdd75a13f169c17fde90e629bf7",
+  "limitations": [
+    "SOURCE_BYTES_NE_HISTORICAL_PRIORITY",
+    "STRING_WITNESS_NE_SEMANTIC_TRUTH",
+    "NOT_AN_INDEPENDENT_REVIEWER",
+    "NO_NEW_AUTHORITY_COEX_CANON_RUNTIME"
+  ],
+  "passed": 7,
+  "schema": "CoCivium.CoHalo.SourceLineageNegativeControls.R1",
+  "source_mode": "EXPLICIT_PUBLIC_NETWORK",
+  "source_scope": "FIVE_PINNED_PUBLIC_PROJECT_DOCS",
+  "state": "PASS_SEVEN_EXACT_POSITIVE_AND_NEGATIVE_CONTROLS",
+  "total": 7
+}
