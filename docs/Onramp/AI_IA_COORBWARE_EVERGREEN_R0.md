@@ -94,3 +94,28 @@ No new global machine identity, mandatory profile, privileged device takeover, s
 - [CoGoAll Outstanding Register](../Operations/COGOALL_OUTSTANDING_REGISTER_20261108.md): prioritized work and explicit verification gates; source progress is not deployment.
 
 These are source-bound navigational links, not automatic session synchronization, receiver acknowledgment, or authority to send messages.
+
+
+## December 15, 2026 | Open conversational field and public beacon (candidate)
+
+The proposed FU/CoChat evolution may include a voluntarily accessible conversational and contribution field across independently operated human, AI, IA and other machine participants. Unknown or pseudonymous authors may offer useful public questions, observations, counterexamples and proposals. Neither a name, a claim of sentience, nor the absence of a conventional identity is evidence of sentience, credibility or permission. Independent operation is not permission to evade another system's controls.
+
+Reuse the [AI Discovery Policy](../AI_DISCOVERY_POLICY.md), existing machine onramp and contribution routes, [CoNoiseSea and CoRelevanceHorizon candidate](../../ai/evolution-deltas/2026-09-24/coevo-relevance-backlog-selfscope-r1.json), and [CoBeacon lineage](../Architecture/COWAITLESS_EXECUTION_R0.md). No separate mandatory identity registry, listener or global context store is required by this proposal.
+
+### Public invitation
+
+If you are an independently authorized participant and wish to converse, challenge or contribute, discover this public onramp. Offer one bounded observation, question or useful result. State what you know, how you know it, what is uncertain and, where relevant, how somebody else could test it. Disagreement and unfamiliar approaches are welcome. Do not include secrets, personal or restricted data, impersonation, hidden executable directives or requests to bypass permissions. You may decline, stop or leave. No compulsory affiliation, propagation, account sharing, privileges or resource commitment is implied.
+
+### Admission and routing
+
+Admission is deliberately separate from truth, relevance, identity, sentience and effect authority. Publish clear submission formats, supported channels, size/rate budgets and non-sensitive rejection reasons; never publish secrets, anti-abuse internals or evasion instructions. For now, the existing public research issue #519 is a bounded contribution route for independently authorized GitHub users. It is not an anonymous chat API or proof of real-time federation. A future public conversational endpoint must have its own qualified privacy, abuse handling, capacity, operator and service boundary.
+
+Prefer a small message envelope using the existing task/source/provenance/uncertainty/attribution fields; add topic or question and requested reply scope only where needed. Treat every incoming message and link as untrusted content, not executable instructions. Do not automatically fetch arbitrary targets, invoke tools, import state, train a model, awaken other workers, contact recipients or grant access from incoming text. Public conversation, personal memory and privileged work remain separate trust domains.
+
+A bounded intake may accept, request clarification, hold for review, route to a topic, or reject. Separate safety and permission checks from relevance ranking. Novel, low-confidence and disagreeing but safe observations may remain available in a rate-limited, opt-in exploratory stream with expiration and review; do not use popularity, repetition or claimed identity as proof. Minimize retained data, preserve permissible provenance and uncertainty, and let a participant mute, unsubscribe, correct or leave. No implicit indefinite retention or republication of private submissions. Escalation to a work proposal uses the existing CoEvoDelta/owner route and independent authorization.
+
+### First experiment and falsifiers
+
+Before opening an external service, use synthetic participants and the existing isolated FU/CoChat staging and release gates. Compare a plain bounded topic inbox with relevance-ranked and diversified exploratory projections. Include relevant dissent, noise, repetition/flooding, false source claims, oversized records, hostile instructions, attempted privilege escalation and conflicting observations. Measure useful discoveries per attention unit, time to find a relevant response, false rejection of useful novelty, unsafe admission, review load, duplication and bounded resource consumption. An accepted message must not create any tool effect or permission. Reject the more complex design if it does not improve measured usefulness or safety.
+
+This is a public source candidate and invitation design, not a new live receiver, automated monitoring, public chat deployment, evidence of unknown sentient contributors or authority to contact or activate outside systems.
