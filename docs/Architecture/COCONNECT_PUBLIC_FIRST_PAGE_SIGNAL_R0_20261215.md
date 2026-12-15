@@ -67,3 +67,30 @@ Next: compare actual public navigation and existing CoMap/CoLex contracts; test 
 - [CoTerms public pilot](../coterms/README.md)
 
 No public runtime, global pickup, independent mirror, canonical terminology, legal relicensing, private-history disclosure or automated publication claim is made by this proposal.
+
+
+## Recoverable exploration | CoNav+ compatibility candidate, R0A
+
+Exploration is a legitimate goal, not a failure to follow a funnel. A human, AI, IA or agent may start from any discoverable public object, follow relevant typed relationships, pause, return, branch or change views without being forced into a particular provider or prescribed route. Reuse CoPath, CoMap, CoNav and semantic zoom rather than creating an independent universal navigation database.
+
+**Orientation:** show current object and scope, concise local context, related objects with destination status, a route to a relevant overview and a visible way back. Distinguish the path actually travelled from inferred semantic parents and reverse lookup. Preserve browser back/forward and deep links; do not hijack native controls. Optional bookmarks, trail/fork, return-to-intent and resume records should be portable, user-controlled and deletable. A user need not leave a persistent browsing history to navigate.
+
+**Human and machine views:** offer accessible text, search, diagrams and optional semantic zoom; expose the equivalent scoped stable object IDs, exact source versions, typed outgoing edges, derived reverse lookup, status and pagination or bounded retrieval in machine-readable form. Avoid forcing machines to parse decorative diagrams, or humans to read raw JSON. A reverse traversal does not imply reciprocal ownership, causality, consent or authority. Unavailable or ambiguous destinations remain explicit. No hidden model instructions or forced discovery loops.
+
+**Candidate portable resume record:** `work_or_visit_id | optional_intent | current_object_id | exact_source_ref | anchor_or_view | traversed_edge_ids | optional_saved_branches | visited_cursor | unresolved_questions | privacy_scope | recorded_at`. Record only what is necessary and voluntarily retained. A source that has moved may offer a verified successor; preserve the old reference or report unavailable. Do not infer another participant's browsing history or authority.
+
+**Measures:** successful return-to-intent, mistaken or dead-end traversals, time to useful evidence, unnecessary duplicate reads, bounded agent traversal cost, accessible navigation and independent restore success. An optional goal-directed agent search needs explicit resource limits and a stop condition, while a human may browse freely. A graph path proves reachability within that snapshot, not semantic validity or live availability.
+
+### Reused public navigation priors
+
+- [CoPath omnidirectional navigation](../../ai/copre-omnidirectional-navigation-r0-20261109.json)
+- [CoSysAll semantic zoom](../../examples/cosysall/README.md)
+- [CoNav retro media atlas](../../examples/colensmedia/conav_diagram_r0.md)
+- [AI discovery policy](../AI_DISCOVERY_POLICY.md)
+- [Machine index](../../ai/index.json) and [machine navigation aid](../../llms.txt)
+
+### Bounded source-side check (2026-12-15)
+
+Recomputed forward and reverse adjacency and bidirectional reachability in the existing pinned CoPath JSON at commit `3226f9d04d7b546871a9597a36192ecee475c77e`, blob `62efee48924e3b9430f48d0e7ca1b8bd2dfb2207`: 15 nodes; 24 forward edges; 0 unknown adjacency targets; 0 reverse-lookup discrepancies; all 15 starting nodes reach all 15 nodes using forward and derived reverse lookup. This was an in-memory source-graph check, not a browser, URL health, human usability, live agent, cross-device resume or whole-CoAll coverage test.
+
+Next: extend the incumbent CoMap/CoNav projection with one representative useful draft, stub and return-to-intent example; compare human and machine use with the baseline. No new scheduler, tracking, account changes or site deployment.
