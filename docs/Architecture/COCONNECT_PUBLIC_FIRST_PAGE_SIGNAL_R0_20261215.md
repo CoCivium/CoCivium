@@ -94,3 +94,25 @@ Exploration is a legitimate goal, not a failure to follow a funnel. A human, AI,
 Recomputed forward and reverse adjacency and bidirectional reachability in the existing pinned CoPath JSON at commit `3226f9d04d7b546871a9597a36192ecee475c77e`, blob `62efee48924e3b9430f48d0e7ca1b8bd2dfb2207`: 15 nodes; 24 forward edges; 0 unknown adjacency targets; 0 reverse-lookup discrepancies; all 15 starting nodes reach all 15 nodes using forward and derived reverse lookup. This was an in-memory source-graph check, not a browser, URL health, human usability, live agent, cross-device resume or whole-CoAll coverage test.
 
 Next: extend the incumbent CoMap/CoNav projection with one representative useful draft, stub and return-to-intent example; compare human and machine use with the baseline. No new scheduler, tracking, account changes or site deployment.
+
+
+## CoOmniVersaNav+ / CoCrystalMorph+ | Perspective and representation transitions, R0B
+
+**Candidate relation, not historical redefinition.** The November CoOmniVersa prior describes an operator over explicit comparisons, overlaps and reversals. The October CoCrystalMorph prior describes adaptive aesthetic projections of shared typed state, including CoOrbCanvas, wallpaper and desktop. CoMorphIdentity provides a narrower precedent for identity and provenance across appearance changes. Exact broader CoMorph+, CoCrystal+ and any historical CoOmniVersaNav definitions remain unresolved.
+
+Proposed distinction: CoOmniVersaNav enables optional traversal among comparison axes, lenses, scales, time perspectives, substrates, and representations; CoMorph describes a bounded representational transition; CoCrystal is a possible multifaceted coherent representation; CoCrystalMorph is adaptive transformation of such views. These are relationships to incumbent CoNav, CoPath, CoMap, CoSysAll, CoOrb, CoBar/FUBar, FUFU and CoUX, not separate mandatory products or a competing ontology.
+
+A user may rotate from topology to timeline, from document to diagram, from visual to machine JSON, from a claim to its evidence or counterexample, or from present state to an explicitly labelled hypothetical future. Maintain exact object/source identity, selected anchor, epistemic and permission boundaries, original intent where retained, and a reversible path. If a view omits information, declare the loss. A change of object or source edition is not silently classified as a mere change of view. Alternate interpretations are not automatically equivalent.
+
+No animation required: text lists and machine-only traversal are equally legitimate. Respect reduced-motion preferences, performance, keyboard/screen-reader access and user control; avoid unwanted automatic rearrangement, forced navigation, and sensitive ambient displays. Aesthetic coherence is not evidence, a reverse lookup is not reciprocal authority, and a diagram does not authorize actuation.
+
+First comparative test: reuse the existing CoSysAll semantic zoom and CoMap source weave, with one stable public source object and three views (graph, timeline/text, structured JSON). Verify identity/version parity, documented projection loss, return-to-anchor, accessibility, and no new permissions. Compare to simple native links and browser back; reject extra complexity if it adds no measurable benefit. No new implementation, runtime or user acceptance is asserted by this text.
+
+Public priors:
+- [CoOmniVersa comparison operator](../Journal/2026-11-15-ocean-and-minds-that-study.md)
+- [CoCrystalMorph adaptive projection](COCOPY_COACKREWISE_DAILY_CONTINUITY_R0_20261026.md)
+- [CoAllBloom substrate and projection relations](COALLBLOOM_SUBSTRATE_OS_SUPERFRAME_R0_20261026.md)
+- [CoMorphIdentity living identity projection](COBOOGIE_REGROUP_RELATIONAL_RETURN_R1.md)
+- [CoMorphIdentity term candidate](../../ai/colex/cosynthnoetics-surfaceface-coterms-20261112-r0.json)
+- [CoSysAll source-bound semantic zoom](../../examples/cosysall/README.md)
+
