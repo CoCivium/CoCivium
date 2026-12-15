@@ -8,6 +8,10 @@ The last bounded CoHalo/CoRoot R0 wave is recoverable **without this ChatGPT ses
 
 The root brand is CoCivium; CoCivia is a proposed human-facing family, FU/Ficus is the portable work/IA experiment, CoHalo an inspectable evidence lens, and CoTog/G_dSide/CoTheoryAll and others are distinct research directions. Neither historical priority, source self-description nor a three-halo watermark proves ethics or independent originality.
 
+**Machine-readable successor state:** [CoFreeze continuation JSON](COFREEZE_CONTINUATION_STATE_20261215_R0.json) records observed PR heads, tested exact source identities, next human and research gates, and nonclaims. This is a snapshot; refresh PR heads on pickup.
+
+**Additional proof:** [17/17 exact public manifest objects](../../examples/cohalo_evidence_lens_r0/93_PUBLIC_MANIFEST_READBACK_20261215.json) matched the public Git checkout. [A 42-file bounded disclosure-pattern check](../../examples/cohalo_evidence_lens_r0/94_PUBLIC_DISCLOSURE_HEURISTIC_20261215.json) reported zero configured matches, not security certification. [External dated standards and the DTI AI conversation-schema research gap](COEXTERNAL_ANTECDENTS_AND_DTI_20261215_R0.md) identify interoperability work for FU without changing its incumbent implementation.
+
 ## Newly closed freeze hazard
 
 A fresh public shallow clone of CoHalo draft PR #569 reproduced 16/16 schema, 17/17 preflight, 13/13 antecedent-data, five authentic source Git blobs/six reference edges, browser 25/25, keyboard/visual sample 24/24, A/B mechanics 43/43, builder safety 7/7, seven source tamper/priority negative controls, and byte-identical HTML and comparator rebuilds.
