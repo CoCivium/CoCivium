@@ -1,0 +1,23 @@
+{
+  "schema": "FU.productivity-baseline.r0",
+  "source": {
+    "path": "docs/Metrics/COSPEEDO_7DAY_SCORECARD_R0_20261026.json",
+    "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+    "blob": "4524aaa99723baf23dc4768544488dca4da13342"
+  },
+  "contract": "50f874393afa8bc9e92e38cd9e4dff672895e4ad",
+  "observed_windows": 4,
+  "unknown_windows": 3,
+  "activity_counts": {
+    "PASS": 84,
+    "FAIL": 14,
+    "HELD": 47,
+    "NOT_RUN": 0
+  },
+  "verified_useful_closures": null,
+  "human_attention_hours": null,
+  "CoHUT": null,
+  "continuous_productivity": null,
+  "reason": "Historical activity census does not establish accepted outcomes or measured human effort.",
+  "next": "Bind receiver-qualified work IDs and explicit attention intervals to incumbent scorecard; compare matched cohorts."
+}
