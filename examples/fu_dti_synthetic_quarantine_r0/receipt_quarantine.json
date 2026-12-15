@@ -1,0 +1,23 @@
+{
+  "authority": "NONE",
+  "consent": false,
+  "execution": "NOT_EXECUTED",
+  "identity_count": 1,
+  "message_count": 3,
+  "mode": "QUARANTINE",
+  "network": "NOT_USED",
+  "nonclaims": [
+    "NOT_A_DTI_COMPLIANCE_CERTIFICATION",
+    "NO_REAL_PARTICIPANT_DATA",
+    "NO_NETWORK_OR_PAGINATION_FETCH",
+    "NO_CONVERSATION_TO_FU_WORK_MAPPING",
+    "NO_INSTRUCTIONS_EXECUTED",
+    "NO_AUTHORITY_CONSENT_OR_RECEIVER_ACK",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_PRODUCT_RELEASE"
+  ],
+  "packet_sha256": "bc2f0534624d0635d2a6832ad0ed8242c3b245cde6a042156a9b524d7a9993a3",
+  "schema": "CoCivium.FU.DTI.SyntheticProbeReceipt.R0",
+  "source_git_blob_sha1": "02bcf48ecc4d412fa27bbaab4af45f886db791be",
+  "source_sha256": "cdbda024a73760b782e045d3744e01be8a544ae6358362b00797bf7d89894564",
+  "state": "PASS_SYNTHETIC_QUARANTINE"
+}
