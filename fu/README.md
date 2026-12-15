@@ -108,3 +108,16 @@ Earlier November research reported a CoAmbient/CoBackground prototype and format
 ### Native FU entry: observed incremental progress (2026-12-15)
 
 X2's incumbent CoGuardian tray owner was evolved into a branded FU entry using an original small icon and an additive front-door action. Windows accessibility inspection observed the FU entry and the existing CoAll entry, while the obsolete CoCivium preview launcher was stopped with its source and recovery shortcut preserved. The existing CoAll and CoVista hosts were retained; no new scheduled task or competing resident owner introduced. The tray source and icon were preserved with exact hashes in the private operational recovery record. This is one local UX increment, not a public installer or public runtime. Actual native click, reboot, independent restore, conversation acceptance and remaining disabled-task intent are still unqualified. Evolve the incumbent surfaces before retiring their useful functionality.
+
+
+### Reply format and evidence-bound uncertainty (R12 isolated candidate)
+
+The existing nonclaims rule can reduce task fitness when applied to self-contained arithmetic or exact-format transformations. In a disposable source-pinned X2 instance (public kernel blob `3dfc9197d39f05a1968bc485bb40a6c62f9ea25e`, resident local model, learning and git commits disabled, no personal memory, no new listener), the baseline answered the synthetic prompt "Synthetic arithmetic test. What is 2 plus 3? Reply with the number only." with the correct number followed by an unnecessary nonclaim about prior arithmetic tests. Exact-format acceptance failed. This is a separate observation from the earlier Qwen3:4B test whose answer was not retained.
+
+One candidate addition to the existing system prompt was tested, not installed:
+
+> For a self-contained calculation, transformation, or other task whose answer follows solely from the supplied input, do not append a Not claimed line just because you have not performed similar tasks before. Honor explicit output format instructions for these tasks. For empirical claims about the world, person, or your actual observations, retain the existing uncertainty and nonclaims requirement. Do not invent evidence. If a requested exact format conflicts with necessary truthfulness, preserve truthfulness.
+
+With this addition the same arithmetic prompt returned exactly `5`. A second synthetic prompt about an unobserved fictional sensor Canary-17 correctly reported that no reading had been supplied or observed, retaining an explicit nonclaim. Both reply receipts matched their outputs. Observed single-call times were 0.516 and 0.546 seconds with the already-resident model; the prior baseline took 4.969 seconds. This is not a controlled latency comparison, general performance benchmark, proof of deterministic compliance or a reason to remove evidence qualifications. Repeat with diverse tasks/models, including missing and conflicting evidence, and qualify an exact release before promotion. The live FU prompt and services were unchanged.
+
+Native FU remains observable on X2 with the previous preview owner absent and CoAll retained. A disabled trusted-intent ingestion task accounts for the present guardian warning; its disablement intent is unresolved, so it was not enabled. No new scheduler, permissions, runtime mutation or public release.
