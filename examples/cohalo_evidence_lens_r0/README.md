@@ -46,6 +46,21 @@ The normal build.py now calls validate_ledger.py to reject unsafe evidence-link 
 
 **Next owner gate:** external research credit challenge, brand-owner logo review, and a consenting independent first-use comparison. No automatic website publication, CI resource spending, brand mandate, provider authority, or CoEx inferred.
 
+## 2026-12-15 cold-clone replay (preferred default for successor sessions)
+
+**Why this exists:** Some older R0 tests use exclusive, fixed receipt filenames and the repository tracks those historical receipts. Running those test scripts directly from a new Git checkout raises `FileExistsError` *after* their checks. This is a **reproduction-path defect**, not proof that their earlier results were fabricated. Do not delete or overwrite historical test receipts to work around it.
+
+[`verify_cold_replay_r0.py`](verify_cold_replay_r0.py) is the elected clean-replay entry point. It checks the exact tested HTML and A/B baseline SHA-256, stages a **disposable copy without historical result files**, bounds concurrency to at most five workers, reruns selected test suites, and writes exactly one new, exclusive receipt outside the source tree. Existing files and previous receipts remain unchanged.
+
+On Windows with Python 3, Node, Edge and an **already installed** Puppeteer module:
+
+    $env:FU_PUPPETEER_MODULE_PATH = 'C:\path\to\node_modules\puppeteer'
+    python verify_cold_replay_r0.py --source . --output C:\Temp\cohalo_fresh_replay.json --browser --online --jobs 4
+
+`--browser` enables the three offline Edge suites; `--online` explicitly retrieves five pinned, **public** GitHub source documents. Omit either to avoid its resource/network use. Without extra options, four Python suites and two exact regenerations run offline. Do not use a preexisting output path. No credentials, package installation, scheduler, mutation of a live website, or inference of independent receiver approval is needed.
+
+Observed from a fresh public checkout on X2: **11/11 bounded jobs PASS**, including UI 25/25, sampled accessibility 24/24, A/B mechanics 43/43, schema 16/16, preflight 17/17, builder 7/7, prior-art contract 13/13, public source bytes 5/5 plus 6 reference edges, public lineage negative controls 7/7, and byte-identical page/baseline rebuilding. See [sanitized public receipt](91_PUBLIC_FRESH_REPLAY_SUMMARY.json); its original private full receipt remains on X2 and is hash-pinned by the public summary. This is **one physical host**, not a human first-use or off-host reproduction.
+
 ## Observed proof
 
 - The generated page and ledger matched byte-precisely during local testing.
