@@ -116,3 +116,14 @@ Public priors:
 - [CoMorphIdentity term candidate](../../ai/colex/cosynthnoetics-surfaceface-coterms-20261112-r0.json)
 - [CoSysAll source-bound semantic zoom](../../examples/cosysall/README.md)
 
+
+
+## CoBoogie+ / CoRegroup+ | Recoverable navigation and material change, R0C
+
+Reuse the [September relational return contract](COBOOGIE_REGROUP_RELATIONAL_RETURN_R1.md) and [November CoLatch cycle](../Evolution/COPREGENERIC_LATCH_READY_CYCLE_R0.json). The former describes CoBoogie as bounded drift/currentness discovery and CoRegroup as finite reconciliation; the latter also describes CoBoogie as diverse experimental exploration. Preserve both contextual uses for CoLex comparison, not a silent redefinition.
+
+After optional exploration or return, compare relevant source versions and traversed relations. If nothing material changed, retain state without an unnecessary rescan. If a traversed relation changed, a destination disappeared, or authority/currentness is unresolved, preserve the original trail and hold or explicitly rebind; do not pretend the historical path never happened. Return-to-intent, view morphs, and new exploratory branches may proceed independently when safe. CoLatch preserves the resulting checkpoint; CoSync/CoResync are separate receiver alignment operations. Scope and stop the cycle; no perpetual browsing loop or competing scheduler.
+
+**Source-bound canary:** [CoConnect return canary](../../examples/comap/coconnect-return-canary-r0c.cjs). GitHub commit `45009e3ca08424716cdef0e5220ccae41f2f6511`, blob `67cceb40f26b67f559bedf13fe38f3bc18132717`. The pure test function was executed against the pinned 15-node CoPath source graph in an isolated V8 runtime, with synthetic edge removal and missing-node cases: 10 PASS, 0 FAIL. Source-side readback of the script confirmed. The standalone Node wrapper includes a Git blob check and is provided for reproduction; that wrapper was not independently run here. No browser, live worker, human usability, independent failure-domain restoration or durable receiver acknowledgment claimed.
+
+Next: incumbent CoMap/CoSysAll owners may challenge or incorporate the fixture into their existing graph and browser checks. Compare measured return-to-intent and orientation with ordinary native navigation; prefer the simpler approach if equivalent.
