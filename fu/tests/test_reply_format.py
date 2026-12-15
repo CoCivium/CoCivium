@@ -20,13 +20,14 @@ with tempfile.TemporaryDirectory(prefix="fu-reply-format-") as td:
     # initialization, then verify subsequent prompt assembly does not change them.
     prompt = k.system_prompt("Synthetic test")
     expected = {
-        "persona.md": k.DEFAULT_PERSONA.encode("utf-8"),
-        "human.md": k.DEFAULT_HUMAN.encode("utf-8"),
-        "world.md": b"(no heartbeat yet)",
+        "persona.md": k.DEFAULT_PERSONA,
+        "human.md": k.DEFAULT_HUMAN,
+        "world.md": "(no heartbeat yet)",
     }
     def snapshot():
         return {p.name: p.read_bytes() for p in k.MEM.iterdir() if p.is_file()}
     first = snapshot()
+    first_text = {p.name: p.read_text(encoding="utf-8") for p in k.MEM.iterdir() if p.is_file()}
     second_prompt = k.system_prompt("Synthetic test")
     cases = {
         "self-contained exact-format rule present": "Honor explicit output format instructions for these tasks" in prompt,
@@ -35,7 +36,7 @@ with tempfile.TemporaryDirectory(prefix="fu-reply-format-") as td:
         "prior nonclaim boundary retained": "naming what you have NOT observed or verified" in prompt,
         "no fabricated observation": "never invent" in prompt and "memories or observations" in prompt,
         "candidate rule appended exactly once": bool(k.REPLY_FORMAT_RULE) and prompt.count(k.REPLY_FORMAT_RULE) == 1 and prompt.endswith(k.REPLY_FORMAT_RULE),
-        "only expected default initialization": first == expected,
+        "only expected default initialization": first_text == expected,
         "subsequent assembly leaves memory unchanged": snapshot() == first and second_prompt == prompt,
     }
     for label, ok in cases.items():
