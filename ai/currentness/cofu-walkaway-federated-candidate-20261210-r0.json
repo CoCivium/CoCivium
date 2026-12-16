@@ -1,0 +1,142 @@
+{
+  "schema": "CoCivium.FU.FederatedWalkAwayCandidate.R0",
+  "work_id": "CoFU.WalkAwayFederatedIA.20261210.R0",
+  "status": "PUBLIC_REVIEW_CANDIDATE_NOT_CANON_NOT_RUNTIME",
+  "owner_issue": "https://github.com/CoCivium/CoCivium/issues/541",
+  "public_doc_path": "docs/FU/FU_FEDERATED_WALKAWAY_IA_CANDIDATE_R0_20261210.md",
+  "public_doc_commit": "8d85326f48a12af83bc67451293765eaaeaa80c0",
+  "identity": {
+    "candidate_names": [
+      "FU",
+      "Ficus Unbound",
+      "CoFU+"
+    ],
+    "meaning": "portable, user-correctable intelligence augmentation; not artificial general intelligence or a proven person",
+    "coall_dependency": "OPTIONAL",
+    "ownership": "EXISTING_FU_LINEAGE_ISSUE_541"
+  },
+  "invariants": [
+    "NO_CAPTURE_BY_PROVIDER_OR_MODEL",
+    "EXPORT_CORRECT_FORK_RESTORE_AND_LEAVE",
+    "REVOCABLE_CONSENT_AND_STOP",
+    "MODEL_OUTPUT_NOT_AUTHORITY",
+    "NO_INHERITED_AUTHORIZATION_ON_IMPORT",
+    "ONE_ELECTED_ACTUATOR_PER_COLLISION_DOMAIN",
+    "SOURCE_PROVENANCE_AND_EXPLICIT_GAPS",
+    "INDEPENDENT_RECEIVER_ORIGIN_FOR_PICKUP_CLAIMS",
+    "RECOVERY_SEPARATE_FROM_CUSTODY",
+    "TRUTHFUL_HOLD_ON_UNKNOWN",
+    "COEV_PROPOSALS_REVIEWED_AND_REVERSIBLE",
+    "ACCESSIBLE_LOW_ATTENTION_UX",
+    "NO_CENTRAL_IDENTITY_MANDATE",
+    "LICENSE_AND_RESOURCE_COSTS_DISCLOSED"
+  ],
+  "components": [
+    {
+      "id": "CoUX",
+      "proof": "first-use usability and restore"
+    },
+    {
+      "id": "CoWorkID",
+      "proof": "typed replay and portable export"
+    },
+    {
+      "id": "CoGuardian",
+      "proof": "authority and revocation"
+    },
+    {
+      "id": "CoFicus",
+      "proof": "consent-scoped relations"
+    },
+    {
+      "id": "CoFederation",
+      "proof": "independent-domain cold resume"
+    },
+    {
+      "id": "CoTheoryAll_CoBF",
+      "proof": "separate hypothesis from effect"
+    },
+    {
+      "id": "G_dSide_CoResource",
+      "proof": "fairness vs demand/supply with cost"
+    },
+    {
+      "id": "CoEvo",
+      "proof": "reviewed, rollbackable improvement"
+    }
+  ],
+  "observed_evidence": [
+    {
+      "artifact": "CoFU_PublicAcceptance_20261210_R0/90_FIRST_USE_RECEIPT.json",
+      "scope": "LOCAL_X2_SYNTHETIC_BROWSER_REPORT",
+      "checks_reported": 31,
+      "passes_reported": 31,
+      "source_commit": "f84586aad8b92e3688bf96ec3a316b58cac029a0",
+      "source_blob": "43509b80c4bad08814352ba30b20b4c99dcbb07c",
+      "source_sha256": "c7ef28b5019dd8f571b4db7d4adb51c929b68651fd3b3feeaefe6082c8ae8aae",
+      "not_proven": [
+        "independent_machine",
+        "human_first_use",
+        "full_receiver_ack",
+        "release"
+      ]
+    },
+    {
+      "artifact": "FU_PortableColdReader_20261210_R1/QA.json",
+      "scope": "LOCAL_X2_SYNTHETIC_READER",
+      "checks_reported": 24,
+      "browser_export_not_run": true,
+      "independent_receiver_ack": false
+    },
+    {
+      "artifact": "R49_API_HERE_2026_12_10",
+      "scope": "LOOPBACK_HTTP_ON_X2",
+      "http_status": 200,
+      "scoped_complete": 59,
+      "scoped_total": 69,
+      "general_workid_ack": "NOT_ESTABLISHED"
+    }
+  ],
+  "research_sources": [
+    "https://github.com/CoCivium/CoCivium/issues/519",
+    "https://github.com/CoCivium/CoCivium/issues/378",
+    "https://github.com/CoCivium/CoCivium/issues/367",
+    "https://github.com/CoCivium/CoCivium/issues/453"
+  ],
+  "next_acceptance": {
+    "test": "distinct independent host + cold export/import + intentional omission + consent correction + semantic reviewer + signed receiver-origin readproof + user exit",
+    "expected_state": "HOLD_UNTIL_INDEPENDENT_EVIDENCE",
+    "no_account_required_for_offline_example": true,
+    "irreversible_external_actions": false
+  },
+  "blocked_transitions": [
+    "PUBLIC_REVIEW_TO_MERGED",
+    "SOURCE_VERIFIED_TO_RECEIVER_PICKED_UP",
+    "LOCAL_TEST_TO_INDEPENDENT_HOST",
+    "CANDIDATE_TO_CANON",
+    "CANDIDATE_TO_RUNTIME",
+    "SYNTHETIC_TO_HUMAN_EFFECTIVENESS"
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "GITHUB_PUBLIC_NOT_INDEPENDENT_FEDERATION",
+    "NO_PRIVATE_TRANSCRIPT_EXPORTED",
+    "NO_PROVIDER_NATIVE_SESSION_ARCHIVE"
+  ],
+  "successor_instructions": {
+    "entry_order": [
+      "SESSION_BOOTSTRAP.md",
+      "docs/FU/FU_FEDERATED_WALKAWAY_IA_CANDIDATE_R0_20261210.md",
+      "issue #541",
+      "source-pinned browser example"
+    ],
+    "work_mode": "READ_CHALLENGE_COMPARE_EXISTING_OWNER_FIRST",
+    "do_not": "create second scheduler, claim end-to-end pickup or inherit prior credentials",
+    "proposed_next_effect": "independent-host cold resume with source-bound receipt"
+  }
+}
