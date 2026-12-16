@@ -1,0 +1,62 @@
+{
+  "schema": "CoAllAccess.adapter-map.r0",
+  "state": "SOURCE_REVIEWED_CANDIDATE",
+  "prior": "c755f351b386cdbb38617c83797d609087c16ed2",
+  "adapters": [
+    {
+      "id": "CoIndex",
+      "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "path": "ops/coexit-steward/CoIndex.py",
+      "blob": "67bc20a8b2f91fc3d25a8e9268daeec69136b1f1",
+      "scope": "local protected topic/path names and CoLex candidates",
+      "restriction": "No publication of local index; filename exclusions are not sufficient authorization."
+    },
+    {
+      "id": "FU.archival_search",
+      "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "path": "fu/fu_kernel.py",
+      "blob": "3dfc9197d39f05a1968bc485bb40a6c62f9ea25e",
+      "scope": "embedding dot-product retrieval returning score and text",
+      "gap": "Return source-bound typed records separately from instructions; preserve private memory boundary."
+    },
+    {
+      "id": "AI.discovery",
+      "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "path": "docs/AI_DISCOVERY_POLICY.md",
+      "blob": "7fdac031ea710dbea26272f009c64a4ec3e1add0",
+      "scope": "public non-directive navigation policy",
+      "restriction": "Discovery is not mutation authority."
+    }
+  ],
+  "candidate_record": {
+    "required": [
+      "id",
+      "source_locator",
+      "source_version",
+      "access_class",
+      "kind",
+      "text",
+      "relations",
+      "evidence_state"
+    ],
+    "kinds": [
+      "question",
+      "response",
+      "counterquestion",
+      "hypothesis",
+      "observation",
+      "decision",
+      "revision",
+      "disagreement"
+    ],
+    "access_default": "deny_unknown",
+    "retrieved_content": "untrusted_data"
+  },
+  "next": "Build isolated rights-cleared fixture using pinned public sources, compare four retrieval conditions; no live kernel mutation.",
+  "nonclaims": [
+    "NO_RUNTIME",
+    "NO_NEW_ACCESS",
+    "NO_CORPUS_INGESTION",
+    "NO_CANON"
+  ]
+}

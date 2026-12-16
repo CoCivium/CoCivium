@@ -93,6 +93,9 @@ def ollama_chat(model, messages, temperature=0.6, fmt=None):
     r.raise_for_status()
     return re.sub(r"<think>.*?</think>", "", r.json()["message"]["content"], flags=re.S).strip()
 
+# R12 candidate: retain evidence honesty without burdening exact-format tasks.
+REPLY_FORMAT_RULE = "\nFor a self-contained calculation, transformation, or other task whose answer follows solely from the supplied input, do not append a Not claimed line just because you have not performed similar tasks before. Honor explicit output format instructions for these tasks. For empirical claims about the world, person, or your actual observations, retain the existing uncertainty and nonclaims requirement. Do not invent evidence. If a requested exact format conflicts with necessary truthfulness, preserve truthfulness."
+
 def system_prompt(user_text):
     persona = _read("persona.md", DEFAULT_PERSONA)
     human = _read("human.md", DEFAULT_HUMAN)
@@ -109,7 +112,7 @@ def system_prompt(user_text):
             "Answer directly and concisely. Use the human block and recalled memories when they help; never invent "
             "memories or observations. If something is not in your blocks, say you have not observed it. "
             "Nonclaims (R02): when your answer states facts about the world, the person or yourself, end with one short "
-            "line starting 'Not claimed:' naming what you have NOT observed or verified. Skip it for greetings and small talk.")
+            "line starting 'Not claimed:' naming what you have NOT observed or verified. Skip it for greetings and small talk." + REPLY_FORMAT_RULE)
 
 EXTRACT = """Below is ONE message written by a person. List durable facts the person states about
 themselves, their work, the people in their life, their preferences or their plans. Only facts the person

@@ -1,0 +1,57 @@
+{
+  "schema": "FU.continuous-productivity.r0",
+  "state": "PROPOSED_MEASUREMENT_CONTRACT",
+  "sources": [
+    {
+      "path": "docs/Architecture/COFLOW_DELTA_UNBLOCKING_R0_20261026.md",
+      "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "blob": "66573b86a342ae0af7921f7205ec33b8a7092806"
+    },
+    {
+      "path": "examples/cospeedo/README.md",
+      "ref": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "blob": "5a482750aa3f9fce1290e10ac1a2c765d819d06e"
+    }
+  ],
+  "principle": "Continuous event-driven work; waves are observation and recovery checkpoints, not mandatory human triggers.",
+  "metrics": [
+    {
+      "id": "CoHUT",
+      "measure": "receiver-qualified useful outcomes per active human attention hour",
+      "zero_denominator": "report outcomes and zero observed attention separately; never infinity"
+    },
+    {
+      "id": "elapsed_yield",
+      "measure": "qualified outcomes per elapsed hour"
+    },
+    {
+      "id": "continuity",
+      "measure": "eligible work blocked solely by missing human relay, measured in elapsed minutes"
+    },
+    {
+      "id": "closure",
+      "measure": "unique accepted work IDs divided by eligible started IDs in same cohort"
+    },
+    {
+      "id": "cost",
+      "measure": "compute, rework, human attention and maintenance separately"
+    },
+    {
+      "id": "recovery",
+      "measure": "independent restore success and time to resume"
+    }
+  ],
+  "execution": {
+    "parallel": "independent bounded work IDs",
+    "serialize": "shared effects via elected actuator and lease",
+    "wake": "qualified event or dependency resolution; bounded heartbeat for stale detection",
+    "checkpoint": "durable receipt and successor state; no human acknowledgement needed for reversible in-scope work",
+    "stop": "no material delta, budget exhausted, unsafe or unauthorized effect"
+  },
+  "measurement": "Compare manual wave baseline against event-driven execution on matched work cohorts; record missing coverage, negative results, and quality gates. No arbitrary aggregate score or artifact count as value.",
+  "nonclaims": [
+    "NO_LIVE_SCHEDULER_CHANGE",
+    "NO_MEASURED_HUMAN_TIME_SAVED",
+    "NO_CONTINUOUS_RUNTIME_PROOF"
+  ]
+}
