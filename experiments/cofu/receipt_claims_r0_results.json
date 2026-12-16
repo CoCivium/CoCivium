@@ -1,0 +1,296 @@
+{
+  "schema": "CoFU.SyntheticReceiptClaims.R0",
+  "cases": [
+    {
+      "case": "intact_stipulated_record_is_not_authority",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": true,
+        "errors": [],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "changed_bytes_original_digest",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": false,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "INTEGRITY",
+          "ANSWER"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "resealed_wrong_answer",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "ANSWER"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_over_limit",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_negative",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_string",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_boolean",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_null",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_missing",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_at_limit",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": true,
+        "errors": [],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "duration_zero",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": true,
+        "errors": [],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "resealed_wrong_work_id",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "BINDING:work_id"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "resealed_wrong_input_digest",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "BINDING:input_digest"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "resealed_wrong_model_digest",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "BINDING:model_digest"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "boolean_answer",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "ANSWER"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "array_not_record",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": false,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "INTEGRITY",
+          "MALFORMED"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "invalid_ceiling",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "DURATION"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "fabricated_ack_is_not_verified_ack",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": true,
+        "stipulated_contract_consistent": true,
+        "errors": [],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    },
+    {
+      "case": "nonfinite_json_rejected",
+      "passed": true,
+      "observed": {
+        "integrity_consistent": false,
+        "stipulated_contract_consistent": false,
+        "errors": [
+          "MALFORMED"
+        ],
+        "authenticated_origin": false,
+        "current_authority_verified": false,
+        "receiver_ack_verified": false,
+        "runtime_admission": false
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "model_calls": 0,
+  "scope": "IN_MEMORY_SYNTHETIC_ONLY",
+  "receiver_acceptance": false,
+  "independent_reproduction": false,
+  "nonclaims": [
+    "NOT_RUNTIME_GATE",
+    "HASH_NOT_AUTHENTICATION",
+    "CONTRACT_NOT_USEFUL_EFFECT",
+    "NOT_HUMAN_BENEFIT_STUDY"
+  ]
+}
