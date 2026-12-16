@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "ambiguous_duplicate_key": true,
+    "authority_not_inherited": true,
+    "boolean_revision": true,
+    "corrupt_bytes": true,
+    "fabricated_ack": true,
+    "inference_not_exported_as_account": true,
+    "inherited_dispatch": true,
+    "machine_overwrites_participant": true,
+    "missing_file": true,
+    "noncanonical_json": true,
+    "old_bytes_new_pin": true,
+    "old_hash_is_historical_not_permission": true,
+    "participant_correction_preserved": true,
+    "producer_gone_receiver_reads": true,
+    "receiver_source_unchanged": true,
+    "repeat_read_idempotent": true,
+    "result_drift": true,
+    "source_drift": true,
+    "unexpected_private_field": true,
+    "wrong_pin": true
+  },
+  "external_effects": 0,
+  "packet_sha256": "012969e1d4f2ee573f36db9de69fa76b75e05bdd55a521b45c4167a3f620d314",
+  "passed": 20,
+  "schema": "FU.walkaway.bench.receipt.r0",
+  "scope": "Fictional data; distinct Python producer and Node reader processes on one host; no live FU, A2A, model, external receiver, or authority.",
+  "total": 20
+}
