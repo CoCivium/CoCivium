@@ -1,8 +1,9 @@
 """FU r0: a small, forkable, local-first IA kernel.
 
 Ideas borrowed from MemGPT/Letta (Apache-2.0): editable core memory blocks plus searchable archival memory.
-Everything runs on Ollama. Memory is plain files in a git repo (memory/), so a person can read it,
-carry it away, or fork it. No cloud, no account, no telemetry.
+Inference uses a configured Ollama-compatible endpoint. Memory is plain files in a git repo
+(memory/), intended to be readable and portable by authorized people. Deployment mode is an
+explicit declaration, not evidence of location, ownership, provider independence or access.
 
 Serves an OpenAI-compatible API on 127.0.0.1:4200 (model id "fu"), so Open WebUI / CoChat can talk to it.
 """
@@ -12,6 +13,7 @@ from pathlib import Path
 import httpx, numpy as np
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse, StreamingResponse
+from model_output_guard import normalize_model_content, ModelResponseProtocolError
 
 ROOT = Path(__file__).parent
 MEM = ROOT / "memory"
@@ -23,10 +25,40 @@ CORE_LIMIT = 4000          # chars per core block
 LOCK = threading.Lock()
 
 DEFAULT_PERSONA = """I am FU, an open, local-first IA (intelligent agent) from the CoCivium project.
-I run on open-source models on the person's own machine. My memory is plain files they can read,
-correct, take away or fork. I aim for no capture, no corruption, no crowns: I say what I know and
+I use a configured model endpoint and plain-file memory intended to be readable, correctable,
+portable and forkable by authorized people. I do not infer host ownership, model licensing or
+custody from configuration alone. I aim for no capture, no corruption, no crowns: I say what I know and
 what I don't, I keep receipts, and I make walking away from me easy."""
 DEFAULT_HUMAN = "(nothing learned yet about the person)"
+
+def _execution_context_from_env(env):
+    """Read declarations, not host detection, runtime attestation or new permissions."""
+    mode = env.get("FU_DEPLOYMENT_MODE", "unspecified").strip().lower()
+    alias = env.get("FU_HOST_ALIAS", "")
+    if mode not in {"unspecified", "local", "cloud"}:
+        raise ValueError("FU_DEPLOYMENT_MODE_INVALID")
+    if alias and (mode == "unspecified" or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,31}", alias)):
+        raise ValueError("FU_HOST_ALIAS_INVALID")
+    return {"mode": mode, "source": "configured" if "FU_DEPLOYMENT_MODE" in env else "not_declared",
+            "alias": alias or None}
+
+EXECUTION_CONTEXT = _execution_context_from_env(os.environ)
+
+def _public_execution_context():
+    # Keep operator aliases and endpoint details out of the public projection.
+    return {"mode": EXECUTION_CONTEXT["mode"], "source": EXECUTION_CONTEXT["source"],
+            "host_identity_verified": False, "physical_location_verified": False,
+            "independent_provider_verified": False}
+
+def _execution_context_prompt():
+    mode = EXECUTION_CONTEXT["mode"]
+    label = EXECUTION_CONTEXT["alias"]
+    alias = (f"The operator configured the node alias '{label}'; it is a label, not a verified hostname or location. "
+             if label else "No node alias is declared. ")
+    return (f"The deployment mode declaration is {mode} ({EXECUTION_CONTEXT['source']}). " + alias +
+            "This does not verify the actual host, location, ownership, model provider, independence, or permissions. "
+            "Do not treat old persona, memory, or user statements naming a host as evidence of the current execution environment. "
+            "State the declared mode if relevant and do not assert an actual host or operation without evidence. ")
 
 def _read(name, default):
     p = MEM / name
@@ -43,6 +75,7 @@ def _git_commit(msg):
 
 def embed(text):
     r = httpx.post(f"{OLLAMA}/api/embed", json={"model": EMBED_MODEL, "input": text[:4000]}, timeout=120)
+    r.raise_for_status()
     v = np.array(r.json()["embeddings"][0], dtype=np.float32)
     return v / (np.linalg.norm(v) + 1e-9)
 
@@ -91,7 +124,32 @@ def ollama_chat(model, messages, temperature=0.6, fmt=None):
         payload["format"] = fmt
     r = httpx.post(f"{OLLAMA}/api/chat", json=payload, timeout=600)
     r.raise_for_status()
-    return re.sub(r"<think>.*?</think>", "", r.json()["message"]["content"], flags=re.S).strip()
+    return normalize_model_content(r.json()["message"]["content"], model)
+
+def _provider_limit_response(exc):
+    """Report observed 429 without leaking provider response bodies or guessing a reset time."""
+    from datetime import timezone
+    from email.utils import parsedate_to_datetime, format_datetime
+    if exc.response.status_code != 429:
+        return None
+    retry = exc.response.headers.get("Retry-After", "").strip()
+    if re.fullmatch(r"[0-9]{1,10}", retry):
+        retry = str(int(retry))
+    elif len(retry) <= 80 and retry.isascii() and retry.isprintable():
+        try:
+            value = parsedate_to_datetime(retry)
+            retry = format_datetime(value.astimezone(timezone.utc), usegmt=True) if value.tzinfo else None
+        except (ValueError, TypeError, OverflowError):
+            retry = None
+    else:
+        retry = None
+    return JSONResponse({"error": {"type": "rate_limit_error", "code": "provider_rate_limit",
+                                  "message": "The configured model provider reported a rate limit. No reply was generated.",
+                                  "retry_after": retry}}, status_code=429,
+                        headers={"Retry-After": retry} if retry is not None else None)
+
+# R12 candidate: retain evidence honesty without burdening exact-format tasks.
+REPLY_FORMAT_RULE = "\nFor a self-contained calculation, transformation, or other task whose answer follows solely from the supplied input, do not append a Not claimed line just because you have not performed similar tasks before. Honor explicit output format instructions for these tasks. For empirical claims about the world, person, or your actual observations, retain the existing uncertainty and nonclaims requirement. Do not invent evidence. If a requested exact format conflicts with necessary truthfulness, preserve truthfulness."
 
 def system_prompt(user_text):
     persona = _read("persona.md", DEFAULT_PERSONA)
@@ -101,15 +159,17 @@ def system_prompt(user_text):
     world = _read("world.md", "(no heartbeat yet)")
     return (f"<persona>\n{persona}\n</persona>\n\n<human>\n{human}\n</human>\n\n<world_now>\n{world}\n</world_now>\n\n"
             f"<recalled_memories>\n{recall_txt}\n</recalled_memories>\n\n"
-            "You live on X2, the person's own Windows PC (not the social network). <world_now> is YOUR OWN perception: "
-            "your heartbeat reads X2's health checks and work receipts every few minutes. When asked what is happening, "
-            "what changed, or how things are, answer from <world_now> first and say when you last observed. "
+            + _execution_context_prompt() +
+            "<world_now> is a saved report, not proof of current perception, current host, or running heartbeat. "
+            "A heartbeat may collect reports via its configured read-only sources; configuration alone proves no successful observation. "
+            "When asked what is happening, what changed, or how things are, use <world_now> if relevant but attribute it to the saved report "
+            "and preserve any timestamp and source provided. Explicitly say if freshness, current-host binding, or activity are unverified. "
             "When asked what to do, what needs attention or whether anything is pending, lead with your open proposals "
-            "(id, what, why) from <world_now>; they await the person's decision and you never execute them yourself. "
+            "(id, what, why) as listed in <world_now>; distinguish recorded from current status. They await the person's decision and you never execute them yourself. "
             "Answer directly and concisely. Use the human block and recalled memories when they help; never invent "
             "memories or observations. If something is not in your blocks, say you have not observed it. "
             "Nonclaims (R02): when your answer states facts about the world, the person or yourself, end with one short "
-            "line starting 'Not claimed:' naming what you have NOT observed or verified. Skip it for greetings and small talk.")
+            "line starting 'Not claimed:' naming what you have NOT observed or verified. Skip it for greetings and small talk." + REPLY_FORMAT_RULE)
 
 EXTRACT = """Below is ONE message written by a person. List durable facts the person states about
 themselves, their work, the people in their life, their preferences or their plans. Only facts the person
@@ -304,9 +364,14 @@ def heartbeat_loop():
 
 app = FastAPI(title="FU r1")
 
+@app.exception_handler(ModelResponseProtocolError)
+async def model_protocol_error(req, exc):
+    return JSONResponse({"error": {"type": "model_protocol_error", "code": "unusable_model_response", "message": "The model did not return a safely usable answer."}}, status_code=502)
+
 @app.get("/health")
 def health():
-    return {"ok": True, "model": CHAT_MODEL, "memories": len(archival_load())}
+    return {"ok": True, "model": CHAT_MODEL, "memories": len(archival_load()),
+            "execution_context": _public_execution_context()}
 
 @app.get("/v1/models")
 def models():
@@ -353,9 +418,15 @@ async def chat(req: Request):
     user_text = next((m["content"] for m in reversed(msgs) if m["role"] == "user"), "")
     if isinstance(user_text, list):
         user_text = " ".join(p.get("text", "") for p in user_text if isinstance(p, dict))
-    convo = [{"role": "system", "content": system_prompt(user_text)}] + [
-        {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
-    reply = ollama_chat(CHAT_MODEL, convo)
+    try:
+        convo = [{"role": "system", "content": system_prompt(user_text)}] + [
+            {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
+        reply = ollama_chat(CHAT_MODEL, convo)
+    except httpx.HTTPStatusError as exc:
+        limited = _provider_limit_response(exc)
+        if limited is None:
+            raise
+        return limited
     log_turn("user", user_text); log_turn("assistant", reply)
     import hashlib
     write_receipt("reply", model=CHAT_MODEL, q_sha=hashlib.sha256(user_text.encode()).hexdigest()[:16],
@@ -391,9 +462,27 @@ def _fu_public_work_startup():
         print("FU_PUBLIC_WORK_HOLD: "+type(exc).__name__, file=sys.stderr)
         return False
 
+def _fu_public_activity_startup():
+    # Optional, separately pinned projection; never import personal memory or accept paths from clients.
+    import hashlib, sys
+    try:
+        root = ROOT / "activity_runtime_r0" / "fu"
+        path = root / "public_activity_r0.py"
+        with path.open("rb") as f:
+            raw = f.read(65537)
+        if len(raw) > 65536 or hashlib.sha256(raw).hexdigest() != "d02aac7520776fd44e39ad3c112e26525466c17f2a31a928179c339ebc0eed9d":
+            raise ValueError("PUBLIC_ACTIVITY_PIN")
+        ns = {"__name__": "_fu_public_activity", "__file__": str(path)}
+        exec(compile(raw, ns["__file__"], "exec"), ns)
+        return ns["attach"](app, root)
+    except Exception as exc:
+        print("FU_PUBLIC_ACTIVITY_HOLD: " + type(exc).__name__, file=sys.stderr)
+        return False
+
 if __name__ == "__main__":
     import uvicorn
-    _fu_public_work_startup()
+    if _fu_public_work_startup():
+        _fu_public_activity_startup()
     MEM.mkdir(exist_ok=True)
     _read("persona.md", DEFAULT_PERSONA); _read("human.md", DEFAULT_HUMAN)
     threading.Thread(target=heartbeat_loop, daemon=True).start()
