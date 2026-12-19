@@ -1,6 +1,6 @@
 # KidBook: Life By Grumps (R0 working draft)
 
-**A non-fiction book of life hypotheses for kids aged 9+, told by Grumps, a surrogate grown-up of either sex who may no longer be there and says sorry for it.**
+**A non-fiction book of life hypotheses for kids aged 9+, told by Pip (formerly Grumps; not the narrator's real name), a surrogate grown-up of either sex who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine.**
 
 Status: R0 working draft. Not a finished or released book. Steward approval to land in repo given by Rick, 2026-12-19 (voice).
 
@@ -18,9 +18,12 @@ Intent: launch together as one triple for different audiences. A plan is not a r
 The two books feed each other both ways. Speaking to an adult as you would to a child can let them feel through emotion what intellect blocks; the kid book borrows rigour from the adult book. See [rails and crosswalk](KIDBOOK_COALL_RAILS_CROSSWALK_R0.md).
 
 ## Contents
-- [Opening letter + "Things You Need To Know" (KB-H0..H5)](LIFE_BY_GRUMPS_OPENING_R0.md)
+- [Opening letter + "Things You Need To Know" (KB-H0..H6)](LIFE_BY_GRUMPS_OPENING_R0.md)
 - [CoAll / CoCivium rails + twin-book and FU crosswalk](KIDBOOK_COALL_RAILS_CROSSWALK_R0.md)
 - [CoScendence relational bundle, adult and kid registers](COSCENDENCE_RELATIONALS_KIDBOOK_R0.md)
+- [CoAll relationals (machine-readable)](KIDBOOK_COALL_RELATIONALS_R0.json)
+
+Title note: *Life By Grumps* is now a working title; the narrator was renamed Pip (a small seed) on 2026-12-19.
 
 ## Boundaries
 - Child privacy: the book is written with a real child in mind; no identifying details of any real child are published here.

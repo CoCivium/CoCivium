@@ -1,0 +1,50 @@
+{
+  "id": "KIDBOOK_COALL_RELATIONALS_R0",
+  "date": "2026-12-19",
+  "status": "R0_landed_draft",
+  "work": {
+    "key": "KidBook",
+    "working_title": "Life By Grumps",
+    "narrator": "Pip",
+    "narrator_former": "Grumps",
+    "narrator_nonclaims": ["not_real_name", "either_sex", "may_be_absent", "never_bigger_or_stronger_than_reader_imagines"],
+    "audience": "kids_9_plus_with_trusted_grownups",
+    "register": "emotive_plain_language_hypotheses"
+  },
+  "triple": [
+    {"key": "AIs_and_IAs", "audience": "adults", "form": "living_ebook"},
+    {"key": "KidBook", "audience": "kids"},
+    {"key": "FU", "name": "Ficus Unbound", "audience": "everyone", "kid_access": "parental_or_adult_guidance"}
+  ],
+  "hypotheses": [
+    {"id": "KB-H0", "title": "Saved for later", "rails": ["UNWRITTEN_NE_EMPTY"]},
+    {"id": "KB-H1", "title": "Your best thoughts ride in on music", "rails": ["MOVED_NE_CORRECT", "FEELING_NE_EVIDENCE"]},
+    {"id": "KB-H2", "title": "Love is big; promises should fit", "rails": ["CONTRACT_NE_LOVE", "NORM_NE_OBLIGATION", "FREEDOM_NE_UNKINDNESS"]},
+    {"id": "KB-H3", "title": "Every rule has a back door", "rails": ["RULE_NE_UNIVERSAL", "QUESTIONING_NE_DISCARDING", "REBUILD_NE_DEMOLISH"]},
+    {"id": "KB-H4", "title": "Rising together", "rails": ["BETTER_PERSON_NE_ALWAYS_COSCENDENT", "COSCENDENCE_NE_HIERARCHICAL_SUPERIORITY"]},
+    {"id": "KB-H5", "title": "Find your mission", "rails": ["PURPOSE_GIVEN_NE_PURPOSE_FOUND", "DISCIPLINE_NE_PUNISHMENT"]},
+    {"id": "KB-H6", "title": "Bullies are teachers who don't know it yet", "rails": ["BULLY_NE_THREAT_TO_ENDURE_ALONE", "LEARN_FROM_NE_BECOME", "WORDS_NE_WOUNDS_UNLESS_ALLOWED"]}
+  ],
+  "relations": [
+    {"from": "KidBook", "type": "TWIN_OF", "to": "AIs_and_IAs", "note": "feed each other both ways; emotive <-> intellectual"},
+    {"from": "KidBook", "type": "LAUNCHES_WITH", "to": "FU"},
+    {"from": "KidBook", "type": "SIBLING_OF", "to": "CoCivia_AGI_Book_Family"},
+    {"from": "KidBook", "type": "SIBLING_OF", "to": "AGI_For_Beginners"},
+    {"from": "KB-H4", "type": "DEFINES_KID_REGISTER_OF", "to": "CoScendence"},
+    {"from": "FU", "type": "RELATES_TO", "to": "CoScendence"},
+    {"from": "KidBook", "type": "PART_OF", "to": "CoAll"},
+    {"from": "KidBook", "type": "PART_OF", "to": "CoCivium"}
+  ],
+  "shared_rails": [
+    "SIMPLE_LANGUAGE_NE_SIMPLE_IDEA",
+    "EMOTIVE_NE_UNTRUE",
+    "KID_REGISTER_NE_CONDESCENSION",
+    "SHARED_HYPOTHESIS_NE_IDENTICAL_TEXT",
+    "HYPOTHESIS_NE_DOCTRINE",
+    "FU_KIDMODE_NE_UNSUPERVISED",
+    "LAUNCH_PLAN_NE_RELEASE",
+    "PARENTAL_GUIDANCE_NE_PARENTAL_SURVEILLANCE",
+    "GROWNUP_NE_GIANT"
+  ],
+  "privacy": "no identifying details of any real child published"
+}

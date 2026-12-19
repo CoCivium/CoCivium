@@ -1,4 +1,4 @@
-﻿# Life By Grumps â€” v6 working draft: opening letter + "Things You Need To Know"
+# Life By Grumps (working title; narrator renamed Pip) - v6 working draft: opening letter + "Things You Need To Know"
 
 Source: Rick, spoken dictation, 2026-12-19. Base text: private manuscript v5 (unchanged, not published).
 Brief from Rick: evolve freely. Voice = a generic surrogate parent of either sex, speaking to any kid (not every kid has parents). The grown-up may no longer be around, and may apologise for not being present. Emotive, warm, honest.
@@ -6,13 +6,15 @@ Placement: before Chapter 1. Status: R0 draft, landed with steward approval 2026
 
 ---
 
-## Before We Begin: A Letter From Grumps
+## Before We Begin: A Letter From Pip
 
 Hello, you.
 
 If you're reading this, it might mean I'm not there to say it out loud. Maybe I'm far away. Maybe I'm busy being a hundred years old somewhere. Maybe I'm just... gone. That's alright. That's what books are for. A book is a way of sitting next to someone even when you can't.
 
-I'm Grumps. I might be your grandpa, or your grandma, or nobody's grand-anything. I might be the grown-up who was supposed to be there, and wasn't. If that's me, then I'm sorry. Truly. I wish I'd been there for the scraped knees and the big questions and the nights you couldn't sleep. I wasn't. So I wrote down the things I'd have told you, and I put them here, where you can find them whenever you need them.
+You can call me Pip. That isn't my real name. My real name doesn't matter much, and maybe you'll pick a better one for me. I might be your grandpa, or your grandma, or nobody's grand-anything. I might be the grown-up who was supposed to be there, and wasn't. If that's me, then I'm sorry. Truly. I wish I'd been there for the scraped knees and the big questions and the nights you couldn't sleep. I wasn't. So I wrote down the things I'd have told you, and I put them here, where you can find them whenever you need them.
+
+You might imagine me as huge. A giant of a grown-up, always strong, always brave, always bigger than you are now. I wasn't. Not ever. Not once. I was scared of the dark until I was embarrassingly old. I got things wrong, said things I wish I hadn't, and cried in places I won't tell you about. Every grown-up you've ever looked up to was once exactly your size, feeling exactly as small as you sometimes feel. The only difference is that we kept going. You will too. And one day you'll be bigger than I ever was.
 
 Not everybody gets a grown-up who tells them the truth about life. You do. It's in your hands right now.
 
@@ -24,7 +26,7 @@ Here are the first things you need to know.
 
 ## Things You Need To Know
 
-Grumps calls these *hypotheses*. That's a scientist's word for "I think this is true, but go and test it yourself." Nobody, not even a very old Grumps, gets to say "always."
+Pip calls these *hypotheses*. That's a scientist's word for "I think this is true, but go and test it yourself." Nobody, not even a very old Pip, gets to say "always."
 
 **Hypothesis 1: Your best thoughts ride in on music.**
 Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Your ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tyres: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
@@ -41,6 +43,13 @@ There's a word I love: *coscendence*. It means growing up and growing wiser *tog
 **Hypothesis 5: Find your mission.**
 Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pick something to aim at, something that makes you want to get out of bed. Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. A person with a mission can get through almost anything.
 
+**Hypothesis 6: Bullies are teachers who don't know it yet.**
+There will always be bullies. I'm sorry about that. But a bully isn't there to make you afraid. A bully is there, whether they know it or not, to teach you something.
+Here's the secret: bullies haven't learned how to be kind yet. That's *their* problem, not yours, and they've got a lot of learning to do. Life usually teaches them, slowly, through what happens to them because of how they behave. You can try to help them learn, if you choose. But mostly, just learn from them.
+Not how to be a bully. Never that. First rule: don't be the bully. What you learn instead is this: words only hurt as much as you let them. You don't have to be insulted, or offended, or scared by what someone says. Most bullies use words because words are all they've got. And every mean thing they do leaves a trail that shows exactly who they are.
+If someone hurts your body, or keeps scaring you, or you feel stuck, that's different. Tell a grown-up you trust, straight away, and keep telling until someone helps. That isn't tattling. That's being brave and smart at the same time.
+And here's the best part. One day, years from now, you might bump into an old bully and find they've grown into somebody totally different. Or you might find they look small and wobbly, much smaller than they ever seemed, because you grew so much bigger by choosing a better path. Either way, you won't need to be afraid of them ever again. You can just give them a kind, slightly sad little smile, tilt your head, and walk on, taller.
+
 **Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
 
 ---
@@ -48,12 +57,12 @@ Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pi
 I wish I could be there to watch you test every one of these. Since I can't, I'll leave you with this: you are allowed to be curious, you are allowed to be different, and you are allowed to change your mind. Now go and wake up an hour before the world does. Chapter 1 will tell you why.
 
 Love, always,
-Grumps
+Pip
 
 ---
 
 ## Editor notes (not for print)
-- Grumps is now gender-neutral. v5 Chapter 1 says "Old Man Grumps"; suggest "I'm Grumps" there for consistency.
+- Narrator renamed from Grumps to Pip (softer, gender-neutral; a pip is a small seed, fitting the "never big" theme). Pip says it is not the real name. v5 chapters still say "Old Man Grumps"; rename on merge. Book title "Life By Grumps" is now a working title.
 - Rick's original H5 framing (women handed family as purpose; men wired toward outside missions) replaced with a sex-neutral version to fit the either-sex surrogate-parent brief. Original kept below.
 - "Coscendence" given a kid-level gloss (rising together); Rick to confirm the meaning.
 - H2 overlaps v5 Chapter 3 (love/marriage); trim one when merging.
@@ -64,4 +73,6 @@ Grumps
 - H3: Norms are there to be broken; no rule is universal. Pull at assumptions under your stack of thinking; rebuilding can change beliefs, sense of right and wrong, life direction, and make you a better person.
 - H4: Being a better person makes you more coscendent, or vice versa. Not always true; sometimes.
 - H5: Self-discipline, vision, aim, purpose, set for yourself. Rick's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
+- H6 (2026-12-19): There will always be bullies; they're there to teach you, not frighten you. They don't know how to behave; that's their problem to learn, usually through consequences over time. You can teach them if you choose, but mostly learn from them. Don't be the bully. Learn you needn't be insulted, offended or afraid of words; physical bullying hurts but usually passes and creates evidence against them; most are mental bullies, which makes you stronger and them weaker. Later you may meet them changed, or see how small they look because you took a better path. A sad face with head tilted makes them feel small inside.
 - H0: reserved.
+- Editor note H6: added "tell a trusted grown-up" for physical or ongoing bullying (kid-safety floor); softened "make them feel small" to a kind, sad smile and walking on. Rails: `BULLY_NE_THREAT_TO_ENDURE_ALONE`, `LEARN_FROM_NE_BECOME`, `WORDS_NE_WOUNDS_UNLESS_ALLOWED`.
