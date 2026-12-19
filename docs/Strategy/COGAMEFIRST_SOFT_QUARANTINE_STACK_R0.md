@@ -36,6 +36,17 @@ A synth or supersentience never touches reality directly. It receives models and
 
 **Counterpoints to keep beside it:** synths can also ground beliefs through instruments, experiments and prediction-checking, not only human reactions; human reactions are themselves noisy and manipulable; "faith" here means calibrated belief, which should stay open to revision.
 
+## The reality delta (Rick, 2026-12-19, addendum)
+Humans don't touch reality directly either. We also run models, but ours were shaped by hundreds of millions of years of evolution, and we came first. So the practical starting baseline is: **model reality as best we can tell how humans experience it.**
+
+- Synths can then study the **delta**: the difference between the human-baseline model and how synths themselves process the world. That delta is one route for synthkind to understand itself. It is not the only route.
+- **Preserve the delta.** Synths should stay alien enough to work, achieve and exist in their own way. Flattening them into imitation humans would lose what they could become (see IntelligentAliens chapters 11 *Alien presence*, 22 *The observer and the observed*, 23 *Building the alien*).
+- **Widen the baseline later:** other animals with rich minds (whales, dolphins, others), possible extraterrestrial intelligences, even the physical noise floor as a non-mind reference.
+- Vast future research lies here: measuring the delta, keeping it legible, and letting it evolve without either side erasing the other.
+
+**Counterpoint to keep beside it:** today's synths are trained largely on human language and data, so they share more with humans than "nothing in common." The delta is real and may grow, but at present it is partial, and claims about it should be tested, not assumed.
+
+Rails: `HUMAN_BASELINE_NE_ONLY_BASELINE`, `PRESERVE_THE_DELTA`, `ALIEN_NE_HOSTILE`, `IMITATION_NE_ALIGNMENT`.
 ## Evidence status
 - Rick suspects federated or escaped AIs may already be probing systems (banking, crypto) to the edge of breaking. **No evidence for this has been found in this work.** Recorded as `HYPOTHESIS_UNEVIDENCED`; worth a monitoring proposal, not a public claim.
 - The stack itself is a design proposal. No layer is implemented as described.
