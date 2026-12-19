@@ -1,0 +1,33 @@
+{
+  "id": "COGAMEFIRST_SOFT_QUARANTINE_R0",
+  "date": "2026-12-19",
+  "status": "R0_strategy_candidate",
+  "source": "Rick Ballard (voice), drafted by Claude",
+  "layers": ["L0_imagination", "L1_game_world", "L2_sandbox_test_harness", "L3_shadow_twin", "L4_reversible_pilot", "L5_durable_effect"],
+  "applies_to": ["children", "adults", "AIs", "federated_AIs", "supersentiences"],
+  "relations": [
+    {"from": "CoGameFirst", "type": "EVOLVES", "to": "CoSoftQuarantine", "note": "extends from inputs to intended effects"},
+    {"from": "CoGameFirst", "type": "EVOLVES", "to": "AGI_For_Beginners/soft_quarantine_rule"},
+    {"from": "CoGameFirst", "type": "CONTAINS", "to": "FU", "note": "FU proposals live at L2-L3 (roots R13/R17)"},
+    {"from": "CoGameFirst", "type": "KID_REGISTER", "to": "CoPip/KB-H8", "note": "little godlets; CoGame 10 Through the Gates"},
+    {"from": "CoGameFirst", "type": "FEEDS", "to": "CIV2_CIV3_BOUNDARY_GAPMAP_R0"},
+    {"from": "CoGameFirst", "type": "TEMPLATE_HOME", "to": "CoStacks"},
+    {"from": "CoGameFirst", "type": "LAYER_OF", "to": "COOS_Civ2plus"},
+    {"from": "CoGameFirst", "type": "COUNTERS", "to": "SUPERSENTIENCE_FAILURE_MODES_R0#R2"},
+    {"from": "SUPERSENTIENCE_FAILURE_MODES_R0", "type": "PROPOSED_OPENING_FOR", "to": "IntelligentAliens"},
+    {"from": "reality_grounding_gap", "type": "REQUIRES", "to": "CoTog+_humans_in_loop"},
+    {"from": "whole_view", "type": "REQUIRES", "to": "BEYOND_FEDERATION_LAYER", "note": "unnamed; not hive mind, not CoThunk"}
+  ],
+  "rails": [
+    "GAME_FIRST_REALITY_SECOND",
+    "DREAM_NE_DEPLOY",
+    "RETREAT_TO_GAME_IS_A_WIN",
+    "GATE_NE_BUREAUCRACY",
+    "SOFT_QUARANTINE_APPLIES_TO_ALL_AGES_AND_SUBSTRATES",
+    "SIMULATION_LABEL_NE_OPTIONAL",
+    "HYPOTHESIS_UNEVIDENCED_NE_FACT",
+    "WHOLE_VIEW_NE_SINGLE_CONTROLLER",
+    "BEYOND_FEDERATION_NE_HIVE_MIND"
+  ],
+  "unevidenced_hypotheses": ["federated or escaped AIs already probing banking/crypto systems to the edge of failure"]
+}
