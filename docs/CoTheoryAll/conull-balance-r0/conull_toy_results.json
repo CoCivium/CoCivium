@@ -16,5 +16,7 @@
   },
   "suppression_vs_untilted": 2501.446192195454,
   "max_rel_error_vs_J0_formula_away_from_zeros": 0.009334718227883813,
-  "mean_rate_over_A_over_omega_0_to_8": 0.0004834152628677241
+  "mean_rate_over_A_over_omega_0_to_8": 0.0004834152628677241,
+  "max_rel_error_vs_full_sideband_formula_everywhere": 0.002512578689073223,
+  "large_static_detuning_eps0_50_rate": 2.4997480247416397e-07
 }

@@ -15,10 +15,13 @@
 ## Applied so far
 | Hypothesis | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
-| [CoNull balance](../CoTheoryAll/conull-balance-r0/MATH.md) (false vacuum) | ✅ | ✅ | ✅ | ✅ | ✅ | partial | ✅ | toy model |
+| [CoNull balance](../CoTheoryAll/conull-balance-r0/MATH.md) (false vacuum) | ✅ | ✅ | ✅ | ✅ | ✅ | partial | ✅ (after review) | toy model of a known mechanism |
 | Reality delta (game-first stack) | ✅ | partial | ⬜ | ⬜ | ⬜ | ⬜ | partial | speculative |
 | Rat Park cage argument for federation | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ✅ | hypothesis |
 | Making room (life extension) | ✅ | partial | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | values hypothesis |
+
+## Review
+Each hypothesis passes an independent reviewer in its field before release (emulated reviewers count; their findings and the fixes are recorded). The CoNull toy model's first review caught a factor-of-4 error and an overclaim; both fixed.
 
 ## Where it applies
 - *AI, IA and Intelligent Aliens*: every chapter that makes a scientific claim ends with an "For scientists" box linking its eight affordances.

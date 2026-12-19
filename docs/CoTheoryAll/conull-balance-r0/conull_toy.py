@@ -3,15 +3,16 @@
 States: |F> false (metastable) vacuum, |T> true (lower) vacuum.
 |T> leaks irreversibly at rate gamma (a nucleated bubble never comes back).
 Tunnelling amplitude Delta couples them. The bias eps(t) between them is either
-  legacy:  eps(t) = eps0                      (a fixed, one-way tilt)
+  static:  eps(t) = eps0                      (a fixed detuning; sign irrelevant)
   CoNull:  eps(t) = A cos(omega t)            (tilt and its inversion, mean zero)
 
     H(t) = [[ eps(t)/2,  Delta/2           ],
             [ Delta/2,  -eps(t)/2 - i g/2  ]]
 
 Decay rate Gamma of the false vacuum is read off the one-period Floquet propagator.
-Prediction (high frequency, Delta_eff << gamma << omega):
-    Gamma_CoNull ~ (Delta * J0(A/omega))**2 / gamma
+Prediction (omega >> Delta, gamma; Delta_eff << gamma):
+    Gamma = sum_n Delta^2 J_n(A/omega)^2 gamma / (4 n^2 omega^2 + gamma^2)
+          ~ (Delta * J0(A/omega))**2 / gamma   (leading n=0 term)
 which vanishes at zeros of the Bessel function J0 (A/omega = 2.405, 5.520, ...):
 coherent destruction of tunnelling (Grossmann, Dittrich, Jung, Hanggi 1991).
 
@@ -21,7 +22,7 @@ import json, sys
 from pathlib import Path
 import numpy as np
 from scipy.linalg import expm
-from scipy.special import j0
+from scipy.special import j0, jv
 
 DELTA, GAMMA, OMEGA = 0.05, 1.0, 20.0
 STEPS = 400  # per drive period
@@ -48,6 +49,8 @@ def main(out):
     xs = np.linspace(0.0, 8.0, 161)
     driven = np.array([floquet_rate(lambda t, a=x * OMEGA: a * np.cos(OMEGA * t), T) for x in xs])
     theory = (DELTA * j0(xs)) ** 2 / GAMMA
+    ns = np.arange(-60, 61)
+    full = np.array([np.sum(DELTA**2 * jv(ns, x) ** 2 * GAMMA / (4 * (ns * OMEGA) ** 2 + GAMMA**2)) for x in xs])
     zero1 = 2.404825557695773
     at_zero = floquet_rate(lambda t: zero1 * OMEGA * np.cos(OMEGA * t), T)
     res = {
@@ -58,6 +61,8 @@ def main(out):
         "suppression_vs_untilted": static0 / at_zero,
         "max_rel_error_vs_J0_formula_away_from_zeros": float(np.max(np.abs(driven - theory)[np.abs(j0(xs)) > 0.2] / theory[np.abs(j0(xs)) > 0.2])),
         "mean_rate_over_A_over_omega_0_to_8": float(driven.mean()),
+        "max_rel_error_vs_full_sideband_formula_everywhere": float(np.max(np.abs(driven - full) / full)),
+        "large_static_detuning_eps0_50_rate": floquet_rate(lambda t: 50.0, T),
     }
     (out / "conull_toy_results.json").write_text(json.dumps(res, indent=2) + "\n")
     import matplotlib
@@ -65,8 +70,9 @@ def main(out):
     import matplotlib.pyplot as plt
     fig, ax = plt.subplots(figsize=(7, 4.2), dpi=150)
     ax.semilogy(xs, driven, color="#2b6cb0", lw=2, label="CoNull: oscillating tilt, mean zero (simulated)")
-    ax.semilogy(xs, np.maximum(theory, 1e-12), color="#2b2118", lw=1, ls="--", label=r"theory  $\Delta^2 J_0(A/\omega)^2/\gamma$")
-    ax.axhline(static0, color="#c05621", lw=1.5, label="legacy: fixed vacuum, no drive")
+    ax.semilogy(xs, np.maximum(theory, 1e-12), color="#2b2118", lw=1, ls="--", label=r"leading term  $\Delta^2 J_0(A/\omega)^2/\gamma$")
+    ax.semilogy(xs, full, color="#718096", lw=1, ls=":", label=r"all sidebands  $\sum_n \Delta^2 J_n^2\gamma/(4n^2\omega^2+\gamma^2)$")
+    ax.axhline(static0, color="#c05621", lw=1.5, label="no drive, zero bias")
     ax.set_xlabel(r"drive strength $A/\omega$")
     ax.set_ylabel(r"false-vacuum decay rate $\Gamma$")
     ax.set_ylim(1e-9, 1e-2)
