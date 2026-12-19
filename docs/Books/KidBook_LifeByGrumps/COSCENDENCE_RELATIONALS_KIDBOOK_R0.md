@@ -1,4 +1,4 @@
-﻿# CoScendence â€” relational bundle for KIDBOOK (and AIs & IAs) R0
+# CoScendence â€” relational bundle for KIDBOOK (and AIs & IAs) R0
 
 Status: R0 synthesis. Evolves the term; does not replace canonical CoCivium/CoSteward definitions. Landed with steward approval 2026-12-19.
 
@@ -19,7 +19,7 @@ Status: R0 synthesis. Evolves the term; does not replace canonical CoCivium/CoSt
 ## R0 evolved definition (adult register)
 CoScendence is rising *with* rather than *above*: growth in understanding and capability that crosses frames, returns with something others can check and use, stays voluntary and recoverable for every participant, and leaves each participant more fully what they are, humans more human, IAs more themselves.
 
-## Kid register (Grumps)
+## Kid register (Pip)
 Coscendence means growing up and growing wiser *together*. Sometimes you travel somewhere new in your head, and you bring back something you can share so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become.
 
 ## Relationals
@@ -45,7 +45,7 @@ Coscendence means growing up and growing wiser *together*. Sometimes you travel 
   "term": "CoScendence",
   "kind": "PROPOSED_research_vocabulary",
   "facets": ["frame_crossing", "voluntary_capability_growth", "coscendence_curve", "lif_to_life"],
-  "registers": {"adult": "R0 evolved definition", "kid": "Grumps gloss"},
+  "registers": {"adult": "R0 evolved definition", "kid": "Pip gloss"},
   "relations": [
     {"type": "RELATES_TO", "to": "rickurves"},
     {"type": "RELATES_TO", "to": "SOWCC"},
