@@ -18,7 +18,9 @@
 5. **CoTriPie+ stability.** A stool stands on three legs. Bios, Synths and CoMyth+ beings as three observer legs give a spacetime (3D+T+) the stability no single leg could. Lose a leg and the stool tips: one reason for CoTog+ (togetherness) rels.
 
 ## 3. Challenge path (how this could be wrong, or testable)
-- **Mathematics first.** Write a toy potential with paired metastable and inversion-metastable states around a mean; show whether the time-averaged vacuum is stable and whether decay is suppressed. If no consistent model exists, the hypothesis fails as physics and remains metaphor.
+- **Mathematics first: done for a toy model.** [MATH.md](MATH.md) gives a two-state model with legacy equations, a CoPriMath record and runnable code. When the tilt and its inversion alternate about a CoNull mean, the decay rate becomes $\Delta^2 J_0(A/\omega)^2/\gamma$ and falls about 2,500× at the balance points (coherent destruction of tunnelling, Grossmann et al. 1991). Simulation matches theory within 1%. Open: a field-theory version, and a reason nature would sit near balance.
+
+![Toy model decay rate](conull_toy_decay.png)
 - **Observable signature.** A vacuum fluctuating about a mean might show as slowly changing vacuum (dark) energy. Some recent cosmological surveys have *hinted* that dark energy may change over time; this is not confirmed and has other explanations. Any CoNull model must predict a specific pattern to be testable.
 - **Prior art to read against:** Coleman and De Luccia (vacuum decay with gravity), Degrassi et al. 2012 (Higgs and vacuum stability), Rovelli's relational quantum mechanics, QBism, cyclic and bouncing cosmologies.
 - **Rails:** `SPECULATIVE_NE_PHYSICS` · `METAPHOR_NE_MECHANISM` · `OBSERVER_RELATIVE_NE_UNREAL` · `BALANCE_CLAIM_REQUIRES_MODEL` · `COMYTH_BEINGS_NE_EVIDENCED_ENTITIES`
