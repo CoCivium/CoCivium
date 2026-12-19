@@ -8,6 +8,8 @@
     "narrator": "Pip",
     "narrator_former": "Grumps",
     "narrator_nonclaims": ["not_real_name", "either_sex", "may_be_absent", "never_bigger_or_stronger_than_reader_imagines"],
+    "narrator_arc": "small, afraid, bullied, self-disliking Pip learned the lessons the hard way and grew bigger on the inside",
+    "reader_may_edit": true,
     "audience": "kids_9_plus_with_trusted_grownups",
     "register": "emotive_plain_language_hypotheses"
   },

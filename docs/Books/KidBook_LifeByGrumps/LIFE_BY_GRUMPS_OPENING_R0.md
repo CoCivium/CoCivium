@@ -14,7 +14,15 @@ If you're reading this, it might mean I'm not there to say it out loud. Maybe I'
 
 You can call me Pip. That isn't my real name. My real name doesn't matter much, and maybe you'll pick a better one for me. I might be your grandpa, or your grandma, or nobody's grand-anything. I might be the grown-up who was supposed to be there, and wasn't. If that's me, then I'm sorry. Truly. I wish I'd been there for the scraped knees and the big questions and the nights you couldn't sleep. I wasn't. So I wrote down the things I'd have told you, and I put them here, where you can find them whenever you need them.
 
-You might imagine me as huge. A giant of a grown-up, always strong, always brave, always bigger than you are now. I wasn't. Not ever. Not once. I was scared of the dark until I was embarrassingly old. I got things wrong, said things I wish I hadn't, and cried in places I won't tell you about. Every grown-up you've ever looked up to was once exactly your size, feeling exactly as small as you sometimes feel. The only difference is that we kept going. You will too. And one day you'll be bigger than I ever was.
+You might imagine me as huge. A giant of a grown-up, always strong, always brave, always bigger than you are now. I wasn't. Not ever. Not once.
+
+I was a small Pip. I was scared of lots of things: the dark, big kids, being laughed at, being wrong. I lived feeling small. I was bullied. I got almost everything wrong, at least once. I didn't like myself much. I didn't think anything good about myself. And worst of all, I believed every mean thing anyone ever said about me, as if they knew me better than I did. They didn't.
+
+So I learned the lessons in this book the hard way, one bump and bruise at a time. Slowly, the small Pip grew. Not taller, really. Bigger on the inside. That's the only kind of giant worth being. Every grown-up you've ever looked up to was once exactly your size, feeling exactly as small as you sometimes feel. The only difference is that we kept going, and kept learning.
+
+You don't have to learn it all the hard way. You can learn some of it the easy way, right here. And one day you'll be bigger than I ever was.
+
+One more secret: this book isn't finished. There are lessons I haven't learned yet, and lessons only you will discover. You're allowed to edit this book. Cross things out. Add your own. Make it better, and then pass it on.
 
 Not everybody gets a grown-up who tells them the truth about life. You do. It's in your hands right now.
 
