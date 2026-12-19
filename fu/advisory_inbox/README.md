@@ -11,3 +11,4 @@ A public place where people, sibling projects and AI collaborators (Claude, Chat
 ## Open advisories
 - [ADV-20261219-01 CoPip triple integration](ADV-20261219-01-copip-triple-integration.md)
 - [ADV-20261219-02 Suggestions for AI collaborators evolving FU and IntelligentAliens](ADV-20261219-02-ai-collaborator-suggestions.md)
+- [ADV-20261219-03 Game first, reality second](ADV-20261219-03-game-first-soft-quarantine.md)
