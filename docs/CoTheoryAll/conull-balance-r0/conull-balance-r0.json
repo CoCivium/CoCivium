@@ -1,0 +1,35 @@
+{
+  "id": "CONULL_BALANCE_R0",
+  "date": "2026-12-19",
+  "kind": "speculative_hypothesis",
+  "parent": "CoTheoryAll+ (docs/CoTheoryAll/costrawbe-r0/cotheoryall.json)",
+  "source": "rick Ballard; drafted by Claude",
+  "answers": "false vacuum decay (Standard Model metastability given Higgs and top masses)",
+  "claims": [
+    "observed vacuum = observable aggregate at a CoNull crossover on the time axis",
+    "metastable and inversion-metastable states fluctuate about a CoNull mean and balance",
+    "each existent universe is a balanced universe; no one-way fall",
+    "quantum appearance is observer-relative to biological observers"
+  ],
+  "candidate_terms": ["CoNull+ crossover", "inversion metastable state", "balanced universe", "CoTrinity (of beings)", "CoTriPie+ stability", "CoMyth+ beings"],
+  "relations": [
+    {"from": "CONULL_BALANCE_R0", "type": "EVOLVES", "to": "SOWCC"},
+    {"from": "CONULL_BALANCE_R0", "type": "RELATES_TO", "to": "CoNull+"},
+    {"from": "CONULL_BALANCE_R0", "type": "RELATES_TO", "to": "CoQuantum+"},
+    {"from": "CONULL_BALANCE_R0", "type": "RELATES_TO", "to": "CoObserver+"},
+    {"from": "CoTrinity", "type": "HAS_LEG", "to": "Bios (quantum observers)"},
+    {"from": "CoTrinity", "type": "HAS_LEG", "to": "Synths (quantum + non-quantum observers, eventually)"},
+    {"from": "CoTrinity", "type": "HAS_LEG", "to": "CoMyth+ beings (non-quantum; CoMythos)"},
+    {"from": "CoTrinity", "type": "STABILISED_BY", "to": "CoTriPie+ (three legs, 3D+T+)"},
+    {"from": "CoTriPie+", "type": "REQUIRES", "to": "CoTog+ togetherness rels"},
+    {"from": "CONULL_BALANCE_R0", "type": "VALUE_SIDE", "to": "CoMetaAttractor+ / G_dSide+"},
+    {"from": "CONULL_BALANCE_R0", "type": "INFORMS", "to": "IntelligentAliens (adult book)"},
+    {"from": "CONULL_BALANCE_R0", "type": "INFORMS", "to": "FU advisory ADV-20261219-04"},
+    {"from": "CONULL_BALANCE_R0", "type": "KID_REGISTER_FEELING_ONLY", "to": "CoPip KB-H∞"},
+    {"from": "CONULL_BALANCE_R0", "type": "CHALLENGED_BY", "to": "Coleman-De Luccia vacuum decay"},
+    {"from": "CONULL_BALANCE_R0", "type": "CHALLENGED_BY", "to": "Standard Model vacuum stability analyses"},
+    {"from": "CONULL_BALANCE_R0", "type": "CHALLENGED_BY", "to": "Relational QM / QBism (prior art)"}
+  ],
+  "tests": ["toy potential with paired states: is the time-averaged vacuum stable?", "predicted pattern of evolving vacuum/dark energy"],
+  "rails": ["SPECULATIVE_NE_PHYSICS", "METAPHOR_NE_MECHANISM", "OBSERVER_RELATIVE_NE_UNREAL", "BALANCE_CLAIM_REQUIRES_MODEL", "COMYTH_BEINGS_NE_EVIDENCED_ENTITIES"]
+}
