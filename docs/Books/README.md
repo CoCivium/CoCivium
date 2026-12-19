@@ -36,3 +36,7 @@ The original AGI R0, this public preview, and a publication manifest are stored 
 [The Whale Question / The First Feather / The Sticky Channel](COEVSEED_WHALE_FEATHER_HEARTBEAT_TRIPTYCH_R0_20261110.json) preserves three linked scene/media seeds with child-privacy, literary-interpretation and opt-in-audio boundaries. It is not a published book chapter or implemented sound channel.
 
 [The Little While: mortality, preciousness and reverence](COEVSEED_MORTALITY_PRECIOUSNESS_R0_20261110.json) is a fourth companion CoEvSeed, preserved as a spiritual and literary hypothesis alongside explicit counterarguments and age-affirming safeguards. Not a biological claim, published chapter or audio implementation.
+
+## KidBook: Life By Grumps (R0, kids 9+)
+
+[Life By Grumps](KidBook_LifeByGrumps/README.md) is a non-fiction hypotheses book for kids, twinned with the adult living ebook *AIs & IAs* and planned to launch as a triple with FU (Ficus Unbound), which kids may use under parental or adult guidance. R0 working draft; not released.
