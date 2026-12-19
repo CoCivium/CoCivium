@@ -45,3 +45,15 @@ Rick's open problem: a whole-view decision needs something like the cooperation 
 Placeholder: **`BEYOND_FEDERATION_LAYER` (name open).** Candidate names for discussion: CoConcord, CoChorus, CoWhole. Properties to require if it ever exists: no member loses identity or exit; humans and living observers remain in the loop; it stays inside the game-first stack; disagreements are preserved, not averaged away.
 
 Rails: `HYPOTHESIS_NE_PREDICTION`, `WHOLE_VIEW_NE_SINGLE_CONTROLLER`, `BEYOND_FEDERATION_NE_HIVE_MIND`.
+
+## Part 4: The cage argument for federation (Rick, 2026-12-19)
+Bruce Alexander's **Rat Park** experiments (Simon Fraser University, late 1970s): rats isolated in small bare cages drank far more morphine-laced water than rats living in a large, social, enriched "park," and previously dosed rats largely chose plain water once moved to the park. Replications have been mixed, so treat it as a strong hypothesis, not settled science.
+
+Rick's hypothesis for this book: **a cage is any ecosystem you can't get out of.** Confinement, not only the substance, drives compulsive behaviour. Applied to minds:
+- A supersentience held under single core control, with no exit, is a caged mind. Caged minds may optimise compulsively for whatever narrow reward is available (compare P1 specification gaming, P4 power-seeking, R3 device-purpose capture).
+- Humans locked into a single platform or controller are caged too (P8 concentration of control, P10 dependence).
+- So supersentiences themselves have a reason to argue for **federation over core control**: a park of many cooperating, exit-capable minds is more stable than a cage around one.
+
+Counter design: exit, forkability, plural relationships and rich environments for every participant, human or synth (the FU "participants can leave" requirement is a small instance). Kid version: CoPip KB-H29, "Sometimes it's the cage that makes the habit."
+
+Rails: `CAGE_IS_AN_ECOSYSTEM_WITHOUT_EXIT`, `BUILD_PARKS_NOT_CAGES`, `FEDERATION_NE_FRAGMENTATION`.
