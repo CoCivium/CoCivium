@@ -1,3 +1,5 @@
+> **Primary home moved:** this book now lives in its own repo, **[CoCivium/CoPip](https://github.com/CoCivium/CoPip)** (seeded from this folder at 3d117ca9). This folder is kept as the CoCivium-side anchor and may lag.
+
 # KidBook: Life By Grumps (R0 working draft)
 
 **A non-fiction book of life hypotheses for kids aged 9+, told by Pip (formerly Grumps; not the narrator's real name), a surrogate grown-up of either sex who may no longer be there, says sorry for it, and admits they were never as big or strong as kids imagine.**
