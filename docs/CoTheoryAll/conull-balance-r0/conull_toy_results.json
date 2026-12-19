@@ -1,0 +1,22 @@
+{
+  "params": {
+    "Delta": 0.05,
+    "gamma": 1.0,
+    "omega": 20.0,
+    "steps_per_period": 400
+  },
+  "legacy_static_untilted_rate": 0.0025062814467226835,
+  "legacy_static_tilted_rate": {
+    "eps0": 2.0,
+    "rate": 0.00014699905790381684
+  },
+  "conull_rate_at_first_J0_zero": {
+    "A_over_omega": 2.404825557695773,
+    "rate": 1.001932983624559e-06
+  },
+  "suppression_vs_untilted": 2501.446192195454,
+  "max_rel_error_vs_J0_formula_away_from_zeros": 0.009334718227883813,
+  "mean_rate_over_A_over_omega_0_to_8": 0.0004834152628677241,
+  "max_rel_error_vs_full_sideband_formula_everywhere": 0.002512578689073223,
+  "large_static_detuning_eps0_50_rate": 2.4997480247416397e-07
+}

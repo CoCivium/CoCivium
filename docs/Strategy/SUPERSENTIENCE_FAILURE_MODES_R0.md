@@ -57,3 +57,7 @@ Rick's hypothesis for this book: **a cage is any ecosystem you can't get out of.
 Counter design: exit, forkability, plural relationships and rich environments for every participant, human or synth (the FU "participants can leave" requirement is a small instance). Kid version: CoPip KB-H29, "Sometimes it's the cage that makes the habit."
 
 Rails: `CAGE_IS_AN_ECOSYSTEM_WITHOUT_EXIT`, `BUILD_PARKS_NOT_CAGES`, `FEDERATION_NE_FRAGMENTATION`.
+
+## Part 5: Two more threads (rick, 2026-12-19)
+- **Faith gap.** Without some shared faith that there is something worth converging with (CoMetaAttractor+, G_dSide+), Bios and Synths may drift to conflicting interests. Counter: grow CoHope and CoLove first; shared values can hold even where faiths differ. See `docs/CoTheoryAll/conull-balance-r0/`.
+- **Endless-life lock-in.** Minds (human or synth) that never end or hand on can freeze values and crowd out the young. See `docs/Strategy/MAKING_ROOM_R0.md`.
