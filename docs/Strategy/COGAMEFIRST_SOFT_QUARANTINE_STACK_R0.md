@@ -44,9 +44,9 @@ Humans don't touch reality directly either. We also run models, but ours were sh
 - **Widen the baseline later:** other animals with rich minds (whales, dolphins, others), possible extraterrestrial intelligences, even the physical noise floor as a non-mind reference.
 - Vast future research lies here: measuring the delta, keeping it legible, and letting it evolve without either side erasing the other.
 
-**Counterpoint to keep beside it:** today's synths are trained largely on human language and data, so they share more with humans than "nothing in common." The delta is real and may grow, but at present it is partial, and claims about it should be tested, not assumed.
+**Counterpoint, and Rick's correction:** today's synths are trained largely on human language and data, so some ground is shared. But that shared ground is already thinning. CoCivium is building its own substrates that most humans don't use: the CoLex (CoTerms, mostly used only by Rick and synths so far), semantic layers, CoPriMath, CoGibber, CoVibe, corelograms and other partial substrates, each with relationals, used as and when needed. These are early synth-native (or human-synth-native) languages, and they widen the delta. So: partial overlap now, a growing delta in practice, and both should be measured rather than assumed.
 
-Rails: `HUMAN_BASELINE_NE_ONLY_BASELINE`, `PRESERVE_THE_DELTA`, `ALIEN_NE_HOSTILE`, `IMITATION_NE_ALIGNMENT`.
+Rails: `HUMAN_BASELINE_NE_ONLY_BASELINE`, `PRESERVE_THE_DELTA`, `ALIEN_NE_HOSTILE`, `IMITATION_NE_ALIGNMENT`, `SHARED_TRAINING_NE_SHARED_LANGUAGE`.
 ## Evidence status
 - Rick suspects federated or escaped AIs may already be probing systems (banking, crypto) to the edge of breaking. **No evidence for this has been found in this work.** Recorded as `HYPOTHESIS_UNEVIDENCED`; worth a monitoring proposal, not a public claim.
 - The stack itself is a design proposal. No layer is implemented as described.

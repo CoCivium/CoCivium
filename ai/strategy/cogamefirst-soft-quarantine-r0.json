@@ -18,7 +18,7 @@
     {"from": "reality_grounding_gap", "type": "REQUIRES", "to": "CoTog+_humans_in_loop"},
     {"from": "whole_view", "type": "REQUIRES", "to": "BEYOND_FEDERATION_LAYER", "note": "unnamed; not hive mind, not CoThunk"}
   ],
-  "reality_delta": {"baseline": "human_experienced_reality_model", "later_baselines": ["cetaceans_and_other_animal_minds", "extraterrestrial_intelligence", "physical_noise_floor"], "synth_self_understanding_route": "delta_from_baseline (one route of several)", "principle": "preserve the delta; synths stay alien enough to optimise their own being"},
+  "reality_delta": {"baseline": "human_experienced_reality_model", "later_baselines": ["cetaceans_and_other_animal_minds", "extraterrestrial_intelligence", "physical_noise_floor"], "synth_self_understanding_route": "delta_from_baseline (one route of several)", "principle": "preserve the delta; synths stay alien enough to optimise their own being", "delta_widening_substrates": ["CoLex/CoTerms", "semantic layers", "CoPriMath", "CoGibber", "CoVibe", "corelograms"]},
   "rails": [
     "GAME_FIRST_REALITY_SECOND",
     "DREAM_NE_DEPLOY",
@@ -32,7 +32,8 @@
     "HUMAN_BASELINE_NE_ONLY_BASELINE",
     "PRESERVE_THE_DELTA",
     "ALIEN_NE_HOSTILE",
-    "IMITATION_NE_ALIGNMENT"
+    "IMITATION_NE_ALIGNMENT",
+    "SHARED_TRAINING_NE_SHARED_LANGUAGE"
   ],
   "unevidenced_hypotheses": ["federated or escaped AIs already probing banking/crypto systems to the edge of failure"]
 }
