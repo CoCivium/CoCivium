@@ -29,3 +29,7 @@ Title note: *Life By Grumps* is now a working title; the narrator was renamed Pi
 - Child privacy: the book is written with a real child in mind; no identifying details of any real child are published here.
 - Adult-only material (e.g. the chasm phase of the coscendence curve) stays out of the kid register.
 - The full earlier manuscript (v1 to v5) remains private and is not published by this landing.
+
+## Combo hypotheses (999 slots)
+
+[Combo hypotheses](combos/COMBOS_WRITTEN_R0.md): three atoms from three themes, ending in a paragraph where it all comes together. 48 atoms, 999 generated slots, first 9 written.

@@ -1,0 +1,13995 @@
+{
+ "id": "KIDBOOK_COMBOS_R0",
+ "seed": 20261219,
+ "count": 999,
+ "atom_usage_min": 62,
+ "atom_usage_max": 63,
+ "combos": [
+  {
+   "id": "KB-C001",
+   "atoms": [
+    "A02",
+    "A33",
+    "A36"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "failure"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C002",
+   "atoms": [
+    "A04",
+    "A06",
+    "A10"
+   ],
+   "themes": [
+    "feelings",
+    "feelings",
+    "mind"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C003",
+   "atoms": [
+    "A16",
+    "A18",
+    "A27"
+   ],
+   "themes": [
+    "truth",
+    "truth",
+    "loss"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C004",
+   "atoms": [
+    "A25",
+    "A37",
+    "A38"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "time"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C005",
+   "atoms": [
+    "A07",
+    "A20",
+    "A32"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "courage"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C006",
+   "atoms": [
+    "A40",
+    "A41",
+    "A46"
+   ],
+   "themes": [
+    "money",
+    "money",
+    "together"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C007",
+   "atoms": [
+    "A11",
+    "A19",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "time"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C008",
+   "atoms": [
+    "A43",
+    "A45",
+    "A47"
+   ],
+   "themes": [
+    "future",
+    "future",
+    "together"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C009",
+   "atoms": [
+    "A22",
+    "A23",
+    "A28"
+   ],
+   "themes": [
+    "love",
+    "love",
+    "purpose"
+   ],
+   "status": "written"
+  },
+  {
+   "id": "KB-C010",
+   "atoms": [
+    "A05",
+    "A08",
+    "A12"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "mind"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C011",
+   "atoms": [
+    "A15",
+    "A26",
+    "A29"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C012",
+   "atoms": [
+    "A09",
+    "A17",
+    "A30"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C013",
+   "atoms": [
+    "A03",
+    "A31",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C014",
+   "atoms": [
+    "A13",
+    "A35",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C015",
+   "atoms": [
+    "A01",
+    "A14",
+    "A24"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C016",
+   "atoms": [
+    "A21",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C017",
+   "atoms": [
+    "A12",
+    "A21",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C018",
+   "atoms": [
+    "A09",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C019",
+   "atoms": [
+    "A08",
+    "A11",
+    "A43"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C020",
+   "atoms": [
+    "A13",
+    "A33",
+    "A34"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C021",
+   "atoms": [
+    "A06",
+    "A14",
+    "A16"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C022",
+   "atoms": [
+    "A02",
+    "A07",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C023",
+   "atoms": [
+    "A04",
+    "A18",
+    "A29"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C024",
+   "atoms": [
+    "A19",
+    "A26",
+    "A48"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C025",
+   "atoms": [
+    "A10",
+    "A27",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C026",
+   "atoms": [
+    "A17",
+    "A24",
+    "A36"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C027",
+   "atoms": [
+    "A20",
+    "A40",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C028",
+   "atoms": [
+    "A15",
+    "A30",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C029",
+   "atoms": [
+    "A01",
+    "A23",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C030",
+   "atoms": [
+    "A03",
+    "A05",
+    "A28"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C031",
+   "atoms": [
+    "A22",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C032",
+   "atoms": [
+    "A12",
+    "A31",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C033",
+   "atoms": [
+    "A06",
+    "A32",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C034",
+   "atoms": [
+    "A18",
+    "A29",
+    "A37"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C035",
+   "atoms": [
+    "A11",
+    "A17",
+    "A21"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C036",
+   "atoms": [
+    "A02",
+    "A33",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C037",
+   "atoms": [
+    "A03",
+    "A14",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C038",
+   "atoms": [
+    "A01",
+    "A08",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C039",
+   "atoms": [
+    "A24",
+    "A32",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C040",
+   "atoms": [
+    "A19",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C041",
+   "atoms": [
+    "A04",
+    "A10",
+    "A22"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C042",
+   "atoms": [
+    "A05",
+    "A25",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C043",
+   "atoms": [
+    "A16",
+    "A23",
+    "A30"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C044",
+   "atoms": [
+    "A13",
+    "A31",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C045",
+   "atoms": [
+    "A26",
+    "A28",
+    "A41"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C046",
+   "atoms": [
+    "A07",
+    "A15",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C047",
+   "atoms": [
+    "A09",
+    "A27",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C048",
+   "atoms": [
+    "A20",
+    "A42",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C049",
+   "atoms": [
+    "A12",
+    "A16",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C050",
+   "atoms": [
+    "A29",
+    "A39",
+    "A45"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C051",
+   "atoms": [
+    "A15",
+    "A21",
+    "A36"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C052",
+   "atoms": [
+    "A02",
+    "A09",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C053",
+   "atoms": [
+    "A01",
+    "A04",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C054",
+   "atoms": [
+    "A06",
+    "A10",
+    "A24"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C055",
+   "atoms": [
+    "A14",
+    "A23",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C056",
+   "atoms": [
+    "A08",
+    "A11",
+    "A27"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C057",
+   "atoms": [
+    "A07",
+    "A38",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C058",
+   "atoms": [
+    "A05",
+    "A13",
+    "A32"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C059",
+   "atoms": [
+    "A03",
+    "A34",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C060",
+   "atoms": [
+    "A22",
+    "A28",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C061",
+   "atoms": [
+    "A17",
+    "A20",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C062",
+   "atoms": [
+    "A18",
+    "A19",
+    "A31"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C063",
+   "atoms": [
+    "A26",
+    "A33",
+    "A41"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C064",
+   "atoms": [
+    "A25",
+    "A35",
+    "A42"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C065",
+   "atoms": [
+    "A12",
+    "A28",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C066",
+   "atoms": [
+    "A07",
+    "A29",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C067",
+   "atoms": [
+    "A04",
+    "A16",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C068",
+   "atoms": [
+    "A02",
+    "A25",
+    "A36"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C069",
+   "atoms": [
+    "A01",
+    "A06",
+    "A08"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "body"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C070",
+   "atoms": [
+    "A21",
+    "A32",
+    "A46"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C071",
+   "atoms": [
+    "A11",
+    "A26",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C072",
+   "atoms": [
+    "A27",
+    "A38",
+    "A48"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C073",
+   "atoms": [
+    "A03",
+    "A15",
+    "A24"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C074",
+   "atoms": [
+    "A19",
+    "A22",
+    "A30"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C075",
+   "atoms": [
+    "A20",
+    "A34",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C076",
+   "atoms": [
+    "A17",
+    "A23",
+    "A33"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C077",
+   "atoms": [
+    "A09",
+    "A14",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C078",
+   "atoms": [
+    "A10",
+    "A31",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C079",
+   "atoms": [
+    "A05",
+    "A18",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C080",
+   "atoms": [
+    "A13",
+    "A39",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C081",
+   "atoms": [
+    "A01",
+    "A29",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C082",
+   "atoms": [
+    "A02",
+    "A18",
+    "A27"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C083",
+   "atoms": [
+    "A06",
+    "A09",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C084",
+   "atoms": [
+    "A21",
+    "A26",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C085",
+   "atoms": [
+    "A11",
+    "A14",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C086",
+   "atoms": [
+    "A08",
+    "A31",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C087",
+   "atoms": [
+    "A04",
+    "A19",
+    "A32"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C088",
+   "atoms": [
+    "A15",
+    "A20",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C089",
+   "atoms": [
+    "A03",
+    "A13",
+    "A16"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C090",
+   "atoms": [
+    "A05",
+    "A12",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C091",
+   "atoms": [
+    "A17",
+    "A40",
+    "A44"
+   ],
+   "themes": [
+    "truth",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C092",
+   "atoms": [
+    "A07",
+    "A28",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C093",
+   "atoms": [
+    "A10",
+    "A25",
+    "A35"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C094",
+   "atoms": [
+    "A24",
+    "A33",
+    "A42"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C095",
+   "atoms": [
+    "A22",
+    "A34",
+    "A46"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C096",
+   "atoms": [
+    "A23",
+    "A30",
+    "A38"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C097",
+   "atoms": [
+    "A13",
+    "A29",
+    "A37"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C098",
+   "atoms": [
+    "A01",
+    "A35",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C099",
+   "atoms": [
+    "A09",
+    "A21",
+    "A25"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C100",
+   "atoms": [
+    "A08",
+    "A16",
+    "A32"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C101",
+   "atoms": [
+    "A11",
+    "A23",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C102",
+   "atoms": [
+    "A10",
+    "A28",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C103",
+   "atoms": [
+    "A05",
+    "A36",
+    "A47"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C104",
+   "atoms": [
+    "A02",
+    "A31",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C105",
+   "atoms": [
+    "A12",
+    "A18",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C106",
+   "atoms": [
+    "A03",
+    "A15",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C107",
+   "atoms": [
+    "A33",
+    "A44",
+    "A48"
+   ],
+   "themes": [
+    "courage",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C108",
+   "atoms": [
+    "A06",
+    "A14",
+    "A34"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C109",
+   "atoms": [
+    "A07",
+    "A19",
+    "A40"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C110",
+   "atoms": [
+    "A20",
+    "A26",
+    "A30"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C111",
+   "atoms": [
+    "A04",
+    "A22",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C112",
+   "atoms": [
+    "A17",
+    "A24",
+    "A27"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C113",
+   "atoms": [
+    "A24",
+    "A29",
+    "A33"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C114",
+   "atoms": [
+    "A05",
+    "A37",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C115",
+   "atoms": [
+    "A15",
+    "A38",
+    "A41"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C116",
+   "atoms": [
+    "A11",
+    "A20",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C117",
+   "atoms": [
+    "A01",
+    "A16",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C118",
+   "atoms": [
+    "A08",
+    "A27",
+    "A30"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C119",
+   "atoms": [
+    "A07",
+    "A10",
+    "A21"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C120",
+   "atoms": [
+    "A06",
+    "A18",
+    "A19"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C121",
+   "atoms": [
+    "A09",
+    "A13",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C122",
+   "atoms": [
+    "A02",
+    "A17",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C123",
+   "atoms": [
+    "A14",
+    "A44",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C124",
+   "atoms": [
+    "A12",
+    "A43",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C125",
+   "atoms": [
+    "A03",
+    "A22",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C126",
+   "atoms": [
+    "A31",
+    "A35",
+    "A39"
+   ],
+   "themes": [
+    "courage",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C127",
+   "atoms": [
+    "A26",
+    "A28",
+    "A36"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C128",
+   "atoms": [
+    "A04",
+    "A23",
+    "A25"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C129",
+   "atoms": [
+    "A23",
+    "A25",
+    "A29"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C130",
+   "atoms": [
+    "A13",
+    "A41",
+    "A43"
+   ],
+   "themes": [
+    "others",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C131",
+   "atoms": [
+    "A11",
+    "A16",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C132",
+   "atoms": [
+    "A18",
+    "A33",
+    "A38"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C133",
+   "atoms": [
+    "A15",
+    "A19",
+    "A36"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C134",
+   "atoms": [
+    "A01",
+    "A08",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C135",
+   "atoms": [
+    "A05",
+    "A34",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C136",
+   "atoms": [
+    "A02",
+    "A14",
+    "A27"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C137",
+   "atoms": [
+    "A07",
+    "A21",
+    "A37"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C138",
+   "atoms": [
+    "A24",
+    "A31",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C139",
+   "atoms": [
+    "A12",
+    "A32",
+    "A40"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C140",
+   "atoms": [
+    "A17",
+    "A26",
+    "A39"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C141",
+   "atoms": [
+    "A03",
+    "A20",
+    "A22"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C142",
+   "atoms": [
+    "A10",
+    "A28",
+    "A44"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C143",
+   "atoms": [
+    "A04",
+    "A42",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C144",
+   "atoms": [
+    "A06",
+    "A09",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C145",
+   "atoms": [
+    "A05",
+    "A08",
+    "A25"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C146",
+   "atoms": [
+    "A29",
+    "A40",
+    "A45"
+   ],
+   "themes": [
+    "purpose",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C147",
+   "atoms": [
+    "A11",
+    "A30",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C148",
+   "atoms": [
+    "A01",
+    "A20",
+    "A44"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C149",
+   "atoms": [
+    "A16",
+    "A19",
+    "A39"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C150",
+   "atoms": [
+    "A27",
+    "A33",
+    "A47"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C151",
+   "atoms": [
+    "A18",
+    "A21",
+    "A34"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C152",
+   "atoms": [
+    "A07",
+    "A15",
+    "A43"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C153",
+   "atoms": [
+    "A09",
+    "A13",
+    "A35"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C154",
+   "atoms": [
+    "A02",
+    "A12",
+    "A28"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C155",
+   "atoms": [
+    "A24",
+    "A26",
+    "A32"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C156",
+   "atoms": [
+    "A06",
+    "A38",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C157",
+   "atoms": [
+    "A14",
+    "A31",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C158",
+   "atoms": [
+    "A04",
+    "A17",
+    "A37"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C159",
+   "atoms": [
+    "A03",
+    "A22",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C160",
+   "atoms": [
+    "A10",
+    "A23",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C161",
+   "atoms": [
+    "A05",
+    "A29",
+    "A31"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C162",
+   "atoms": [
+    "A11",
+    "A20",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C163",
+   "atoms": [
+    "A08",
+    "A41",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C164",
+   "atoms": [
+    "A04",
+    "A36",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C165",
+   "atoms": [
+    "A16",
+    "A32",
+    "A48"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C166",
+   "atoms": [
+    "A24",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C167",
+   "atoms": [
+    "A12",
+    "A18",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C168",
+   "atoms": [
+    "A02",
+    "A33",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C169",
+   "atoms": [
+    "A10",
+    "A17",
+    "A27"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C170",
+   "atoms": [
+    "A03",
+    "A09",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C171",
+   "atoms": [
+    "A14",
+    "A42",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C172",
+   "atoms": [
+    "A01",
+    "A15",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C173",
+   "atoms": [
+    "A21",
+    "A23",
+    "A25"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C174",
+   "atoms": [
+    "A06",
+    "A07",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C175",
+   "atoms": [
+    "A19",
+    "A22",
+    "A35"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C176",
+   "atoms": [
+    "A13",
+    "A28",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C177",
+   "atoms": [
+    "A20",
+    "A29",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C178",
+   "atoms": [
+    "A06",
+    "A11",
+    "A40"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C179",
+   "atoms": [
+    "A25",
+    "A34",
+    "A45"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C180",
+   "atoms": [
+    "A08",
+    "A17",
+    "A19"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C181",
+   "atoms": [
+    "A02",
+    "A28",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C182",
+   "atoms": [
+    "A07",
+    "A10",
+    "A37"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C183",
+   "atoms": [
+    "A21",
+    "A35",
+    "A38"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C184",
+   "atoms": [
+    "A22",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C185",
+   "atoms": [
+    "A03",
+    "A15",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C186",
+   "atoms": [
+    "A01",
+    "A09",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C187",
+   "atoms": [
+    "A12",
+    "A16",
+    "A24"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C188",
+   "atoms": [
+    "A05",
+    "A14",
+    "A23"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C189",
+   "atoms": [
+    "A04",
+    "A27",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C190",
+   "atoms": [
+    "A13",
+    "A18",
+    "A32"
+   ],
+   "themes": [
+    "others",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C191",
+   "atoms": [
+    "A31",
+    "A36",
+    "A48"
+   ],
+   "themes": [
+    "courage",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C192",
+   "atoms": [
+    "A01",
+    "A44",
+    "A46"
+   ],
+   "themes": [
+    "self",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C193",
+   "atoms": [
+    "A32",
+    "A45",
+    "A47"
+   ],
+   "themes": [
+    "courage",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C194",
+   "atoms": [
+    "A20",
+    "A29",
+    "A31"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C195",
+   "atoms": [
+    "A06",
+    "A08",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C196",
+   "atoms": [
+    "A11",
+    "A13",
+    "A24"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C197",
+   "atoms": [
+    "A14",
+    "A19",
+    "A43"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C198",
+   "atoms": [
+    "A21",
+    "A25",
+    "A34"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C199",
+   "atoms": [
+    "A02",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C200",
+   "atoms": [
+    "A15",
+    "A35",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C201",
+   "atoms": [
+    "A10",
+    "A23",
+    "A27"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C202",
+   "atoms": [
+    "A12",
+    "A26",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C203",
+   "atoms": [
+    "A17",
+    "A33",
+    "A48"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C204",
+   "atoms": [
+    "A03",
+    "A05",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C205",
+   "atoms": [
+    "A09",
+    "A22",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C206",
+   "atoms": [
+    "A04",
+    "A18",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C207",
+   "atoms": [
+    "A28",
+    "A42",
+    "A47"
+   ],
+   "themes": [
+    "purpose",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C208",
+   "atoms": [
+    "A07",
+    "A16",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C209",
+   "atoms": [
+    "A04",
+    "A29",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C210",
+   "atoms": [
+    "A11",
+    "A19",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C211",
+   "atoms": [
+    "A02",
+    "A30",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C212",
+   "atoms": [
+    "A24",
+    "A26",
+    "A33"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C213",
+   "atoms": [
+    "A10",
+    "A21",
+    "A40"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C214",
+   "atoms": [
+    "A09",
+    "A13",
+    "A20"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C215",
+   "atoms": [
+    "A12",
+    "A34",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C216",
+   "atoms": [
+    "A01",
+    "A06",
+    "A31"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C217",
+   "atoms": [
+    "A05",
+    "A07",
+    "A27"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C218",
+   "atoms": [
+    "A17",
+    "A36",
+    "A41"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C219",
+   "atoms": [
+    "A14",
+    "A22",
+    "A25"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C220",
+   "atoms": [
+    "A08",
+    "A35",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C221",
+   "atoms": [
+    "A28",
+    "A32",
+    "A46"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C222",
+   "atoms": [
+    "A16",
+    "A37",
+    "A42"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C223",
+   "atoms": [
+    "A15",
+    "A23",
+    "A39"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C224",
+   "atoms": [
+    "A03",
+    "A18",
+    "A47"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C225",
+   "atoms": [
+    "A13",
+    "A19",
+    "A34"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C226",
+   "atoms": [
+    "A14",
+    "A43",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C227",
+   "atoms": [
+    "A12",
+    "A29",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C228",
+   "atoms": [
+    "A11",
+    "A22",
+    "A33"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C229",
+   "atoms": [
+    "A07",
+    "A10",
+    "A32"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C230",
+   "atoms": [
+    "A03",
+    "A09",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C231",
+   "atoms": [
+    "A15",
+    "A39",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C232",
+   "atoms": [
+    "A08",
+    "A20",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C233",
+   "atoms": [
+    "A16",
+    "A21",
+    "A30"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C234",
+   "atoms": [
+    "A18",
+    "A24",
+    "A37"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C235",
+   "atoms": [
+    "A05",
+    "A27",
+    "A28"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C236",
+   "atoms": [
+    "A04",
+    "A41",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C237",
+   "atoms": [
+    "A17",
+    "A25",
+    "A42"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C238",
+   "atoms": [
+    "A01",
+    "A26",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C239",
+   "atoms": [
+    "A02",
+    "A36",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C240",
+   "atoms": [
+    "A06",
+    "A23",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C241",
+   "atoms": [
+    "A19",
+    "A29",
+    "A48"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C242",
+   "atoms": [
+    "A02",
+    "A37",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C243",
+   "atoms": [
+    "A13",
+    "A24",
+    "A45"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C244",
+   "atoms": [
+    "A10",
+    "A15",
+    "A38"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C245",
+   "atoms": [
+    "A04",
+    "A11",
+    "A25"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C246",
+   "atoms": [
+    "A08",
+    "A12",
+    "A27"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C247",
+   "atoms": [
+    "A01",
+    "A09",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C248",
+   "atoms": [
+    "A06",
+    "A20",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C249",
+   "atoms": [
+    "A05",
+    "A14",
+    "A28"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C250",
+   "atoms": [
+    "A16",
+    "A34",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C251",
+   "atoms": [
+    "A17",
+    "A21",
+    "A30"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C252",
+   "atoms": [
+    "A22",
+    "A33",
+    "A40"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C253",
+   "atoms": [
+    "A18",
+    "A26",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C254",
+   "atoms": [
+    "A07",
+    "A31",
+    "A35"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C255",
+   "atoms": [
+    "A23",
+    "A32",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C256",
+   "atoms": [
+    "A03",
+    "A33",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C257",
+   "atoms": [
+    "A11",
+    "A35",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C258",
+   "atoms": [
+    "A05",
+    "A13",
+    "A19"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C259",
+   "atoms": [
+    "A26",
+    "A29",
+    "A47"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C260",
+   "atoms": [
+    "A15",
+    "A38",
+    "A43"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C261",
+   "atoms": [
+    "A21",
+    "A37",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C262",
+   "atoms": [
+    "A08",
+    "A12",
+    "A40"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C263",
+   "atoms": [
+    "A02",
+    "A07",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C264",
+   "atoms": [
+    "A18",
+    "A25",
+    "A30"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C265",
+   "atoms": [
+    "A14",
+    "A27",
+    "A39"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C266",
+   "atoms": [
+    "A01",
+    "A16",
+    "A20"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C267",
+   "atoms": [
+    "A03",
+    "A06",
+    "A31"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C268",
+   "atoms": [
+    "A24",
+    "A42",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C269",
+   "atoms": [
+    "A17",
+    "A23",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C270",
+   "atoms": [
+    "A10",
+    "A32",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C271",
+   "atoms": [
+    "A22",
+    "A28",
+    "A34"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C272",
+   "atoms": [
+    "A04",
+    "A09",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C273",
+   "atoms": [
+    "A03",
+    "A14",
+    "A19"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C274",
+   "atoms": [
+    "A29",
+    "A33",
+    "A43"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C275",
+   "atoms": [
+    "A08",
+    "A11",
+    "A16"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C276",
+   "atoms": [
+    "A15",
+    "A40",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C277",
+   "atoms": [
+    "A20",
+    "A34",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C278",
+   "atoms": [
+    "A13",
+    "A21",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C279",
+   "atoms": [
+    "A02",
+    "A31",
+    "A44"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C280",
+   "atoms": [
+    "A07",
+    "A26",
+    "A37"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C281",
+   "atoms": [
+    "A01",
+    "A30",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C282",
+   "atoms": [
+    "A10",
+    "A25",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C283",
+   "atoms": [
+    "A24",
+    "A27",
+    "A38"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C284",
+   "atoms": [
+    "A05",
+    "A12",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C285",
+   "atoms": [
+    "A28",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C286",
+   "atoms": [
+    "A17",
+    "A22",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C287",
+   "atoms": [
+    "A09",
+    "A23",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C288",
+   "atoms": [
+    "A06",
+    "A18",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C289",
+   "atoms": [
+    "A04",
+    "A10",
+    "A29"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C290",
+   "atoms": [
+    "A31",
+    "A42",
+    "A43"
+   ],
+   "themes": [
+    "courage",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C291",
+   "atoms": [
+    "A11",
+    "A27",
+    "A33"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C292",
+   "atoms": [
+    "A32",
+    "A38",
+    "A40"
+   ],
+   "themes": [
+    "courage",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C293",
+   "atoms": [
+    "A12",
+    "A19",
+    "A28"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C294",
+   "atoms": [
+    "A05",
+    "A08",
+    "A47"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C295",
+   "atoms": [
+    "A01",
+    "A13",
+    "A20"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C296",
+   "atoms": [
+    "A24",
+    "A26",
+    "A36"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C297",
+   "atoms": [
+    "A06",
+    "A16",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C298",
+   "atoms": [
+    "A07",
+    "A14",
+    "A30"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C299",
+   "atoms": [
+    "A02",
+    "A09",
+    "A17"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C300",
+   "atoms": [
+    "A22",
+    "A39",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C301",
+   "atoms": [
+    "A18",
+    "A21",
+    "A25"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C302",
+   "atoms": [
+    "A03",
+    "A34",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C303",
+   "atoms": [
+    "A04",
+    "A15",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C304",
+   "atoms": [
+    "A23",
+    "A41",
+    "A46"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C305",
+   "atoms": [
+    "A03",
+    "A29",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C306",
+   "atoms": [
+    "A11",
+    "A16",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C307",
+   "atoms": [
+    "A12",
+    "A13",
+    "A21"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C308",
+   "atoms": [
+    "A05",
+    "A15",
+    "A19"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C309",
+   "atoms": [
+    "A33",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "courage",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C310",
+   "atoms": [
+    "A08",
+    "A24",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C311",
+   "atoms": [
+    "A01",
+    "A20",
+    "A31"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C312",
+   "atoms": [
+    "A14",
+    "A38",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C313",
+   "atoms": [
+    "A06",
+    "A23",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C314",
+   "atoms": [
+    "A17",
+    "A30",
+    "A36"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C315",
+   "atoms": [
+    "A18",
+    "A25",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C316",
+   "atoms": [
+    "A02",
+    "A04",
+    "A10"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "mind"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C317",
+   "atoms": [
+    "A27",
+    "A44",
+    "A46"
+   ],
+   "themes": [
+    "loss",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C318",
+   "atoms": [
+    "A09",
+    "A28",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C319",
+   "atoms": [
+    "A26",
+    "A35",
+    "A41"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C320",
+   "atoms": [
+    "A07",
+    "A22",
+    "A37"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C321",
+   "atoms": [
+    "A17",
+    "A29",
+    "A31"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C322",
+   "atoms": [
+    "A02",
+    "A33",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C323",
+   "atoms": [
+    "A12",
+    "A21",
+    "A25"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C324",
+   "atoms": [
+    "A10",
+    "A19",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C325",
+   "atoms": [
+    "A03",
+    "A11",
+    "A47"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C326",
+   "atoms": [
+    "A01",
+    "A06",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C327",
+   "atoms": [
+    "A28",
+    "A34",
+    "A37"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C328",
+   "atoms": [
+    "A30",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C329",
+   "atoms": [
+    "A04",
+    "A16",
+    "A26"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C330",
+   "atoms": [
+    "A07",
+    "A13",
+    "A27"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C331",
+   "atoms": [
+    "A14",
+    "A23",
+    "A44"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C332",
+   "atoms": [
+    "A22",
+    "A32",
+    "A36"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C333",
+   "atoms": [
+    "A08",
+    "A20",
+    "A43"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C334",
+   "atoms": [
+    "A05",
+    "A15",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C335",
+   "atoms": [
+    "A24",
+    "A35",
+    "A46"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C336",
+   "atoms": [
+    "A09",
+    "A18",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C337",
+   "atoms": [
+    "A11",
+    "A28",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C338",
+   "atoms": [
+    "A06",
+    "A29",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C339",
+   "atoms": [
+    "A15",
+    "A23",
+    "A33"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C340",
+   "atoms": [
+    "A04",
+    "A19",
+    "A34"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C341",
+   "atoms": [
+    "A05",
+    "A40",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C342",
+   "atoms": [
+    "A21",
+    "A24",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C343",
+   "atoms": [
+    "A02",
+    "A13",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C344",
+   "atoms": [
+    "A01",
+    "A20",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C345",
+   "atoms": [
+    "A10",
+    "A14",
+    "A18"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C346",
+   "atoms": [
+    "A17",
+    "A38",
+    "A44"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C347",
+   "atoms": [
+    "A27",
+    "A30",
+    "A36"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C348",
+   "atoms": [
+    "A08",
+    "A37",
+    "A41"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C349",
+   "atoms": [
+    "A07",
+    "A39",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C350",
+   "atoms": [
+    "A22",
+    "A43",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C351",
+   "atoms": [
+    "A12",
+    "A16",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C352",
+   "atoms": [
+    "A03",
+    "A09",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C353",
+   "atoms": [
+    "A29",
+    "A31",
+    "A45"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C354",
+   "atoms": [
+    "A06",
+    "A27",
+    "A33"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C355",
+   "atoms": [
+    "A05",
+    "A11",
+    "A21"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C356",
+   "atoms": [
+    "A19",
+    "A23",
+    "A38"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C357",
+   "atoms": [
+    "A02",
+    "A13",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C358",
+   "atoms": [
+    "A12",
+    "A18",
+    "A40"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C359",
+   "atoms": [
+    "A01",
+    "A14",
+    "A28"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C360",
+   "atoms": [
+    "A03",
+    "A35",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C361",
+   "atoms": [
+    "A10",
+    "A20",
+    "A32"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C362",
+   "atoms": [
+    "A16",
+    "A34",
+    "A37"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C363",
+   "atoms": [
+    "A17",
+    "A39",
+    "A44"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C364",
+   "atoms": [
+    "A22",
+    "A30",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C365",
+   "atoms": [
+    "A04",
+    "A26",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C366",
+   "atoms": [
+    "A24",
+    "A25",
+    "A42"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C367",
+   "atoms": [
+    "A07",
+    "A36",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C368",
+   "atoms": [
+    "A09",
+    "A15",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C369",
+   "atoms": [
+    "A08",
+    "A25",
+    "A29"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C370",
+   "atoms": [
+    "A01",
+    "A11",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C371",
+   "atoms": [
+    "A19",
+    "A27",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C372",
+   "atoms": [
+    "A16",
+    "A21",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C373",
+   "atoms": [
+    "A12",
+    "A22",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C374",
+   "atoms": [
+    "A05",
+    "A26",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C375",
+   "atoms": [
+    "A20",
+    "A30",
+    "A34"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C376",
+   "atoms": [
+    "A02",
+    "A13",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C377",
+   "atoms": [
+    "A24",
+    "A35",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C378",
+   "atoms": [
+    "A07",
+    "A23",
+    "A38"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C379",
+   "atoms": [
+    "A08",
+    "A17",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C380",
+   "atoms": [
+    "A10",
+    "A41",
+    "A44"
+   ],
+   "themes": [
+    "mind",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C381",
+   "atoms": [
+    "A15",
+    "A36",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C382",
+   "atoms": [
+    "A06",
+    "A39",
+    "A40"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C383",
+   "atoms": [
+    "A03",
+    "A14",
+    "A18"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C384",
+   "atoms": [
+    "A04",
+    "A09",
+    "A28"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C385",
+   "atoms": [
+    "A01",
+    "A33",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C386",
+   "atoms": [
+    "A11",
+    "A20",
+    "A34"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C387",
+   "atoms": [
+    "A15",
+    "A45",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C388",
+   "atoms": [
+    "A05",
+    "A21",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C389",
+   "atoms": [
+    "A02",
+    "A19",
+    "A28"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C390",
+   "atoms": [
+    "A10",
+    "A29",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C391",
+   "atoms": [
+    "A03",
+    "A04",
+    "A13"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C392",
+   "atoms": [
+    "A14",
+    "A23",
+    "A31"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C393",
+   "atoms": [
+    "A06",
+    "A07",
+    "A32"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C394",
+   "atoms": [
+    "A27",
+    "A37",
+    "A48"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C395",
+   "atoms": [
+    "A26",
+    "A30",
+    "A35"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C396",
+   "atoms": [
+    "A09",
+    "A25",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C397",
+   "atoms": [
+    "A08",
+    "A12",
+    "A43"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C398",
+   "atoms": [
+    "A22",
+    "A36",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C399",
+   "atoms": [
+    "A17",
+    "A24",
+    "A42"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C400",
+   "atoms": [
+    "A05",
+    "A16",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C401",
+   "atoms": [
+    "A01",
+    "A18",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C402",
+   "atoms": [
+    "A07",
+    "A11",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C403",
+   "atoms": [
+    "A19",
+    "A24",
+    "A31"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C404",
+   "atoms": [
+    "A10",
+    "A16",
+    "A38"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C405",
+   "atoms": [
+    "A27",
+    "A32",
+    "A45"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C406",
+   "atoms": [
+    "A34",
+    "A39",
+    "A43"
+   ],
+   "themes": [
+    "failure",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C407",
+   "atoms": [
+    "A03",
+    "A20",
+    "A23"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C408",
+   "atoms": [
+    "A28",
+    "A36",
+    "A37"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C409",
+   "atoms": [
+    "A04",
+    "A29",
+    "A47"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C410",
+   "atoms": [
+    "A02",
+    "A14",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C411",
+   "atoms": [
+    "A08",
+    "A13",
+    "A18"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C412",
+   "atoms": [
+    "A21",
+    "A22",
+    "A40"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C413",
+   "atoms": [
+    "A06",
+    "A17",
+    "A30"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C414",
+   "atoms": [
+    "A09",
+    "A12",
+    "A25"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C415",
+   "atoms": [
+    "A15",
+    "A44",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C416",
+   "atoms": [
+    "A26",
+    "A35",
+    "A48"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C417",
+   "atoms": [
+    "A03",
+    "A33",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C418",
+   "atoms": [
+    "A10",
+    "A19",
+    "A28"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C419",
+   "atoms": [
+    "A11",
+    "A21",
+    "A26"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C420",
+   "atoms": [
+    "A01",
+    "A20",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C421",
+   "atoms": [
+    "A05",
+    "A07",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C422",
+   "atoms": [
+    "A15",
+    "A30",
+    "A34"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C423",
+   "atoms": [
+    "A04",
+    "A08",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C424",
+   "atoms": [
+    "A29",
+    "A32",
+    "A36"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C425",
+   "atoms": [
+    "A16",
+    "A31",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C426",
+   "atoms": [
+    "A22",
+    "A41",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C427",
+   "atoms": [
+    "A06",
+    "A23",
+    "A27"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C428",
+   "atoms": [
+    "A02",
+    "A40",
+    "A44"
+   ],
+   "themes": [
+    "self",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C429",
+   "atoms": [
+    "A12",
+    "A13",
+    "A18"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C430",
+   "atoms": [
+    "A17",
+    "A39",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C431",
+   "atoms": [
+    "A35",
+    "A37",
+    "A43"
+   ],
+   "themes": [
+    "failure",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C432",
+   "atoms": [
+    "A09",
+    "A14",
+    "A24"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C433",
+   "atoms": [
+    "A23",
+    "A29",
+    "A33"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C434",
+   "atoms": [
+    "A11",
+    "A30",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C435",
+   "atoms": [
+    "A01",
+    "A19",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C436",
+   "atoms": [
+    "A04",
+    "A09",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C437",
+   "atoms": [
+    "A05",
+    "A17",
+    "A34"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C438",
+   "atoms": [
+    "A12",
+    "A13",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C439",
+   "atoms": [
+    "A20",
+    "A26",
+    "A32"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C440",
+   "atoms": [
+    "A07",
+    "A14",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C441",
+   "atoms": [
+    "A03",
+    "A27",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C442",
+   "atoms": [
+    "A21",
+    "A25",
+    "A38"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C443",
+   "atoms": [
+    "A02",
+    "A16",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C444",
+   "atoms": [
+    "A10",
+    "A35",
+    "A41"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C445",
+   "atoms": [
+    "A08",
+    "A24",
+    "A28"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C446",
+   "atoms": [
+    "A06",
+    "A22",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C447",
+   "atoms": [
+    "A15",
+    "A36",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C448",
+   "atoms": [
+    "A18",
+    "A31",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C449",
+   "atoms": [
+    "A11",
+    "A26",
+    "A33"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C450",
+   "atoms": [
+    "A01",
+    "A21",
+    "A47"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C451",
+   "atoms": [
+    "A03",
+    "A19",
+    "A29"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C452",
+   "atoms": [
+    "A10",
+    "A34",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C453",
+   "atoms": [
+    "A14",
+    "A42",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C454",
+   "atoms": [
+    "A09",
+    "A12",
+    "A28"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C455",
+   "atoms": [
+    "A08",
+    "A23",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C456",
+   "atoms": [
+    "A15",
+    "A20",
+    "A31"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C457",
+   "atoms": [
+    "A05",
+    "A17",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C458",
+   "atoms": [
+    "A04",
+    "A13",
+    "A18"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C459",
+   "atoms": [
+    "A02",
+    "A35",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C460",
+   "atoms": [
+    "A22",
+    "A30",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C461",
+   "atoms": [
+    "A07",
+    "A16",
+    "A41"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C462",
+   "atoms": [
+    "A27",
+    "A32",
+    "A40"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C463",
+   "atoms": [
+    "A25",
+    "A38",
+    "A43"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C464",
+   "atoms": [
+    "A06",
+    "A24",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C465",
+   "atoms": [
+    "A05",
+    "A33",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C466",
+   "atoms": [
+    "A11",
+    "A19",
+    "A24"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C467",
+   "atoms": [
+    "A01",
+    "A10",
+    "A17"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C468",
+   "atoms": [
+    "A26",
+    "A29",
+    "A39"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C469",
+   "atoms": [
+    "A34",
+    "A41",
+    "A45"
+   ],
+   "themes": [
+    "failure",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C470",
+   "atoms": [
+    "A30",
+    "A31",
+    "A42"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C471",
+   "atoms": [
+    "A03",
+    "A12",
+    "A20"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C472",
+   "atoms": [
+    "A04",
+    "A09",
+    "A13"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C473",
+   "atoms": [
+    "A08",
+    "A32",
+    "A48"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C474",
+   "atoms": [
+    "A14",
+    "A21",
+    "A35"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C475",
+   "atoms": [
+    "A07",
+    "A38",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C476",
+   "atoms": [
+    "A18",
+    "A27",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C477",
+   "atoms": [
+    "A15",
+    "A22",
+    "A37"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C478",
+   "atoms": [
+    "A02",
+    "A06",
+    "A16"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C479",
+   "atoms": [
+    "A28",
+    "A36",
+    "A44"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C480",
+   "atoms": [
+    "A23",
+    "A25",
+    "A40"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C481",
+   "atoms": [
+    "A01",
+    "A10",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C482",
+   "atoms": [
+    "A11",
+    "A37",
+    "A47"
+   ],
+   "themes": [
+    "mind",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C483",
+   "atoms": [
+    "A19",
+    "A44",
+    "A48"
+   ],
+   "themes": [
+    "rules",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C484",
+   "atoms": [
+    "A05",
+    "A28",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C485",
+   "atoms": [
+    "A26",
+    "A29",
+    "A40"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C486",
+   "atoms": [
+    "A14",
+    "A31",
+    "A43"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C487",
+   "atoms": [
+    "A09",
+    "A41",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C488",
+   "atoms": [
+    "A06",
+    "A39",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C489",
+   "atoms": [
+    "A12",
+    "A20",
+    "A35"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C490",
+   "atoms": [
+    "A07",
+    "A13",
+    "A22"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C491",
+   "atoms": [
+    "A17",
+    "A30",
+    "A38"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C492",
+   "atoms": [
+    "A21",
+    "A23",
+    "A32"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C493",
+   "atoms": [
+    "A02",
+    "A27",
+    "A46"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C494",
+   "atoms": [
+    "A04",
+    "A08",
+    "A16"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C495",
+   "atoms": [
+    "A15",
+    "A24",
+    "A25"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C496",
+   "atoms": [
+    "A03",
+    "A18",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C497",
+   "atoms": [
+    "A01",
+    "A13",
+    "A29"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C498",
+   "atoms": [
+    "A33",
+    "A37",
+    "A45"
+   ],
+   "themes": [
+    "courage",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C499",
+   "atoms": [
+    "A10",
+    "A14",
+    "A34"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C500",
+   "atoms": [
+    "A19",
+    "A36",
+    "A40"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C501",
+   "atoms": [
+    "A12",
+    "A21",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C502",
+   "atoms": [
+    "A08",
+    "A11",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C503",
+   "atoms": [
+    "A24",
+    "A31",
+    "A38"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C504",
+   "atoms": [
+    "A05",
+    "A25",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C505",
+   "atoms": [
+    "A03",
+    "A09",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C506",
+   "atoms": [
+    "A04",
+    "A32",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C507",
+   "atoms": [
+    "A39",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "time",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C508",
+   "atoms": [
+    "A02",
+    "A23",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C509",
+   "atoms": [
+    "A06",
+    "A16",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C510",
+   "atoms": [
+    "A15",
+    "A28",
+    "A41"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C511",
+   "atoms": [
+    "A18",
+    "A20",
+    "A22"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C512",
+   "atoms": [
+    "A07",
+    "A17",
+    "A27"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C513",
+   "atoms": [
+    "A01",
+    "A37",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C514",
+   "atoms": [
+    "A33",
+    "A44",
+    "A46"
+   ],
+   "themes": [
+    "courage",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C515",
+   "atoms": [
+    "A10",
+    "A32",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C516",
+   "atoms": [
+    "A13",
+    "A26",
+    "A28"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C517",
+   "atoms": [
+    "A06",
+    "A20",
+    "A29"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C518",
+   "atoms": [
+    "A19",
+    "A24",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C519",
+   "atoms": [
+    "A27",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C520",
+   "atoms": [
+    "A02",
+    "A05",
+    "A21"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C521",
+   "atoms": [
+    "A07",
+    "A15",
+    "A31"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C522",
+   "atoms": [
+    "A11",
+    "A14",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C523",
+   "atoms": [
+    "A08",
+    "A18",
+    "A41"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C524",
+   "atoms": [
+    "A03",
+    "A12",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C525",
+   "atoms": [
+    "A04",
+    "A17",
+    "A25"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C526",
+   "atoms": [
+    "A16",
+    "A36",
+    "A40"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C527",
+   "atoms": [
+    "A23",
+    "A35",
+    "A42"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C528",
+   "atoms": [
+    "A09",
+    "A22",
+    "A38"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C529",
+   "atoms": [
+    "A01",
+    "A06",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C530",
+   "atoms": [
+    "A05",
+    "A18",
+    "A33"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C531",
+   "atoms": [
+    "A11",
+    "A22",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C532",
+   "atoms": [
+    "A10",
+    "A17",
+    "A29"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C533",
+   "atoms": [
+    "A19",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C534",
+   "atoms": [
+    "A03",
+    "A24",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C535",
+   "atoms": [
+    "A07",
+    "A16",
+    "A31"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C536",
+   "atoms": [
+    "A21",
+    "A26",
+    "A48"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C537",
+   "atoms": [
+    "A04",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C538",
+   "atoms": [
+    "A12",
+    "A23",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C539",
+   "atoms": [
+    "A20",
+    "A32",
+    "A46"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C540",
+   "atoms": [
+    "A35",
+    "A44",
+    "A47"
+   ],
+   "themes": [
+    "failure",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C541",
+   "atoms": [
+    "A15",
+    "A36",
+    "A41"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C542",
+   "atoms": [
+    "A09",
+    "A13",
+    "A27"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C543",
+   "atoms": [
+    "A08",
+    "A25",
+    "A28"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C544",
+   "atoms": [
+    "A02",
+    "A14",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C545",
+   "atoms": [
+    "A01",
+    "A39",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C546",
+   "atoms": [
+    "A27",
+    "A31",
+    "A37"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C547",
+   "atoms": [
+    "A13",
+    "A17",
+    "A19"
+   ],
+   "themes": [
+    "others",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C548",
+   "atoms": [
+    "A08",
+    "A10",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C549",
+   "atoms": [
+    "A11",
+    "A28",
+    "A40"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C550",
+   "atoms": [
+    "A03",
+    "A25",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C551",
+   "atoms": [
+    "A18",
+    "A29",
+    "A41"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C552",
+   "atoms": [
+    "A24",
+    "A30",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C553",
+   "atoms": [
+    "A06",
+    "A22",
+    "A26"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C554",
+   "atoms": [
+    "A20",
+    "A32",
+    "A38"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C555",
+   "atoms": [
+    "A16",
+    "A34",
+    "A43"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C556",
+   "atoms": [
+    "A02",
+    "A21",
+    "A36"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C557",
+   "atoms": [
+    "A05",
+    "A35",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C558",
+   "atoms": [
+    "A04",
+    "A12",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C559",
+   "atoms": [
+    "A07",
+    "A15",
+    "A48"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C560",
+   "atoms": [
+    "A09",
+    "A14",
+    "A23"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C561",
+   "atoms": [
+    "A01",
+    "A07",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C562",
+   "atoms": [
+    "A08",
+    "A41",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C563",
+   "atoms": [
+    "A19",
+    "A40",
+    "A44"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C564",
+   "atoms": [
+    "A09",
+    "A10",
+    "A43"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C565",
+   "atoms": [
+    "A29",
+    "A31",
+    "A47"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C566",
+   "atoms": [
+    "A11",
+    "A16",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C567",
+   "atoms": [
+    "A33",
+    "A38",
+    "A48"
+   ],
+   "themes": [
+    "courage",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C568",
+   "atoms": [
+    "A24",
+    "A27",
+    "A42"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C569",
+   "atoms": [
+    "A05",
+    "A28",
+    "A37"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C570",
+   "atoms": [
+    "A03",
+    "A14",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C571",
+   "atoms": [
+    "A17",
+    "A20",
+    "A39"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C572",
+   "atoms": [
+    "A12",
+    "A21",
+    "A26"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C573",
+   "atoms": [
+    "A18",
+    "A22",
+    "A34"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C574",
+   "atoms": [
+    "A02",
+    "A15",
+    "A23"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C575",
+   "atoms": [
+    "A13",
+    "A25",
+    "A35"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C576",
+   "atoms": [
+    "A04",
+    "A30",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C577",
+   "atoms": [
+    "A01",
+    "A06",
+    "A20"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C578",
+   "atoms": [
+    "A29",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C579",
+   "atoms": [
+    "A16",
+    "A26",
+    "A45"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C580",
+   "atoms": [
+    "A02",
+    "A19",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C581",
+   "atoms": [
+    "A09",
+    "A10",
+    "A21"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C582",
+   "atoms": [
+    "A12",
+    "A27",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C583",
+   "atoms": [
+    "A13",
+    "A33",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C584",
+   "atoms": [
+    "A05",
+    "A08",
+    "A22"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C585",
+   "atoms": [
+    "A11",
+    "A24",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C586",
+   "atoms": [
+    "A04",
+    "A25",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C587",
+   "atoms": [
+    "A03",
+    "A14",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C588",
+   "atoms": [
+    "A15",
+    "A38",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C589",
+   "atoms": [
+    "A37",
+    "A40",
+    "A44"
+   ],
+   "themes": [
+    "time",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C590",
+   "atoms": [
+    "A06",
+    "A23",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C591",
+   "atoms": [
+    "A07",
+    "A17",
+    "A35"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C592",
+   "atoms": [
+    "A18",
+    "A28",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C593",
+   "atoms": [
+    "A01",
+    "A07",
+    "A20"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C594",
+   "atoms": [
+    "A10",
+    "A40",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C595",
+   "atoms": [
+    "A05",
+    "A29",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C596",
+   "atoms": [
+    "A22",
+    "A33",
+    "A41"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C597",
+   "atoms": [
+    "A11",
+    "A19",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C598",
+   "atoms": [
+    "A06",
+    "A08",
+    "A26"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C599",
+   "atoms": [
+    "A18",
+    "A21",
+    "A43"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C600",
+   "atoms": [
+    "A04",
+    "A16",
+    "A37"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C601",
+   "atoms": [
+    "A03",
+    "A25",
+    "A28"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C602",
+   "atoms": [
+    "A14",
+    "A38",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C603",
+   "atoms": [
+    "A17",
+    "A34",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C604",
+   "atoms": [
+    "A02",
+    "A13",
+    "A24"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C605",
+   "atoms": [
+    "A30",
+    "A32",
+    "A35"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C606",
+   "atoms": [
+    "A15",
+    "A23",
+    "A27"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C607",
+   "atoms": [
+    "A09",
+    "A12",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C608",
+   "atoms": [
+    "A36",
+    "A42",
+    "A46"
+   ],
+   "themes": [
+    "failure",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C609",
+   "atoms": [
+    "A01",
+    "A28",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C610",
+   "atoms": [
+    "A10",
+    "A13",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C611",
+   "atoms": [
+    "A04",
+    "A27",
+    "A29"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C612",
+   "atoms": [
+    "A11",
+    "A36",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C613",
+   "atoms": [
+    "A05",
+    "A19",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C614",
+   "atoms": [
+    "A18",
+    "A33",
+    "A45"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C615",
+   "atoms": [
+    "A16",
+    "A35",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C616",
+   "atoms": [
+    "A06",
+    "A08",
+    "A20"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C617",
+   "atoms": [
+    "A02",
+    "A41",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C618",
+   "atoms": [
+    "A07",
+    "A21",
+    "A26"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C619",
+   "atoms": [
+    "A12",
+    "A14",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C620",
+   "atoms": [
+    "A03",
+    "A25",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C621",
+   "atoms": [
+    "A09",
+    "A23",
+    "A34"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C622",
+   "atoms": [
+    "A17",
+    "A24",
+    "A30"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C623",
+   "atoms": [
+    "A38",
+    "A42",
+    "A46"
+   ],
+   "themes": [
+    "time",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C624",
+   "atoms": [
+    "A15",
+    "A22",
+    "A40"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C625",
+   "atoms": [
+    "A01",
+    "A10",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C626",
+   "atoms": [
+    "A04",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C627",
+   "atoms": [
+    "A18",
+    "A29",
+    "A39"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C628",
+   "atoms": [
+    "A16",
+    "A19",
+    "A40"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C629",
+   "atoms": [
+    "A06",
+    "A08",
+    "A33"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C630",
+   "atoms": [
+    "A02",
+    "A11",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C631",
+   "atoms": [
+    "A05",
+    "A21",
+    "A31"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C632",
+   "atoms": [
+    "A17",
+    "A26",
+    "A36"
+   ],
+   "themes": [
+    "truth",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C633",
+   "atoms": [
+    "A27",
+    "A28",
+    "A43"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C634",
+   "atoms": [
+    "A09",
+    "A12",
+    "A34"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C635",
+   "atoms": [
+    "A07",
+    "A20",
+    "A24"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C636",
+   "atoms": [
+    "A03",
+    "A13",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C637",
+   "atoms": [
+    "A14",
+    "A23",
+    "A37"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C638",
+   "atoms": [
+    "A22",
+    "A35",
+    "A46"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C639",
+   "atoms": [
+    "A25",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "loss",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C640",
+   "atoms": [
+    "A15",
+    "A32",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C641",
+   "atoms": [
+    "A01",
+    "A20",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C642",
+   "atoms": [
+    "A10",
+    "A22",
+    "A38"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C643",
+   "atoms": [
+    "A11",
+    "A18",
+    "A42"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C644",
+   "atoms": [
+    "A26",
+    "A33",
+    "A40"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C645",
+   "atoms": [
+    "A09",
+    "A19",
+    "A28"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C646",
+   "atoms": [
+    "A08",
+    "A39",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C647",
+   "atoms": [
+    "A29",
+    "A36",
+    "A43"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C648",
+   "atoms": [
+    "A02",
+    "A21",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C649",
+   "atoms": [
+    "A12",
+    "A16",
+    "A23"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C650",
+   "atoms": [
+    "A05",
+    "A24",
+    "A30"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C651",
+   "atoms": [
+    "A04",
+    "A34",
+    "A47"
+   ],
+   "themes": [
+    "feelings",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C652",
+   "atoms": [
+    "A14",
+    "A31",
+    "A41"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C653",
+   "atoms": [
+    "A06",
+    "A32",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C654",
+   "atoms": [
+    "A03",
+    "A13",
+    "A27"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C655",
+   "atoms": [
+    "A15",
+    "A17",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "truth",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C656",
+   "atoms": [
+    "A07",
+    "A25",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C657",
+   "atoms": [
+    "A01",
+    "A10",
+    "A15"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C658",
+   "atoms": [
+    "A09",
+    "A24",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C659",
+   "atoms": [
+    "A28",
+    "A35",
+    "A45"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C660",
+   "atoms": [
+    "A05",
+    "A38",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C661",
+   "atoms": [
+    "A16",
+    "A19",
+    "A29"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C662",
+   "atoms": [
+    "A25",
+    "A39",
+    "A47"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C663",
+   "atoms": [
+    "A08",
+    "A22",
+    "A26"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C664",
+   "atoms": [
+    "A18",
+    "A31",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C665",
+   "atoms": [
+    "A06",
+    "A11",
+    "A37"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C666",
+   "atoms": [
+    "A02",
+    "A17",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C667",
+   "atoms": [
+    "A04",
+    "A12",
+    "A21"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C668",
+   "atoms": [
+    "A03",
+    "A13",
+    "A36"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C669",
+   "atoms": [
+    "A20",
+    "A32",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C670",
+   "atoms": [
+    "A14",
+    "A27",
+    "A34"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C671",
+   "atoms": [
+    "A07",
+    "A30",
+    "A48"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C672",
+   "atoms": [
+    "A23",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C673",
+   "atoms": [
+    "A01",
+    "A04",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C674",
+   "atoms": [
+    "A10",
+    "A29",
+    "A35"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C675",
+   "atoms": [
+    "A09",
+    "A33",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C676",
+   "atoms": [
+    "A05",
+    "A24",
+    "A26"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C677",
+   "atoms": [
+    "A23",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C678",
+   "atoms": [
+    "A25",
+    "A40",
+    "A45"
+   ],
+   "themes": [
+    "loss",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C679",
+   "atoms": [
+    "A03",
+    "A19",
+    "A22"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C680",
+   "atoms": [
+    "A02",
+    "A13",
+    "A21"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C681",
+   "atoms": [
+    "A11",
+    "A14",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C682",
+   "atoms": [
+    "A06",
+    "A08",
+    "A17"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C683",
+   "atoms": [
+    "A28",
+    "A31",
+    "A37"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C684",
+   "atoms": [
+    "A12",
+    "A16",
+    "A34"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C685",
+   "atoms": [
+    "A18",
+    "A44",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C686",
+   "atoms": [
+    "A15",
+    "A27",
+    "A30"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C687",
+   "atoms": [
+    "A20",
+    "A32",
+    "A42"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C688",
+   "atoms": [
+    "A07",
+    "A43",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C689",
+   "atoms": [
+    "A01",
+    "A11",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C690",
+   "atoms": [
+    "A09",
+    "A23",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C691",
+   "atoms": [
+    "A10",
+    "A30",
+    "A46"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C692",
+   "atoms": [
+    "A07",
+    "A19",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C693",
+   "atoms": [
+    "A02",
+    "A05",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C694",
+   "atoms": [
+    "A26",
+    "A29",
+    "A32"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C695",
+   "atoms": [
+    "A04",
+    "A18",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C696",
+   "atoms": [
+    "A20",
+    "A28",
+    "A39"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C697",
+   "atoms": [
+    "A24",
+    "A31",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C698",
+   "atoms": [
+    "A16",
+    "A36",
+    "A47"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C699",
+   "atoms": [
+    "A15",
+    "A21",
+    "A22"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C700",
+   "atoms": [
+    "A03",
+    "A34",
+    "A44"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C701",
+   "atoms": [
+    "A06",
+    "A14",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C702",
+   "atoms": [
+    "A17",
+    "A35",
+    "A41"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C703",
+   "atoms": [
+    "A08",
+    "A12",
+    "A13"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C704",
+   "atoms": [
+    "A24",
+    "A27",
+    "A40"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C705",
+   "atoms": [
+    "A01",
+    "A13",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C706",
+   "atoms": [
+    "A09",
+    "A17",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C707",
+   "atoms": [
+    "A34",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "failure",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C708",
+   "atoms": [
+    "A03",
+    "A10",
+    "A14"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C709",
+   "atoms": [
+    "A23",
+    "A40",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C710",
+   "atoms": [
+    "A29",
+    "A39",
+    "A43"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C711",
+   "atoms": [
+    "A05",
+    "A26",
+    "A28"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C712",
+   "atoms": [
+    "A04",
+    "A16",
+    "A19"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C713",
+   "atoms": [
+    "A30",
+    "A31",
+    "A44"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C714",
+   "atoms": [
+    "A21",
+    "A36",
+    "A41"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C715",
+   "atoms": [
+    "A08",
+    "A37",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C716",
+   "atoms": [
+    "A06",
+    "A12",
+    "A22"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C717",
+   "atoms": [
+    "A02",
+    "A11",
+    "A18"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C718",
+   "atoms": [
+    "A07",
+    "A35",
+    "A46"
+   ],
+   "themes": [
+    "body",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C719",
+   "atoms": [
+    "A20",
+    "A27",
+    "A48"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C720",
+   "atoms": [
+    "A15",
+    "A25",
+    "A32"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C721",
+   "atoms": [
+    "A01",
+    "A09",
+    "A37"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C722",
+   "atoms": [
+    "A25",
+    "A31",
+    "A38"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C723",
+   "atoms": [
+    "A17",
+    "A41",
+    "A45"
+   ],
+   "themes": [
+    "truth",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C724",
+   "atoms": [
+    "A29",
+    "A34",
+    "A42"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C725",
+   "atoms": [
+    "A20",
+    "A36",
+    "A39"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C726",
+   "atoms": [
+    "A03",
+    "A10",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C727",
+   "atoms": [
+    "A21",
+    "A28",
+    "A33"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C728",
+   "atoms": [
+    "A07",
+    "A18",
+    "A19"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C729",
+   "atoms": [
+    "A24",
+    "A43",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C730",
+   "atoms": [
+    "A05",
+    "A12",
+    "A22"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C731",
+   "atoms": [
+    "A08",
+    "A13",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C732",
+   "atoms": [
+    "A15",
+    "A16",
+    "A32"
+   ],
+   "themes": [
+    "others",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C733",
+   "atoms": [
+    "A06",
+    "A14",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C734",
+   "atoms": [
+    "A02",
+    "A04",
+    "A23"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C735",
+   "atoms": [
+    "A35",
+    "A40",
+    "A44"
+   ],
+   "themes": [
+    "failure",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C736",
+   "atoms": [
+    "A11",
+    "A27",
+    "A30"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C737",
+   "atoms": [
+    "A01",
+    "A04",
+    "A18"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C738",
+   "atoms": [
+    "A09",
+    "A17",
+    "A31"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C739",
+   "atoms": [
+    "A23",
+    "A38",
+    "A45"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C740",
+   "atoms": [
+    "A24",
+    "A33",
+    "A41"
+   ],
+   "themes": [
+    "love",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C741",
+   "atoms": [
+    "A06",
+    "A15",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C742",
+   "atoms": [
+    "A27",
+    "A29",
+    "A32"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C743",
+   "atoms": [
+    "A03",
+    "A05",
+    "A16"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C744",
+   "atoms": [
+    "A08",
+    "A26",
+    "A30"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C745",
+   "atoms": [
+    "A11",
+    "A34",
+    "A46"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C746",
+   "atoms": [
+    "A13",
+    "A28",
+    "A35"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C747",
+   "atoms": [
+    "A14",
+    "A19",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C748",
+   "atoms": [
+    "A20",
+    "A37",
+    "A40"
+   ],
+   "themes": [
+    "rules",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C749",
+   "atoms": [
+    "A10",
+    "A21",
+    "A44"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C750",
+   "atoms": [
+    "A02",
+    "A12",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C751",
+   "atoms": [
+    "A07",
+    "A22",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C752",
+   "atoms": [
+    "A25",
+    "A36",
+    "A43"
+   ],
+   "themes": [
+    "loss",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C753",
+   "atoms": [
+    "A01",
+    "A15",
+    "A24"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C754",
+   "atoms": [
+    "A09",
+    "A33",
+    "A34"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C755",
+   "atoms": [
+    "A22",
+    "A45",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C756",
+   "atoms": [
+    "A18",
+    "A29",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C757",
+   "atoms": [
+    "A17",
+    "A38",
+    "A41"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C758",
+   "atoms": [
+    "A12",
+    "A35",
+    "A39"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C759",
+   "atoms": [
+    "A21",
+    "A23",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C760",
+   "atoms": [
+    "A04",
+    "A28",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C761",
+   "atoms": [
+    "A03",
+    "A05",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C762",
+   "atoms": [
+    "A02",
+    "A25",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C763",
+   "atoms": [
+    "A06",
+    "A31",
+    "A40"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C764",
+   "atoms": [
+    "A20",
+    "A27",
+    "A37"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C765",
+   "atoms": [
+    "A10",
+    "A14",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C766",
+   "atoms": [
+    "A13",
+    "A26",
+    "A36"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C767",
+   "atoms": [
+    "A07",
+    "A16",
+    "A19"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "rules"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C768",
+   "atoms": [
+    "A08",
+    "A11",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C769",
+   "atoms": [
+    "A01",
+    "A11",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C770",
+   "atoms": [
+    "A12",
+    "A34",
+    "A45"
+   ],
+   "themes": [
+    "mind",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C771",
+   "atoms": [
+    "A18",
+    "A20",
+    "A26"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C772",
+   "atoms": [
+    "A03",
+    "A07",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C773",
+   "atoms": [
+    "A04",
+    "A24",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C774",
+   "atoms": [
+    "A05",
+    "A08",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C775",
+   "atoms": [
+    "A21",
+    "A29",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C776",
+   "atoms": [
+    "A17",
+    "A19",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C777",
+   "atoms": [
+    "A09",
+    "A23",
+    "A31"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C778",
+   "atoms": [
+    "A25",
+    "A28",
+    "A46"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C779",
+   "atoms": [
+    "A13",
+    "A30",
+    "A35"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C780",
+   "atoms": [
+    "A06",
+    "A22",
+    "A47"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C781",
+   "atoms": [
+    "A14",
+    "A37",
+    "A48"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C782",
+   "atoms": [
+    "A02",
+    "A16",
+    "A27"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C783",
+   "atoms": [
+    "A10",
+    "A15",
+    "A44"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C784",
+   "atoms": [
+    "A17",
+    "A36",
+    "A40"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C785",
+   "atoms": [
+    "A31",
+    "A42",
+    "A45"
+   ],
+   "themes": [
+    "courage",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C786",
+   "atoms": [
+    "A01",
+    "A05",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C787",
+   "atoms": [
+    "A38",
+    "A43",
+    "A47"
+   ],
+   "themes": [
+    "time",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C788",
+   "atoms": [
+    "A03",
+    "A18",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C789",
+   "atoms": [
+    "A27",
+    "A39",
+    "A46"
+   ],
+   "themes": [
+    "loss",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C790",
+   "atoms": [
+    "A26",
+    "A40",
+    "A48"
+   ],
+   "themes": [
+    "loss",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C791",
+   "atoms": [
+    "A12",
+    "A23",
+    "A25"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C792",
+   "atoms": [
+    "A04",
+    "A37",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C793",
+   "atoms": [
+    "A02",
+    "A06",
+    "A29"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C794",
+   "atoms": [
+    "A21",
+    "A24",
+    "A32"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C795",
+   "atoms": [
+    "A08",
+    "A16",
+    "A33"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C796",
+   "atoms": [
+    "A19",
+    "A34",
+    "A42"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C797",
+   "atoms": [
+    "A13",
+    "A20",
+    "A22"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C798",
+   "atoms": [
+    "A28",
+    "A36",
+    "A41"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C799",
+   "atoms": [
+    "A07",
+    "A11",
+    "A15"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C800",
+   "atoms": [
+    "A09",
+    "A10",
+    "A14"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "others"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C801",
+   "atoms": [
+    "A01",
+    "A05",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C802",
+   "atoms": [
+    "A08",
+    "A35",
+    "A45"
+   ],
+   "themes": [
+    "body",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C803",
+   "atoms": [
+    "A14",
+    "A31",
+    "A38"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C804",
+   "atoms": [
+    "A33",
+    "A42",
+    "A47"
+   ],
+   "themes": [
+    "courage",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C805",
+   "atoms": [
+    "A37",
+    "A41",
+    "A43"
+   ],
+   "themes": [
+    "time",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C806",
+   "atoms": [
+    "A16",
+    "A29",
+    "A44"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C807",
+   "atoms": [
+    "A15",
+    "A24",
+    "A28"
+   ],
+   "themes": [
+    "others",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C808",
+   "atoms": [
+    "A03",
+    "A04",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C809",
+   "atoms": [
+    "A09",
+    "A17",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C810",
+   "atoms": [
+    "A18",
+    "A23",
+    "A34"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C811",
+   "atoms": [
+    "A12",
+    "A19",
+    "A22"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C812",
+   "atoms": [
+    "A06",
+    "A11",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C813",
+   "atoms": [
+    "A13",
+    "A25",
+    "A30"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C814",
+   "atoms": [
+    "A02",
+    "A21",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C815",
+   "atoms": [
+    "A07",
+    "A26",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C816",
+   "atoms": [
+    "A10",
+    "A20",
+    "A27"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C817",
+   "atoms": [
+    "A01",
+    "A15",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C818",
+   "atoms": [
+    "A02",
+    "A33",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C819",
+   "atoms": [
+    "A05",
+    "A27",
+    "A38"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C820",
+   "atoms": [
+    "A09",
+    "A14",
+    "A17"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C821",
+   "atoms": [
+    "A08",
+    "A28",
+    "A40"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C822",
+   "atoms": [
+    "A04",
+    "A12",
+    "A26"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C823",
+   "atoms": [
+    "A21",
+    "A41",
+    "A43"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C824",
+   "atoms": [
+    "A23",
+    "A36",
+    "A47"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C825",
+   "atoms": [
+    "A06",
+    "A19",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C826",
+   "atoms": [
+    "A03",
+    "A11",
+    "A16"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C827",
+   "atoms": [
+    "A34",
+    "A37",
+    "A48"
+   ],
+   "themes": [
+    "failure",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C828",
+   "atoms": [
+    "A10",
+    "A30",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C829",
+   "atoms": [
+    "A07",
+    "A18",
+    "A29"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C830",
+   "atoms": [
+    "A13",
+    "A32",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C831",
+   "atoms": [
+    "A20",
+    "A24",
+    "A35"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C832",
+   "atoms": [
+    "A22",
+    "A39",
+    "A42"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C833",
+   "atoms": [
+    "A01",
+    "A14",
+    "A36"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C834",
+   "atoms": [
+    "A13",
+    "A21",
+    "A45"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C835",
+   "atoms": [
+    "A05",
+    "A33",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C836",
+   "atoms": [
+    "A10",
+    "A18",
+    "A38"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C837",
+   "atoms": [
+    "A02",
+    "A24",
+    "A31"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C838",
+   "atoms": [
+    "A07",
+    "A15",
+    "A29"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C839",
+   "atoms": [
+    "A19",
+    "A27",
+    "A39"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C840",
+   "atoms": [
+    "A09",
+    "A28",
+    "A40"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C841",
+   "atoms": [
+    "A08",
+    "A25",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C842",
+   "atoms": [
+    "A12",
+    "A32",
+    "A43"
+   ],
+   "themes": [
+    "mind",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C843",
+   "atoms": [
+    "A17",
+    "A22",
+    "A34"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C844",
+   "atoms": [
+    "A23",
+    "A37",
+    "A48"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C845",
+   "atoms": [
+    "A11",
+    "A26",
+    "A35"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C846",
+   "atoms": [
+    "A03",
+    "A16",
+    "A30"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C847",
+   "atoms": [
+    "A20",
+    "A42",
+    "A46"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C848",
+   "atoms": [
+    "A06",
+    "A29",
+    "A41"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C849",
+   "atoms": [
+    "A04",
+    "A38",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C850",
+   "atoms": [
+    "A01",
+    "A06",
+    "A17"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C851",
+   "atoms": [
+    "A14",
+    "A45",
+    "A46"
+   ],
+   "themes": [
+    "others",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C852",
+   "atoms": [
+    "A05",
+    "A10",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C853",
+   "atoms": [
+    "A26",
+    "A30",
+    "A33"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C854",
+   "atoms": [
+    "A24",
+    "A27",
+    "A31"
+   ],
+   "themes": [
+    "love",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C855",
+   "atoms": [
+    "A21",
+    "A28",
+    "A44"
+   ],
+   "themes": [
+    "rules",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C856",
+   "atoms": [
+    "A02",
+    "A25",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C857",
+   "atoms": [
+    "A12",
+    "A15",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C858",
+   "atoms": [
+    "A07",
+    "A11",
+    "A22"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C859",
+   "atoms": [
+    "A04",
+    "A23",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C860",
+   "atoms": [
+    "A13",
+    "A40",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C861",
+   "atoms": [
+    "A18",
+    "A19",
+    "A36"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C862",
+   "atoms": [
+    "A03",
+    "A32",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C863",
+   "atoms": [
+    "A09",
+    "A16",
+    "A35"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C864",
+   "atoms": [
+    "A08",
+    "A20",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "rules",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C865",
+   "atoms": [
+    "A01",
+    "A13",
+    "A16"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C866",
+   "atoms": [
+    "A21",
+    "A45",
+    "A46"
+   ],
+   "themes": [
+    "rules",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C867",
+   "atoms": [
+    "A33",
+    "A36",
+    "A38"
+   ],
+   "themes": [
+    "courage",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C868",
+   "atoms": [
+    "A10",
+    "A17",
+    "A31"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C869",
+   "atoms": [
+    "A14",
+    "A26",
+    "A41"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C870",
+   "atoms": [
+    "A39",
+    "A43",
+    "A47"
+   ],
+   "themes": [
+    "time",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C871",
+   "atoms": [
+    "A04",
+    "A19",
+    "A27"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C872",
+   "atoms": [
+    "A02",
+    "A12",
+    "A35"
+   ],
+   "themes": [
+    "self",
+    "mind",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C873",
+   "atoms": [
+    "A09",
+    "A24",
+    "A25"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C874",
+   "atoms": [
+    "A05",
+    "A18",
+    "A28"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C875",
+   "atoms": [
+    "A07",
+    "A15",
+    "A22"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C876",
+   "atoms": [
+    "A03",
+    "A20",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C877",
+   "atoms": [
+    "A29",
+    "A42",
+    "A44"
+   ],
+   "themes": [
+    "purpose",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C878",
+   "atoms": [
+    "A06",
+    "A23",
+    "A37"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C879",
+   "atoms": [
+    "A08",
+    "A11",
+    "A34"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C880",
+   "atoms": [
+    "A30",
+    "A32",
+    "A40"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C881",
+   "atoms": [
+    "A11",
+    "A16",
+    "A38"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C882",
+   "atoms": [
+    "A01",
+    "A25",
+    "A48"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C883",
+   "atoms": [
+    "A17",
+    "A21",
+    "A33"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C884",
+   "atoms": [
+    "A23",
+    "A35",
+    "A45"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C885",
+   "atoms": [
+    "A08",
+    "A10",
+    "A24"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C886",
+   "atoms": [
+    "A15",
+    "A30",
+    "A39"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C887",
+   "atoms": [
+    "A03",
+    "A18",
+    "A27"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C888",
+   "atoms": [
+    "A12",
+    "A26",
+    "A47"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C889",
+   "atoms": [
+    "A07",
+    "A13",
+    "A29"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C890",
+   "atoms": [
+    "A06",
+    "A28",
+    "A34"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C891",
+   "atoms": [
+    "A02",
+    "A41",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C892",
+   "atoms": [
+    "A20",
+    "A40",
+    "A46"
+   ],
+   "themes": [
+    "rules",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C893",
+   "atoms": [
+    "A09",
+    "A32",
+    "A42"
+   ],
+   "themes": [
+    "body",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C894",
+   "atoms": [
+    "A05",
+    "A22",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C895",
+   "atoms": [
+    "A14",
+    "A19",
+    "A37"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C896",
+   "atoms": [
+    "A04",
+    "A31",
+    "A44"
+   ],
+   "themes": [
+    "feelings",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C897",
+   "atoms": [
+    "A03",
+    "A16",
+    "A38"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C898",
+   "atoms": [
+    "A01",
+    "A15",
+    "A18"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C899",
+   "atoms": [
+    "A33",
+    "A35",
+    "A40"
+   ],
+   "themes": [
+    "courage",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C900",
+   "atoms": [
+    "A14",
+    "A21",
+    "A25"
+   ],
+   "themes": [
+    "others",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C901",
+   "atoms": [
+    "A10",
+    "A23",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C902",
+   "atoms": [
+    "A19",
+    "A24",
+    "A30"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C903",
+   "atoms": [
+    "A04",
+    "A26",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C904",
+   "atoms": [
+    "A12",
+    "A13",
+    "A28"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C905",
+   "atoms": [
+    "A29",
+    "A41",
+    "A44"
+   ],
+   "themes": [
+    "purpose",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C906",
+   "atoms": [
+    "A08",
+    "A22",
+    "A31"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C907",
+   "atoms": [
+    "A02",
+    "A32",
+    "A42"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C908",
+   "atoms": [
+    "A20",
+    "A34",
+    "A37"
+   ],
+   "themes": [
+    "rules",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C909",
+   "atoms": [
+    "A09",
+    "A45",
+    "A47"
+   ],
+   "themes": [
+    "body",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C910",
+   "atoms": [
+    "A07",
+    "A11",
+    "A48"
+   ],
+   "themes": [
+    "body",
+    "mind",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C911",
+   "atoms": [
+    "A05",
+    "A17",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C912",
+   "atoms": [
+    "A06",
+    "A27",
+    "A46"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C913",
+   "atoms": [
+    "A01",
+    "A09",
+    "A34"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C914",
+   "atoms": [
+    "A03",
+    "A33",
+    "A40"
+   ],
+   "themes": [
+    "self",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C915",
+   "atoms": [
+    "A35",
+    "A38",
+    "A47"
+   ],
+   "themes": [
+    "failure",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C916",
+   "atoms": [
+    "A02",
+    "A21",
+    "A32"
+   ],
+   "themes": [
+    "self",
+    "rules",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C917",
+   "atoms": [
+    "A10",
+    "A43",
+    "A48"
+   ],
+   "themes": [
+    "mind",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C918",
+   "atoms": [
+    "A12",
+    "A13",
+    "A16"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C919",
+   "atoms": [
+    "A04",
+    "A30",
+    "A31"
+   ],
+   "themes": [
+    "feelings",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C920",
+   "atoms": [
+    "A05",
+    "A17",
+    "A39"
+   ],
+   "themes": [
+    "feelings",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C921",
+   "atoms": [
+    "A27",
+    "A28",
+    "A42"
+   ],
+   "themes": [
+    "loss",
+    "purpose",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C922",
+   "atoms": [
+    "A11",
+    "A15",
+    "A46"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C923",
+   "atoms": [
+    "A06",
+    "A22",
+    "A29"
+   ],
+   "themes": [
+    "feelings",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C924",
+   "atoms": [
+    "A07",
+    "A18",
+    "A24"
+   ],
+   "themes": [
+    "body",
+    "truth",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C925",
+   "atoms": [
+    "A26",
+    "A41",
+    "A44"
+   ],
+   "themes": [
+    "loss",
+    "money",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C926",
+   "atoms": [
+    "A19",
+    "A25",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C927",
+   "atoms": [
+    "A08",
+    "A14",
+    "A37"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C928",
+   "atoms": [
+    "A20",
+    "A23",
+    "A36"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C929",
+   "atoms": [
+    "A01",
+    "A04",
+    "A29"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C930",
+   "atoms": [
+    "A28",
+    "A33",
+    "A46"
+   ],
+   "themes": [
+    "purpose",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C931",
+   "atoms": [
+    "A30",
+    "A38",
+    "A43"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C932",
+   "atoms": [
+    "A21",
+    "A45",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C933",
+   "atoms": [
+    "A16",
+    "A37",
+    "A40"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C934",
+   "atoms": [
+    "A03",
+    "A09",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C935",
+   "atoms": [
+    "A05",
+    "A08",
+    "A35"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C936",
+   "atoms": [
+    "A17",
+    "A24",
+    "A32"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C937",
+   "atoms": [
+    "A26",
+    "A42",
+    "A48"
+   ],
+   "themes": [
+    "loss",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C938",
+   "atoms": [
+    "A12",
+    "A20",
+    "A25"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C939",
+   "atoms": [
+    "A06",
+    "A10",
+    "A31"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C940",
+   "atoms": [
+    "A02",
+    "A14",
+    "A18"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C941",
+   "atoms": [
+    "A11",
+    "A19",
+    "A22"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C942",
+   "atoms": [
+    "A07",
+    "A13",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C943",
+   "atoms": [
+    "A15",
+    "A27",
+    "A36"
+   ],
+   "themes": [
+    "others",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C944",
+   "atoms": [
+    "A23",
+    "A34",
+    "A39"
+   ],
+   "themes": [
+    "love",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C945",
+   "atoms": [
+    "A01",
+    "A06",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C946",
+   "atoms": [
+    "A03",
+    "A05",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "feelings",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C947",
+   "atoms": [
+    "A15",
+    "A38",
+    "A47"
+   ],
+   "themes": [
+    "others",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C948",
+   "atoms": [
+    "A21",
+    "A22",
+    "A29"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C949",
+   "atoms": [
+    "A09",
+    "A30",
+    "A36"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C950",
+   "atoms": [
+    "A26",
+    "A32",
+    "A40"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C951",
+   "atoms": [
+    "A10",
+    "A18",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "truth",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C952",
+   "atoms": [
+    "A02",
+    "A08",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C953",
+   "atoms": [
+    "A11",
+    "A20",
+    "A28"
+   ],
+   "themes": [
+    "mind",
+    "rules",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C954",
+   "atoms": [
+    "A07",
+    "A24",
+    "A39"
+   ],
+   "themes": [
+    "body",
+    "love",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C955",
+   "atoms": [
+    "A19",
+    "A23",
+    "A31"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C956",
+   "atoms": [
+    "A04",
+    "A27",
+    "A48"
+   ],
+   "themes": [
+    "feelings",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C957",
+   "atoms": [
+    "A25",
+    "A43",
+    "A46"
+   ],
+   "themes": [
+    "loss",
+    "future",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C958",
+   "atoms": [
+    "A12",
+    "A14",
+    "A17"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "truth"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C959",
+   "atoms": [
+    "A16",
+    "A34",
+    "A44"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C960",
+   "atoms": [
+    "A13",
+    "A35",
+    "A42"
+   ],
+   "themes": [
+    "others",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C961",
+   "atoms": [
+    "A01",
+    "A35",
+    "A39"
+   ],
+   "themes": [
+    "self",
+    "failure",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C962",
+   "atoms": [
+    "A15",
+    "A29",
+    "A33"
+   ],
+   "themes": [
+    "others",
+    "purpose",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C963",
+   "atoms": [
+    "A06",
+    "A21",
+    "A22"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C964",
+   "atoms": [
+    "A25",
+    "A31",
+    "A47"
+   ],
+   "themes": [
+    "loss",
+    "courage",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C965",
+   "atoms": [
+    "A02",
+    "A16",
+    "A26"
+   ],
+   "themes": [
+    "self",
+    "truth",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C966",
+   "atoms": [
+    "A05",
+    "A10",
+    "A43"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C967",
+   "atoms": [
+    "A08",
+    "A38",
+    "A48"
+   ],
+   "themes": [
+    "body",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C968",
+   "atoms": [
+    "A12",
+    "A13",
+    "A37"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "time"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C969",
+   "atoms": [
+    "A19",
+    "A32",
+    "A45"
+   ],
+   "themes": [
+    "rules",
+    "courage",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C970",
+   "atoms": [
+    "A04",
+    "A20",
+    "A24"
+   ],
+   "themes": [
+    "feelings",
+    "rules",
+    "love"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C971",
+   "atoms": [
+    "A18",
+    "A34",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "failure",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C972",
+   "atoms": [
+    "A03",
+    "A07",
+    "A41"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C973",
+   "atoms": [
+    "A11",
+    "A14",
+    "A40"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C974",
+   "atoms": [
+    "A17",
+    "A23",
+    "A27"
+   ],
+   "themes": [
+    "truth",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C975",
+   "atoms": [
+    "A09",
+    "A30",
+    "A44"
+   ],
+   "themes": [
+    "body",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C976",
+   "atoms": [
+    "A28",
+    "A36",
+    "A42"
+   ],
+   "themes": [
+    "purpose",
+    "failure",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C977",
+   "atoms": [
+    "A01",
+    "A23",
+    "A25"
+   ],
+   "themes": [
+    "self",
+    "love",
+    "loss"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C978",
+   "atoms": [
+    "A14",
+    "A33",
+    "A42"
+   ],
+   "themes": [
+    "others",
+    "courage",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C979",
+   "atoms": [
+    "A21",
+    "A39",
+    "A41"
+   ],
+   "themes": [
+    "rules",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C980",
+   "atoms": [
+    "A22",
+    "A38",
+    "A44"
+   ],
+   "themes": [
+    "love",
+    "time",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C981",
+   "atoms": [
+    "A05",
+    "A13",
+    "A36"
+   ],
+   "themes": [
+    "feelings",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C982",
+   "atoms": [
+    "A12",
+    "A24",
+    "A28"
+   ],
+   "themes": [
+    "mind",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C983",
+   "atoms": [
+    "A03",
+    "A26",
+    "A31"
+   ],
+   "themes": [
+    "self",
+    "loss",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C984",
+   "atoms": [
+    "A16",
+    "A29",
+    "A43"
+   ],
+   "themes": [
+    "truth",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C985",
+   "atoms": [
+    "A19",
+    "A27",
+    "A47"
+   ],
+   "themes": [
+    "rules",
+    "loss",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C986",
+   "atoms": [
+    "A17",
+    "A20",
+    "A35"
+   ],
+   "themes": [
+    "truth",
+    "rules",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C987",
+   "atoms": [
+    "A18",
+    "A37",
+    "A46"
+   ],
+   "themes": [
+    "truth",
+    "time",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C988",
+   "atoms": [
+    "A04",
+    "A11",
+    "A34"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C989",
+   "atoms": [
+    "A09",
+    "A15",
+    "A30"
+   ],
+   "themes": [
+    "body",
+    "others",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C990",
+   "atoms": [
+    "A06",
+    "A07",
+    "A10"
+   ],
+   "themes": [
+    "feelings",
+    "body",
+    "mind"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C991",
+   "atoms": [
+    "A02",
+    "A08",
+    "A45"
+   ],
+   "themes": [
+    "self",
+    "body",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C992",
+   "atoms": [
+    "A32",
+    "A40",
+    "A48"
+   ],
+   "themes": [
+    "courage",
+    "money",
+    "together"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C993",
+   "atoms": [
+    "A01",
+    "A29",
+    "A43"
+   ],
+   "themes": [
+    "self",
+    "purpose",
+    "future"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C994",
+   "atoms": [
+    "A02",
+    "A15",
+    "A33"
+   ],
+   "themes": [
+    "self",
+    "others",
+    "courage"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C995",
+   "atoms": [
+    "A21",
+    "A23",
+    "A30"
+   ],
+   "themes": [
+    "rules",
+    "love",
+    "purpose"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C996",
+   "atoms": [
+    "A05",
+    "A10",
+    "A42"
+   ],
+   "themes": [
+    "feelings",
+    "mind",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C997",
+   "atoms": [
+    "A28",
+    "A38",
+    "A41"
+   ],
+   "themes": [
+    "purpose",
+    "time",
+    "money"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C998",
+   "atoms": [
+    "A12",
+    "A13",
+    "A36"
+   ],
+   "themes": [
+    "mind",
+    "others",
+    "failure"
+   ],
+   "status": "slot"
+  },
+  {
+   "id": "KB-C999",
+   "atoms": [
+    "A11",
+    "A25",
+    "A35"
+   ],
+   "themes": [
+    "mind",
+    "loss",
+    "failure"
+   ],
+   "status": "slot"
+  }
+ ]
+}
