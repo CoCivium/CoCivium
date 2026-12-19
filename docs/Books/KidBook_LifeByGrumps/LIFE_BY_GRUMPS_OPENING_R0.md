@@ -1,0 +1,67 @@
+﻿# Life By Grumps â€” v6 working draft: opening letter + "Things You Need To Know"
+
+Source: Rick, spoken dictation, 2026-12-19. Base text: private manuscript v5 (unchanged, not published).
+Brief from Rick: evolve freely. Voice = a generic surrogate parent of either sex, speaking to any kid (not every kid has parents). The grown-up may no longer be around, and may apologise for not being present. Emotive, warm, honest.
+Placement: before Chapter 1. Status: R0 draft, landed with steward approval 2026-12-19.
+
+---
+
+## Before We Begin: A Letter From Grumps
+
+Hello, you.
+
+If you're reading this, it might mean I'm not there to say it out loud. Maybe I'm far away. Maybe I'm busy being a hundred years old somewhere. Maybe I'm just... gone. That's alright. That's what books are for. A book is a way of sitting next to someone even when you can't.
+
+I'm Grumps. I might be your grandpa, or your grandma, or nobody's grand-anything. I might be the grown-up who was supposed to be there, and wasn't. If that's me, then I'm sorry. Truly. I wish I'd been there for the scraped knees and the big questions and the nights you couldn't sleep. I wasn't. So I wrote down the things I'd have told you, and I put them here, where you can find them whenever you need them.
+
+Not everybody gets a grown-up who tells them the truth about life. You do. It's in your hands right now.
+
+Some of what I say, you'll love. Some, you'll think is silly. Some, you'll only understand when you're older and your knees start making crunchy noises. Keep it anyway. Argue with it. Scribble in the margins. That's what I'd want.
+
+Here are the first things you need to know.
+
+---
+
+## Things You Need To Know
+
+Grumps calls these *hypotheses*. That's a scientist's word for "I think this is true, but go and test it yourself." Nobody, not even a very old Grumps, gets to say "always."
+
+**Hypothesis 1: Your best thoughts ride in on music.**
+Put on music that makes your chest feel big. Music that gives you goosebumps. Then think. Your ideas get braver and brighter. A thought that doesn't move you is like a bike with flat tyres: it'll go, but not very far. So find the songs that move you, and let them pedal for you.
+
+**Hypothesis 2: Love is big. Promises should fit.**
+You can love lots of people. Your friends, your family, your dog, your future self. Love has no limit. But a promise, like getting married, is a kind of contract. It's a deal about how you'll behave, not a fence around your heart. Some people love being married. Some find it squeezes so tight it stops them being kind and fair to the people they love. Neither of them is broken. Just remember: you don't have to do something only because everyone else does. Choose your promises carefully, and keep the ones you make.
+
+**Hypothesis 3: Every rule has a back door.**
+Rules are useful. They stop us bumping into each other too much. But no rule is true everywhere, for everyone, forever. Most of what you believe is stacked on things you never questioned, like a tower of blocks. Every now and then, pull a block from the bottom and see what happens. Sometimes the tower falls, and you build a better one. That's how people grow wiser, kinder and braver. That's how you find out what you really think is right.
+
+**Hypothesis 4: Rising together.**
+There's a word I love: *coscendence*. It means growing up and growing wiser *together*, with people, and one day maybe with clever machines and minds we haven't met yet. Sometimes you travel somewhere new in your head, and you bring back something you can share, so others can check it and use it too. Nobody gets to be "above" anybody. And the more you grow, the more *you* you become. I think being a good person helps you rise like that. And I think rising together makes you a better person. Is it always true? I'm not sure. Sometimes it is. That's why it's a hypothesis. You test it.
+
+**Hypothesis 5: Find your mission.**
+Nobody hands you a purpose in a box with a bow on it. You have to go looking. Pick something to aim at, something that makes you want to get out of bed. Then practise a little every day, even when you don't feel like it. That's all self-discipline is: being kind to your future self. A person with a mission can get through almost anything.
+
+**Hypothesis 0:** I'm saving this one. Some things you can only learn later. Keep a space for it.
+
+---
+
+I wish I could be there to watch you test every one of these. Since I can't, I'll leave you with this: you are allowed to be curious, you are allowed to be different, and you are allowed to change your mind. Now go and wake up an hour before the world does. Chapter 1 will tell you why.
+
+Love, always,
+Grumps
+
+---
+
+## Editor notes (not for print)
+- Grumps is now gender-neutral. v5 Chapter 1 says "Old Man Grumps"; suggest "I'm Grumps" there for consistency.
+- Rick's original H5 framing (women handed family as purpose; men wired toward outside missions) replaced with a sex-neutral version to fit the either-sex surrogate-parent brief. Original kept below.
+- "Coscendence" given a kid-level gloss (rising together); Rick to confirm the meaning.
+- H2 overlaps v5 Chapter 3 (love/marriage); trim one when merging.
+
+## Raw capture (Rick's words, lightly tidied)
+- H1: Best thoughts come when listening to music that moves you; if not moved, thinking isn't powered properly.
+- H2: Marriage is a contract, not for everyone. No limit on how many you can love, only on how you let yourself behave. Contracts get coercive when many people love many people, and undermine what you believe is right. Marriage may head for the dustbin of history, though there'll always be a place for it, plus temporary marriages and other couplings. You needn't follow society.
+- H3: Norms are there to be broken; no rule is universal. Pull at assumptions under your stack of thinking; rebuilding can change beliefs, sense of right and wrong, life direction, and make you a better person.
+- H4: Being a better person makes you more coscendent, or vice versa. Not always true; sometimes.
+- H5: Self-discipline, vision, aim, purpose, set for yourself. Rick's framing: women are often given the purpose of family; men tend to be wired toward outside missions, so need to find theirs.
+- H0: reserved.
