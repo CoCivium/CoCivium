@@ -45,3 +45,7 @@ The live copy runs from rick's `Documents\CoPIA`; this repo copy is the reviewed
 - Add API runners where a store offers one (Internet Archive `ia` CLI; GitHub already automatic).
 - Make the review panel a file per release (seat-by-seat) so G1 checks seats, not just a mention.
 - FU: run CoPIA dry-runs on its own releases; add an FU channel set at FU r1.
+
+## Local reading copies
+
+scripts/CoPIA/Sync-Ebooks.ps1 keeps rick's latest readable deliverables in Downloads\ebooks (books by latest GitHub release, plus essays and submissions). Runs daily at 7:43am on the X2 (task CoCivium-Ebooks-Sync) and after every CoPIA push. Read-only on GitHub.

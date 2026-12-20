@@ -70,3 +70,5 @@ foreach ($c in $live) {
   $r | ConvertTo-Json -Depth 5 | Set-Content (Join-Path $rdir "$stamp-$Pub-$Tag-$($c.name -replace '\W','_').json")
 }
 Write-Host "`nReceipts: $rdir. For each store page, click Publish yourself or tell Claude/FU 'publish it'."
+& (Join-Path $root 'Sync-Ebooks.ps1') | Out-Null
+Write-Host "Downloads\ebooks refreshed."
