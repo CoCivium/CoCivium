@@ -40,3 +40,5 @@ The original AGI R0, this public preview, and a publication manifest are stored 
 ## KidBook: Life By Grumps (R0, kids 9+)
 
 [Life By Grumps](KidBook_LifeByGrumps/README.md) is a non-fiction hypotheses book for kids, twinned with the adult living ebook *AIs & IAs* and planned to launch as a triple with FU (Ficus Unbound), which kids may use under parental or adult guidance. R0 working draft; not released.
+
+- Related essay (submitted to the Club of Rome, 2026-12-20): [After the Last Bubble: Planning the Passage to Civ2+](../Submissions/ClubOfRome_2026/ABSTRACT.md)
