@@ -1,0 +1,27 @@
+{
+  "id": "coomniversa-release-r0",
+  "title": "CoOmniVersa release support",
+  "version": "R0",
+  "date": "2026-12-19",
+  "doc": "docs/Strategy/COOMNIVERSA_RELEASE_R0.md",
+  "reference_implementation": "CoCivium/CoPip",
+  "loop": ["gather", "triage", "write", "review_panel", "build_validate_ci", "preview", "release", "republish", "receipt"],
+  "auto_allowed_steps": ["gather", "triage", "write", "review_panel", "build_validate_ci", "preview", "release"],
+  "gated_steps": {"republish": "named human go-ahead per new channel; store credentials entered by rick", "money_credentials_public_posts": "CoGuardian gate"},
+  "receipt_fields": ["repo", "commit", "ci_run_id", "validator_result", "artifact_sha256", "release_tag", "successor_job"],
+  "publications": [
+    {"name": "Things You Need To Know", "repo": "CoCivium/CoPip", "status": "released", "latest": "edition-1.3", "validator": "EPUBCheck 5.1.0"},
+    {"name": "AI, IA and Intelligent Aliens", "repo": "CoCivium/IntelligentAliens", "status": "editing", "lead": "ChatGPT", "release_with": "FU first release"},
+    {"name": "FU (Ficus Unbound)", "repo": "FU", "status": "local-first", "validator": "tests"},
+    {"name": "CoCivium/CoAll docs", "repo": "CoCivium/CoCivium", "status": "continuous"},
+    {"name": "Godspawn", "repo": "CoCivium/Godspawn", "status": "parked", "reason": "manuscript source not found on checked server copies (0 KB placeholders); awaiting rick's files and readiness call"}
+  ],
+  "relationals": {
+    "ci": "release only from green build+validate",
+    "ops": ["weekly local read-only gather", "rolling preview prerelease", "release notes", "receipts"],
+    "leverageables": ["build script pattern", "issue templates", "review panel roster", "store listing kit"],
+    "optionalities": ["more stores", "print-on-demand", "translations", "serial parts"],
+    "inversions": ["readers as editors", "book updates store", "synth asks human for risky steps"],
+    "turtles": "this loop is itself released through the loop"
+  }
+}
