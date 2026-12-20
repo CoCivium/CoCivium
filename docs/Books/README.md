@@ -45,3 +45,4 @@ The original AGI R0, this public preview, and a publication manifest are stored 
 
 - **[CoBookCraft R0](COBOOKCRAFT_R0.md):** how CoCivium ebooks are made: a familiar method, a fresh mind-shock in every book.
 - **[Godspawn](https://github.com/CoCivium/Godspawn):** A. Zoic's living novel. Fixed Parts I-II (2005), with Part III *Found City* and successor parts that keep growing.
+- **[What to write next (R0)](BOOKLIST_R0.md):** the next CoCivium books, contested ones included, and the rules for writing them fairly.
