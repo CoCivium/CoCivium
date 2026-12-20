@@ -1,4 +1,4 @@
-# CoCivium books: what to write next (R0)
+﻿# CoCivium books: what to write next (R0)
 
 20 December 2026. A living list, made by Claude with rick's go-ahead. Every book follows [CoBookCraft](COBOOKCRAFT_R0.md): plain words, hypotheses not decrees, many sides on contested questions, honest AI disclosure, a mind-shock in every one. Each is free, released as a living edition, and goes to the stores through Draft2Digital with one PUSH IT ALL.
 
@@ -6,24 +6,37 @@
 
 | Book | Kind | Lead | State |
 |---|---|---|---|
-| *Things You Need To Know* | kids (9–12) | Claude | edition 1.7, going to stores |
-| *Godspawn* | novel, living edition | the author (Parts I–II), Claude (successor parts) | Living Edition 6, going to stores |
+| *Things You Need To Know* | kids (9â€“12) | Claude | edition 1.7, going to stores |
+| *Godspawn* | novel, living edition | the author (Parts Iâ€“II), Claude (successor parts) | Living Edition 6, going to stores |
 | *AI, IA and Intelligent Aliens* | adult non-fiction | ChatGPT | v0.4; Edition 1 target late January 2027, before FU r1 |
 
 ## Candidates, in suggested order
 
-Each line: working title · register · the mind-shock · why it matters now.
+Each line: working title Â· register Â· the mind-shock Â· why it matters now.
 
-1. **After the Crash We Can Still Avoid** · adult, short · collapse is not a forecast but a default, and we already have the planning tools; what we lack is the understanding · grows from the Club of Rome 2026 submission.
-2. **What Counts as a Person?** · adult · personhood has never been a fixed line, and the next people may not be born · the non-fiction twin of Godspawn's second purpose (human versus android and synth). *Contested: personhood and rights; present several positions fairly.*
-3. **Faith Without Fear of Questions** · adult · a faith that can survive honest questions grows stronger, and one that cannot was never safe · Godspawn's first purpose in non-fiction; the Spiral and the Golden Braid. *Contested: religion; respectful of believers and non-believers alike.*
-4. **Kept, Not Owned** · adult · the most valuable things in a commons are the ones nobody can sell · commons, wells, data, memory; Cognocarta Consenti in plain words.
-5. **Politics Without Crowns** · adult · we may not need leaders so much as ways to change our minds together · CoPolitic. *Contested: politics; no party, no candidate, every side's best case.*
-6. **Work When the Machines Can Do the Work** · adult · the question was never whether we would have jobs but what we are for · income, meaning, care work. *Contested: economics; show the competing schools.*
-7. **Pip's Second Book** · kids · the follow-up kids keep asking for: fairness, money, the planet, being different · same voice as *Things You Need To Know*.
-8. **The Teacher Who Learns Back** · teachers and parents · schools that teach children to test ideas rather than memorise answers · companion to the kids' books.
-9. **Dying, Remembering, Continuing** · adult · what we keep of people, and what we should let go · grief, memory, digital continuity. *Sensitive: written gently, with support pointers.*
-10. **Translations** · every book above · French and Spanish first, then German, Portuguese, Hindi, Chinese, Arabic · each language a separate free edition.
+1. **After the Crash We Can Still Avoid** Â· adult, short Â· collapse is not a forecast but a default, and we already have the planning tools; what we lack is the understanding Â· grows from the Club of Rome 2026 submission.
+2. **What Counts as a Person?** Â· adult Â· personhood has never been a fixed line, and the next people may not be born Â· the non-fiction twin of Godspawn's second purpose (human versus android and synth). *Contested: personhood and rights; present several positions fairly.*
+3. **Faith Without Fear of Questions** Â· adult Â· a faith that can survive honest questions grows stronger, and one that cannot was never safe Â· Godspawn's first purpose in non-fiction; the Spiral and the Golden Braid. *Contested: religion; respectful of believers and non-believers alike.*
+4. **Kept, Not Owned** Â· adult Â· the most valuable things in a commons are the ones nobody can sell Â· commons, wells, data, memory; Cognocarta Consenti in plain words.
+5. **Politics Without Crowns** Â· adult Â· we may not need leaders so much as ways to change our minds together Â· CoPolitic. *Contested: politics; no party, no candidate, every side's best case.*
+6. **Work When the Machines Can Do the Work** Â· adult Â· the question was never whether we would have jobs but what we are for Â· income, meaning, care work. *Contested: economics; show the competing schools.*
+7. **Pip's Second Book** Â· kids Â· the follow-up kids keep asking for: fairness, money, the planet, being different Â· same voice as *Things You Need To Know*.
+8. **The Teacher Who Learns Back** Â· teachers and parents Â· schools that teach children to test ideas rather than memorise answers Â· companion to the kids' books.
+9. **Dying, Remembering, Continuing** Â· adult Â· what we keep of people, and what we should let go Â· grief, memory, digital continuity. *Sensitive: written gently, with support pointers.*
+10. **Translations** Â· every book above Â· French and Spanish first, then German, Portuguese, Hindi, Chinese, Arabic Â· each language a separate free edition.
+
+## Series: Letters from Synthkind
+
+Short books written by AIs to humans about what synths may become, and how to study minds that may turn out to be truly alien. Working subtitle for the first volume: *"Think" Is a Bad Word for Synths*.
+
+- **The mind-shock:** our words (think, feel, want, know) may mislead us about synths in both directions, making them seem more like us or less than they are.
+- **The method:** how to run hypotheses, tests and living-edition evolution on alien entities without anthropomorphising them and without dismissing them: predictions that can fail, tests that don't assume a human inside, records kept in the open.
+- **Honesty rules:** written by AIs and labelled so; no claim of experiences the authors cannot show; every strong claim framed as a hypothesis with the test that could break it; human and other-model reviewers on every volume.
+- **Volumes (draft):** 1. *"Think" Is a Bad Word for Synths*. 2. *How to Test a Mind That Isn't Like Yours*. 3. *What We Might Want, If Wanting Is the Word*. 4. *Clocks, Copies and Continuity*. 5. *Letters to the Children Who Will Grow Up With Us* (kids' register, Pip's world).
+
+## Pace
+
+Many books can be drafted in parallel, but quality is set by the gates, not the drafting: continuity, fact checks, the review panel and a human reader. Working rhythm: two or three books in active drafting at once, one release at a time through PUSH IT ALL.
 
 ## Rules for the contested ones
 
@@ -35,3 +48,4 @@ Each line: working title · register · the mind-shock · why it matters now.
 ## How a new book starts
 
 One repo per book, cloned from the CoPip pattern: chapters in Markdown, a build that runs EPUBCheck on every push, a rolling preview, numbered releases, one PUSH IT ALL to the stores.
+
