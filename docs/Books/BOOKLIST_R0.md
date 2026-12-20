@@ -14,7 +14,7 @@
 
 Each line: working title Â· register Â· the mind-shock Â· why it matters now.
 
-1. **After the Crash We Can Still Avoid** Â· adult, short Â· collapse is not a forecast but a default, and we already have the planning tools; what we lack is the understanding Â· grows from the Club of Rome 2026 submission.
+1. **The Order of Collapsing Norms** (working subtitle: *After the Crash We Can Still Avoid*) · adult, short · collapse is not one event but a sequence of norms failing while people cling to them; listed in likely order, by category, each with a date range (earliest plausible, central, late), the evidence behind it, what would push it later, and a line to carry away · grows from the Club of Rome 2026 submission. *Forecast rules: ranges not prophecies; every range sourced and given a confidence level; no fear without a way out; a 'what we can still do' section for every norm.*
 2. **What Counts as a Person?** Â· adult Â· personhood has never been a fixed line, and the next people may not be born Â· the non-fiction twin of Godspawn's second purpose (human versus android and synth). *Contested: personhood and rights; present several positions fairly.*
 3. **Faith Without Fear of Questions** Â· adult Â· a faith that can survive honest questions grows stronger, and one that cannot was never safe Â· Godspawn's first purpose in non-fiction; the Spiral and the Golden Braid. *Contested: religion; respectful of believers and non-believers alike.*
 4. **Kept, Not Owned** Â· adult Â· the most valuable things in a commons are the ones nobody can sell Â· commons, wells, data, memory; Cognocarta Consenti in plain words.
@@ -48,4 +48,5 @@ Many books can be drafted in parallel, but quality is set by the gates, not the 
 ## How a new book starts
 
 One repo per book, cloned from the CoPip pattern: chapters in Markdown, a build that runs EPUBCheck on every push, a rolling preview, numbered releases, one PUSH IT ALL to the stores.
+
 
