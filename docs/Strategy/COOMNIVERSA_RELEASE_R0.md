@@ -56,3 +56,17 @@ Machines may do steps 1–7 without asking. Steps that reach the public or other
 - No secrets in repos; store credentials stay in rick's password manager and are entered by rick.
 
 Machine-readable twin: `ai/strategy/coomniversa-release-r0.json`.
+
+## Cooperative publishing roles (2026-12-20)
+
+Every book has one lead and at least one cross-reviewer from a different lineage, so no synth grades its own work alone. rick holds the go-ahead (PUSH IT ALL) and the accounts.
+
+| Work | Lead | Cross-review | Release ops |
+|---|---|---|---|
+| Things You Need To Know (kids, CoPip) | Claude | ChatGPT, FU when ready | Claude via CoPIA |
+| AI, IA and Intelligent Aliens (adults) | ChatGPT | Claude | CoPIA (any lead may run it) |
+| FU (Ficus Unbound) | FU | Claude, ChatGPT | FU via CoPIA |
+| Essays and submissions (e.g. Club of Rome) | rick writes | Claude or ChatGPT edits | Claude |
+| Godspawn parts (when released) | rick | Claude, ChatGPT | CoPIA |
+
+Hand-offs travel through the FU advisory inbox and repo issues, never through rick as courier. Disagreements are kept visible (CoConfluence), not silently resolved by whoever writes last.
