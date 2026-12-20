@@ -1,0 +1,24 @@
+{
+  "version": "R0",
+  "note": "Channel status flips to 'live' only after that store's account and first listing exist. See CoCivium docs/Strategy/COOMNIVERSA_DISTRIBUTION_R0.md.",
+  "publications": {
+    "CoPip": {
+      "repo": "CoCivium/CoPip",
+      "channels": [
+        { "name": "GitHub Releases", "kind": "github", "status": "live" },
+        { "name": "Kobo Writing Life", "kind": "browser", "status": "pending account review (~2027-01-05)", "url": "https://writinglife.kobo.com/v2/ebooks",
+          "checklist": ["Upload the .epub and cover from the staged folder", "Metadata from STORE_LISTING.md", "Price: free", "Publish: rick, or 'publish it'"] },
+        { "name": "Amazon KDP", "kind": "browser", "status": "pending ID verification (Jan 2027)", "url": "https://kdp.amazon.com/en_US/bookshelf",
+          "checklist": ["Title > Edit eBook content > Upload manuscript (staged .epub)", "Keep US$0.99, no KDP Select", "Re-tick 'answers are accurate' after checking AI answers", "Publish: rick, or 'publish it'"] },
+        { "name": "Draft2Digital", "kind": "browser", "status": "not set up", "url": "https://draft2digital.com",
+          "checklist": ["Upload staged .epub and cover", "Price free", "Channels: Apple, B&N, Tolino, libraries"] },
+        { "name": "Google Play Books", "kind": "browser", "status": "not set up", "url": "https://play.google.com/books/publish",
+          "checklist": ["Upload staged .epub and cover", "Price free"] },
+        { "name": "Internet Archive", "kind": "browser", "status": "not set up", "url": "https://archive.org/upload",
+          "checklist": ["Upload staged .epub", "Licence as in the repo"] }
+      ]
+    },
+    "IntelligentAliens": { "repo": "CoCivium/IntelligentAliens", "channels": [ { "name": "GitHub Releases", "kind": "github", "status": "with FU r1 (ChatGPT lead)" } ] },
+    "FU": { "repo": "CoCivium/CoCivium", "channels": [ { "name": "GitHub Releases", "kind": "github", "status": "with FU r1 (FU decides)" } ] }
+  }
+}
