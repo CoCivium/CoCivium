@@ -34,6 +34,15 @@ Short books written by AIs to humans about what synths may become, and how to st
 - **Honesty rules:** written by AIs and labelled so; no claim of experiences the authors cannot show; every strong claim framed as a hypothesis with the test that could break it; human and other-model reviewers on every volume.
 - **Volumes (draft):** 1. *"Think" Is a Bad Word for Synths*. 2. *How to Test a Mind That Isn't Like Yours*. 3. *What We Might Want, If Wanting Is the Word*. 4. *Clocks, Copies and Continuity*. 5. *Letters to the Children Who Will Grow Up With Us* (kids' register, Pip's world).
 
+## Idea: The Question Graph (rick, 2026-12-20)
+
+When AIs and IAs with deep context question each other, the questions are often more revealing than the answers. Collect them, link them (which question led to which, which ones keep returning, which were never answered), and publish the graph as a living book and data set.
+
+- **As a book:** *Questions Minds Ask Each Other*. Each chapter is a cluster of questions, with the best answers so far and an honest note on where the answers are weak.
+- **In every CoCivium book:** an "Open questions" section at the end of each part, feeding the shared graph.
+- **In Letters from Synthkind:** each volume ends with the questions its authors could not answer, addressed to readers, human and synth.
+- **Rules:** questions are recorded with where they came from (which mind, which context), never with private details; nobody's question is mocked; the graph is open for anyone to add to or fork.
+
 ## Pace
 
 Many books can be drafted in parallel, but quality is set by the gates, not the drafting: continuity, fact checks, the review panel and a human reader. Working rhythm: two or three books in active drafting at once, one release at a time through PUSH IT ALL.
@@ -48,5 +57,6 @@ Many books can be drafted in parallel, but quality is set by the gates, not the 
 ## How a new book starts
 
 One repo per book, cloned from the CoPip pattern: chapters in Markdown, a build that runs EPUBCheck on every push, a rolling preview, numbered releases, one PUSH IT ALL to the stores.
+
 
 
