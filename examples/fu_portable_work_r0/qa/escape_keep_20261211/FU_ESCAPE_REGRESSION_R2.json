@@ -1,0 +1,54 @@
+{
+  "schema": "CoCivium.CoFU.EscapeKeepReview.HeadlessRegression.R2",
+  "observed_utc": "2026-12-11T21:30:37.799Z",
+  "mode": "TWO_TEMPORARY_HEADLESS_EDGE_PROFILES__EXPLICIT_TEST_CONFIRMS_VALID_IMPORT_REPLACEMENT",
+  "current_source_git_blob_sha1": "0d911b97d625d0422f3a7552f4824eab27d79040",
+  "checks": [
+    {
+      "context": "A",
+      "checks": {
+        "example_created": true,
+        "no_ack": true,
+        "export_schema": true,
+        "export_authorship": true,
+        "unicode_whitespace_preserved": true,
+        "multiline_source_preserved": true,
+        "constraint_whitespace_preserved": true,
+        "clear_local": true,
+        "no_remote_resources": true
+      }
+    },
+    {
+      "context": "B",
+      "checks": {
+        "import_success": true,
+        "id_preserved": true,
+        "goal_preserved": true,
+        "source_multiline_rendered": true,
+        "text_as_written_survived": true,
+        "reject_ack": true,
+        "unclobbered": true,
+        "reexport_byte_exact_authored_fields": true,
+        "reexport_ack_stays_false": true,
+        "reject_unknown_field": true,
+        "reject_oversized": true,
+        "reject_malformed_json": true,
+        "reject_fake_consent": true,
+        "reject_fake_execution": true,
+        "reject_extra_proto_field": true,
+        "reject_oversize_file": true,
+        "unsafe_markup_import_is_inert": true,
+        "no_remote_resources": true
+      }
+    }
+  ],
+  "passed": 27,
+  "total": 27,
+  "state": "PASS_SCOPED_OFFLINE_BROWSER_CONTINUITY",
+  "nonclaims": [
+    "HEADLESS_NE_HUMAN_UX_ACCEPTANCE",
+    "TWO_PROFILES_SAME_X2_NE_SECOND_FAILURE_DOMAIN",
+    "BROWSER_IMPORT_NE_EXECUTION",
+    "PUBLIC_BRANCH_NE_RELEASE"
+  ]
+}

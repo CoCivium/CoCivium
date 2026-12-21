@@ -1,0 +1,34 @@
+{
+  "authority": "NONE",
+  "checks": {
+    "exact_source": true,
+    "get_only": true,
+    "listener_stopped": true,
+    "missing_held": true,
+    "next_deed": true,
+    "no_authority": true,
+    "no_kernel_memory": true,
+    "no_path_selection": true,
+    "no_store": true,
+    "private_hidden": true,
+    "real_http": true,
+    "restore_exact": true,
+    "source_unchanged": true,
+    "tamper_held": true
+  },
+  "live_integration": false,
+  "matched": 14,
+  "pins": {
+    "cold_reader.py": "4917be280a2fbff15a7c6058770174d0b0ed4bcd",
+    "fu_kernel.py": "02eb8f524092f737ad404a976e946dc2bd3a88ef",
+    "work.json": "e22b08050842440683e5c1ec920b69eb55d208ae",
+    "work_view.py": "316e24447e69158b84c5afc5839753572c8d7152"
+  },
+  "receiver_ack": false,
+  "state": "SCOPED_LOOPBACK_HTTP_OBSERVED",
+  "total": 14,
+  "exit": 0,
+  "scratch_removed": true,
+  "harness_sha256": "bd1423f556e7b14dfce3c48ab62e4e8ef987c6b898dc65708321d4cf56151042",
+  "observed_utc": "2026-12-11T21:11:22.912Z"
+}
