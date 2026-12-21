@@ -20,6 +20,16 @@ The same mind that made a thing cannot be the only mind that checks it. When a m
 
 Reviewers list problems as **critical** (breaks the thing or misleads people), **major** (readers or users will notice and lose trust), or **minor**. Critical and major are fixed before release. Minor ones are logged for the next edition or version.
 
+## Builds on our own priors
+
+This note does not replace CoCivium's earlier review work; it is a short front door to it and adds one lesson (a maker's emulated panel is not a review):
+
+- [CoReviewSpine R0](../Governance/COREVIEW_SPINE_R0.md): review is lifelong but proportionate; a missing review shows as HELD, never as PASS.
+- [CoStageReview / CoReviewPanel R0](../Architecture/COREVIEW_PANEL_LIFECYCLE_R0.md): nine lifecycle stages, the evidence each needs, and the critic seats that belong there.
+- [CoGuardian StateTruth](../COBUS_LITE/guardian/CoGuardian_StateTruth_v0.md): the guardian of what is actually true about state.
+- [FU root assumptions](../../fu/ROOT_ASSUMPTIONS.md): every root choice written down with its alternative; accounts of decisions stay human-legible and auditable.
+- [CoPIA release swarm](../Strategy/COPIA_RELEASE_SWARM_R0.md) and the [progress receipt gate](../../examples/cotalkitout/progress_receipt_gate_r0.py): one human go-ahead at the public edge, and receipts, not claims.
+
 ## Look global first, then evolve
 
 Before inventing a pattern, find the open ones the world already uses, import them, credit them, and fork them to fit. Our gates are a thin local layer on top of these:
