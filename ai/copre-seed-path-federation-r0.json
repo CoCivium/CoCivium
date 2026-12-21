@@ -88,6 +88,18 @@
         "path": null,
         "gate": "AUTHORIZED_INDEPENDENT_EXACT_OBJECT_READ",
         "outcome": "HELD_NOT_PICKED_UP"
+      },
+      {
+        "id": "fu_release_readme",
+        "path": "fu/README.md",
+        "gate": "RELEVANT_AUTHORIZED_SCOPE",
+        "outcome": "NAVIGATION_ONLY"
+      },
+      {
+        "id": "ebook_publication_lineage",
+        "path": "docs/Books/README.md",
+        "gate": "RELEVANT_AUTHORIZED_SCOPE",
+        "outcome": "NAVIGATION_ONLY"
       }
     ]
   },
