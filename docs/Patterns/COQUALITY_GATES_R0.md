@@ -20,6 +20,25 @@ The same mind that made a thing cannot be the only mind that checks it. When a m
 
 Reviewers list problems as **critical** (breaks the thing or misleads people), **major** (readers or users will notice and lose trust), or **minor**. Critical and major are fixed before release. Minor ones are logged for the next edition or version.
 
+## Look global first, then evolve
+
+Before inventing a pattern, find the open ones the world already uses, import them, credit them, and fork them to fit. Our gates are a thin local layer on top of these:
+
+| Need | Open pattern to start from |
+|---|---|
+| Independent review | Google's open engineering practices on code review (google.github.io/eng-practices); the "four-eyes" or two-person rule |
+| Definition of done / finishedness | The Scrum Guide's Definition of Done (scrumguides.org, CC BY-SA 4.0) |
+| Evidence and provenance | SLSA build provenance (slsa.dev); reproducible builds (reproducible-builds.org) |
+| Versions and change logs | Semantic Versioning (semver.org); Keep a Changelog (keepachangelog.com); Conventional Commits (conventionalcommits.org) |
+| Docs that people can use | Diátaxis (diataxis.fr) |
+| AI disclosure and content credentials | C2PA content credentials (c2pa.org) |
+| AI risk | NIST AI Risk Management Framework (nist.gov/itl/ai-risk-management-framework) |
+| Community conduct | Contributor Covenant (contributor-covenant.org) |
+| Ebook quality and accessibility | W3C EPUBCheck and EPUB Accessibility (w3.org/publishing) |
+| Fiction continuity | The writers' "story bible" practice used in publishing and television |
+
+Every process starts the same way: search for the best open pattern, adopt it with credit, fork only what our work needs, and record why we changed it.
+
 ## Credits and disclosure (all surfaces)
 
 Say who and what made it, openly and inclusively: the lead model, the reviewers, other models and open-source tools leveraged, and FU (Ficus Unbound), CoCivium's proto-IA. Leave the credit open to whoever improves it next.
