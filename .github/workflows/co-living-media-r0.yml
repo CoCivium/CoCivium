@@ -49,6 +49,13 @@ concurrency:
   group: colens-living-media-r0-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  recognition-editorial-source-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test CoRecognition stage and repetition gate (synthetic, no send)
+        run: python3 -B -m unittest discover -s examples/comail_r0/tests -p 'test_corecognition_stage_r0.py' -v
   evidence-only:
     runs-on: ubuntu-latest
     timeout-minutes: 4
