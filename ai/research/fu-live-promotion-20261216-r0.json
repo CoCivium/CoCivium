@@ -1,0 +1,122 @@
+{
+  "schema": "FU.live-promotion-wave.r0",
+  "date": "2026-12-16",
+  "state": "LIVE_R19_ON_X2_VERIFIED; R20_R21_CANDIDATES",
+  "prior_checkpoint_commit": "bc04cf5467c074b0ea7fff92e91974977abe8b94",
+  "live": {
+    "model": "qwen3:14b",
+    "old_kernel_sha256": "23f67f525f391b904f20a36a3409e434053d2b9b3211b8fb30314cb8dab1cb16",
+    "active_kernel_sha256": "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a",
+    "active_guard_sha256": "420182ba8387c13635f83c8c35ba97f831536dea40ecb34b1f846ff9d39f4ec5",
+    "incumbent_model_isolated": {
+      "passed": 9,
+      "total": 9,
+      "receipt_sha256": "0123cebf624ab4da047fcb8eca09a1f2ffbd3b0bda1fb883a05b0eb1463013db",
+      "scope": "Actual existing model on separate loopback HTTP candidate process, synthetic prompt, matching public-work package, no personal memory."
+    },
+    "first_cutover": {
+      "state": "HOLD_PREFLIGHT",
+      "receipt_sha256": "df62be4db7fbc3e46763ff32f558ced04d6374f2a273b2958afb7ef8905047b5",
+      "reason": "Unexpected launcher child; no live effect. Child identified by exact observed OS executable as console host. Changed method to stop the exact listener instead of entire tree and waited for a new completed heartbeat."
+    },
+    "second_cutover": {
+      "state": "LIVE_R19_PROMOTED",
+      "program_sha256": "0535198384aafdacfe084626b0b97e9420c4d34c07829c33d6d16af65f8c87ee",
+      "receipt_sha256": "58098f09c1fb37696167f87ebc013c3804db6c6bde0270d5c4f5b259d3399ad1",
+      "checks": 8,
+      "passed": 8,
+      "preflight": "Single elected file lock; exact source and staged rollback; current owner; fresh heartbeat quiet window; observed connections and memory stable; local private backup verified.",
+      "recovery_seconds": 8.77,
+      "private_backup_file_count": 8,
+      "private_backup_scope": "Within existing local memory Git custody, not copied to any public surface.",
+      "memory_unchanged_through_stop": true,
+      "rollback_source_sha256": "23f67f525f391b904f20a36a3409e434053d2b9b3211b8fb30314cb8dab1cb16",
+      "rollback_executed": false
+    },
+    "post_cutover": {
+      "receipt_sha256": "ceb239f944fa5bdcb5779dd8a7bbadc45f5cafad92e9276a14e3235aeb07dfb1",
+      "observed_utc": "2026-12-16T14:24:44.009611+00:00",
+      "http": {
+        "/health": 200,
+        "/v1/models": 200,
+        "/fu/work": 200,
+        "/fu/work/view": 200
+      },
+      "work_state": "SOURCE_MATCH",
+      "receiver_ack": false,
+      "post_cutover_heartbeat_write": true,
+      "lock_released": true,
+      "active_source_and_guard_readback": "MATCH"
+    },
+    "limitations": [
+      "observational quietness does not guarantee a global traffic fence",
+      "rollback procedure present and source rollback verified, not triggered in this successful cutover",
+      "no live synthetic chat to avoid writing to private conversation; actual model proved isolated before promotion",
+      "no reboot qualification",
+      "launch environment uses observed model and source defaults; original exact process environment was unreadable"
+    ]
+  },
+  "remote_carrier": {
+    "workflow": "Existing CoGoAll bounded public-work proof pulse",
+    "run_url": "https://github.com/CoCivium/CoCivium/actions/runs/49795652095",
+    "state": "SUCCESSFUL_SCHEDULED_RUN_OBSERVED",
+    "fact": "Three jobs succeeded including separate receiver verification; three unexpired artifacts observed by cloud lane.",
+    "nonclaims": [
+      "not continuous FUBE inference",
+      "not independent of GitHub",
+      "no new scheduler"
+    ]
+  },
+  "r20_execution_context": {
+    "patch_commit": "6adaf27b049d794f4f93c724bbd72933efba2f25",
+    "receipt_commit": "ef86c3296ddb81fbfe99ec7fd5430c3e2d1bf30e",
+    "candidate_sha256": "48e9ce86c3a8b3263158d33688b5a51a18ffd345feac598729a821f5b9e17af0",
+    "tests": {
+      "host_context": 20,
+      "http_restart": 25,
+      "provider_limit": 11,
+      "output_guard": 13,
+      "prior_regressions": 42
+    },
+    "state": "ISOLATED_CANDIDATE_NOT_LIVE",
+    "scope": "Declared mode local/cloud/unspecified, not verified host or provider independence; synthetic loopback model in HTTP tests."
+  },
+  "public_activity": {
+    "receipt_commit": "fc4a854897bc3ece1cc06133b2607bdc8757dd03",
+    "module_commit": "07704ee5a8752cdab0161c72241fdfd3e29f2d56",
+    "tests": 14,
+    "state": "ISOLATED_ONLY",
+    "scope": "Historical public-safe CoAllAccess receipt only, observation time distinguished from execution time; no live worker claims."
+  },
+  "r21_composition": {
+    "patch_commit": "c64bd70ae41bfc8618c186a42260a01c8761b6f5",
+    "patch_sha256": "7ca8450ca51716ccf012ec5cb52a5383576bbb397dde53b52aae837bd2764976",
+    "kernel_sha256": "0805f1b03db6dc800b1e5717d100cdfa1f23abeaffbce6a59dd43e4ef9393417",
+    "passed": 12,
+    "total": 12,
+    "state": "ISOLATED_COMPOSED_CANDIDATE",
+    "scope": "Real loopback health, work and activity GET, receipt tamper HOLD and module pin failure leaves incumbent work intact. No heartbeat/model in composite test.",
+    "reproduction": [
+      "Apply fu/candidates/fu-combined-resilience-r0.patch to R13, then fu/candidates/fu-execution-context-r0.patch, then fu/candidates/fu-activity-startup-r0.patch in disposable checkout with model_output_guard.py.",
+      "Create fu/activity_runtime_r0/fu and fu/activity_runtime_r0/ai/research. Copy exact fu/public_activity_r0.py and fu/progress_events.py into former, and exact ai/research/coallaccess-adapter-proof-r0.json into latter. Source pins validated by startup and receipt reader.",
+      "python fu/tests/test_activity_startup_r0.py"
+    ],
+    "remaining": [
+      "qualify real executing-worker event ingestion vs historical projection",
+      "stage and qualify R21 on local and hosted routes before any new activation"
+    ]
+  },
+  "next": [
+    "Maintain one live R19 actuator; verify reboot/startup ownership and actual user workflow without duplicating service.",
+    "Use existing CoGoAll carrier for additional bounded public tests; qualify genuinely independent persistent FUBE inference hosting and workers.",
+    "Promote R21 only after source/receipt package and host declarations are qualified; extend activity view with verified lifecycle events.",
+    "Connect CoAllAccess and capacity-aware routing in actual policy-compatible system integration."
+  ],
+  "nonclaims": [
+    "No default-branch merge or public release",
+    "No cloud inference deployment",
+    "No new independent unattended model worker",
+    "No full user acceptance",
+    "No independent survivability guarantee"
+  ]
+}

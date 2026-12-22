@@ -1,0 +1,288 @@
+{
+  "schema": "CoAllAccess.inquiry-fixture.r2",
+  "sources": [
+    {
+      "path": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "blob": "862f42991d9930493c364827cc43d73089a7a792",
+      "commit": "3226f9d04d7b546871a9597a36192ecee475c77e"
+    },
+    {
+      "path": "docs/Public/LastPhD/20261214/reader-seed-r0.json",
+      "blob": "b170bdfe86f454667f36fb2f4d4524e266f39ba2",
+      "commit": "3226f9d04d7b546871a9597a36192ecee475c77e"
+    }
+  ],
+  "records": [
+    {
+      "id": "LP-APP-001",
+      "kind": "hypothesis",
+      "text": "Assisted production may improve without corresponding independent learning.",
+      "evidence": "LP-E01, LP-E02",
+      "state": "OPEN_HYPOTHESIS",
+      "relations": [],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-APP-001-rival",
+      "kind": "counterquestion",
+      "text": "Well-designed delegation can improve independent learning.",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "LP-APP-001"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-APP-001-test",
+      "kind": "proposed_test",
+      "text": "Delayed unaided transfer and explanation quality under matched practice.",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "LP-APP-001"
+        },
+        {
+          "type": "distinguishes",
+          "target": "LP-APP-001-rival"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-BRAID-001",
+      "kind": "hypothesis",
+      "text": "Human, synthetic and institutional capabilities may change one another's development trajectories.",
+      "evidence": "No direct evidence yet",
+      "state": "OPEN_HYPOTHESIS",
+      "relations": [],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-BRAID-001-rival",
+      "kind": "counterquestion",
+      "text": "Conventional institutional adaptation explains the observations without a new framework.",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "LP-BRAID-001"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-BRAID-001-test",
+      "kind": "proposed_test",
+      "text": "Longitudinal comparison against conventional adaptation models.",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "LP-BRAID-001"
+        },
+        {
+          "type": "distinguishes",
+          "target": "LP-BRAID-001-rival"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-IA-001",
+      "kind": "hypothesis",
+      "text": "Portable local intelligence may coexist with useful federation.",
+      "evidence": "FU #541, bounded recovery only",
+      "state": "OPEN_HYPOTHESIS",
+      "relations": [],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-IA-001-rival",
+      "kind": "counterquestion",
+      "text": "Federation introduces complexity and dependency exceeding its benefits.",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "LP-IA-001"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-IA-001-test",
+      "kind": "proposed_test",
+      "text": "Independent exit, useful task completion, privacy and cost against standalone baselines.",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "LP-IA-001"
+        },
+        {
+          "type": "distinguishes",
+          "target": "LP-IA-001-rival"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-TOG-001",
+      "kind": "hypothesis",
+      "text": "Creative perturbations may improve research hypothesis diversity.",
+      "evidence": "No direct evidence yet",
+      "state": "OPEN_HYPOTHESIS",
+      "relations": [],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-TOG-001-rival",
+      "kind": "counterquestion",
+      "text": "Random or artistic stimuli generate distracting novelty without useful gains.",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "LP-TOG-001"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-TOG-001-test",
+      "kind": "proposed_test",
+      "text": "Blinded comparison against ordinary prompts under equal budgets.",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "LP-TOG-001"
+        },
+        {
+          "type": "distinguishes",
+          "target": "LP-TOG-001-rival"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-EVO-001",
+      "kind": "hypothesis",
+      "text": "Improving evaluation methods may improve research evolution.",
+      "evidence": "No direct evidence yet",
+      "state": "OPEN_HYPOTHESIS",
+      "relations": [],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-EVO-001-rival",
+      "kind": "counterquestion",
+      "text": "Meta-optimization overfits evaluators or consumes more resources than it returns.",
+      "relations": [
+        {
+          "type": "challenges",
+          "target": "LP-EVO-001"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    },
+    {
+      "id": "LP-EVO-001-test",
+      "kind": "proposed_test",
+      "text": "Frozen holdouts, seeded errors, cost and independent review across versions.",
+      "relations": [
+        {
+          "type": "tests",
+          "target": "LP-EVO-001"
+        },
+        {
+          "type": "distinguishes",
+          "target": "LP-EVO-001-rival"
+        }
+      ],
+      "source_locator": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+      "source_version": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "access_class": "public",
+      "evidence_state": "UNQUALIFIED"
+    }
+  ],
+  "portable_task": {
+    "schema": "last-phd-reader-seed-r0",
+    "work_id": "last-phd-apprenticeship-r0",
+    "source": "https://github.com/CoCivium/CoCivium/blob/f37f1b43c3bf118fd87246df99ed82b1a9f8a9d1/docs/Public/LastPhD/20261214/essay-r0.md",
+    "claim": {
+      "id": "LP-APP-001",
+      "status": "hypothesis",
+      "text": "Delegating intellectual production can improve output without developing the corresponding human capability."
+    },
+    "rival": "Delegation can free time for deeper apprenticeship and improve independent judgment.",
+    "prompt": "Choose a non-sensitive example. State what you would delegate, what you would practice independently, and how to compare the two. Identify confounders, a disconfirming result, and missing evidence. Distinguish evidence from speculation. Do not invent sources or send data externally.",
+    "human_only": "Write your answer in any text editor without an AI.",
+    "response_fields": [
+      "example",
+      "delegated_capability",
+      "retained_capability",
+      "rival",
+      "comparison",
+      "disconfirming_result",
+      "uncertainties",
+      "source_edition"
+    ],
+    "authority": {
+      "external_actions": false,
+      "personal_data_required": false,
+      "automatic_submission": false
+    },
+    "exit": "Save the seed and response as ordinary UTF-8 text; reopen independently. FU is optional; compatibility not yet tested."
+  },
+  "authority": {
+    "human_research": false,
+    "external_outreach": false,
+    "automatic_promotion": false
+  },
+  "scope": "Exact source text mapped into typed records; relation labels are derived. No raw dialogue or experimental outcomes.",
+  "conditions": [
+    "no_retrieval",
+    "ordinary_document",
+    "coall_document",
+    "coall_inquiry_lineage"
+  ]
+}

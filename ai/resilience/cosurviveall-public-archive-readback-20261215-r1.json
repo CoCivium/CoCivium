@@ -1,0 +1,54 @@
+{
+  "schema": "CoAll.CoSurviveAll.PublicArchiveReadback.R1-candidate",
+  "observed_date": "2026-12-15",
+  "state": "OFF_PROVIDER_PUBLIC_OBJECT_READBACK_VERIFIED__INDEPENDENT_RESTORE_HELD",
+  "source": {
+    "repository": "CoCivium/CoCivium",
+    "commit": "3226f9d04d7b546871a9597a36192ecee475c77e",
+    "path": "docs/AI_DISCOVERY_POLICY.md",
+    "git_blob_sha1": "7fdac031ea710dbea26272f009c64a4ec3e1add0",
+    "bytes_utf8": 2769
+  },
+  "archive": {
+    "provider": "Software Heritage",
+    "revision_url": "https://archive.softwareheritage.org/api/1/revision/3226f9d04d7b546871a9597a36192ecee475c77e/",
+    "content_url": "https://archive.softwareheritage.org/api/1/content/sha1_git:7fdac031ea710dbea26272f009c64a4ec3e1add0/",
+    "raw_url": "https://archive.softwareheritage.org/api/1/content/sha1_git:7fdac031ea710dbea26272f009c64a4ec3e1add0/raw/",
+    "archive_reported_sha256": "5945a3b7cc35c3179e7d7138d0d0665ef66493c914a218e54eb589fdd40d26d1"
+  },
+  "verification": {
+    "transport": "Authorized local network read-only route to public archive; GitHub source fetched separately via connector. Container external DNS failed and direct web archive access was unavailable.",
+    "archive_revision_metadata_read": true,
+    "archive_content_metadata_read": true,
+    "archive_raw_text_read": true,
+    "exact_utf8_text_comparison": true,
+    "computed_archive_git_blob_sha1": "7fdac031ea710dbea26272f009c64a4ec3e1add0",
+    "computed_github_git_blob_sha1": "7fdac031ea710dbea26272f009c64a4ec3e1add0",
+    "sha1_known_vector_abc_pass": true,
+    "method": "Remove only the remote tool's appended execution attribution; encode returned text as UTF-8; independently compute SHA-1 over Git blob header and bytes; compare to expected blob. This confirms reconstructed bytes, not an independently administered restore or a raw transport capture.",
+    "revision_to_path_mapping_from_archive": "UNVERIFIED: separate path query returned no usable result",
+    "archive_sha256_independently_recomputed": false
+  },
+  "coverage": {
+    "public_objects_verified": 1,
+    "archive_revision_metadata_verified": 1,
+    "repository_restore_verified": 0,
+    "all_branches_coverage": "UNKNOWN",
+    "private_offsite_restore": "NOT_TESTED",
+    "lan_unavailable_restore": "NOT_TESTED"
+  },
+  "next": "Verify default-branch archive revision availability and representative public source/media dependencies, then reconstruct a usable package from independent storage on a non-LAN host without relying on GitHub. Use existing CoPhoenix and provider-exit owners.",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "NO_FULL_REPO_RESTORE",
+    "NO_INDEPENDENT_OPERATOR_ACK",
+    "NO_ARCHIVE_COVERAGE_CLAIM",
+    "NO_PRIVATE_PAYLOAD_TRANSFER",
+    "NO_DELETION"
+  ]
+}

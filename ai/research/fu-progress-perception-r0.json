@@ -1,0 +1,39 @@
+{
+  "schema": "FU.progress-perception.r0",
+  "state": "research_hypothesis",
+  "book": "AI, IA and Alien Intelligence",
+  "hypothesis": "Perceptible truthful activity can improve perceived agency and calibrated trust independently of actual task throughput.",
+  "distinctions": [
+    "perceived progress",
+    "actual useful progress",
+    "verified progress"
+  ],
+  "design": [
+    "Expose observable tool actions, work state, elapsed time, blockers and receipts.",
+    "Distinguish waiting, active, failed and completed.",
+    "Never fabricate activity or expose private reasoning or sensitive tool inputs.",
+    "Offer quiet mode and accessible summaries."
+  ],
+  "experiment": {
+    "conditions": [
+      "silent",
+      "truthful activity feed",
+      "truthful milestone summaries"
+    ],
+    "controls": "matched tasks, actual outcomes and latency",
+    "measures": [
+      "perceived progress",
+      "trust calibration",
+      "attention cost",
+      "interruption rate",
+      "task completion",
+      "ability to identify stalls"
+    ],
+    "rival": "Activity displays distract or inflate trust without improving outcomes."
+  },
+  "nonclaims": [
+    "not established universal human response",
+    "not deployed",
+    "not integrated into manuscript"
+  ]
+}
