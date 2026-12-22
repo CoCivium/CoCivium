@@ -1,0 +1,61 @@
+{
+  "CoEx": "NOT_PROVEN",
+  "R7_guardian_last_result": 0,
+  "coTime_receiver_ack": "NOT_ESTABLISHED",
+  "coTime_source_age_seconds_at_read": 515,
+  "elected_native_host": "R7_PID_59440",
+  "external_sends": 0,
+  "lease_policy_decision": "HOLD_NOINTEGRATED_RECEIVER",
+  "lineage": {
+    "Guardian_R7_wrapper_sha256": "dfd12854fb8001f5250892336bde622e516698a7aea04f138a3595bb2efdcaa3",
+    "R9_sha256": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "policy_sha256": "13d95aaaeb2414eaac39c9da03a8751de54636145251dac974c8f4f3aed68682",
+    "sandbox_reader_sha256": "d3b2db9ccd56feef72eac57796283ee39632acfaf45d57b3489fcc6eb209f737",
+    "sandbox_writer_sha256": "ccd8dff3f265b51a1c80662abf301fee52238710c8667092848c351223bf283f"
+  },
+  "live_lease_issued": false,
+  "native_release": "HOLD_NO_R9_INTEGRATED_RECEIVER_OR_LIVE_ROLLBACK",
+  "new_native_host": 0,
+  "new_tasks": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "DISPOSABLE_ROLLBACK_NE_LIVE_R9_ROLLBACK",
+    "SHADOW_STATUS_NE_LEASE_RECEIVER_ACK"
+  ],
+  "observed_utc": "2026-11-30T16:52:36.908363+00:00",
+  "r7_brief_visible": true,
+  "sandbox_rollback": "PASS_SEPARATE_DISABLED_NOOP_TASK_ONLY",
+  "schema": "CoCivium.CoGuardian.R9ShadowLeaseStatus.R0",
+  "source_checks": {
+    "Guardian_original_trigger_pair": true,
+    "Guardian_still_R7_pinned": true,
+    "Guardian_task_last_result_zero": true,
+    "disposable_rollback_rehearsed": true,
+    "disposable_tasks_absent": true,
+    "exact_one_R7_process": true,
+    "existing_guardian_healthy": true,
+    "incumbent_R7_native_visible": true,
+    "incumbent_R7_receiver_boundary": true,
+    "incumbent_R7_status_current": true,
+    "pin_exact_R7_wrapper": true,
+    "pin_exact_R9_composed": true,
+    "release_fence_explicitly_held": true
+  },
+  "state": "PASS_SHADOW_STATUS_WITH_R9_RELEASE_HELD",
+  "task_changes": 0,
+  "user_cutover_permission": "NOT_INFERRED",
+  "visible_reconciliation": {
+    "CoHereNow": "R7 live; Guardian recovery healthy; R9 rollout not elected",
+    "Evidence": "Verified X2 local receipts; selected source hashes; no CoTime receiver ACK",
+    "Meaning": "Sandbox task rollback passed. Live R9 Guardian lease, end-to-end rollback and user-idle/authorization remain held.",
+    "NextSafeAction": "Source-pin a non-actuating Guardian R9 successor, not a competing tray or task",
+    "legacy_CoCrystalMorph_placeholder_menu": "NOT_REMOVED_FROM_RUNNING_ICON",
+    "legacy_ambiguous_TASK_WARNING": "NOT_FIXED_IN_RUNNING_ICON",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  }
+}

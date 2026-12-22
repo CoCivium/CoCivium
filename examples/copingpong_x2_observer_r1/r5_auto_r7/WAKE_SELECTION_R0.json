@@ -1,0 +1,123 @@
+{
+  "schema": "CoAll.CoWalkAway.ElectedWakeBoundary.R0",
+  "created_utc": "2026-11-30",
+  "state": "PASS_LOCAL_R7_EXISTING_TIMER_PICKUP_AND_BOUNDED_CLEAN_RESTART",
+  "scope": "X2_NATIVE_COBAR_SINGLE_HOST__READ_ONLY_HISTORICAL_R6",
+  "work_id": "CoObserve.IsolatedReceiver.20261130.R6",
+  "elected": {
+    "source": "CoBarR5 native WPF DispatcherTimer, 15s",
+    "product_surface": "CoBar R7 with same CoBar R5 window identity",
+    "reason": "One already-running elected native host; no new scheduler or competing writer",
+    "independent_receiver_pid_at_final_check": 60000,
+    "old_owner_chain": [
+      54336,
+      54816,
+      19004
+    ],
+    "state": "RUNNING_AT_LAST_X2_CHECK",
+    "local_qualified_receiver": "CoBarR5.WorkPad.R4.LocalX2",
+    "source_semantics": "HISTORICAL_ISOLATED_R6_TEST_RESULT",
+    "legacy_cotime_receiver_ack": "NOT_ESTABLISHED",
+    "human_input_during_auto_pickup": 0,
+    "new_scheduler_count": 0
+  },
+  "assessed_alternatives": [
+    {
+      "name": "CoBar 15-second WPF refresh",
+      "assessment": "ELECTED_AND_BOUND_TO_R6_IN_RUNNING_NATIVE_HOST",
+      "evidence": "Live auto ACK before UIA, 2 startup ticks, 14.99s independent cadence, clean restart + 15.03s independent cadence",
+      "risk": "Requires native host to remain alive; no reboot/service trigger"
+    },
+    {
+      "name": "CoTidalSessionSupervisor10Min",
+      "assessment": "NOT_SELECTED_FOR_NEW_R7_EFFECT",
+      "task_action": "CoTidal v0.5 semantic worker",
+      "task_exit": "Observed latest task result 0",
+      "gap": "v0.5 semantic status last run dated 2026-09-15, while v0.4 collector has a current 2026-11-30 status. Task success alone does not establish fresh v0.5 semantic work.",
+      "risk": "Existing staged drain/custody workload and collision domain should not be altered without a separate qualified upgrade"
+    },
+    {
+      "name": "CoPing_CopyBlock_InboxProcessor_1min_V05",
+      "assessment": "NOT_QUALIFIED_FOR_GENERIC_WORKID_INGRESS",
+      "task_exit": "Observed last task result 0",
+      "risk": "The existing bridge is a packet-driven fetch/staging workflow with optional URL and destination effects, not a read-only arbitrary WorkID receiver. No test packet was inserted."
+    }
+  ],
+  "tests": [
+    {
+      "name": "R7 shadow negative controls",
+      "result": "PASS",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "name": "R7 native synthetic UI",
+      "result": "PASS",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "name": "R7 actual native UI Automation",
+      "result": "PASS",
+      "count": 13,
+      "total": 13
+    },
+    {
+      "name": "R7 live auto check after cutover",
+      "result": "PASS",
+      "observations": 2
+    },
+    {
+      "name": "independent X2 observer without clicking UI",
+      "result": "PASS",
+      "cadence_seconds": 14.99
+    },
+    {
+      "name": "single-owner clean restart",
+      "result": "PASS",
+      "from_pid": 19004,
+      "to_pid": 60000,
+      "observations": 2
+    },
+    {
+      "name": "independent X2 post-restart observer",
+      "result": "PASS",
+      "cadence_seconds": 15.03
+    }
+  ],
+  "primary_receipts": [
+    "r7_cutover_receipt_20261130T134045897Z.json",
+    "r5_r6_receiver_ack_19004.json",
+    "IndependentR7_20261130T134128093890Z.json",
+    "r7_clean_restart_20261130T134339559Z.json",
+    "r5_r6_receiver_ack_60000.json",
+    "IndependentRestartQA_20261130T134409516147Z.json"
+  ],
+  "custody": {
+    "x2_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\20261130_CoBarR5_AutoObserve_R7",
+    "source_version": "R7",
+    "source_predecessor": "R6",
+    "rollback_candidate": "previous source-pinned R6 host",
+    "github_status": "DRAFT_PR_SOURCE_ONLY__NOT_COEX",
+    "tested_live_x2_effect": "EXACT_HISTORIC_SOURCE_PICKED_UP_AND_LOCAL_RECEIVER_ACK",
+    "off_host_rehydration": "NOT_TESTED",
+    "complete_history": "NOT_PROVEN"
+  },
+  "timing_note": "Executed R0 cutover receipt first_auto_check_utc and second_auto_check_utc were locale-formatted despite UTC names. IndependentR7 receipt provides normalized ISO timestamps. Preserve original receipt unchanged.",
+  "next_deed": {
+    "description": "Qualify an already-authorized process/reboot wake and independently verify restart without a user/tool-triggered harness; retain single-owner mutex and recovery fallback.",
+    "authority": "MUST_CHECK_EXISTING_WINDOWS_STARTUP_SCOPE_AND_RESTORE_RIGHTS",
+    "gate": "NO_NEW_COMPETING_SCHEDULER__NO_AUTO_RESTART_WITHOUT_TRUSTED_OWNER_ELECTION"
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "CLEAN_RESTART_NE_UNATTENDED_CRASH_RECOVERY",
+    "EXISTING_NATIVE_TIMER_NE_HOSTED_PROVIDER_CONTINUITY",
+    "UIA_PASS_NE_HUMAN_ACCEPTANCE"
+  ]
+}

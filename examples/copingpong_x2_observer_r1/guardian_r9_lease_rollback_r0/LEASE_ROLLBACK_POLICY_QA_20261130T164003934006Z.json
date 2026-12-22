@@ -1,0 +1,217 @@
+{
+  "R9_lease_issued": false,
+  "actual_R7_process_mutated": false,
+  "actual_TaskScheduler_action_mutated": false,
+  "actual_rollback_executed": false,
+  "checks": {
+    "counterfactual_all_gates_only_eligible_for_separate_actuator": {
+      "actual": "ELIGIBLE_FOR_SEPARATELY_AUTHORIZED_ACTUATOR_ONLY",
+      "expected": "ELIGIBLE_FOR_SEPARATELY_AUTHORIZED_ACTUATOR_ONLY",
+      "pass": true
+    },
+    "counterfactual_all_rollback_gates_only_eligible_separate_actuator": {
+      "actual": "ELIGIBLE_FOR_SEPARATELY_AUTHORIZED_ROLLBACK_ACTUATOR_ONLY",
+      "expected": "ELIGIBLE_FOR_SEPARATELY_AUTHORIZED_ROLLBACK_ACTUATOR_ONLY",
+      "pass": true
+    },
+    "lease_refuses_candidate_is_running": {
+      "actual": "HOLD_ELECTION_COLLISION",
+      "expected": "HOLD_ELECTION_COLLISION",
+      "pass": true
+    },
+    "lease_refuses_competing_native_owner": {
+      "actual": "HOLD_ELECTION_COLLISION",
+      "expected": "HOLD_ELECTION_COLLISION",
+      "pass": true
+    },
+    "lease_refuses_without_exact_r7_pins": {
+      "actual": "HOLD_SOURCE_PINS",
+      "expected": "HOLD_SOURCE_PINS",
+      "pass": true
+    },
+    "lease_refuses_without_exact_r9_composed_pins": {
+      "actual": "HOLD_SOURCE_PINS",
+      "expected": "HOLD_SOURCE_PINS",
+      "pass": true
+    },
+    "lease_refuses_without_existing_R7_action": {
+      "actual": "HOLD_ORIGINAL_TASK",
+      "expected": "HOLD_ORIGINAL_TASK",
+      "pass": true
+    },
+    "lease_refuses_without_existing_task_identity": {
+      "actual": "HOLD_ORIGINAL_TASK",
+      "expected": "HOLD_ORIGINAL_TASK",
+      "pass": true
+    },
+    "lease_refuses_without_final_recheck_no_drift": {
+      "actual": "HOLD_NONCURRENT_RECHECK",
+      "expected": "HOLD_NONCURRENT_RECHECK",
+      "pass": true
+    },
+    "lease_refuses_without_guardian_R9_versioned_lease_receipt": {
+      "actual": "HOLD_NOINTEGRATED_RECEIVER",
+      "expected": "HOLD_NOINTEGRATED_RECEIVER",
+      "pass": true
+    },
+    "lease_refuses_without_guardian_healthy_and_recent": {
+      "actual": "HOLD_GUARDIAN_NOT_CURRENT",
+      "expected": "HOLD_GUARDIAN_NOT_CURRENT",
+      "pass": true
+    },
+    "lease_refuses_without_one_R7_owner": {
+      "actual": "HOLD_ELECTION_COLLISION",
+      "expected": "HOLD_ELECTION_COLLISION",
+      "pass": true
+    },
+    "lease_refuses_without_original_time_and_logon_triggers": {
+      "actual": "HOLD_TASK_CONFIGURATION",
+      "expected": "HOLD_TASK_CONFIGURATION",
+      "pass": true
+    },
+    "lease_refuses_without_other_release_gates_clear": {
+      "actual": "HOLD_OTHER_LIVE_RELEASE_GATE",
+      "expected": "HOLD_OTHER_LIVE_RELEASE_GATE",
+      "pass": true
+    },
+    "lease_refuses_without_principal_and_settings_unchanged": {
+      "actual": "HOLD_TASK_CONFIGURATION",
+      "expected": "HOLD_TASK_CONFIGURATION",
+      "pass": true
+    },
+    "lease_refuses_without_private_XML_snapshot_exact": {
+      "actual": "HOLD_TASK_CONFIGURATION",
+      "expected": "HOLD_TASK_CONFIGURATION",
+      "pass": true
+    },
+    "lease_refuses_without_r9_candidate_receiver_ack": {
+      "actual": "HOLD_NOINTEGRATED_RECEIVER",
+      "expected": "HOLD_NOINTEGRATED_RECEIVER",
+      "pass": true
+    },
+    "lease_refuses_without_rollback_effect_receipt_exact": {
+      "actual": "HOLD_ROLLBACK_NOT_QUALIFIED",
+      "expected": "HOLD_ROLLBACK_NOT_QUALIFIED",
+      "pass": true
+    },
+    "lease_refuses_without_rollback_transaction_rehearsed": {
+      "actual": "HOLD_ROLLBACK_NOT_QUALIFIED",
+      "expected": "HOLD_ROLLBACK_NOT_QUALIFIED",
+      "pass": true
+    },
+    "lease_refuses_without_status_current": {
+      "actual": "HOLD_GUARDIAN_NOT_CURRENT",
+      "expected": "HOLD_GUARDIAN_NOT_CURRENT",
+      "pass": true
+    },
+    "lease_refuses_without_two_independent_idle_samples": {
+      "actual": "HOLD_IDLE_NOT_QUALIFIED",
+      "expected": "HOLD_IDLE_NOT_QUALIFIED",
+      "pass": true
+    },
+    "lease_refuses_without_user_explicit_interruption_authority": {
+      "actual": "HOLD_USER_AUTHORITY",
+      "expected": "HOLD_USER_AUTHORITY",
+      "pass": true
+    },
+    "observed_current_source_only": {
+      "actual": "HOLD_NOINTEGRATED_RECEIVER",
+      "expected": "HOLD_NOINTEGRATED_RECEIVER",
+      "pass": true
+    },
+    "rollback_before_candidate_is_bound": {
+      "actual": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "expected": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "pass": true
+    },
+    "rollback_refuses_competing_owner": {
+      "actual": "HOLD_ROLLBACK_CANDIDATE_OWNER_COLLISION",
+      "expected": "HOLD_ROLLBACK_CANDIDATE_OWNER_COLLISION",
+      "pass": true
+    },
+    "rollback_refuses_without_candidate_action_is_current": {
+      "actual": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "expected": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "pass": true
+    },
+    "rollback_refuses_without_candidate_owner_exact": {
+      "actual": "HOLD_ROLLBACK_CANDIDATE_OWNER_COLLISION",
+      "expected": "HOLD_ROLLBACK_CANDIDATE_OWNER_COLLISION",
+      "pass": true
+    },
+    "rollback_refuses_without_exact_r7_pins": {
+      "actual": "HOLD_SOURCE_PINS",
+      "expected": "HOLD_SOURCE_PINS",
+      "pass": true
+    },
+    "rollback_refuses_without_exact_r9_composed_pins": {
+      "actual": "HOLD_SOURCE_PINS",
+      "expected": "HOLD_SOURCE_PINS",
+      "pass": true
+    },
+    "rollback_refuses_without_existing_task_identity": {
+      "actual": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "expected": "HOLD_ROLLBACK_TASK_NOT_CANDIDATE",
+      "pass": true
+    },
+    "rollback_refuses_without_final_recheck_no_drift": {
+      "actual": "HOLD_NONCURRENT_RECHECK",
+      "expected": "HOLD_NONCURRENT_RECHECK",
+      "pass": true
+    },
+    "rollback_refuses_without_original_time_and_logon_triggers": {
+      "actual": "HOLD_ROLLBACK_XML_MISSING",
+      "expected": "HOLD_ROLLBACK_XML_MISSING",
+      "pass": true
+    },
+    "rollback_refuses_without_principal_and_settings_unchanged": {
+      "actual": "HOLD_ROLLBACK_XML_MISSING",
+      "expected": "HOLD_ROLLBACK_XML_MISSING",
+      "pass": true
+    },
+    "rollback_refuses_without_private_XML_snapshot_exact": {
+      "actual": "HOLD_ROLLBACK_XML_MISSING",
+      "expected": "HOLD_ROLLBACK_XML_MISSING",
+      "pass": true
+    },
+    "rollback_refuses_without_r7_last_exit_typed": {
+      "actual": "HOLD_ROLLBACK_RECEIVER_UNPROVEN",
+      "expected": "HOLD_ROLLBACK_RECEIVER_UNPROVEN",
+      "pass": true
+    },
+    "rollback_refuses_without_rollback_effect_receipt_exact": {
+      "actual": "HOLD_ROLLBACK_RECEIVER_UNPROVEN",
+      "expected": "HOLD_ROLLBACK_RECEIVER_UNPROVEN",
+      "pass": true
+    },
+    "rollback_refuses_without_rollback_transaction_rehearsed": {
+      "actual": "HOLD_ROLLBACK_UNKNOWN_TRANSACTION",
+      "expected": "HOLD_ROLLBACK_UNKNOWN_TRANSACTION",
+      "pass": true
+    },
+    "rollback_refuses_without_transaction_workid_exact": {
+      "actual": "HOLD_ROLLBACK_UNKNOWN_TRANSACTION",
+      "expected": "HOLD_ROLLBACK_UNKNOWN_TRANSACTION",
+      "pass": true
+    }
+  },
+  "counterfactual_ELIGIBLE": "DOES_NOT_GRANT_ANY_PERMISSION_OR_CAUSE_EFFECT",
+  "external_sends": 0,
+  "new_scheduler": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SYNTHETIC_ELIGIBILITY_NE_LIVE_AUTHORITY",
+    "PREPARED_XML_NE_TRANSACTIONAL_ROLLBACK"
+  ],
+  "observed_utc": "2026-11-30T16:40:03.933951+00:00",
+  "passed": 38,
+  "schema": "CoCivium.CoGuardian.R9LeaseRollback.PureDecisionQA.R0",
+  "state": "PASS_PURE_LEASE_ROLLBACK_NEGATIVE_CONTROLS",
+  "total": 38,
+  "user_authority_inferred": false
+}

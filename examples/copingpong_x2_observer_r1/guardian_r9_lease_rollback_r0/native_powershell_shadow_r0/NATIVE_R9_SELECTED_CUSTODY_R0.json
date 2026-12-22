@@ -1,0 +1,228 @@
+{
+  "blocked_transitions": [
+    "Redirect existing CoGuardianTrayWatchdogR0",
+    "Start second CoBar R9 appbar",
+    "Claim current CoTime receiver ACK",
+    "Claim Windows cold reboot, CoEx, public release or accepted UX"
+  ],
+  "claim_evidence_audit": [
+    {
+      "Claim": "Versioned native PowerShell Guardian can read exact current R7 owner and hold R9",
+      "Contradiction": "First R0 reporter exited 1 due missing optional error property",
+      "Downgrade": "R1 versioned candidate, not running task",
+      "Evidence": "25 synthetic negative controls and successful native Inspect with independent same-X2 readback",
+      "ExactObject": "Invoke-CoGuardianR9NativeShadow_R1.ps1",
+      "NextProof": "Source-pin to a separately authorized Guardian task lease and verify rollback",
+      "VerifiedState": "VERIFIED_LOCAL_SOURCE_AND_READER"
+    },
+    {
+      "Claim": "User's visible tray issues fixed",
+      "Contradiction": "Legacy Guardian TASK_WARNING and CoCrystalMorph placeholders still visible",
+      "Downgrade": "UX_ACCEPTANCE_UNPROVEN",
+      "Evidence": "No live task/menu changed, R7 remains running",
+      "ExactObject": "GUARDIAN_NATIVE_R9_SHADOW_20261130T1719568042252Z.json",
+      "NextProof": "Approved single-host native UX cutover and visible acceptance",
+      "VerifiedState": "NOT_PROVEN"
+    }
+  ],
+  "content_classes": {
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "SUBSTANTIVE_TEXT_CANDIDATE": 2,
+    "TRANSIENT_CONTROL_FILE": 3,
+    "UPLOAD_SIDECAR": 0
+  },
+  "coverage": {
+    "roots": [
+      "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9NativeShadow_20261130_R0"
+    ],
+    "scan_complete_history": false,
+    "scope": "Five selected native candidate/test/receipt files; not historical machine inventory",
+    "selected_count": 5,
+    "selected_files": [
+      "Invoke-CoGuardianR9NativeShadow_R1.ps1",
+      "GUARDIAN_NATIVE_R9_QA_20261130T1719519125277Z.json",
+      "GUARDIAN_NATIVE_R9_SHADOW_20261130T1719568042252Z.json",
+      "Verify-CoGuardianR9NativeShadow_R1.py",
+      "NATIVE_R9_READPROOF_R1_20261130T172044858475Z.json"
+    ]
+  },
+  "duplicates": {
+    "matching_hash_groups": [],
+    "new_native_bar_hosts": 0,
+    "new_schedulers": 0,
+    "new_tasks": 0
+  },
+  "eligible_next_transitions": [
+    "Preserve exact qualified source and receipts in existing draft PR",
+    "Source-compose R9 native task lease with real elected guardian and rollback contract"
+  ],
+  "graph_validation": {
+    "CoTime_to_independent_receiver_ack": "NOT_ESTABLISHED",
+    "R9_source_to_live_task_version_lease": "NOT_BOUND",
+    "R9_source_to_native_census": "COMPOSED_SOURCE_PATH_CLASSIFIED_WITH_FILE_ENTRYPOINT",
+    "live_R7_to_Guardian_owner": "PID_59440_HEALTHY_AT_READBACK",
+    "live_R7_to_R9_transactional_rollback": "NOT_PROVEN",
+    "native_R9_powershell_policy_to_tests": "25_OF_25_PASS",
+    "native_source_to_independent_reader": "EXACT_LOCAL_HASH_PASS"
+  },
+  "hashes": {
+    "GUARDIAN_NATIVE_R9_QA_20261130T1719519125277Z.json": {
+      "bytes": 1550,
+      "class": "TRANSIENT_CONTROL_FILE",
+      "sha256": "964af6d699bcc15a684e09e539389883bc934d919770326b58eb2a47853adfd1"
+    },
+    "GUARDIAN_NATIVE_R9_SHADOW_20261130T1719568042252Z.json": {
+      "bytes": 1609,
+      "class": "TRANSIENT_CONTROL_FILE",
+      "sha256": "bc534c1fcfda97d3904393705db3a454d6c30cb2c95a88c1282411ce3ffcf813"
+    },
+    "Invoke-CoGuardianR9NativeShadow_R1.ps1": {
+      "bytes": 12881,
+      "class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "sha256": "92cc761b9e289586b939aba8160706bb7d976e63d55044189b1ea0b262ee58ad"
+    },
+    "NATIVE_R9_READPROOF_R1_20261130T172044858475Z.json": {
+      "bytes": 1545,
+      "class": "TRANSIENT_CONTROL_FILE",
+      "sha256": "0d52eb2dd3cea5440cdb19ad9a0276684beae9086725d73bac6932663f9b2a8d"
+    },
+    "Verify-CoGuardianR9NativeShadow_R1.py": {
+      "bytes": 5284,
+      "class": "SUBSTANTIVE_TEXT_CANDIDATE",
+      "sha256": "a14d2c026731d1f9796e801db6ccc9b97a8312b8b47c5905f14757b1a6c7f41b"
+    }
+  },
+  "lifecycle_evidence": {
+    "CoEx": "NOT_PROVEN",
+    "canon": "NOT_PROVEN",
+    "github": "PENDING_DRAFT_WRITE",
+    "reader": "PICKED_UP_SAME_X2_ONLY",
+    "runtime": "NOT_DEPLOYED",
+    "source": "VERIFIED_LOCAL"
+  },
+  "missing_relations": [
+    {
+      "from": "R9 native Guardian candidate",
+      "state": "NOT_INSTALLED",
+      "to": "live scheduled Guardian task version"
+    },
+    {
+      "from": "R9 native control",
+      "state": "NOT_EXECUTED",
+      "to": "actual one-owner release transaction"
+    },
+    {
+      "from": "CoBar R9 consent/exit source",
+      "state": "NOT_TESTED",
+      "to": "Windows actual SessionEnding and rollback"
+    },
+    {
+      "from": "X2 exact local readproof",
+      "state": "NOT_ESTABLISHED",
+      "to": "off-host CoStead receiver"
+    },
+    {
+      "from": "CoTime source observation",
+      "state": "NOT_ESTABLISHED",
+      "to": "current independently accepted receiver ACK"
+    }
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "NATIVE_INSPECT_NE_TASK_BINDING",
+    "SOURCE_READBACK_NE_WINDOWS_REBOOT"
+  ],
+  "objects": [
+    {
+      "Authority": "READONLY_POWERSHELL_CANDIDATE",
+      "CollisionDomain": "One native CoBar and one active Guardian task",
+      "ContentHash": "92cc761b9e289586b939aba8160706bb7d976e63d55044189b1ea0b262ee58ad",
+      "Dependencies": [
+        "Incumbent CoGuardianTrayWatchdogR0",
+        "R7 PID 59440",
+        "R9 composed source"
+      ],
+      "DuplicateOf": null,
+      "Identity": "Native R9-aware Guardian Inspect/TestOnly",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Source-pin one elected Guardian candidate under held task release",
+      "Owner": "X2 CoGuardian development",
+      "ProofGate": "Live native R9 versioned task lease and rollback test missing",
+      "Provenance": "R7 Guardian source and typed R9 shadow control",
+      "Receiver": "Separate same-X2 Python exact readback",
+      "RetirementCondition": "Replaced by independently accepted one-owner Guardian successor",
+      "Supersedes": null,
+      "VisibleSurface": "NOT_DEPLOYED"
+    },
+    {
+      "Authority": "READONLY_POWERSHELL_CANDIDATE",
+      "CollisionDomain": "One native CoBar and one active Guardian task",
+      "ContentHash": "964af6d699bcc15a684e09e539389883bc934d919770326b58eb2a47853adfd1",
+      "Dependencies": [
+        "Incumbent CoGuardianTrayWatchdogR0",
+        "R7 PID 59440",
+        "R9 composed source"
+      ],
+      "DuplicateOf": null,
+      "Identity": "Native R9 synthetic QA",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Keep source tests passing after any lease implementation",
+      "Owner": "X2 CoGuardian development",
+      "ProofGate": "25 negative and path classification tests pass; not real R9 takeover",
+      "Provenance": "R7 Guardian source and typed R9 shadow control",
+      "Receiver": "Separate same-X2 Python exact readback",
+      "RetirementCondition": "Replaced by independently accepted one-owner Guardian successor",
+      "Supersedes": null,
+      "VisibleSurface": "NOT_DEPLOYED"
+    },
+    {
+      "Authority": "READONLY_POWERSHELL_CANDIDATE",
+      "CollisionDomain": "One native CoBar and one active Guardian task",
+      "ContentHash": "0d52eb2dd3cea5440cdb19ad9a0276684beae9086725d73bac6932663f9b2a8d",
+      "Dependencies": [
+        "Incumbent CoGuardianTrayWatchdogR0",
+        "R7 PID 59440",
+        "R9 composed source"
+      ],
+      "DuplicateOf": null,
+      "Identity": "Independent exact source receiver",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Record actual integrated receiver only after it exists",
+      "Owner": "X2 CoGuardian development",
+      "ProofGate": "Same-X2 exact readproof; offhost receiver unavailable",
+      "Provenance": "R7 Guardian source and typed R9 shadow control",
+      "Receiver": "Separate same-X2 Python exact readback",
+      "RetirementCondition": "Replaced by independently accepted one-owner Guardian successor",
+      "Supersedes": null,
+      "VisibleSurface": "NOT_DEPLOYED"
+    }
+  ],
+  "observed_utc": "2026-11-30T17:21:11.169390+00:00",
+  "schema": "CoCivium.CoGuardian.R9NativeShadow.SelectedCustody.R0",
+  "semantic_coverage": {
+    "inspected": [
+      "Native R9 shadow source, tests and exact receipt hashes",
+      "R7 and composed R9 launcher identity",
+      "Live Guardian task action and R7 status"
+    ],
+    "not_inspected": [
+      "Whole X2 process startup graph",
+      "Full CoFarm/CoStead history",
+      "Actual R7-R9 cutover or real reboot"
+    ]
+  },
+  "state": "PASS_SOURCE_NATIVE_INSPECT_AND_LOCAL_READER__R9_NOT_ELECTED",
+  "ux_summary": {
+    "CoHereNow": "R7 and Guardian remain healthy; native R9 Guardian successor qualified in shadow only",
+    "Evidence": "Selected exact SHA-256 hashes and independent X2 readproof",
+    "Meaning": "25 native negative controls plus exact same-host independent receipt, no live effect",
+    "NextSafeAction": "Compose source-only Guardian lease/rollback contract without changing the elected task",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  }
+}

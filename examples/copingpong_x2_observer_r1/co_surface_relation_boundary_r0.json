@@ -1,0 +1,215 @@
+{
+  "schema": "CoAll.CoSurfaceRelationBoundary.R0",
+  "state": "CANDIDATE_SOURCE_ONLY__NO_DEPLOYED_ADAPTER",
+  "based_on": [
+    "docs/UX/COFLEET_RICKBAR_R4.md",
+    "docs/Architecture/COORB_LOCAL_UX_REGENERATIVE_R0_20261026.md",
+    "docs/Operations/CoTalkItOut_HeadlessPath_LATEST.md",
+    "examples/copingpong_x2_observer_r1/README_AUTO_PICKUP_20261130.md"
+  ],
+  "scope": "PUBLIC_SAFE_GENERALIZABLE_SCREEN_TO_PROOF_RELATIONS__NO_PRIVATE_MESSAGES_OR_SCREENSHOT",
+  "entity_types": [
+    "WORK_ID",
+    "FRONT",
+    "UI_WINDOW",
+    "SERVER_PROCESS",
+    "MODEL_RUNTIME",
+    "PROVIDER_SESSION",
+    "CAPABILITY",
+    "SOURCE_OBSERVATION",
+    "RECEIVER",
+    "ACK",
+    "EFFECT_LEASE"
+  ],
+  "evidence_classes": [
+    "SCREEN_VISIBLE",
+    "OS_PROCESS_OBSERVED",
+    "HTTP_ENDPOINT_READBACK",
+    "MODEL_SELF_REPORT",
+    "SOURCE_HASHED",
+    "RECEIVER_AUTHORED_EXACT_READPROOF",
+    "INTEGRATION_ACCEPTED",
+    "HUMAN_USE_ACCEPTED"
+  ],
+  "required_relation_fields": [
+    "from",
+    "to",
+    "relation_type",
+    "observed_at_utc",
+    "source_ref",
+    "source_class",
+    "privacy_class",
+    "scope",
+    "authority_ref",
+    "coverage",
+    "currentness_age_seconds",
+    "receiver_readproof",
+    "status",
+    "nonclaims"
+  ],
+  "relation_types": [
+    "PROJECTS",
+    "SERVES",
+    "HAS_CAPABILITY",
+    "LACKS_CAPABILITY",
+    "WAITING_ON_PROVIDER",
+    "SUPERSEDES_CANDIDATE",
+    "RECEIVER_PICKED_UP",
+    "NO_VERIFIED_BRIDGE",
+    "DUPLICATE_VIEW_POSSIBILITY",
+    "STALE",
+    "OFFLINE_BOUNDARY",
+    "CONFLICTS_WITH",
+    "INDEPENDENT_SOURCE",
+    "SAME_FAILURE_DOMAIN",
+    "NEEDS_HUMAN_AUTHORITY"
+  ],
+  "safe_inference_rules": [
+    {
+      "id": "visible_not_adopted",
+      "given": [
+        "SCREEN_VISIBLE"
+      ],
+      "forbid": [
+        "RECEIVER_PICKED_UP",
+        "INTEGRATION_ACCEPTED"
+      ]
+    },
+    {
+      "id": "process_not_ui",
+      "given": [
+        "OS_PROCESS_OBSERVED",
+        "HTTP_ENDPOINT_READBACK"
+      ],
+      "forbid": [
+        "HUMAN_USE_ACCEPTED",
+        "WORKID_SHARED_ACROSS_PROVIDERS"
+      ]
+    },
+    {
+      "id": "samehost_not_multivendor",
+      "given": [
+        "LOCAL_TWO_MODEL_FAMILIES",
+        "SAME_FAILURE_DOMAIN"
+      ],
+      "forbid": [
+        "CROSS_PROVIDER_ACK"
+      ]
+    },
+    {
+      "id": "receipt_not_use",
+      "given": [
+        "SOURCE_HASHED",
+        "RECEIVER_AUTHORED_EXACT_READPROOF"
+      ],
+      "forbid": [
+        "HUMAN_USE_ACCEPTED",
+        "EFFECT_SUCCESS_WITHOUT_READBACK"
+      ]
+    },
+    {
+      "id": "missing_capability",
+      "given": [
+        "MODEL_SELF_REPORT",
+        "CAPABILITY_MISSING"
+      ],
+      "forbid": [
+        "GLOBAL_VENDOR_DISCONNECT_CLAIM"
+      ]
+    },
+    {
+      "id": "stale_not_fresh",
+      "given": [
+        "SOURCE_AGE_GT_TTL"
+      ],
+      "forbid": [
+        "FRESH_CURRENT_STATE"
+      ]
+    },
+    {
+      "id": "output_quality",
+      "given": [
+        "TRANSPORT_PASS",
+        "MODEL_OUTPUT_TRUNCATED"
+      ],
+      "forbid": [
+        "USEFUL_ANSWER_ACCEPTED"
+      ]
+    },
+    {
+      "id": "sameendpoint_r1r2",
+      "given": [
+        "TWO_PROCESS_VERSIONS",
+        "DISTINCT_LISTEN_PORTS"
+      ],
+      "forbid": [
+        "SAME_PORT_COLLISION"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "id": "front_election",
+      "goal": "Choose already-visible elected front and preserve other variants as recoverable predecessors",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    },
+    {
+      "id": "capability_projection",
+      "goal": "Expose actual per-session tool access, memory scope, rate limits and next automatic wake as work-relative capability, not identity",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    },
+    {
+      "id": "clock_source",
+      "goal": "Supply signed/local host observed time and age to local model while treating world facts as separately retrievable",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    },
+    {
+      "id": "r5_adoption",
+      "goal": "Prove one exact CoObserve/CoPingPong work object reaches actual elected CoBar receiver with readproof, no duplicate writer",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    },
+    {
+      "id": "restart_recovery",
+      "goal": "Demonstrate checkpointed WorkID resumes after tab/worker crash with no duplicate effects",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    },
+    {
+      "id": "zero_babysitting",
+      "goal": "Measure manual reintroductions and attention minutes per accepted useful outcome, with false alerts counted",
+      "human_relay_allowed": false,
+      "live_mutation_allowed": false
+    }
+  ],
+  "counterfactuals": [
+    {
+      "label": "NO_UNIFIED_UI",
+      "baseline": "Retain separate apps; route only durable work objects; compare cognitive load and time-to-first-use"
+    },
+    {
+      "label": "ONE_CALM_UI",
+      "baseline": "Present one WorkID with proof/freshness/authority fields and drill-down"
+    },
+    {
+      "label": "NO_AUTONOMOUS_ASSUMPTION",
+      "baseline": "Wait for receiver events; idle itself is not failure"
+    },
+    {
+      "label": "MODEL_FAILURE_OR_RATE_LIMIT",
+      "baseline": "Choose eligible alternate worker only when permissions and evidence remain valid"
+    }
+  ],
+  "status_ceiling": "SHADOW_SPEC_AND_TEST_FIXTURE__NO_NATIVE_INTEGRATION",
+  "nonclaims": [
+    "SCREENSHOT_NE_RUNTIME",
+    "PROCESS_NE_RECEIVER_PICKUP",
+    "RECEIVER_ACK_NE_HUMAN_ACCEPTANCE",
+    "ONE_WORK_ID_NE_PROVIDER_SESSION_CONTROL",
+    "LOCAL_IS_NOT_LANDED",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE"
+  ]
+}

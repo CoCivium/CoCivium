@@ -1,0 +1,16 @@
+{
+  "schema": "CoCivium.CoGuardian.R7.TaskEnvelopeAfterActionUpgrade.R0",
+  "observed_utc": "2026-11-30T14:32:42.3843760+00:00",
+  "state": "PASS_EXISTING_TASK_TRIGGERS_PRINCIPAL_SETTINGS_UNCHANGED",
+  "checks": {
+    "Triggers_unchanged": true,
+    "Principals_unchanged": true,
+    "Settings_unchanged": true,
+    "action_updated_only": true
+  },
+  "existing_task": "CoGuardianTrayWatchdogR0",
+  "old_task_xml_sha256": "fe1f4f30b8ec5fe5e0a3034fa75a3b96b7e77ac138b9bf49412fd1c1008d122d",
+  "action_expected": "CoGuardianPlusR7_R5.vbs",
+  "new_task": 0,
+  "note": "XML namespace-agnostic element InnerXml equality for triggers/principals/settings; no task effects."
+}

@@ -1,0 +1,40 @@
+{
+  "evidence_sha256": {
+    "AutoWake_helper": "71f266997be9c1dbea89e4f90b2ff8950334e4ce06f2e98051c54635b79a73f9",
+    "R6_upstream": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a",
+    "Start_R7": "f0a36b87eb129dca05790412b1272399d4c16cad5a0a796844f4d9c78be99e23",
+    "new_receiver_ack": "d51848878143e022e28338066f85127f2268ceeded4e3317600237c032b21ad0",
+    "previous_ack": "5342976e728b90384dff144d486542d6e20daf2a609ba46dbd5c4d245c0ee4b6",
+    "restart_receipt": "417066713c26ca853bca3409005c04835bba3e8580bd369ea025a1b0ff9cecfa"
+  },
+  "external_sends": 0,
+  "first_check_utc": "2026-11-30T13:43:54.298278+00:00",
+  "lifecycle_evidence": {
+    "clean_restarted_receiver": "PICKED_UP__LIVE_NATIVE_R7",
+    "cold_reboot_recovery": "NOT_TESTED",
+    "offhost_failover": "NOT_TESTED"
+  },
+  "live_heartbeat_delta_s": 15.03,
+  "new_owner_pid": 60000,
+  "new_schedulers": 0,
+  "nonclaims": [
+    "CLEAN_RESTART_NE_CRASH_REBOOT_RECOVERY",
+    "ONE_HOST_NE_TWO_VENDOR_SESSIONS",
+    "PICKUP_ACK_NE_CURRENT_SOURCE",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T13:44:06.223100+00:00",
+  "previous_owner_pid": 19004,
+  "schema": "CoCivium.CoBarR5.AutoObserveR7.IndependentCleanRestartQA.R0",
+  "second_check_utc": "2026-11-30T13:44:09.329931+00:00",
+  "source_age_seconds_at_check": 5343,
+  "state": "PASS_INDEPENDENT_CLEAN_RESTART_AND_LIVE_TIMER",
+  "ux_state": "UX_ACCEPTANCE_UNPROVEN",
+  "ux_summary": "One native local R7 front observed; user comprehension and satisfaction not tested.",
+  "verified_state_ceiling": "CLEAN_PROCESS_RESTART_ONLY"
+}

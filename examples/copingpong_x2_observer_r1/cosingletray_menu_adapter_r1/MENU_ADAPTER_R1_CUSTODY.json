@@ -1,0 +1,218 @@
+{
+  "blocked_transitions": [
+    "Stop current CoBar R7",
+    "Stop Guardian or legacy tray before verified replacement",
+    "Run two native CoBars",
+    "Claim click UX acceptance",
+    "Reenable disabled task based on status warning",
+    "Authorize hosted chat session refresh or provider actions"
+  ],
+  "claim_evidence_audit": [
+    {
+      "Claim": "Legacy ten local targets can be represented in a native sub-menu",
+      "Contradiction": null,
+      "Downgrade": "Not a live native menu",
+      "Evidence": "19 of 19 isolated checks, 10 existing destinations and one disabled loopback URL",
+      "ExactObject": "CoTrayToolsAdapter_R1.ps1",
+      "NextProof": "GUI canary on elected single host",
+      "VerifiedState": "SOURCE_QUALIFIED_NOT_DEPLOYED"
+    },
+    {
+      "Claim": "Adding menu seam preserves inherited WorkPad behavior",
+      "Contradiction": "Prior 14/15 when staged directory had no current renderer_status.json",
+      "Downgrade": "WorkPad test source-dependent; does not prove live GUI",
+      "Evidence": "15 of 15 only with fresh bounded R7 status fixture",
+      "ExactObject": "Start-CoDesktopR5_R7_PlusCoTrayR1.ps1",
+      "NextProof": "Rebase seam and test actual host with independent receiver",
+      "VerifiedState": "SOURCE_QUALIFIED_WITH_FRESH_FIXTURE"
+    },
+    {
+      "Claim": "Missing chat screen can be resumed by this menu",
+      "Contradiction": "No hosted session receiver",
+      "Downgrade": "No automatic chat launch",
+      "Evidence": "Only local SHA-bound checkpoint",
+      "ExactObject": "CoSessionContinuity local HEAD",
+      "NextProof": "Authorized provider receiver with independent ACK",
+      "VerifiedState": "NOT_PROVEN"
+    }
+  ],
+  "content_classes": {
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "SUBSTANTIVE_TEXT_CANDIDATE": 4,
+    "TRANSIENT_CONTROL_FILE": 2,
+    "UPLOAD_SIDECAR": 0
+  },
+  "coverage": {
+    "device": "X2",
+    "full_prior_history_reviewed": false,
+    "root": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoSingleTray_MenuAdapter_R0_20261130",
+    "scope": "ONE VERSIONED MENU SEAM AND INHERITED WORKPAD ONLY",
+    "selected_files": [
+      "CoTrayToolsAdapter_R1.ps1",
+      "Start-CoDesktopR5_R7_PlusCoTrayR1.ps1",
+      "Test-CoTrayMenuAdapter_R1.ps1",
+      "Test-CoTrayR1WorkPadWithFrozenFixture_R3.ps1",
+      "MENU_R1_QA_20261130T1625145554Z.json",
+      "WORKPAD_R1_RECEIPT_20261130T1626192140Z.json"
+    ]
+  },
+  "duplicates": {
+    "existing_CoCrystalMorph_helper_pid_at_preflight": 22232,
+    "existing_Guardian_tray_pid_at_preflight": 39044,
+    "existing_native_R7_pid_at_preflight": 59440,
+    "new_native_hosts": 0,
+    "new_schedulers": 0,
+    "new_tray_icons": 0
+  },
+  "eligible_next_transitions": [
+    "Local separate-process reader verifies exact candidate and QA hashes",
+    "Preserve source and QA in draft PR with recovery bootcard",
+    "Rebase tested menu seam into R8/R9 native successor without uncontrolled R7 replacement"
+  ],
+  "graph_validation": {
+    "candidate_source_to_local_menu": "19_OF_19_PASS_NATIVE_ISOLATED",
+    "candidate_source_to_native_workpad": "15_OF_15_PASS_WITH_TEMP_FRESH_FIXTURE",
+    "candidate_to_R8_exit_intent": "NOT_REBASED",
+    "candidate_to_R9_one_owner": "NOT_REBASED",
+    "candidate_to_running_windows_host": "NOT_ACTIVATED",
+    "current_CoTime_receiver_ack": "NOT_ESTABLISHED",
+    "eleventh_loopback_destination": "DISABLED_NOT_PROBED",
+    "legacy_menu_to_10_local_destinations": "10_PATHS_EXIST_CURRENTLY",
+    "source_pin_to_R7": "5_EXACT_SOURCE_HASHES_BEFORE_COPY"
+  },
+  "hashes": {
+    "CoTrayToolsAdapter_R1.ps1": {
+      "bytes": 5119,
+      "sha256": "7792c74d78dc6ce18c59917d2e07019d49dc79ae97410c6db9e7b970eb990913"
+    },
+    "MENU_R1_QA_20261130T1625145554Z.json": {
+      "bytes": 1551,
+      "sha256": "8fcd9c2a54d574c8e7fbbfa5695a57088646496257f1b3255a78f7b4affbaadc"
+    },
+    "Start-CoDesktopR5_R7_PlusCoTrayR1.ps1": {
+      "bytes": 24951,
+      "sha256": "8319f49ec3b7bc05b9e24ae53811b1b8fbdd79acc2abf8b5e300a7b881151e2a"
+    },
+    "Test-CoTrayMenuAdapter_R1.ps1": {
+      "bytes": 3461,
+      "sha256": "d5330f618d2d28e0d36ecfa0f1717f9e428911e38ac99945913fd4a8fecd9c4d"
+    },
+    "Test-CoTrayR1WorkPadWithFrozenFixture_R3.ps1": {
+      "bytes": 3482,
+      "sha256": "c47e2086326b2f6c91754fb734a1594883e284d7c93c5c75810755625ccbb56c"
+    },
+    "WORKPAD_R1_RECEIPT_20261130T1626192140Z.json": {
+      "bytes": 1000,
+      "sha256": "9c128170929417e10e58b6920c9f5c9143f1ec106aa2cda0d46312fa1df5b879"
+    }
+  },
+  "lifecycle_evidence": {
+    "CoEx": "NOT_PROVEN",
+    "candidate": "VERIFIED_LOCAL_SOURCE_WITH_TEST_RECEIPTS",
+    "human_ux": "UX_ACCEPTANCE_UNPROVEN",
+    "live_r7": "UNCHANGED_AT_SOURCE_TEST",
+    "native_menu_deployed": "NO",
+    "new_github_review": "PENDING_WRITE",
+    "third_party_icons_changed": "NO"
+  },
+  "missing_relations": [
+    {
+      "from": "CoTrayR1 candidate",
+      "state": "NEEDS_COMPOSITION_NOT_APPROVED",
+      "to": "R9 one-owner and R8 exit-intent successor"
+    },
+    {
+      "from": "Native menu clicks",
+      "state": "NOT_EXECUTED",
+      "to": "actual local shell launch readproof"
+    },
+    {
+      "from": "Combined CoCivium UX",
+      "state": "NOT_EXECUTED",
+      "to": "retirement of old Guardian and legacy icons"
+    },
+    {
+      "from": "Chat session disappearance",
+      "state": "NOT_AUTO_TRIGGERED",
+      "to": "new hosted session"
+    }
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SOURCE_READY_NE_RUNNING_TRAY",
+    "FRESH_TEST_FIXTURE_NE_PERMANENT_STATUS"
+  ],
+  "objects": [
+    {
+      "Authority": "SOURCE_ONLY_NO_ACTUATOR",
+      "CollisionDomain": "CoBar R7 tray",
+      "ContentHash": "7792c74d78dc6ce18c59917d2e07019d49dc79ae97410c6db9e7b970eb990913",
+      "Dependencies": [
+        "Native Windows.Forms.ContextMenuStrip",
+        "10 existing local targets"
+      ],
+      "DuplicateOf": null,
+      "Identity": "CoTrayToolsAdapter_R1.ps1",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Reconcile with R8 exit-intent and R9 one-owner host before any live cutover",
+      "Owner": "X2 CoCivium development",
+      "ProofGate": "Controlled GUI/command click and reversible native host election",
+      "Provenance": "Legacy CoCivium helper validated destinations",
+      "Receiver": null,
+      "RetirementCondition": "Alternative integrated owner proves replacement and rollback",
+      "Supersedes": null,
+      "VisibleSurface": "NOT_RUNNING"
+    },
+    {
+      "Authority": "SOURCE_ONLY_NO_ACTUATOR",
+      "CollisionDomain": "CoBar native single-host mutex",
+      "ContentHash": "8319f49ec3b7bc05b9e24ae53811b1b8fbdd79acc2abf8b5e300a7b881151e2a",
+      "Dependencies": [
+        "CoTrayToolsAdapter_R1.ps1",
+        "CoBarWorkPadR7.ps1",
+        "CoAutoObserveR7.ps1",
+        "CoBarStatusModel.ps1",
+        "CoDockNative.cs"
+      ],
+      "DuplicateOf": null,
+      "Identity": "Start-CoDesktopR5_R7_PlusCoTrayR1.ps1",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "NextDeed": "Versioned menu seam rebase onto elected R9/R8 successor",
+      "Owner": "X2 CoCivium development",
+      "ProofGate": "Native full UI test with old owner protected and rollback pinned",
+      "Provenance": "Exact pinned live R7 source and four byte-identical dependencies",
+      "Receiver": null,
+      "RetirementCondition": "Correctly integrated replacement proven",
+      "Supersedes": null,
+      "VisibleSurface": "NOT_RUNNING"
+    }
+  ],
+  "observed_utc": "2026-11-30T16:27:03.158997+00:00",
+  "schema": "CoCivium.CoSingleTray.MenuAdapterCustody.R1",
+  "semantic_coverage": {
+    "click_ux": "NOT_TESTED",
+    "process_effect": "NO_NEW_NATIVE_PROCESS",
+    "source_reviewed": [
+      "legacy menu labels and scoped target paths",
+      "R7 menu insertion seam",
+      "One owner R7 source",
+      "R1 isolated QA",
+      "native WorkPad regression"
+    ],
+    "vendor_status": "NOT_PART_OF_MENU"
+  },
+  "state": "PASS_LOCAL_CANDIDATE_34_TESTS_NOT_LIVE",
+  "ux_summary": {
+    "CoHereNow": "Native tools submenu source staged; live bar unchanged",
+    "Evidence": "Source hashes and native isolated test receipts",
+    "Meaning": "Ten verified local links coexist in one submenu; old placeholder entries excluded",
+    "NextSafeAction": "Reconcile menu seam with R8/R9 single owner and prove rollback",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  }
+}
