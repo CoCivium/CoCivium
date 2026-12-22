@@ -1,0 +1,47 @@
+{
+  "base_commit": "c6568299fd61e7faacc3a05d42547b47b9ff114a",
+  "base_kernel_blob": "02eb8f524092f737ad404a976e946dc2bd3a88ef",
+  "changed_existing_functions": [
+    "_get",
+    "heartbeat_once"
+  ],
+  "checks": [
+    "initial reported breach",
+    "unreachable",
+    "missing report",
+    "empty report",
+    "zero probes",
+    "zero probes contradictory rows",
+    "empty nonzero report",
+    "wrong type",
+    "invalid row",
+    "duplicate scope",
+    "unsupported status",
+    "malformed header",
+    "mixed error and rows",
+    "omitted failing scope retained",
+    "explicit same-scope report clears breach",
+    "legacy evidence not promoted",
+    "http error not interpreted as report",
+    "unique job identities not receipt count",
+    "observed breach proposes once in fixture",
+    "persist and display missing feed",
+    "unavailable retained breach cannot propose",
+    "omitted retained breach cannot propose",
+    "explicit later same-scope recovery",
+    "existing beat receipts retained",
+    "recovery does not propose; hourly CI path preserved",
+    "r2 discovery and status state retained"
+  ],
+  "live_effects": 0,
+  "new_functions": [
+    "health_observation"
+  ],
+  "normal_optimized_exact": true,
+  "passed": 26,
+  "schema": "fu.heartbeat_observation.synthetic.v1",
+  "scope": "Selected r2 functions, synthetic report and proposal callback fixtures; no actual CI, network, proposal, live service, authenticated origin or receiver acceptance.",
+  "source_sha256": "fa80bc813c0c33e7a6035754d26cbb37458917e442be400909819606ab3aadc4",
+  "test_sha256": "90958be416a50c488809824f9967ddfbc6fc8ad57e2881c2038882c9f93d0915",
+  "utc": "2026-12-12T19:48:04.270596+00:00"
+}
