@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "check": "eight_unique_external_public_works",
+      "pass": true
+    },
+    {
+      "check": "every_work_has_source_and_distinction",
+      "pass": true
+    },
+    {
+      "check": "no_historical_first_claim",
+      "pass": true
+    },
+    {
+      "check": "no_unqualified_ancestor_date",
+      "pass": true
+    },
+    {
+      "check": "solid_is_community_group_not_W3C_rec",
+      "pass": true
+    },
+    {
+      "check": "VC_existing_does_not_claim_implemented",
+      "pass": true
+    },
+    {
+      "check": "open_badges_ne_certification",
+      "pass": true
+    },
+    {
+      "check": "activitypub_ref_is_W3C_recommendation",
+      "pass": true
+    },
+    {
+      "check": "prov_existing_2013",
+      "pass": true
+    },
+    {
+      "check": "attribution_comparison_not_global_search",
+      "pass": true
+    },
+    {
+      "check": "each_entry_scoped_to_known_claim",
+      "pass": true
+    },
+    {
+      "check": "no_approval_claim",
+      "pass": true
+    },
+    {
+      "check": "synthetic_priority_injection_detected",
+      "pass": true
+    }
+  ],
+  "crosswalk_sha256": "31ab8a0dccf358db6bb8c7018bb2e47daea1aac2062e6787d96d5bd8e75b920c",
+  "human_historical_originality_review": "NOT_PERFORMED",
+  "nonclaims": [
+    "NO_GLOBAL_FIRST_PROOF",
+    "NO_STANDARDS_IMPLEMENTATION",
+    "NO_LICENSING_FINDING",
+    "NO_COEX_CANON_RUNTIME"
+  ],
+  "passed": 13,
+  "proof_scope": "AUTHOR_CHECKED_PRIMARY_SOURCES_AND_BOUNDED_MACHINE_SCHEMA__NO_COMPLETE_PRIOR_ART_SURVEY",
+  "schema": "CoCivium.CoRoot.ExternalAntecedentsDataQA.R0",
+  "state": "PASS_BOUNDED_EXTERNAL_SOURCE_CROSSWALK_CONTRACT",
+  "total": 13
+}

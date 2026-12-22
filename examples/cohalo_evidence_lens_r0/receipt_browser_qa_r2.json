@@ -1,0 +1,185 @@
+{
+  "schema": "CoCivium.CoHalo.OfflineBrowserQA.R0",
+  "time_utc": "2026-12-14T18:13:50.689Z",
+  "checks": [
+    {
+      "label": "pinned_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "six_ledger_claims",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "offline_page_loaded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "initially_closed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "desktop_no_horizontal_overflow",
+      "pass": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "label": "open_exposes_all_claims",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "opens_with_focus_inside",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "filter_documented",
+      "pass": true,
+      "detail": {
+        "observed": 2
+      }
+    },
+    {
+      "label": "filter_tested",
+      "pass": true,
+      "detail": {
+        "observed": 1
+      }
+    },
+    {
+      "label": "filter_hypothesis",
+      "pass": true,
+      "detail": {
+        "observed": 1
+      }
+    },
+    {
+      "label": "filter_held",
+      "pass": true,
+      "detail": {
+        "observed": 2
+      }
+    },
+    {
+      "label": "filter_all",
+      "pass": true,
+      "detail": {
+        "observed": 6
+      }
+    },
+    {
+      "label": "unproven_cotog_visibly_held",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "held_claim_exposes_missing_sources",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "details_source_links_exist",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "portable_ledger_identical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "export_makes_no_signature_claim",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "escape_closes_and_refocuses",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "keyboard_enter_reopens",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "close_button_focus_restores",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "outside_click_dismisses",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "mobile_390px_no_overflow",
+      "pass": true,
+      "detail": {
+        "overflow": 0,
+        "widget": {
+          "x": 219.671875,
+          "y": 772.5,
+          "width": 158.328125,
+          "height": 59,
+          "top": 772.5,
+          "right": 378,
+          "bottom": 831.5,
+          "left": 219.671875
+        }
+      }
+    },
+    {
+      "label": "mobile_panel_within_screen",
+      "pass": true,
+      "detail": {
+        "panel": {
+          "x": 15,
+          "y": 34,
+          "width": 360,
+          "height": 726,
+          "top": 34,
+          "right": 375,
+          "bottom": 760,
+          "left": 15
+        }
+      }
+    },
+    {
+      "label": "no_browser_cookie_storage",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "no_page_http_requests",
+      "pass": true,
+      "detail": {
+        "count": 0
+      }
+    }
+  ],
+  "page_http_requests": [],
+  "evidence": "ONE_HOST_SYNTHETIC_EDGE_UI",
+  "nonclaims": [
+    "NO_APPROVED_LOGO",
+    "NO_ORIGINAL_LOGO_PUBLICATION",
+    "NO_REPUTATION_CERTIFICATION",
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_INDEPENDENT_MACHINE",
+    "NO_PRODUCT_DEPLOYMENT",
+    "NO_COEX_CANON_RUNTIME"
+  ],
+  "html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "ledger_sha256": "d2370c9b275c504c10008dcfffc08cb431e75bdd75a13f169c17fde90e629bf7",
+  "state": "PASS_BOUNDED_OFFLINE_BRAND_LENS_QA",
+  "passed": 25,
+  "total": 25,
+  "finished_utc": "2026-12-14T18:13:53.285Z"
+}

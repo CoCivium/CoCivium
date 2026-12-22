@@ -1,0 +1,247 @@
+{
+  "schema": "CoCivium.CoHalo.FirstUseMechanicalComparator.R0",
+  "time": "2026-12-14T21:16:56.274Z",
+  "checks": [
+    {
+      "name": "both_files_source_pinned",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "A_320_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_320_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "A_390_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_390_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "A_1280_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A_1280_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "B_320_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_320_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "B_390_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_390_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_source_claims_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_placement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_visible_label",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_zero_overflow",
+      "passed": true,
+      "detail": {
+        "overflow": 0
+      }
+    },
+    {
+      "name": "B_1280_keyboard_opens_same_6_records",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_escape_restores_focus",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B_1280_no_page_network_or_account_storage",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "source_A_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "source_B_sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+  "scope": "SYNTHETIC_HEADLESS_EDGE__NO_ACTUAL_HUMANS",
+  "nonclaims": [
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_PERSONAL_STUDY_DATA",
+    "NO_APPROVED_ORIGINAL_LOGO",
+    "NO_REAL_REPUTATION_SERVICE",
+    "NO_DEPLOYED_AB_TEST",
+    "NO_CANON_COEX_RUNTIME"
+  ],
+  "state": "PASS_BOUNDED_AB_FUNCTIONAL_EQUIVALENCE",
+  "passed": 43,
+  "total": 43
+}
