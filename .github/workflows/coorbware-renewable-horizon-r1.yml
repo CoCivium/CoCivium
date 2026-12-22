@@ -1,0 +1,46 @@
+name: CoOrbWare R1 finite rehydration and crash recovery
+on:
+  push:
+    branches:
+      - research/coorbware-renewable-horizon-r1-20261023
+  pull_request:
+    paths:
+      - 'experiments/coorbware-horizon-r1/**'
+      - '.github/workflows/coorbware-renewable-horizon-r1.yml'
+permissions:
+  contents: read
+jobs:
+  local-posix-recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run new isolated process-kill and rehydration canary
+        shell: bash
+        run: |
+          set -euo pipefail
+          OUT="$(mktemp -d)"
+          python3 experiments/coorbware-horizon-r1/rehydrate_r1.py --run "$OUT/first"
+          python3 experiments/coorbware-horizon-r1/rehydrate_r1.py --run "$OUT/second"
+          python3 - "$OUT" <<'PY'
+          import json, sys
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          for name in ("first", "second"):
+              p = root/name
+              r = json.loads((p/"report.json").read_text())
+              assert r["status"] == "PASS_LOCAL_ONLY"
+              assert r["check_count"] == r["pass_count"] == 27
+              assert r["fail_count"] == 0
+              assert len(r["killed_processes"]) == 2
+              assert all(x["killed_exit_code"] == -9 and x["marker_observed"] for x in r["killed_processes"])
+              assert r["source_raw_sha256"] == r["restored_raw_sha256"]
+              ledger = [json.loads(x) for x in (p/"benchmark_evo.jsonl").read_text().splitlines()]
+              assert {k:sum(x["verdict"]==k for x in ledger) for k in ("PASS","FAIL","HOLD")} == {"PASS":3,"FAIL":1,"HOLD":3}
+              assert all(x["receiver"] == {"id":None,"origin_verified":False} for x in ledger)
+              assert all(x["lifecycle"]["stage"] == "VERIFIED_LOCAL" for x in ledger)
+          print("PASS_TWO_FRESH_POSIX_RUNS__27_OF_27_EACH__NO_RECEIVER_CLAIM")
+          PY
