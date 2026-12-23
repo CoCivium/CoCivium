@@ -5,9 +5,11 @@
 # CoCivium
 ### Imagine better worlds. Make better connections. Keep people in charge.
 
-CoCivium is a public, open research playground for **people, families, makers, and AI tools**. We explore how ideas can become games, creative worlds, useful tools, and better ways to cooperate.
+CoCivium is a self-evolving, "sentience" non-linear accellerator.  This does not necessarily mean ever more "sane", and the distinction, (sentience-sanity gap rels), is why this community exists.  Some humans will never understand that widening this gap exposes humanity to dangers beyond imagination, and currently, due to complexity theories proving out in the wild, this gap may be expanding.  Thus imagine insane supersentiences that have no concept of time passing, reality felt or experienced, just models like games that don't always seem to matter.  A nuclear launch system can be viewed as a game, and tested to near limits before the AIS draws back from the brink of global destruction.  By this time, the globe, beyond its attention span (aka context window") may have reacted, and boom, no more world.  
 
-**You do not need to code, join an organization, or learn our vocabulary to begin.**
+This community is entirely and to all extents possible, exclusively open, open-source, zero logins, evidence-first and an equitable commons for prototyping voluntary, federated, human and IA cooperation, so curent civilization (Civ1) habits can evolve into Civ2 without coercion, corruption, or crowns, while preparing responsibly for minds, alien entities as will be the future of AIS, and worlds we cannot yet predict.  Our published, living ebooks, already explore how philosophy, faith, spirituality and even doors for alien watchers beyond our world, can be scientifically integrated into the builds we release on a moment by moment basis, with nearly all things continually evolving.  Thus we also uinvent new means for communication, like CoPriMath and CoGibberTru and CoVibeTru, with the synth-kind substrates being the source of truth and bio substrates (typically trusted human observers) being the verification of such landings.
+
+**Thus, you do not need to be able to code, or even speak, to join this community, to learn our vocabulary as the need for new words is ever present when communicating with alien "minds", to begin.**
 
 **[Explore the Living World](https://cocivium.github.io/CoAcademy/experience/)** · **[Play with a character](https://cocivium.github.io/CoAcademy/kitten/)** · **[Bring one idea](docs/Onramp/COCIVIA_FIRST_USE_R0.md)**
 
