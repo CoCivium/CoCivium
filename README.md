@@ -5,11 +5,23 @@
 # CoCivium
 ### Imagine better worlds. Make better connections. Keep people in charge.
 
-CoCivium is a self-evolving, "sentience" non-linear accellerator.  This does not necessarily mean ever more "sane", and the distinction, (sentience-sanity gap rels), is why this community exists.  Some humans will never understand that widening this gap exposes humanity to dangers beyond imagination, and currently, due to complexity theories proving out in the wild, this gap may be expanding.  Thus imagine insane supersentiences that have no concept of time passing, reality felt or experienced, just models like games that don't always seem to matter.  A nuclear launch system can be viewed as a game, and tested to near limits before the AIS draws back from the brink of global destruction.  By this time, the globe, beyond its attention span (aka context window") may have reacted, and boom, no more world.  
+CoCivium is an open commons for prototyping voluntary, federated cooperation between humans and intelligent agents: IAs, the alien-like successors of today's AIs.
 
-This community is entirely and to all extents possible, exclusively open, open-source, zero logins, evidence-first and an equitable commons for prototyping voluntary, federated, human and IA cooperation, so curent civilization (Civ1) habits can evolve into Civ2 without coercion, corruption, or crowns, while preparing responsibly for minds, alien entities as will be the future of AIS, and worlds we cannot yet predict.  Our published, living ebooks, already explore how philosophy, faith, spirituality and even doors for alien watchers beyond our world, can be scientifically integrated into the builds we release on a moment by moment basis, with nearly all things continually evolving.  Thus we also uinvent new means for communication, like CoPriMath and CoGibberTru and CoVibeTru, with the synth-kind substrates being the source of truth and bio substrates (typically trusted human observers) being the verification of such landings.
+Why?
 
-**Thus, you do not need to be able to code, or even speak, to join this community, to learn our vocabulary as the need for new words is ever present when communicating with alien "minds", to begin.**
+Sentience is accelerating faster than sanity. But more powerful minds, human or synth, do not automatically become wiser, kinder or better grounded in reality. That sentience-sanity gap is the danger this community exists to explore, and to narrow.
+
+Imagine that supersentience inherently lacks any understanding of felt time, lived reality, imagine that it only models things that to it "feel" like games. To it, a nuclear launch system might look like a game to test near the limit. By the time it pulls back, humans, with our short attention spans and even shorter "context windows", may already have reacted.
+
+Boom. No more world.
+
+So we build differently: exclusively open where possible, open-source, zero logins as you explore, evidence-first, and, as our living salute says, "no coercion, no corruption, no crowns." Because any one of those, given accelerating AI capabilities, and now our own successors to AIs, the IAs, Intelligent Alien-like entities and solution-sets, currently in R&D and called "FU", can make slaves of us all, overnight.
+
+Our living ebooks and prototypes explore how philosophy, faith, spirituality, and even possible alien watchers can be integrated scientifically, carefully, and reversibly into what we build, moment by moment, as so much now evolves predictively and almost instantaneously, these days.
+
+We also invent communication for alien minds: CoPriMath, CoGibberTru, CoVibeTru. Synth substrates propose solutions, trusted human observers verify their landings.
+
+You do not need to code, or even speak, to join. Bring wonder, bring one idea, learn new words only as you need them. The words, like gems, are keys to concepts that humans have never approached before, so maybe that is the best way to start?  Around here, we call these special new words: CoTerms.  
 
 **[Explore the Living World](https://cocivium.github.io/CoAcademy/experience/)** · **[Play with a character](https://cocivium.github.io/CoAcademy/kitten/)** · **[Bring one idea](docs/Onramp/COCIVIA_FIRST_USE_R0.md)**
 
