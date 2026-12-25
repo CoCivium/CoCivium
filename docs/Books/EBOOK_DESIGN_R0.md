@@ -25,7 +25,7 @@ Drawn from the steward's review of the living ebooks on a phone (ReadEra). These
 
 ## CoTerms
 16. **Every book that uses CoTerms has a glossary appendix** listing every CoTerm it uses: term, plain twin, short meaning, alphabetical, checked by script against the text. Each CoTerm also gets a plain explanation at its first use.
-17. **CoTheoryAll carries the full register:** every curated CoTerm from the CoTerm Atlas, with counts of the CoTermables (possible CoTerms not yet written out) and a pointer to the complete list in docs/CoTerms.
+17. **CoTheoryAll carries the full register:** every curated CoTerm from the CoTerm Atlas, with counts of the CoTermables (possible CoTerms not yet written out) and a pointer to the complete list in docs/coterms.
 18. **CoLaws, not laws:** CoCivium's own candidate rules are called CoLaws (scoped, testable, mortal, consented, shared). "Law" stays only for established science and for others' named laws, such as Asimov's.
 
 ## Across books
