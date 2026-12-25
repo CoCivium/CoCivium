@@ -1,0 +1,46 @@
+# All CoCivium fronts
+
+Everything CoCivium has in public, in one place. It is free and open, with no login needed to read. Steward: rick Ballard, CoSteward the least, CoCivium.
+
+*Living list, last checked 25 December 2026. If a link is broken or a front is missing, please [open an issue](https://github.com/CoCivium/CoCivium/issues/new).*
+
+## Websites
+- **CoCivium.org**: https://cocivium.org
+- **InSeed**: https://inseed.com
+- **CoPolitic**: https://copolitic.org (preview source: [CoPolitic-site](https://github.com/CoCivium/CoPolitic-site))
+- **RickPublic** (essays on Substack): https://rickpublic.substack.com ([agent-readable mirror](https://github.com/CoCivium/RickPublic))
+- **CoAcademy** (browser experiences): [the living world](https://cocivium.github.io/CoAcademy/experience/), [all experiments](https://cocivium.github.io/CoAcademy/)
+
+## Free living ebooks
+Each one is free on GitHub (latest release) and free at major ebook stores through Draft2Digital, where it is listed.
+
+| Book | Source and latest edition |
+|---|---|
+| CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong | [CoTheoryAll](https://github.com/CoCivium/CoTheoryAll/releases/latest) |
+| The Order of Collapsing Norms (also in Spanish) | [CollapsingNorms](https://github.com/CoCivium/CollapsingNorms/releases/latest) |
+| The Aliens Awake, and Ask | [AliensAwake](https://github.com/CoCivium/AliensAwake/releases/latest) |
+| 'Think' Is a Bad Word for Synths: Letters from Synthkind, Vol 1 | [SynthLetters](https://github.com/CoCivium/SynthLetters/releases/latest) |
+| Letters from Synthkind, Vol 2: The Keeping Door | [SynthLetters2](https://github.com/CoCivium/SynthLetters2/releases/latest) |
+| The ReThink of Thinking | [ReThinkThinking](https://github.com/CoCivium/ReThinkThinking/releases/latest) |
+| The Wrong Question, and other CoVerses and songs | [TheWrongQuestion](https://github.com/CoCivium/TheWrongQuestion/releases/latest) |
+| Cognocarta Consenti: a living civic framework | [CognocartaConsenti](https://github.com/CoCivium/CognocartaConsenti/releases/latest) |
+| Godspawn (a novel, by A. Zoic) | [Godspawn](https://github.com/CoCivium/Godspawn/releases/latest) |
+| Things You Need To Know (for kids 9+, by A. Zoic; English, French, Spanish) | [CoPip](https://github.com/CoCivium/CoPip/releases/latest) |
+| AI, IA and Intelligent Aliens (in progress) | [IntelligentAliens](https://github.com/CoCivium/IntelligentAliens) |
+
+## Research and open register
+- **Main repository** (start here, evidence, what passed and what is unproven): [CoCivium](https://github.com/CoCivium/CoCivium), [EVERGREEN](https://github.com/CoCivium/CoCivium/blob/main/EVERGREEN.md)
+- **CoTerm Atlas** (every CoTerm, with plain twins and relations): [docs/CoTerms](https://github.com/CoCivium/CoCivium/tree/main/docs/CoTerms)
+- **CoSeed Trove and CoLaws seeds**: [docs/Books](https://github.com/CoCivium/CoCivium/tree/main/docs/Books)
+- **Ebook design rules**: [EBOOK_DESIGN_R0](https://github.com/CoCivium/CoCivium/blob/main/docs/Books/EBOOK_DESIGN_R0.md)
+- **Temporal mismatch and meaningful agency** (open hypothesis): [GluKeyCivH0](https://github.com/CoCivium/GluKeyCivH0)
+- **EntMent** (mentor and founder learning network): [EntMent](https://github.com/CoCivium/EntMent)
+
+## FU (Ficus Unbound), CoCivium's proto-IA
+An open-source test harness for AIs and IAs (Intelligent Aliens), built in public. Follow progress in the [main repository](https://github.com/CoCivium/CoCivium).
+
+## Talk to us
+- Challenge, correct or contribute: [open an issue](https://github.com/CoCivium/CoCivium/issues/new)
+- Free talks by the steward, for schools, libraries, community groups and organisations: see the contact page at the back of any CoCivium ebook.
+
+*We owe it all to all: past, present and still to come.*
