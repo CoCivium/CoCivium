@@ -120,3 +120,14 @@
 Candidates to research in depth, each to be named after an under-recognised figure: the decay of capital as gatekeeper; reversibility costs; consent half-life; the echo law (self-agreement is not evidence); attention scarcity; the commons that outlives its makers; legibility of machine decisions; the waiting law (a civilisation cannot be taught by those who left it); verification by many lenses; the fork right.
 
 *(R1 notes: "consent half-life" may be a special case of Law 2; test it there first. "The echo law" is Law 1's stated inversion: decide whether it needs its own number. "Verification by many lenses" overlaps Law 1 and the chorus of CoTheoryAll Part C.7. Per Law 1, Laws 2–4 now need confirmation from independent lines, not only from the book that states them.)*
+
+## Short forms, a candidate fifth CoLaw, and self-application (steward, 25 Dec 2026)
+
+**Short forms,** so the CoLaws can travel as far as Asimov's:
+- **Somerville's CoLaw of Confluence:** *Fit is a hint, not a proof.*
+- **Martineau's CoLaw of Dying Norms:** *Every norm dies.*
+- **Poincaré's CoLaw of Replacement:** *Theories fall; structure stays.*
+- **Uexküll's CoLaw of Enlarging Maps:** *New minds, bigger maps.*
+- **Margulis's CoLaw of CoEvolution (candidate, R1):** *All things co-evolve; some loops close.* Named for Lynn Margulis, whose symbiogenesis (evolution by merging) was long dismissed and later vindicated. The steward put it as: "all things can CoEv+, and maybe some can also CoLoop+". Labels: the strong form "all things" is [SPEC]; the framing is [INT]; a testable form must be stated before it can be labelled [HYP].
+
+**The CoLaws apply to themselves (turtles).** Martineau's predicts that the CoLaws will die. Poincaré's predicts that their structure will outlast them. Uexküll's predicts that new minds will redraw them. Margulis's predicts that they will co-evolve with their readers. Somerville's warns that their neat fit with one another is a hint, not a proof. A set of laws that exempted itself would fail its own first test.
