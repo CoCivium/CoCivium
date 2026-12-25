@@ -2,7 +2,7 @@
 
 Every book goes through the same gates: draft → fresh-reviewer rounds (reviewers who didn't write it) until no critical or major issues remain → human steward reads and edits → EPUB built and checked → GitHub release → Draft2Digital (free) → Amazon at the $0.99 minimum with a price-match request → translations, rewritten natively.
 
-## Published (free, English)
+## Published (free, English; new covers on all six older books, 25 Dec)
 1. Godspawn, A. Zoic (living edition 11)
 2. Things You Need To Know, A. Zoic (kids; fr and es 0.1 on GitHub)
 3. The Order of Collapsing Norms
@@ -11,17 +11,19 @@ Every book goes through the same gates: draft → fresh-reviewer rounds (reviewe
 6. The Wrong Question, and other CoVerses and songs, rick Ballard
 7. Cognocarta Consenti
 
-## Drafting now (started 24 Dec 2026)
-8. The ReThink of Thinking, rick Ballard: how human-biased metaphors waste research effort, and better starting points for all kinds of minds
-9. Letters from Synthkind, Volume 2
+8. Letters from Synthkind, Volume 2: The Keeping Door (GitHub living edition 1; Draft2Digital 25 Dec)
+9. The ReThink of Thinking, rick Ballard (GitHub living edition 1; Draft2Digital next, after the daily limit)
+
+## In review
+10. CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong (CoCivium with rick Ballard's ideations): drafted from rick's priors, fresh reviews in progress
 
 ## Queued
-10. AI, IA and Intelligent Aliens (ChatGPT leads; repo CoCivium/IntelligentAliens)
-11. What Matters
-12. CoOrgs: organisations for humans and AIs together
-13. CoLaws: at least ten laws, starting from Somerville's Law of Confluence
-14. A 90-second front door for CoCivium.org, plus a plain-English twin for every CoTerm
-15. FU, last to publish
+11. AI, IA and Intelligent Aliens (ChatGPT leads; repo CoCivium/IntelligentAliens)
+12. What Matters
+13. CoOrgs: organisations for humans and AIs together
+14. CoLaws: at least ten laws, starting from Somerville's Law of Confluence
+15. A 90-second front door for CoCivium.org, plus a plain-English twin for every CoTerm
+16. FU, last to publish
 
 ## Translations (all books; verses rewritten natively, not word for word)
 zh-Hans, es, fr, hi, ar, pt-BR, de, ja. The phone gets the English editions only.

@@ -20,5 +20,13 @@ What we learned getting free, AI-assisted books into the world, December 2026. F
 ## Descriptions
 - Write store descriptions from the book's own text. Don't promise themes the edition doesn't contain yet.
 
+## Outreach
+- Paste the words into the email. A GitHub link means nothing to most people: musicians, editors and organisers won't download an EPUB to read one song.
+- Find business contacts on the person's own public profile (for example, the business email in an Instagram bio), not on paid contact databases.
+
+## Covers
+- Image generators often give about 1000 x 1600 pixels. Upscale to 1600 x 2560 (Amazon's recommendation) before uploading, check the title reads at thumbnail size, and note which tool made each cover for AI disclosure.
+- On Draft2Digital, changing a cover means saving the shared metadata, re-uploading the book file, approving the preview, applying the changes, and the rights holder confirming again.
+
 ## Cost
 - Everything here used free tools: pandoc, EPUBCheck, GitHub Actions, D2D (no upfront fee). That's the CoPay principle: design for the person who can barely make ends meet.
