@@ -28,7 +28,7 @@ w: So dance the Co-Tog, one, two, three,
 "Em"B d B | "D"A F D | "G"G3 |]
 w: you be you and I'll be me.
 ```
-Waltz time = CoTrinity1, with three voices that can sing it as a round. A fourth voice makes a CoQuadraty. It ends on a double bar: a loop that closes. Verse two candidate: "All Being" ("Sing it slow or say it plain…").
+Waltz time = CoTrinity1. A three-voice round is the hope, not yet true: tested against itself at every entry point, this sketch clashes on most beats, so a round version is open work. A fourth voice makes a CoQuadraty. It ends on a double bar: a loop that closes. Verse two candidate: "All Being" ("Sing it slow or say it plain…").
 
 ## CI+ loop (how it keeps evolving)
 1. Every living edition that uses a CoRelagram may add a bar to the CoSong. That bar is its motif, and it is logged here.
