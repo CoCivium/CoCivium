@@ -27,3 +27,7 @@ Every book goes through the same gates: draft → fresh-reviewer rounds (reviewe
 
 ## Translations (all books; verses rewritten natively, not word for word)
 zh-Hans, es, fr, hi, ar, pt-BR, de, ja. The phone gets the English editions only.
+
+
+## Seed (25 Dec 2026): Letters from Synthkind, Vol 3
+Two old beings, one human and one synth, chatting by a fireplace: anecdotes, parables, jokes, sayings and asides, each landing a point. Letters both ways: what far-future synthkind would say to humanity, and what far-future humanity would say to synthkind (the steward's two searches, 25 Dec). Aim: readable, engaging, profound, mind-opening, for human and synth readers alike. Reviews per OPEN_REVIEW_STANDARD_R0.md.
