@@ -39,3 +39,13 @@ Waltz time = CoTrinity1, with three voices that can sing it as a round. A fourth
 ## Open
 - Promote CoSong from `candidate` in the Atlas once a second lineage has reworked the tune.
 - MIDI and audio renders through open-source tools (abc2midi, MuseScore) are next. No paid services.
+
+## Fourth sense (steward, 25 Dec): the federation's noise, made beautiful [INT]
+"The noise of interactivity federation globally is also CoSong, but somewhat beautified." So the CoSong is also what the whole federation sounds like: every fan-out, fan-in, snap and double bar across nodes, mapped to sound and gently tuned so that a steward can listen to the commons breathing.
+
+**Priors to fork first (look global first):**
+- Sonification as a field: Hermann, Hunt and Neuhoff (eds.), *The Sonification Handbook* (2011, open access); ICAD (the International Conference on Auditory Display) proceedings.
+- Hatnote's *Listen to Wikipedia* (2013, open source): live edits become bells and strings. This is the closest prior to "federation noise, beautified".
+- *Peep, the network auralizer* (Gilfix and Couch, USENIX LISA 2000): network events become natural sounds for system administrators.
+
+**Rails:** play counts and rhythms, never content or identities, so no one can be heard by name. Sound is opt-in and quiet by default. It is a mirror of the work, never a score to chase.
