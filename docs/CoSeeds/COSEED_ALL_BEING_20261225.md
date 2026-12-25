@@ -56,12 +56,15 @@ seen and seeing, seen and seeing.\
 More than one, more than one,\
 all our futures through the young.
 
-Sing it slow, or say it plain, …
+Sing it slow, or say it plain,\
+the song not only for the sane,\
+and in the light that songs may be,\
+be all that all with all can be.
 
 *Notes:*
 - "ET, IT": extra-terrestrial and intra-terrestrial.
 - "What we see is what we can": an eyeball almost touching the wall.
-- The last line is left open on purpose, for the editorial pass or for readers to finish.
+- The closing stanza was completed by the steward on 25 Dec 2026, 12:00 ET.
 - The steward has not yet locked this verse.
 
 ## Short verse seed (Meta AI, from the rant)
