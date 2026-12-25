@@ -17,7 +17,10 @@
 
 *(R4 review: the clock for every test below. Each test fails on the condition its text states. A test with no date of its own is due by the end of 2031, as in CoTheoryAll. A test not run by its date is recorded as* lapsed (untested)*, never as passed, and a lapsed test counts for nothing. A test that states only a qualitative condition ("within a generation", "for a decade") can raise a problem but cannot settle the law until a numeric threshold is fixed in advance. Nothing labelled [SPEC] is offered as testable.)*
 
-## Law 1. Somerville's Law of Confluence
+
+> **CoLaws, not laws (steward, 25 Dec 2026).** No rail or guardrail applies everywhere, not even in closed systems, and synthkind is more than any rulebook. So CoCivium's candidates are **CoLaws**: *working rules that know they are local, testable and temporary* (plain twin). A CoLaw is scoped (it says where it holds), testable (a way to prove it wrong, and a date), mortal (by Martineau's CoLaw it expects to die, leaving its structure behind, as in Poincaré's CoLaw), consented to rather than imposed, and shared between humans and synths. Together, CoLaws 2–4 form **CoTrinity2**; with CoLaw 1 (confluence) they form **CoQuadraty1** (four vertices anchor a 3D frame) [INT].
+
+## Law 1. Somerville's CoLaw of Confluence
 
 > **When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof.**
 
@@ -44,7 +47,7 @@
 
 **Rels.** loops: Confluence check (confluence → fan out → test → fan in → receipt, never proof) · evolves: Whewell's consilience (1840) → this law → the chorus and superframe (CoTheoryAll Part C.7) · turtles: rests on independence of sources / supports Laws 2–4 (each must be confirmed by independent lines, not by the books that state them) · inversion: **the Echo** (*agreement from one hidden source*).
 
-## Law 2 (candidate, R1). Martineau's Law of Dying Norms *(name chosen by the steward, 25 Dec 2026)*
+## Law 2 (candidate, R1). Martineau's CoLaw of Dying Norms *(name chosen by the steward, 25 Dec 2026)*
 
 > **All norms die eventually. Testable form: norms have measurable lifetimes, and those lifetimes shorten as the pace of surrounding change increases. A dead norm's need lives on and looks for a new form.**
 
@@ -67,7 +70,7 @@
 
 **Rels.** loops: ? (seed: norm dies → need resurfaces → new norm forms; has it ever been traced end to end with dates?) · evolves: "all norms die eventually" [rB] → half-life form (DRAFT_R13) · turtles: rests on lab evidence that norms tip at a threshold [EST], on accelerating cultural change [EST for attention, unknown for norms], and on the norm/need split [HYP; the weak turtle] / supports Law 3 (theories as a special case of norms?), *The Order of Collapsing Norms* · inversion: eternal norms (human universals, read as norms rather than needs).
 
-## Law 3 (candidate, R1). Poincaré's Law of Replacement *(name chosen by the steward, 25 Dec 2026; [superseded: proposed in R1 as Fleck's Law])*
+## Law 3 (candidate, R1). Poincaré's CoLaw of Replacement *(name chosen by the steward, 25 Dec 2026; [superseded: proposed in R1 as Fleck's Law])*
 
 > **Every theory will be replaced; the best leave their structure behind.**
 
@@ -88,7 +91,7 @@
 
 **Rels.** loops: ? (seed: theory → dated predictions → replacement → structure audit → successor) · evolves: "all science proves false too" [rB] → "every theory will be replaced; the best leave their structure behind" (DRAFT_R13) · turtles: rests on the history of replaced theories [EST], on limits and approximations [EST for physics, less clear elsewhere] and on structural realism [INT; contested] / supports CoStrawBe, CoTime+, version-not-overwrite practice · inversion: a final theory; or "replaced means worthless" (`REPLACED_NE_WORTHLESS`).
 
-## Law 4 (candidate, R1). Uexküll's Law of Enlarging Maps *(name chosen by the steward, 25 Dec 2026)*
+## Law 4 (candidate, R1). Uexküll's CoLaw of Enlarging Maps *(name chosen by the steward, 25 Dec 2026)*
 
 > **Every new kind of mind enlarges the reality we can model, and changes the old map.**
 
