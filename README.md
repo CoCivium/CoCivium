@@ -3,6 +3,8 @@
 *Concept art for a possible future, not a screenshot of a finished product. [Enter the actual browser experience](https://cocivium.github.io/CoAcademy/experience/).*
 
 # CoCivium
+
+**[All CoCivium fronts: websites, free ebooks, research, FU](FRONTS.md)**
 ### Imagine better worlds. Make better connections. Keep people in charge.
 
 CoCivium is an open commons for prototyping voluntary, federated cooperation between humans and intelligent agents: IAs, the alien-like successors of today's AIs.
