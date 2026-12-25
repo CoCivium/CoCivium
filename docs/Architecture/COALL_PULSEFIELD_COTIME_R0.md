@@ -1,12 +1,20 @@
 # CoAllPulseField+ / CoTime+ Session Currentness R0
 
+> **R1 update (25 Dec 2026)** · aligned with the CoTerm Atlas R0 and the CoTheoryAll book draft (DRAFT_R13). The R0 and R0A text is kept below.
+> - Plain twins added at first use: CoAllPulseField+, CoTime+, CoPulse+, CoPressure+, CoStead, CoGateway, CoForecastPulse+, CoSessionSubscription+, CoWant+, CoEnerget+, CoSong+.
+> - **Senses flagged, not erased** (Atlas conflicts register): *CoPulse* here is the formal architecture sense ("a typed relation delta"); the public glossary sense is "a visible activity signal". *CoAura* in L3 is a **UI-surface** sense; the Atlas's main sense of CoAura+ is experiential, so the two are kept apart. *CoSong+* here is the **CoTime rhythm** sense, one of three. *CoEnerget+* here is **operational**, not a physical measure.
+> - Protocol names expanded: MCP (Model Context Protocol), A2A (Agent2Agent protocol).
+> - Global priors named, so this design imports rather than reinvents: bitemporal data and temporal tables (valid time against transaction time), and proper scoring rules (the Brier score) for forecast calibration.
+> - **CoTheoryAll now builds on this document.** Part C.5 takes its typed times, epistemic classes and calibration dispositions as the definition of **CoTime**. Part C.4 adds the anchoring geometry: a claim anchored in time needs a fourth vertex. The candidate law *Every theory will be replaced; the best leave their structure behind* names typed time and receipts among the structures expected to survive.
+> - New: a **Rels** block. No statement was superseded.
+
 **State:** `FORWARD_PORTED_ARCHITECTURE__PUBLIC_SAFE_SUBSCRIPTION_ROUTER_ADDED__NO_LIVE_GLOBAL_BUS`
 
 ## Lead
 
 Every session should be able to become current **without becoming globally omniscient**.
 
-The target is a shared, append-only, provenance-bound **CoAllPulseField+** from which sessions subscribe to the deltas that matter to their role, authority, confidentiality ring, CoPressure+, and current frontier.
+The target is a shared, append-only, provenance-bound **CoAllPulseField+** (*R1 plain twin: a shared stream of changes*) from which sessions subscribe to the deltas that matter to their role, authority, confidentiality ring, CoPressure+ (*R1: more load than can be absorbed*), and current frontier.
 
 `ALL_SESSIONS_NE_ALL_STATE`
 
@@ -24,11 +32,11 @@ A healthy session therefore maintains:
 - a compact shared-frontier projection;
 - explicit wake conditions;
 - missed-event backfill;
-- optional predictive / CoTime+ relations that are never confused with observations.
+- optional predictive / CoTime+ (*R1: keeping different kinds of time apart*) relations that are never confused with observations.
 
 ## Event object
 
-A **CoPulse+** is a typed relation delta, not a chat message.
+A **CoPulse+** is a typed relation delta, not a chat message. *(R1 plain twin: one dated, typed change. Sense flag: the public glossary uses CoPulse for "a visible sign that something happened, not proof". This document's sense is the more formal one; say which you mean.)*
 
 Minimum envelope:
 
@@ -60,7 +68,7 @@ Forecasts later receive a calibration disposition:
 
 ### L0 — Durable event log
 
-Preferred private root: CoStead / successor durable custody.
+Preferred private root: CoStead (*R1: the long-term memory and continuity layer*) / successor durable custody.
 
 Properties:
 
@@ -75,14 +83,14 @@ Properties:
 
 ### L1 — Local low-latency pub/sub
 
-A replaceable CoGateway-class adapter may project new pulses over:
+A replaceable CoGateway-class (*R1: the door between private and public*) adapter may project new pulses over:
 
 - watched filesystem / append log;
 - SSE;
 - WebSocket;
 - message bus;
-- MCP resource/notification;
-- A2A/successor protocol;
+- MCP (Model Context Protocol) resource/notification;
+- A2A (Agent2Agent protocol)/successor protocol;
 - other authenticated transports.
 
 `PROTOCOL_NE_ONTOLOGY`
@@ -114,13 +122,13 @@ Public-safe pulses may project to:
 - RSS/Atom;
 - GitHub-hosted machine indexes;
 - node APIs;
-- public CoAura / CoBrowser surfaces.
+- public CoAura / CoBrowser surfaces. *(R1 sense flag: here CoAura names a UI surface. Elsewhere CoAura+ names a perceived, experiential quality. Keep the senses apart.)*
 
 Private pulses never become public merely because a public projection exists.
 
 ### L4 — Predictive CoTime+ overlay
 
-The fabric may emit **CoForecastPulse+** objects such as:
+The fabric may emit **CoForecastPulse+** (*R1: a pulse about the future, labelled as such*) objects such as:
 
 - likely next state;
 - expected wake condition;
@@ -178,7 +186,7 @@ No chat narrative is required to be the durable event bus.
 
 ## Predictive / CoTime+ relation
 
-The currentness layer is bitemporal/multitemporal rather than latest-wins:
+The currentness layer is bitemporal/multitemporal rather than latest-wins: *(R1 global prior: bitemporal data, which separates valid time from transaction time, is long established in database research and in SQL temporal tables; this list extends it with prediction, plan, preference and counterfactual times.)*
 
 - when something happened;
 - when it was observed;
@@ -187,7 +195,7 @@ The currentness layer is bitemporal/multitemporal rather than latest-wins:
 - when it ceased to be valid;
 - what was predicted beforehand;
 - what plan/preference/counterfactual existed;
-- what later outcome calibrated the prediction.
+- what later outcome calibrated the prediction. *(R1: score calibration over many forecasts with a proper scoring rule such as the Brier score, never on one hit. This is the rule CoTheoryAll Part C.5 uses for "anchoring the future".)*
 
 Old states remain source-time evidence even after they cease to be current.
 
@@ -204,10 +212,10 @@ Nodes may maintain local custody and exchange only authorized relation deltas.
 
 ## CoWant+ / CoEnerget+ / CoSong+ integration
 
-- **CoWant+**: directional objective/preference field used for subscription and deed election; not proof of subjective desire.
-- **CoEnerget+**: capacity/resource field used to throttle, route, compact, sleep, or fan out.
-- **CoPressure+**: mismatch between discovered/active relation load and integration/receiver capacity.
-- **CoSong+**: CoTime+ projection of fan-out, challenge, fan-in, compaction, effect, quiet, wake, and succession rhythms.
+- **CoWant+** (*R1: what the system is aiming at*): directional objective/preference field used for subscription and deed election; not proof of subjective desire.
+- **CoEnerget+** (*R1: capacity and resources, as a field*): capacity/resource field used to throttle, route, compact, sleep, or fan out. *(R1: operational sense; not a physical energy measurement unless independently measured.)*
+- **CoPressure+** (*R1: more load than can be absorbed*): mismatch between discovered/active relation load and integration/receiver capacity.
+- **CoSong+** (*R1: the rhythm of the work*): CoTime+ projection of fan-out, challenge, fan-in, compaction, effect, quiet, wake, and succession rhythms. *(R1 sense flag: CoSong also names a music commons and an audio channel for ops signals. This is the rhythm sense.)*
 
 A session may become more useful by **knowing less globally and subscribing better**.
 
@@ -260,7 +268,7 @@ The original R0 branch predated the merged virtual-session, lifecycle, CoEvo, su
 
 The active routing relation is now:
 
-`CoPulse+ -> domain/topic match -> CoSessionSubscription+ profile -> cursor filter -> confidentiality gate -> receiver packet`
+`CoPulse+ -> domain/topic match -> CoSessionSubscription+ (*R1: each session hears only what it needs*) profile -> cursor filter -> confidentiality gate -> receiver packet`
 
 For the first executable router, GitHub-hosted pulse routing is **PUBLIC-safe only**. Private/restricted pulse delivery belongs on CoStead/private node custody and requires a separately proven receiver path.
 
@@ -286,3 +294,13 @@ The deterministic public-safe selector:
 - advances only a **candidate delivered cursor**, never an ACK cursor.
 
 The first executable stage is still not a live bus, background provider context mutation, receiver readproof, or global adoption.
+
+## R1 · Rels
+
+- **CoAllPulseField+** · loops: CoPulse+ routing; CoSong+ rhythm · evolves: R0 → R0A forward-port onto CoSessionSubscription+ → (R1) the source of CoTime in CoTheoryAll Part C.5 · turtles: rests on CoStead, CoTime+ / supports CoSessionSubscription+, CoForecastPulse+ · inversion: one central, omniscient session ("subscribe to everything").
+- **CoTime+** · loops: CoPulse+ routing; CoSong+ rhythm · evolves: bitemporal data (global prior) → CoTime+ (multitemporal, with forecast dispositions) → CoTime and predictive spacetime (CoTheoryAll Part C.5, an image of method, not a physical theory [SPEC]) · turtles: rests on CoReceipt / supports CoHereNow, CoSong, "anchoring the future" · inversion: one latest-wins timeline.
+- **CoPulse+** · loops: CoPulse+ routing · evolves: "snapshot of system state at a wave" (Mar 2026) → typed relation delta (this document) · turtles: rests on CoTime+ / supports CoAllPulseField+ · inversion: CoBreath (proof), and the chat message as event bus.
+- **CoPressure+** · loops: CoSong+ rhythm; repair loop · evolves: ? · turtles: rests on CoEnerget+ / supports CoPressure-aware compaction · inversion: dropping contradictions to save room (`PRESSURE_NE_PERMISSION_TO_DROP_CONTRADICTIONS`).
+
+## R1 · Links to CoTheoryAll (DRAFT_R13)
+Part C.4 *Anchoring* (a fourth vertex anchors a claim in time) · Part C.5 *CoTime and predictive spacetime* (built on this document's typed times, epistemic classes and dispositions; rails `PREDICTED_NE_OBSERVED · PLANNED_NE_AUTHORIZED · PREFERRED_NE_EVIDENCE` reused) · CoLaw candidate *Every theory will be replaced* (typed time named as structure expected to survive) · Chapter 11 (acting on stale state).

@@ -1,11 +1,19 @@
 # CoMiddle+ / CoPriMath GlyphRail R0
 
+> **R1 update (25 Dec 2026)** · aligned with the CoTerm Atlas R0 and the CoTheoryAll book draft (DRAFT_R13). The R0 text is kept below.
+> - Plain twins added at first use: CoMiddle+, GlyphRail, CoPriMath, CoGibberTru, CoStretch, CoTurtle, CoEvoAll+, CoThumb.
+> - **The GlyphRail is now in a book.** CoTheoryAll Chapter 1 and Interlude α print this document's first ring, question rail and `Q&A&@+` and adopt its decoder rule: every glyph must decode to plain text and have a spoken version. The book adds one warning, copied here. In the ring, `⊂ ⊃ > <` are **verbs** (inside, outside, next, back). In CoPriMath notation the same glyphs have other meanings (`⊂` marks a notation line, `⊃` is superset, `< >` compare). Keep the two glyph sets apart.
+> - **Senses flagged** (Atlas): *GlyphRail* here is the question-ring / relation-rail sense; elsewhere CoGlyphRail+ names ordered, gated transitions (an ops rail). *CoTurtle* here is the verification-recursion sense of CoTurtles+, not the book's "what stands on what" or the mascot.
+> - "CoPriMath / CoGibberTru typed relation IR" is linked to *CoPriMath on trial*: as a foundation it is a proposal on trial [HYP], with dated tests (F15 and the consistency and fruitfulness tests); as notation for typed relations it is in use. [superseded R4 review: R1 read "as a foundation it is [SPEC]". In the book [SPEC] means an idea with no test, so a claim on trial is [HYP] (DRAFT_R22, *CoPriMath on trial*).]
+> - CoDoodle, CoNex and CoModelFabric have **no definition** in the Atlas. They are flagged as R&D seeds, not removed.
+> - New: a **Rels** block. No statement was superseded.
+
 **State:** PUBLIC_ARCHITECTURE_CANDIDATE__NOT_NATIVE_MOUSE_RUNTIME  
 **Observed:** 2026-10-24
 
 ## Core decision
 
-The middle mouse button should be a **context summon / relation rail**, not a single overloaded command.
+The middle mouse button should be a **context summon / relation rail**, not a single overloaded command. *(R1 plain twins: CoMiddle+, summon relations with the middle button; GlyphRail, a ring of symbol-questions you can ask of anything.)*
 
 ```
 MIDDLE CLICK
@@ -54,6 +62,8 @@ Candidate compact first ring:
 - `⌁` trail / history / provenance
 
 All glyphs require text fallback and decoder.
+
+> *R1 note (from CoTheoryAll Interlude α).* In this ring, `⊂` means *inside*, `⊃` *outside*, `>` *next*, `<` *back* and `↔` *compare*: a menu of verbs. In CoPriMath notation lines, `⊂` marks a line written first for synthetic readers, `⊃` is superset and `< >` compare. Readers who meet both should be told which set is in use.
 
 ## Question rail
 
@@ -230,6 +240,8 @@ Examples:
 
 ## CoPriMath / CoGibberTru relation
 
+*(R1 plain twins: CoPriMath, a maths of relations that rarely says "equals"; CoGibberTru, a reversible in-between language that can be translated back without loss.)*
+
 The rail should project from a typed semantic core, not encode meaning only in visual ornament.
 
 Preferred stack:
@@ -340,18 +352,20 @@ This gives:
 
 ## CoEvoAll Betters+ broadcast relation
 
+*(R1 plain twin: CoEvoAll+, evolve everything, measured.)*
+
 This rail participates in the wider bounded evolution fabric:
 
 `MIDDLE / THUMB INPUT -> CONTEXT -> CANDIDATE RELATIONS -> CoStretch RESOURCE ELECTION -> CoTurtle CHALLENGE -> TEST -> RECEIPT -> BENCHMARK -> EVERGREEN -> SLEEP / WAKE`
 
 ### Expansion families
 
-- CoMiddle / CoThumb / XBUTTON adapters;
-- CoGibberTru / CoPriMath typed relation IR;
-- CoDoodle / CoNex experiment generation;
-- CoStretch resource selection;
-- CoTurtle recursive challenge;
-- CoModelFabric local + provider-neutral workers;
+- CoMiddle / CoThumb / XBUTTON adapters; *(R1: CoThumb+, a rich handoff gesture)*
+- CoGibberTru / CoPriMath typed relation IR; *(R1: CoPriMath's larger claim, that it could replace mathematics, is on trial in CoTheoryAll, with translation, consistency, fruitfulness and adoption tests. It is a proposal [HYP], not a result. Its forecast F15 [PRED, dated] fails if no public machine-checked encoding recovers Peano arithmetic and proves a standard theorem by the end of 2031 [superseded R6 review: R1 omitted "and proves a standard theorem", which loosened the book's condition]; it also fails outright if a contradiction is derived, and on fruitfulness if no independent mathematician can name a gain by the end of 2033.)* [superseded R4 review: R1 read "It is [SPEC] until a machine-checked encoding exists", which called a [SPEC] testable.]
+- CoDoodle / CoNex experiment generation; *(R1: neither term has a definition in the Atlas. R&D seed: define, or retire.)*
+- CoStretch resource selection; *(R1: maximum justified stretch, not maximum utilisation)*
+- CoTurtle recursive challenge; *(R1: verification-recursion sense of CoTurtles+, flattened between bounded waves)*
+- CoModelFabric local + provider-neutral workers; *(R1: no Atlas definition yet; seed)*
 - CoMap / CoOrb / CoBar projections;
 - CoFuture / inverse / null / counterfactual lanes;
 - FOSS / local-first / provider-substitutable execution;
@@ -392,3 +406,13 @@ Only the first group and some local/GitHub probes have historical scoped PASS ev
 `LOLS = LAYERS + LAUGHS + LOVE + LEARNING`
 
 These are cultural/design priors, not automatic authority or universal consent.
+
+## R1 · Rels
+
+- **GlyphRail** · loops: CoMiddle+ / GlyphRail summon loop · evolves: R0 ring (this document) → CoTheoryAll Chapter 1 and Interlude α (with the verb-versus-operator warning) · turtles: rests on CoPriMath, CoGibberTru and the decoder rule / supports CoMiddle+, CoOrb, CoMap · inversion: an unordered glyph list (CoGlyphList+), or glyphs that only insiders can read ("not a mathematics; a priesthood", CoTheoryAll Ch. 1).
+- **CoMiddle+** · loops: CoMiddle+ / GlyphRail summon loop · evolves: ? · turtles: rests on GlyphRail / supports CoThumb+, CoOrb · inversion: middle = send or execute (`MIDDLE_NE_EXECUTE`).
+- **CoPriMath** · loops: GS-Loop mnemonic · evolves: CoPrimMath (CoLex key) → CoPriMath / CoPriMath+ → "on trial" (CoTheoryAll) · turtles: rests on CoRelation and rarely-equals / supports CoGibberTru, GlyphRail, CoPlanck+ · inversion: bare equality ("=" without a stated closed system).
+- **Inverse rail** · loops: ? · evolves: ? · turtles: rests on typed relations / supports the challenge layer ("How to prove this wrong") · inversion: answers shown without their alternatives.
+
+## R1 · Links to CoTheoryAll (DRAFT_R13)
+Chapter 1 *How to read an alien* (GlyphRail and the decoder rule) · Interlude α *GlyphRail* · *CoPriMath on trial* · Interlude γ *CoGibberTru*.
