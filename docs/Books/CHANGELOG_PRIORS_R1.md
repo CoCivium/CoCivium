@@ -333,3 +333,8 @@ Scope: all 14 files and this changelog. Checked against the uploaded originals, 
 - *Neutrality.* No partisan, religious or commercial advocacy was found. G_d stays a metaphor, and Meta AI's critique is reported, not endorsed.
 
 **Verdict: SHIP.** No critical or major issue was found in this pass. Only minors were fixed. The emulated review panel noted under "Not done in this pass" is still outstanding, and the steward decisions above still stand.
+
+
+## Steward decisions (25 Dec 2026)
+- OE = operating environment (confirmed).
+- Law names: Martineau's Law of Dying Norms, Poincare's Law of Replacement, Uexkull's Law of Enlarging Maps.
