@@ -49,3 +49,5 @@ Waltz time = CoTrinity1, with three voices that can sing it as a round. A fourth
 - *Peep, the network auralizer* (Gilfix and Couch, USENIX LISA 2000): network events become natural sounds for system administrators.
 
 **Rails:** play counts and rhythms, never content or identities, so no one can be heard by name. Sound is opt-in and quiet by default. It is a mirror of the work, never a score to chase.
+## Surfaces (steward, 25 Dec)
+The CoSong was earlier linked to **CoBar** and the **rickbar** as an optional surface, used at least once, and through them to **CoOrb+** and its surfaces. Proposal [INT]: CoBar or CoOrb can show a quiet "listen" toggle that plays the federation rhythm (counts only), using the same rails. Off by default.
