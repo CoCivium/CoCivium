@@ -26,7 +26,7 @@ Five user-supplied screenshots captured from the X2 desktop in the current conve
 - A second browser pane shows the existing CoOrb+/vendor-to-freedom visual.
 - WhatsApp Desktop is visibly open.
 - Meta AI is selected and displays an ACK-like message in the visible chat pane.
-- Darren Sissons, Andrew Kalek, Bryan Lamb and other contacts are visible in the WhatsApp chat list.
+- Private contacts are visible in the WhatsApp chat list (names redacted, 25 Dec 2026).
 
 ## Status delta
 
