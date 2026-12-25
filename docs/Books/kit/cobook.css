@@ -1,4 +1,4 @@
-/* CoCivium shared ebook layout (R0). Loaded last, so it wins over book CSS. */
+/* CoCivium shared ebook layout (R0, with R1 additions at the end). Loaded last, so it wins over book CSS. */
 body { line-height: 1.5; }
 p { margin: 0 0 0.7em 0; text-indent: 0; widows: 2; orphans: 2; }
 h1 { page-break-before: always; margin: 1.6em 0 0.9em; line-height: 1.25; }
@@ -15,3 +15,10 @@ div.substrate pre, div.substrate code, pre { white-space: pre-wrap; word-wrap: b
 table { border-collapse: collapse; font-size: 0.85em; margin: 0.8em 0; }
 th, td { border: 1px solid #ccc; padding: 0.25em 0.4em; text-align: left; vertical-align: top; }
 img { max-width: 100%; }
+/* R1 (proposed 25 Dec 2026): synth lines inside verse sit in their own small shaded box, one substrate per box. */
+div.stanza.synth { margin: 0.3em 0 1em 0; padding: 0.35em 0.6em; background: #f3f1ec; border-left: 3px solid #9a8f7a; font-size: 0.82em; line-height: 1.4; }
+div.stanza.synth div.vl { overflow-wrap: anywhere; }
+
+/* R2: table rows as stacked cards for phones. */
+div.card { margin: 0.5em 0 0.8em 0; padding: 0.4em 0.7em; border-left: 3px solid #b9b2a3; background: #faf8f4; }
+div.card p { margin: 0.15em 0; text-indent: 0; }
