@@ -17,8 +17,13 @@ Drawn from the steward's review of the living ebooks on a phone (ReadEra). These
 10. **Check on a phone-sized page before release.** Render sample pages, including verse, a mixed-substrate page and a table, at about 380 x 680 px, and look at them.
 
 ## Attribution (every book)
-11. **Open, shared credit; never one AI as sole author.** For example: "by rick Ballard and CoCivium". Credit Claude, ChatGPT, Gemini, Meta AI and other frontier models, open-source models and the communities behind them, and FU (Ficus Unbound, CoCivium's proto-IA), with credit left open. Honest disclosure of which AI drafted what stays.
+11. **Open, shared credit; never one AI as sole author.** The steward's credit, in every CoCivium book: "rick Ballard, CoSteward the least, CoCivium", with the link to all fronts (github.com/CoCivium). Credit Claude, ChatGPT, Gemini, Meta AI and other frontier models, open-source models and the communities behind them, and FU (Ficus Unbound, CoCivium's proto-IA), with credit left open. Honest disclosure of which AI drafted what stays.
 12. **Gratitude to the past:** the millions of contributors on whose shoulders we stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development.
 13. **Gratitude to the future:** these are living books, so also thank contributions still to come, from models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change the work. *We owe it all to all.*
 14. **Exceptions:** books under a pen name (Godspawn and the kids' book, by A. Zoic) carry no personal names. They get the broad gratitude only.
 15. **Never invent specific contributions.** Keep existing named credits as they are, and keep the contact address as an image.
+
+## CoTerms
+16. **Every book that uses CoTerms has a glossary appendix** listing every CoTerm it uses: term, plain twin, short meaning, alphabetical, checked by script against the text. Each CoTerm also gets a plain explanation at its first use.
+17. **CoTheoryAll carries the full register:** every curated CoTerm from the CoTerm Atlas, with counts of the CoTermables (possible CoTerms not yet written out) and a pointer to the complete list in docs/CoTerms.
+18. **CoLaws, not laws:** CoCivium's own candidate rules are called CoLaws (scoped, testable, mortal, consented, shared). "Law" stays only for established science and for others' named laws, such as Asimov's.
