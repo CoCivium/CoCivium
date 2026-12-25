@@ -61,3 +61,9 @@ One repo per book, cloned from the CoPip pattern: chapters in Markdown, a build 
 
 
 
+
+## Added 24 December 2026
+
+- **The Wrong Question, and other CoVerses** (rick Ballard with Meta AI): published, living edition 1, CoCivium/TheWrongQuestion.
+- **The ReThink of Thinking** (rick Ballard): how human R&D and AI instructions wander into wasted directions through anthropomorphic metaphors and familiar words; what CoTheoryAll and CoScendence training for humans first might change; how minds of every kind cross-train. Cover lead: ChatGPT. Brief in docs/Books/HARVEST_20261224.md.
+- **What Matters**, **CoOrgs**, **CoLaws**: see the handoff queue.
