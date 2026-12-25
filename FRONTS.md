@@ -30,7 +30,7 @@ Each one is free on GitHub (latest release) and free at major ebook stores throu
 
 ## Research and open register
 - **Main repository** (start here, evidence, what passed and what is unproven): [CoCivium](https://github.com/CoCivium/CoCivium), [EVERGREEN](https://github.com/CoCivium/CoCivium/blob/main/EVERGREEN.md)
-- **CoTerm Atlas** (every CoTerm, with plain twins and relations): [docs/CoTerms](https://github.com/CoCivium/CoCivium/tree/main/docs/CoTerms)
+- **CoTerm Atlas** (every CoTerm, with plain twins and relations): [docs/coterms](https://github.com/CoCivium/CoCivium/tree/main/docs/coterms)
 - **CoSeed Trove and CoLaws seeds**: [docs/Books](https://github.com/CoCivium/CoCivium/tree/main/docs/Books)
 - **Ebook design rules**: [EBOOK_DESIGN_R0](https://github.com/CoCivium/CoCivium/blob/main/docs/Books/EBOOK_DESIGN_R0.md)
 - **Temporal mismatch and meaningful agency** (open hypothesis): [GluKeyCivH0](https://github.com/CoCivium/GluKeyCivH0)
