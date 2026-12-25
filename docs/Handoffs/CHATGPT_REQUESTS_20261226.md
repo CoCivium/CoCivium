@@ -34,3 +34,8 @@ Prepare for (a) or (b) without signing in or ticking anything for Rick: a checkl
 - Godspawn living edition 11 passed four independent cold reviews and is being released.
 - The Wrong Question LE3 adds songs ("America, Wake and Sing", "More Than One", "The Keeping Door", the locked "Coda: Dust-Mote of Evermore") and 23 short "Seeds to Sing".
 - The big Meta AI .md you couldn't take is in this repo at docs/Sources/METAAI_SESSIONS_20261222-24.md (already harvested into docs/Books/COSEED_TROVE_R0.md).
+
+## Added 25 Dec 2026, 02:30 ET
+- New cover request: `cover_cotheoryall.jpg`, title "CoTheoryAll", subtitle "The Alien's Theory of Everything That Wants to Be Proven Wrong", credit "CoCivium"; motif: three braided strands (quantum, non-quantum, mythic) held at the corners of an anchoring triangle, deep space, alien but calm. Same store rules as above. Claude's interim cover is in CoCivium/CoTheoryAll/cover.
+- CoTheoryAll living edition 1 is on GitHub (19 AI review rounds; the last found no critical or major issues). Draft2Digital next.
+- CoTerm Atlas R0 is at docs/CoTerms/ (113 core, 494 candidate, 12,947 possible CoTerms; 37 conflicts flagged).

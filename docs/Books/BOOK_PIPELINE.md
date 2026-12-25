@@ -15,7 +15,7 @@ Every book goes through the same gates: draft → fresh-reviewer rounds (reviewe
 9. The ReThink of Thinking, rick Ballard (GitHub living edition 1; Draft2Digital next, after the daily limit)
 
 ## In review
-10. CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong (CoCivium with rick Ballard's ideations): drafted from rick's priors, fresh reviews in progress
+10. CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong (CoCivium with rick Ballard's ideations): living edition 1 released 25 Dec 2026 at github.com/CoCivium/CoTheoryAll after 19 review rounds; next: Draft2Digital, a ChatGPT cover, and a possible split into Vol 1 (front door, synths, laws, quantum, futures), Vol 2 (deep alien parts) and a short standalone 'What a Synth Actually Is', each needing its own fresh reviews
 
 ## Queued
 11. AI, IA and Intelligent Aliens (ChatGPT leads; repo CoCivium/IntelligentAliens)
