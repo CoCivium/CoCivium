@@ -46,3 +46,13 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
 | F1 | FU as front door to all fronts and constellations | OPEN |
 | F2 | FU open credit ledger (design rule 21) made real | OPEN |
 | F3 | Andrew's first outside install test | PARKED |
+
+## Update R0.1, 25 Dec 2026, 17:25 (resume point)
+**Done today:** the W-LE+ wave released all ten books (CTA LE5, CC 0.8, OCN LE4, AA LE4, SL1 LE4, SL2 LE3, RTT LE3, TWQ LE5, CoPip 1.14, Godspawn LE13). They are synced to the steward's ebooks folder and phone, after four Claude cold-review rounds (all majors fixed; round 4 fixes verified by script). Also done: CoSpeculations cards R0, CoSong R0 with tune renders, Golden Braid R1.1, Atlas R1.1, FU R0 papers, design rule 22 (image manifests).
+
+**Resume here, in order:**
+1. After ChatGPT resets (26 Dec, 18:10 ET): run one cross-lineage review of all ten books, with honesty first, then the CoSpeculations cards. Fix any majors, then cut point releases.
+2. One D2D session for all ten books, plus the Spanish Collapsing Norms as a new title (S1). The steward does the rights clicks.
+3. ChatGPT renders plates from each book's images/MANIFEST.md, starting with the CoRelagram worst-case and best-case pair.
+4. Do B2 (translate the kids' fr/es editions to 1.14) and P1 (redaction script for the July exports).
+5. H1 is extended: the CoPip git history also holds a child's initials and a local path, now cleaned from the current tree. Scrub the history in a quiet window.
