@@ -44,7 +44,7 @@
 
 **Rels.** loops: Confluence check (confluence → fan out → test → fan in → receipt, never proof) · evolves: Whewell's consilience (1840) → this law → the chorus and superframe (CoTheoryAll Part C.7) · turtles: rests on independence of sources / supports Laws 2–4 (each must be confirmed by independent lines, not by the books that state them) · inversion: **the Echo** (*agreement from one hidden source*).
 
-## Law 2 (candidate, R1). Martineau's Law of Dying Norms *(name proposed)*
+## Law 2 (candidate, R1). Martineau's Law of Dying Norms *(name chosen by the steward, 25 Dec 2026)*
 
 > **All norms die eventually. Testable form: norms have measurable lifetimes, and those lifetimes shorten as the pace of surrounding change increases. A dead norm's need lives on and looks for a new form.**
 
@@ -67,7 +67,7 @@
 
 **Rels.** loops: ? (seed: norm dies → need resurfaces → new norm forms; has it ever been traced end to end with dates?) · evolves: "all norms die eventually" [rB] → half-life form (DRAFT_R13) · turtles: rests on lab evidence that norms tip at a threshold [EST], on accelerating cultural change [EST for attention, unknown for norms], and on the norm/need split [HYP; the weak turtle] / supports Law 3 (theories as a special case of norms?), *The Order of Collapsing Norms* · inversion: eternal norms (human universals, read as norms rather than needs).
 
-## Law 3 (candidate, R1). Fleck's Law of Replacement *(name proposed)*
+## Law 3 (candidate, R1). Poincaré's Law of Replacement *(name chosen by the steward, 25 Dec 2026; [superseded: proposed in R1 as Fleck's Law])*
 
 > **Every theory will be replaced; the best leave their structure behind.**
 
@@ -80,7 +80,7 @@
 2. **Never-replaced test (a dated proxy, due end of 2031).** "Will be replaced" has no deadline, so no record can refute the strong form outright; it is untestable as stated [SPEC], and only a dated proxy can be tested. By the end of 2031, list the theories a standard 1931 physics textbook treated as fundamental. If a majority have been neither refined nor replaced, the proxy has failed: "every" has no historical support, and the honest law says "most". [superseded R3 review: R1 read "Never-replaced test [PRED, dated]. … If a majority have been neither refined nor replaced, 'every' is wrong and the honest law says 'most'." That presented the untestable strong form as refutable by the proxy, which the book does not claim.] Thermodynamics and quantum electrodynamics are the cases to examine honestly.
 3. **Self-test.** If CoTheoryAll is replaced and its successor keeps none of the four structures above, the law fails on its own author.
 
-**Why Fleck.** Ludwik Fleck's *Genesis and Development of a Scientific Fact* (1935) argued that scientific facts are shaped by "thought collectives" and change as those collectives change. Decades later Thomas Kuhn acknowledged it in the preface to *The Structure of Scientific Revolutions* (1962), yet Fleck remains little known. *(Name proposed in R1. Alternative: Henri Poincaré, whose* Science and Hypothesis *(1902) used the Fresnel-to-Maxwell case to argue that the relations, not the ether, survive. That is the "structure" half of this law, but Poincaré is hardly under-recognised.)*
+**Why Poincaré.** Henri Poincaré's *Science and Hypothesis* (1902) used the replacement of Fresnel's ether theory of light by Maxwell's to argue that what survives a theory's fall is its relations, not its entities: the "structure" half of this law. *[superseded: R1 proposed Ludwik Fleck, whose* Genesis and Development of a Scientific Fact *(1935) showed how facts change with "thought collectives" and was acknowledged by Kuhn (1962); review found Poincaré the closer fit for "the best leave their structure behind", and the steward chose Poincaré.]*
 
 **Global priors to import.** Fallibilism (Peirce, Popper); Laudan (1981); Worrall (1989) and structural realism; the correspondence principle in physics.
 
@@ -88,7 +88,7 @@
 
 **Rels.** loops: ? (seed: theory → dated predictions → replacement → structure audit → successor) · evolves: "all science proves false too" [rB] → "every theory will be replaced; the best leave their structure behind" (DRAFT_R13) · turtles: rests on the history of replaced theories [EST], on limits and approximations [EST for physics, less clear elsewhere] and on structural realism [INT; contested] / supports CoStrawBe, CoTime+, version-not-overwrite practice · inversion: a final theory; or "replaced means worthless" (`REPLACED_NE_WORTHLESS`).
 
-## Law 4 (candidate, R1). Uexküll's Law of Enlarging Maps *(name proposed)*
+## Law 4 (candidate, R1). Uexküll's Law of Enlarging Maps *(name chosen by the steward, 25 Dec 2026)*
 
 > **Every new kind of mind enlarges the reality we can model, and changes the old map.**
 
