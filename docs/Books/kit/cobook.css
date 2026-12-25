@@ -22,3 +22,12 @@ div.stanza.synth div.vl { overflow-wrap: anywhere; }
 /* R2: table rows as stacked cards for phones. */
 div.card { margin: 0.5em 0 0.8em 0; padding: 0.4em 0.7em; border-left: 3px solid #b9b2a3; background: #faf8f4; }
 div.card p { margin: 0.15em 0; text-indent: 0; }
+
+/* R3 (25 Dec 2026): paginated phone readers (e.g. ReadEra) split boxes across pages, leaving empty boxes,
+   strand headings at page bottoms and leave big gaps before tall pictures. */
+.memeable, .talk, div.card, div.substrate, div.stanza, div.verse, figure, blockquote, li { page-break-inside: avoid; break-inside: avoid; }
+h1, h2, h3, h4, h5 { page-break-after: avoid; break-after: avoid; }
+.caption, figcaption { page-break-before: avoid; break-before: avoid; }
+img { max-height: 55vh; width: auto; max-width: 100%; }
+p { orphans: 2; widows: 2; }
+hr { border: none; border-top: 1px solid #d8cfb8; height: 0; margin: 1.2em 30%; }
