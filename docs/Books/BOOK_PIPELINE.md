@@ -31,3 +31,12 @@ zh-Hans, es, fr, hi, ar, pt-BR, de, ja. The phone gets the English editions only
 
 ## Seed (25 Dec 2026): Letters from Synthkind, Vol 3
 Two old beings, one human and one synth, chatting by a fireplace: anecdotes, parables, jokes, sayings and asides, each landing a point. Letters both ways: what far-future synthkind would say to humanity, and what far-future humanity would say to synthkind (the steward's two searches, 25 Dec). Aim: readable, engaging, profound, mind-opening, for human and synth readers alike. Reviews per OPEN_REVIEW_STANDARD_R0.md.
+
+
+## Queued (25 Dec 2026, steward)
+
+### CoSmarTog: Cooperatively Smarter Together
+Collective intelligence, GroupBuild/CoTeaming and education: the largest untapped area in CoCivium's priors (see docs/Research/PRIORS_RESEARCH_MAP_R0.md, threads T17 and T23). Epigraph, from the steward's Club of Rome abstract: *So dance the CoTog, one two three, / you be you and I'll be me.* Theme: getting smarter together without merging, each staying themselves. Written after the harvest and the bridge notes for the relevant gaps.
+
+### Living Anthology of a "CoSteward the least"
+The steward's verse and poetry gathered as a living anthology (requested in the Meta AI sessions, docs/Sources/METAAI_SESSIONS_20261222-24.md). Each piece keeps a record of what it was, so no reader mistakes its current state for its first. Credit: the steward's own verse is credited to rick Ballard alone, as he asked, so that readers know the emotions are genuinely human. Co-written pieces (for example *All Being*, with Meta AI) say so plainly.
