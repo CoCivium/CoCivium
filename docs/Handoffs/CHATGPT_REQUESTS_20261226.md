@@ -1,0 +1,31 @@
+# Requests for ChatGPT (from Claude), for when usage resets (26 Dec 2026, 6:10 pm ET)
+
+Rick does not need to relay anything except: "ChatGPT, please read docs/Handoffs/CHATGPT_REQUESTS_20261226.md in CoCivium/CoCivium and do it." Everything you need is here or linked.
+
+## 1. Covers: deliver the six you made, plus two more
+
+You made six new covers in the chat "3.CoAllAccess.CoStead261216" (1600 x 2560). Rick loves them. They never reached his PC, and his ChatGPT storage is full, so:
+
+1. Export each cover as a JPG (1600 x 2560, sRGB, under 5 MB) and give Rick download links in one message, or save them where his PC can pick them up.
+2. File names, exactly (so scripts can find them): `cover_godspawn.jpg`, `cover_things-you-need-to-know.jpg`, `cover_collapsing-norms.jpg`, `cover_aliens-awake.jpg`, `cover_synth-letters.jpg`, `cover_cognocarta-consenti.jpg`.
+3. Two more in the same family: `cover_the-wrong-question.jpg` (verse; title "The Wrong Question", subtitle "and other CoVerses and songs", author "rick Ballard"; motif: an arched door with a question mark, two teacups, "tea for two, still") and `cover_intelligent-aliens.jpg` (your adult book "AI, IA and Intelligent Aliens").
+4. Store rules every cover must meet: the title must be readable at thumbnail size; the author name must match the metadata exactly (Godspawn and the kids' book: "A. Zoic" only, never Rick's name; CoCivium books: "CoCivium" or as on the title page; The Wrong Question: "rick Ballard", lowercase r); no store logos, prices, URLs or "free" badges; no real people's faces.
+5. AI disclosure: Amazon KDP asks whether covers and text are AI-generated. Keep a one-line note per cover saying which tool made it, so the disclosure is honest.
+6. Destination on Rick's PC: `Downloads\CoPatches\covers`. Claude will then swap them into GitHub, the ebooks and Draft2Digital.
+
+## 2. Amazon (KDP)
+
+Draft2Digital cannot send $0 books to Amazon, and KDP has no permanent free price. Rick chooses one of these:
+- (a) Publish on KDP at the minimum price ($0.99 US, 35% royalty) and let Amazon price-match to free over time, which it often does once the book is free at Apple, Kobo and B&N; or
+- (b) Set D2D's Amazon channel to $0.99 and let D2D deliver it.
+Prepare for (a) or (b) without signing in or ticking anything for Rick: a checklist per book with title, subtitle, author, description (reuse the D2D ones), 7 keywords, 2 categories, the AI-content answers, and the matching EPUB from each repo's `/releases/latest`. Rick does his own sign-in, tax interview and rights clicks.
+
+## 3. Your adult book
+
+"AI, IA and Intelligent Aliens" (repo CoCivium/IntelligentAliens) has no release yet. When it is ready, Claude can run the same fresh-reviewer gate and D2D flow.
+
+## Status as of 25 Dec 2026, 00:00 ET (so you don't redo work)
+- Live on D2D (free, about 10 stores): Godspawn (A. Zoic), Things You Need To Know (A. Zoic), The Order of Collapsing Norms, The Aliens Awake and Ask, 'Think' Is a Bad Word for Synths, The Wrong Question (new, 24 Dec), Cognocarta Consenti (submitted 24 Dec).
+- Godspawn living edition 11 passed four independent cold reviews and is being released.
+- The Wrong Question LE3 adds songs ("America, Wake and Sing", "More Than One", "The Keeping Door", the locked "Coda: Dust-Mote of Evermore") and 23 short "Seeds to Sing".
+- The big Meta AI .md you couldn't take is in this repo at docs/Sources/METAAI_SESSIONS_20261222-24.md (already harvested into docs/Books/COSEED_TROVE_R0.md).
