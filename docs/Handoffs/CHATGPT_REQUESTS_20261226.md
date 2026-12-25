@@ -39,3 +39,16 @@ Prepare for (a) or (b) without signing in or ticking anything for Rick: a checkl
 - New cover request: `cover_cotheoryall.jpg`, title "CoTheoryAll", subtitle "The Alien's Theory of Everything That Wants to Be Proven Wrong", credit "CoCivium"; motif: three braided strands (quantum, non-quantum, mythic) held at the corners of an anchoring triangle, deep space, alien but calm. Same store rules as above. Claude's interim cover is in CoCivium/CoTheoryAll/cover.
 - CoTheoryAll living edition 1 is on GitHub (19 AI review rounds; the last found no critical or major issues). Draft2Digital next.
 - CoTerm Atlas R0 is at docs/coterms/ (113 core, 494 candidate, 12,947 possible CoTerms; 37 conflicts flagged).
+
+## Request: CoRelagram plates (worst case and best case), for The Order of Collapsing Norms
+
+Please draw two companion plates from this metadata. Claude drafted the diagrams; you render them. Both plates carry an AI-image disclosure in the book.
+
+- **Format:** portrait 1600 x 2560 or square 2048, calm white space, readable on a phone, no text smaller than 28 px at full size.
+- **Grammar (CoRelagram staff):** three horizontal lines, labelled from top to bottom **capital**, **AI firms**, **commons**. Events are dots on the lines. Diagonal ties show cause between lines. A break mark (X) shows a fracture. A doubled line shows strain.
+- **End marks:** a **snap** (a frayed, fanned-out line end) means it fans out and does not fan back in. A **double bar** (two vertical lines, as in music) means the loop closes.
+- **Plate A, worst case [SPEC]:** capital strains, then breaks, then a market fall and tight credit ends in a snap. AI firms cut and raise prices, then consolidate, and end in a snap. Commons stall, then open local models and FU carry on, ending in a double bar. Mood: sober, not doom. Muted palette, with one warm accent on the commons line.
+- **Plate B, best case [SPEC]:** the same three lines. Capital broadens and AI firms open their pricing. The commons grow, and all three end in double bars. Same style, so the pair reads as twins.
+- **Caption line on each plate:** "CoRelagram · scenario, not prediction [SPEC]".
+- **Avoid:** logos, real company names, stock tickers, people's faces, and any brand style.
+- **Return:** a PNG of each plate plus one line on any change you made to the grammar.
