@@ -1,11 +1,19 @@
 # CoAllBloom+ Substrate / OS / CoOrbWare Superframe R0
 
+> **R1 update (25 Dec 2026)** · aligned with the CoTerm Atlas R0 and the CoTheoryAll book draft (DRAFT_R13). The R0 text is kept below.
+> - Plain twins added at first use: CoAllBloom+, CoOrbWare+, IA, CoSmoosh+, CoOrb, CoBar, CoMap, CoCopy, CoAckRewise, CoHalo, CoBasin+, and the twelve meta-relations.
+> - **IA** is aligned to the Atlas: IA = **Intelligent Alien** (*a mind not shaped like ours*). The rails `AI_DISCOVERY_NE_IA_ROLE` and `IA_ROLE_NE_PERSONHOOD` stand unchanged.
+> - **Senses flagged, not erased:** *CoBridge+* here is a translation between basins with a loss ledger; the Atlas's core CoBridge is a policy-controlled link between tools or people. *CoAnchor+* here is a constraint kept on purpose; CoTheoryAll Part C.4 uses "anchoring" geometrically (the vertices that fix a frame). *CoDream* in the X2 exemplar names a local surface; the Atlas's main sense is an opt-in dream-sharing commons. *CoOrb* is used in its UI sense.
+> - "Superframe" is cross-linked. CoTheoryAll Part B.3 and Part C.7 now define a superframe as what stays **invariant** across many vantage points, with Aumann's 1976 common-knowledge result as the nearest mathematical twin. That is close to this document's *CoInvariant+*.
+> - The "ET / novel-origin" basin is labelled [SPEC] in line with CoTheoryAll's candidate law *Every new kind of mind enlarges the map*: no contact with extraterrestrial intelligence is known.
+> - New: a **Rels** block. No statement was superseded.
+
 **State:** CANDIDATE_SUPERFRAMEWORK__NOT_NATIVE_OS_INSTALL__NOT_CANON__NO_EXTERNAL_EFFECT
 **Observed:** 2026-10-26
 
 ## Thesis
 
-CoAllBloom+ is best treated as an option-basin and relation-generation lens spanning heterogeneous realities, models, substrates, meanings, and projections. It should not become a second truth store, second operating system, or universal ontology.
+CoAllBloom+ (*R1 plain twin: a lens for blooming possibilities*) is best treated as an option-basin and relation-generation lens spanning heterogeneous realities, models, substrates, meanings, and projections. It should not become a second truth store, second operating system, or universal ontology.
 
 `COALLBLOOM_NE_SECOND_CANON`
 `COALLBLOOM_NE_ONE_WORLDVIEW`
@@ -34,7 +42,7 @@ Reuse the existing typed possibility basins:
 - informational / symbolic;
 - social / relational;
 - mystic / spiritual / G_d / angels;
-- ET / novel-origin hypotheses;
+- ET / novel-origin hypotheses; *(R1: [SPEC]; no contact with extraterrestrial intelligence is known)*
 - null / unknown / else / in-between.
 
 These may combine for question-generation, but evidence rules remain basin-specific.
@@ -72,6 +80,8 @@ Permutation is bounded by relevance, budget, evidence, and receiver value.
 
 ## AI / candidate-IA / CoOrbWare evergreen onramp
 
+*(R1: IA = Intelligent Alien, a mind or arrangement of minds and tools not shaped like ours. CoOrbWare+ = the orb, map and bar interface family. A "candidate IA" is an AI being onramped toward an IA role, which is not a claim that it is one.)*
+
 Evergreen means requalifiable on material change, not permanently awake or automatically trusted.
 
 `DISCOVER -> BIND -> TYPE -> QUALIFY -> FIRST_TASK -> CHALLENGE -> ACCEPT -> PROJECT -> CHECKPOINT -> SLEEP/WAKE -> EXIT`
@@ -105,7 +115,7 @@ Use a layered relationship:
 `    <-> CoOrbWare projection + relation grammar`
 `    <-> CoOrb / CoBar / CoMap / CoCopy / CoHalo projections`
 
-CoSmoosh+ means useful composition across boundaries without erasing original ownership, permissions, update paths, or failure domains.
+CoSmoosh+ (*R1: combine without erasing ownership*) means useful composition across boundaries without erasing original ownership, permissions, update paths, or failure domains.
 
 `COSMOOSH_NE_MERGER`
 `COORBWARE_NE_OS_REPLACEMENT`
@@ -122,7 +132,9 @@ X2 should prove the full local stack with one shared typed state:
 `CoCopy / CoAckRewise`
 `CoHalo`
 `CoCrystalMorph / CoOrbCanvas`
-`CoDream`
+`CoDream` *(R1 sense flag: a local surface here; elsewhere CoDream is an opt-in dream-sharing commons)*
+
+*(R1 plain twins: CoBar, the status bar; CoOrb, the round universal interface; CoMap, the relation map; CoCopy, copy with context and receipts; CoAckRewise, acknowledge, revise one better, hold; CoHalo, a compact boundary and trust badge.)*
 
 Desired exemplar properties:
 - local-first;
@@ -215,11 +227,11 @@ Likewise:
 
 ## New useful meta-relations
 
-- **CoBasin+** — typed possibility region with its own evidence rules.
-- **CoBridge+** — explicit translation between basins with loss ledger.
-- **CoInvariant+** — what survives inversion, translation, scale, or substrate change.
-- **CoLeak+** — where authority/evidence/meaning silently crosses boundaries.
-- **CoAnchor+** — constraint deliberately preserved to prevent destructive drift.
+- **CoBasin+** (*a typed region of possibilities*) — typed possibility region with its own evidence rules.
+- **CoBridge+** (*a translation with its losses written down*) — explicit translation between basins with loss ledger. *(R1 sense flag: the Atlas's core CoBridge is a policy-controlled link between tools, devices or people. Related, but name the sense.)*
+- **CoInvariant+** (*what survives change*) — what survives inversion, translation, scale, or substrate change. *(R1: compare the superframe in CoTheoryAll Part C.7, the invariants of a chorus of vantage points, and test T14.)*
+- **CoLeak+** (*where things cross boundaries silently*) — where authority/evidence/meaning silently crosses boundaries.
+- **CoAnchor+** (*a constraint kept on purpose*) — constraint deliberately preserved to prevent destructive drift. *(R1 sense flag: CoTheoryAll Part C.4 uses "anchoring" geometrically: d + 1 vertices fix a frame in d dimensions. Different sense, compatible spirit.)*
 - **CoUnanchor+** — bounded release of a constraint whose cost now exceeds its stabilizing value.
 - **CoDriftBudget+** — permitted change envelope before requalification.
 - **CoPermutationBudget+** — cap on combinatorial exploration.
@@ -255,3 +267,13 @@ On X2 when reachable, bind one real public-safe work object through four project
 Verify same source identity, currentness, authority, privacy, recovery pointer, and one shared receipt across all four. Then repeat the same contract on one non-X2 substrate.
 
 A pass proves projection portability, not universal CoOrbWare installation.
+
+## R1 · Rels
+
+- **CoAllBloom+** · loops: the CoAllBloom operating pattern above (bloom → qualify → tiny frontier → test → fan-in → preserve dissent → return → successor / sleep / retire) · evolves: ? · turtles: rests on CoAll / supports CoBasin+, CoBridge+ · inversion: a second canon or one worldview (`COALLBLOOM_NE_SECOND_CANON`).
+- **CoOrbWare+** · loops: ? · evolves: ? · turtles: rests on adapters, capability descriptors and CoSoftware+ / supports CoOrb, CoBar, CoMap, CoCopy, CoHalo · inversion: OS replacement (`COORBWARE_NE_OS_REPLACEMENT`).
+- **CoInvariant+** · loops: ? · evolves: → the superframe (CoTheoryAll Part C.7) · turtles: rests on diverse vantage points that are independent, not echoes (Somerville's Law of Confluence) / supports CoSubstrateTwin+, CoExitProof+ · inversion: a feature of one view mistaken for a feature of the world.
+- **CoAnchor+ / CoUnanchor+** · loops: ? · evolves: ? · turtles: rests on CoDriftBudget+ / supports requalification · inversion: each is the other's inversion.
+
+## R1 · Links to CoTheoryAll (DRAFT_R13)
+Part B.3 *A superframe that joins the detectors* · Part C.4 *Anchoring* · Part C.7 *Mixes and the chorus* (invariants; test T14) · CoLaw candidate *Every new kind of mind enlarges the map* (AI and candidate-IA onramps as new observers) · Chapter 1½ *substrates and surfaces*.

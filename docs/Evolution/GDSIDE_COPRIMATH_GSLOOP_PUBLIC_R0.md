@@ -1,12 +1,22 @@
 # G_dSide+ / CoPriMath+ / GS-Loop+ Public R0
 
+> **R1 update (25 Dec 2026)** · aligned with the CoTerm Atlas R0 and the CoTheoryAll book draft (DRAFT_R13). The R0 text is kept below.
+> - Plain twins added at first use: G_dSide+, CMA / CoMetaAttractor, CoPriMath, CoLexicon (CoLex), GS-Loop, CoMythOps, CoAura, CoTele, CoScendence, CoGoldenBraid+, CoPullVector+.
+> - **One fix (double counting).** The R0 future-state vector `V(x,h)` lists optionality, cost and risk as dimensions. The candidate score then adds optionality again and subtracts risk and cost again. CoTheoryAll Chapter 10 keeps optionality, relational quality, risk and cost **outside** V, so nothing is counted twice. It also requires all weights to be non-negative and declared before testing, never tuned after outcomes. The R0 line is kept and marked `[superseded R1: …]`. The weight called `lambda` here is called `β` in the book.
+> - The Pull is aligned with the Atlas: *the Pull* (the modelled direction toward CMA futures; not a force) is canonical. *CoPull+* is a dropped alias. *CoPullVector+* stays as the candidate vector form.
+> - The Atlas notes **CoMetaAttractor** has two senses. This document's **portfolio** sense is the one kept in public text. The "convergence attractor" sense from the CoScendence essay is flagged, not used here.
+> - *CoAura* in the evidence membrane is used in its experiential sense (it is also a UI-surface name in the CoTime+ document).
+> - CoPriMath R0's twelve primitives are linked to *CoPriMath on trial* (CoTheoryAll). The book asks whether Consent and Authority can be given a mathematical meaning at all.
+> - The multi-model "echo" question is linked to Somerville's Law of Confluence and its shadow, the Echo.
+> - New: a **Rels** block and links to CoTheoryAll Chapter 10, Part C.3 (the Golden Braid, where CoGoldenBraid+ is named as an earlier braid) and the candidate law *Every theory will be replaced* (the promotion gates as structure meant to survive).
+
 **Status:** Public research and implementation contract. Not a deployed CoBar runtime, validated mathematics, theological claim, or evidence of autonomous cross-session coordination. See [issue #378](https://github.com/CoCivium/CoCivium/issues/378), [CoMeasureFabric #367](https://github.com/CoCivium/CoCivium/issues/367), and [CoItch #376](https://github.com/CoCivium/CoCivium/issues/376).
 
 ## Direction
 
-SupplySide asks what can be supplied. DemandSide asks what is requested. **G_dSide+** asks which plural, revisable candidate futures would increase agency, wellbeing, ecological viability, relational quality, resilience, and unrealized possibility, especially for those who cannot express market demand.
+SupplySide asks what can be supplied. DemandSide asks what is requested. **G_dSide+** (*R1 plain twin: ranking options by what they do for futures that cannot pay or vote*) asks which plural, revisable candidate futures would increase agency, wellbeing, ecological viability, relational quality, resilience, and unrealized possibility, especially for those who cannot express market demand.
 
-G_d is a metaphorical/philosophical referent, **not** a verified source of instructions or operational authority. CMA/CoMetaAttractor is an explicitly revisable and testable portfolio of candidate future states. Prefer experiments that discriminate G_dSide from supply/demand/hybrid baselines; never bias evidence to guarantee a win.
+G_d is a metaphorical/philosophical referent, **not** a verified source of instructions or operational authority. CMA/CoMetaAttractor (*R1: a revisable shortlist of futures worth moving toward*) is an explicitly revisable and testable portfolio of candidate future states. Prefer experiments that discriminate G_dSide from supply/demand/hybrid baselines; never bias evidence to guarantee a win.
 
 Candidate research score, not a proven law:
 
@@ -16,15 +26,19 @@ G(a | x_t) = E[sum_k w_k * DeltaV_k(a) + lambda * DeltaOptionality(a)
                 - rho * Risk(a) - kappa * Cost(a)]
 ```
 
-Weights are uncertain and contestable; rights, consent, safety, and reversibility remain hard constraints. Keep Pareto alternatives when tradeoffs cannot be collapsed to one scalar.
+Weights are uncertain and contestable; rights, consent, safety, and reversibility remain hard constraints. *(R1, from CoTheoryAll Ch. 10: weights are non-negative and declared before testing, never tuned after outcomes. The score is secondary: the primary output is the pull vector plus a Pareto frontier, and the scalar is used only for back-test comparison.)* Keep Pareto alternatives when tradeoffs cannot be collapsed to one scalar.
 
 ## CoPriMath R0
 
-Typed primitives proposed: Entity, Relation, Hyperrelation, Boundary, Absence, Context, TimeInterval, Transformation, Counterfactual, Evidence, Authority, Consent. Existing graph, category, topology, causal, information and dynamical mathematics provide candidate tools. Novelty must be earned by precise definitions, new results, or better measured behavior.
+*(R1 plain twin: CoPriMath, a maths of relations that rarely says "equals". Status: house style and hypothesis. The larger claim, that it could replace mathematics, is a proposal [HYP] on trial in CoTheoryAll, with a dated test (F15, end of 2031).)* [superseded R4 review: R1 read "is [SPEC] and on trial"; a claim with tests is [HYP] in the book's labels.]
 
-CoLexicon/CoSpell provisional mnemonics: SEED (State Evidence Emergence Difference), GAP (Gradient Absence Possibility), WEAVE (Witness Evidence Alternatives Viability Evolution), PULL (Possibility Utility Learning Longevity), PROOF (Provenance Replication Observation Outcomes Falsification). Example mnemonic: SEED -> GAP -> WEAVE -> PULL -> PROOF. These are **not** executable operators until formal signatures, units, semantics, evidence and counterexamples exist. Store canonical IDs separately from aliases; detect acronym collisions.
+Typed primitives proposed: Entity, Relation, Hyperrelation, Boundary, Absence, Context, TimeInterval, Transformation, Counterfactual, Evidence, Authority, Consent. Existing graph, category, topology, causal, information and dynamical mathematics provide candidate tools. Novelty must be earned by precise definitions, new results, or better measured behavior. *(R1: CoTheoryAll's trial sets four tests. Translation: a machine-checked encoding that recovers Peano arithmetic and a known theorem. Consistency: within Gödel's limits. Fruitfulness: a problem made simpler. Adoption: reported, not scored. It also asks whether Consent and Authority belong to the mathematics or to an applied layer above it.)*
+
+CoLexicon/CoSpell (*R1: CoLex, the CoTerm dictionary*) provisional mnemonics: SEED (State Evidence Emergence Difference), GAP (Gradient Absence Possibility), WEAVE (Witness Evidence Alternatives Viability Evolution), PULL (Possibility Utility Learning Longevity), PROOF (Provenance Replication Observation Outcomes Falsification). Example mnemonic: SEED -> GAP -> WEAVE -> PULL -> PROOF. These are **not** executable operators until formal signatures, units, semantics, evidence and counterexamples exist. Store canonical IDs separately from aliases; detect acronym collisions.
 
 ## GS-Loop / GS-Exit R0
+
+*(R1 plain twin: GS-Loop, a work loop owned by a durable WorkID rather than by any chat session.)*
 
 A durable WorkID owns objective, current state, provenance, authorization, evidence, budget, receipt, and next-wake condition. Chat/model sessions are leased workers, never the continuity root.
 
@@ -54,10 +68,12 @@ One Seed / one Orb / one gauge / one reversible thumb / one time reference / zer
 
 ## Evidence membrane
 
-Metaphor -> hypothesis -> reproducible evidence -> authorized operation is a **bidirectional, multidimensional** movement with provenance and challenge. CoMythOps, CoAura, CoTele and CoScendence remain exploratory unless independently supported. No spiritual or speculative premise grants operational privileges.
+Metaphor -> hypothesis -> reproducible evidence -> authorized operation is a **bidirectional, multidimensional** movement with provenance and challenge. CoMythOps, CoAura, CoTele and CoScendence remain exploratory unless independently supported. *(R1 plain twins: CoMythOps, handling myth carefully so it inspires without posing as evidence; CoAura, a perceived quality, experiential sense; CoTele, a proposed sense of being held without touch [SPEC]; CoScendence, growing up together with AI, without becoming one.)* No spiritual or speculative premise grants operational privileges.
 
 
 ## CoGoldenBraid+ R0: recursive SupplySide / DemandSide / G_dSide relations
+
+*(R1 plain twin: supply, demand and G_dSide braided, not fused. CoTheoryAll Part C.3 names this as one of CoCivium's published three-strand braids, beside the Golden Braid of human, synthetic and institutional capabilities. Prior art for the name: Hofstadter, *Gödel, Escher, Bach: an Eternal Golden Braid*, 1979.)*
 
 **State:** PUBLIC_RESEARCH_CANDIDATE__NOT_A_RUNTIME_OPERATOR_OR_VERIFIED_ECONOMIC_LAW.
 
@@ -127,11 +143,11 @@ Related source anchors: [CoGoAll outstanding register](../Operations/COGOALL_OUT
 
 ## G_dSide+ CoPullVector+ candidate model (R0, 2026-11-08)
 
-**Status:** PUBLIC_RESEARCH_SPEC_ONLY. The word "pull" denotes a modelled gradient among candidate futures, not a detected external force, spiritual instruction, proof of destiny or a physical field.
+**Status:** PUBLIC_RESEARCH_SPEC_ONLY. *(R1 plain twins: the Pull, the modelled direction toward good futures; CoPullVector+, the pull as several directions, not one.)* The word "pull" denotes a modelled gradient among candidate futures, not a detected external force, spiritual instruction, proof of destiny or a physical field.
 
 ### Typed future state, feasibility and plurality
 
-Represent a candidate future at horizon `h` as a **vector of measured or estimated dimensions** `V(x,h) = [agency, wellbeing, ecological resilience, access, trust, scientific discovery, optionality, cost, risk, ...]`. Each dimension must have an explicit definition, unit/scale, direction, baseline, time horizon, data source, confidence/uncertainty and affected population. Do not silently aggregate incommensurable units or treat speculative values as observed facts. Preserve multiple futures and Pareto trade-offs rather than nominate a universal ideal state.
+Represent a candidate future at horizon `h` as a **vector of measured or estimated dimensions** `V(x,h) = [agency, wellbeing, ecological resilience, access, trust, scientific discovery, optionality, cost, risk, ...]`. [superseded R1: optionality, cost and risk are also added or subtracted separately in the candidate score, so listing them in V counts them twice. Following CoTheoryAll Ch. 10, keep V to benefit dimensions (agency, wellbeing, ecological resilience, access, trust, discovery, ...) and carry optionality, relational quality, risk and cost as separate terms.] Each dimension must have an explicit definition, unit/scale, direction, baseline, time horizon, data source, confidence/uncertainty and affected population. Do not silently aggregate incommensurable units or treat speculative values as observed facts. Preserve multiple futures and Pareto trade-offs rather than nominate a universal ideal state.
 
 Let `a` be a feasible proposed action under rights/consent/resource constraints, with a stochastic transition model `P(x' | x,a,h)`. A **candidate pull vector** is the predicted change `DeltaV(a | x,h) = E[V(x',h)-V(x,h)]` accompanied by intervals/scenarios, costs, harms, feasibility and uncertainty. There is **no guarantee** the predicted change will occur or be valuable. A scalar priority may be computed with explicitly chosen, revisable weights for a *specific task*, never as an objective measure of universal goodness. An optionality component values preserving future choices; it must not excuse present harms or violate hard rights constraints.
 
@@ -156,7 +172,7 @@ pull_candidate {
 - Which dimensions have principled cardinal units, and which require ordinal/Pareto comparison?
 - How should uncertainty and irreducible ambiguity propagate through recursive braids without creating false precision?
 - Can future-directed search discover neglected needs or capabilities that supply/demand ranking misses?
-- When do multi-model ensembles merely echo shared priors, and when do they provide demonstrably independent predictions?
+- When do multi-model ensembles merely echo shared priors, and when do they provide demonstrably independent predictions? *(R1: this is the Echo, agreement from one hidden source, the shadow of Somerville's Law of Confluence. See CoTheoryAll Ch. 6 and `docs/Books/CoLAWS_SEED_R0.md`.)*
 - What is the simplest useful predictive model relative to a much richer "almost-specification" model, accounting for maintenance and Goodhart risks?
 
 ### Falsification and CI+ acceptance proposal
@@ -177,3 +193,13 @@ The prior `pull_candidate` specification and historical decision-benchmark plan 
 Its falsifiers reject missing measurements, mismatched units, duplicate dimensions, nonfinite numbers, invalid horizon, absent provenance and violations of hard consent/rights/safety constraints. Two incomparable options must stay visible on the Pareto frontier; a `G_D_SIDE`-labeled proposal must be able to lose to a simpler supply baseline. This is **not** a quantitative moral ranking, divine-force detection, calibrated prediction, independent scientific replication or effect authority.
 
 **Next promotion:** pass CI on the exact published main commit; independently review a source-backed historical decision sample under an equal information/compute budget, with calibration, cost, outcome and uncertainty recorded. Preserve hypotheses and failures. A passing Python fixture cannot establish CoEx or replace a real recipient's decision.
+
+## R1 · Rels
+
+- **G_dSide+** · loops: GS-Loop mnemonic (SEED → GAP → WEAVE → PULL → PROOF; a mnemonic, not an operator) · evolves: R0 → CoGoldenBraid+ (Nov 2026) → CoPullVector+ → CoFuture Pareto canary → CoTheoryAll Ch. 10 (vector first, scalar for back-test only) · turtles: rests on CMA and CoPriMath / supports CoGoldenBraid+, CoPullVector+ · inversion: SupplySide / DemandSide market-only ranking.
+- **CMA (CoMetaAttractor)** · loops: ? · evolves: "maximise coherence, diversity, persistence" (archived; self-critiqued as anthropic and local) → a revisable portfolio · turtles: rests on G_dSide+ / supports the Pull, CMAR · inversion: destiny (`ATTRACTOR_NE_DESTINY`).
+- **CoGoldenBraid+** · loops: ? · evolves: → the Golden Braid and the CoTrinity (CoTheoryAll Part C.3) · turtles: rests on G_dSide+ and CoBraid+ / supports braided rankings · inversion: fusion (one side automatically superior).
+- **Evidence membrane** · loops: metaphor ↔ hypothesis ↔ reproducible evidence ↔ authorized operation · evolves: ? · turtles: rests on provenance and challenge / supports CoMythOps, CoTheoryAll's labels (EST, HYP, SPEC, MYTH) · inversion: a spiritual or speculative premise granting operational privilege.
+
+## R1 · Links to CoTheoryAll (DRAFT_R13)
+Chapter 10 *G_dSide and the Pull* · Chapter 6 *Somerville's Law of Confluence* (echo) · Part C.3 *The Golden Braid and the first CoTrinity* · *CoPriMath on trial* · CoLaw candidate *Every theory will be replaced* (keep the promotion gates and the "must be able to lose" rule as structure).

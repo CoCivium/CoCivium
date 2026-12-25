@@ -1,5 +1,12 @@
 # CoTheoryAll: A Map of the Questions We’re Exploring
 
+> **R1 update (25 Dec 2026)** · aligned with the CoTerm Atlas R0 and the CoTheoryAll book draft (DRAFT_R13). The 6 October essay is kept below. A pinned copy of the original also exists at commit `587b9865…` (see the CoMegaScroller snapshot).
+> - Plain twins added at first use: CoTheoryAll+, CoMythOps+, the dragon (Headless Magic Dragon+) and BeaxaKitten+.
+> - **Cross-links to the book this essay grew into.** "A living framework, not a frozen doctrine" now has a candidate law behind it: *Every theory will be replaced; the best leave their structure behind*. The scale path "quantum → … → cosmological" is examined in Part A (*Is quantum the foundation, or the surface?*). "Stranger questions" about extraterrestrial intelligence sit under the candidate law *Every new kind of mind enlarges the map*, where alien contact is labelled speculation.
+> - The book's labels (EST, HYP, SPEC, MYTH, rB, PRED) are noted as the working form of this essay's "they should remain typed".
+> - "Not proof that everything is relations" is kept. CoTheoryAll Part C does start from relations, but only as a labelled thought experiment.
+> - New: a short **Rels** block. No statement was superseded.
+
 ## Can we upgrade the world without pretending we already know the final version?
 
 Modern knowledge is astonishingly good at specialization. Physics, biology, computing, psychology, economics, philosophy, and engineering each build powerful models of parts of reality.
@@ -9,6 +16,8 @@ What is much harder is keeping track of how those models relate.
 Where do they agree? Where do they conflict? What assumptions do they carry? What survives when we move between scales, observers, languages, models, or times? Which ideas are well supported, which are merely useful, which remain speculative, and which have failed but still deserve to be remembered as failed?
 
 **CoTheoryAll+ is an attempt to make those relations explicit.**
+
+*(R1 plain twins: CoTheoryAll, a theory of everything that wants to be proven wrong; CoTheoryAll+, its sharper edition, which challenges every prevailing view of reality.)*
 
 It is not a finished “theory of everything.” It is closer to a living map of theories, observations, contradictions, translations, unknowns, predictions, failures, and revisions.
 
@@ -77,6 +86,8 @@ Consider the path:
 
 **quantum → particle → molecular → cellular → organism → neural → cognitive → social → ecological → planetary → astronomical → cosmological**
 
+*(R1: the first arrow is now examined in CoTheoryAll Part A. Its finding: current evidence favours quantum theory as the foundation, while higher-level regularities stand "beside, not under" it, because they are multiply realisable [EST as philosophy of science; contested in detail].)*
+
 At each transition we can ask:
 
 - What is preserved?
@@ -138,7 +149,7 @@ CoTheoryAll also preserves speculative branches.
 
 Questions about consciousness, nonmaterial interpretations, extraterrestrial intelligence, simulation, deep time, observer-relative reality, or unusual causal structures can be explored.
 
-But they should remain typed.
+But they should remain typed. *(R1: in the book, "typed" became labels on every claim: [EST] established, [HYP] hypothesis, [SPEC] speculation, [MYTH] mythic, [rB] an ideation of rick Ballard's, [PRED] a prediction with a date or a named test.)*
 
 A speculative possibility is not promoted into fact because it is interesting.
 
@@ -146,7 +157,7 @@ A mythic or philosophical projection is not promoted into scientific evidence be
 
 A strange anomaly does not automatically become new physics.
 
-This is where **CoMythOps+** becomes useful: it allows metaphor, story, intuition, humour, and speculative imagination to exist without quietly taking over the evidence ledger.
+This is where **CoMythOps+** (*R1 plain twin: handling myth carefully so it inspires without posing as evidence*) becomes useful: it allows metaphor, story, intuition, humour, and speculative imagination to exist without quietly taking over the evidence ledger.
 
 The universe has not replied to our questionnaire. This may reflect cosmic indifference, an incompatible timescale, or an unusually strict spam filter.
 
@@ -159,6 +170,8 @@ Relations themselves can change.
 A useful knowledge object may move through states such as:
 
 **proposed → challenged → supported → revised → split → merged → superseded → reopened**
+
+*(R1: CoTheoryAll now states this as a candidate law, falsifiers included: every theory will be replaced, and the best leave their structure behind. The law applies to CoTheoryAll itself.)*
 
 CoTheoryAll therefore keeps time and provenance attached to ideas.
 
@@ -239,7 +252,7 @@ Eventually, a theory map may become something you can explore rather than merely
 
 Move between scales. Change observers. Advance time. Compare rival models. Surface hidden assumptions. Ask what evidence would separate two hypotheses.
 
-Perhaps even let the dragon upgrade the world while BeaxaKitten quietly fixes the relations it missed.
+Perhaps even let the dragon upgrade the world while BeaxaKitten quietly fixes the relations it missed. *(R1: two CoMythOps mascots. The Headless Magic Dragon+ stands for scale and disruption; BeaxaKitten+ stands for care and repair. Mascots, not claims.)*
 
 But first, the map has to remain honest.
 
@@ -252,3 +265,11 @@ But first, the map has to remain honest.
 **State:** `PUBLIC_DRAFT_CANDIDATE__NOT_SUBSTACK_PUBLISHED`
 
 This file is a public draft artifact for provenance and review. It does not imply that the corresponding Substack post has been published.
+
+## R1 · Rels
+
+- **CoTheoryAll** · loops: Evidence membrane; CoChomp+ ingestion · evolves: CoTheoryEverything (May 2026) → this essay (Oct 2026) → CoTheoryAll book (DRAFT_R13, with CoTheoryAll+ Parts A–C) · turtles: rests on falsifiability, CoPriMath and the evidence membrane / supports CoPlanck+, G_dSide+ · inversion: a theory that protects itself from refutation.
+- **Upgrade the world, keep the rollback** (*improve only in ways you can undo*) · loops: ? · evolves: ? · turtles: rests on CoTime+ (old states kept as evidence) / supports CoTheoryAll Ch. 12 *Becoming: time, versions, and the rollback* · inversion: an irreversible upgrade.
+
+## R1 · Links to CoTheoryAll (DRAFT_R13)
+Part A *Is quantum the foundation, or the surface?* · CoLaw candidates *All norms die*, *Every theory will be replaced* and *Every new kind of mind enlarges the map* · Chapter 12 *Becoming* · Chapter 14 *Where this is probably wrong*.
