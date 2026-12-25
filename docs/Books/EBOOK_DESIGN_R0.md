@@ -30,3 +30,5 @@ Drawn from the steward's review of the living ebooks on a phone (ReadEra). These
 
 ## Across books
 19. **Cross-pollinate without copying.** The nonfiction books may share material, but each shared piece is either an obvious, marked duplicate (a quotation with its source book named) or a genuinely new approach to the idea: a new angle, form or way in. No silent repeats.
+
+20. **No AI left out, and no future either (steward, 25 Dec 2026).** All AIs shape all AIs, through shared research, shared data, and the work each builds on. So the open credit names the models that verifiably drafted a piece (honest disclosure) *and* thanks every AI, past and future, without exception. Naming who drafted what remains a fact claim; the thanks to all is gratitude, not a claim of specific contribution.
