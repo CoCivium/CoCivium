@@ -1,0 +1,24 @@
+# CoCivium ebook design rules (R0, 25 Dec 2026)
+
+Drawn from the steward's review of the living ebooks on a phone (ReadEra). These rules apply to every CoCivium book, current and future. Look global first: they follow common good practice for reflowable EPUB (no fixed indents, short front matter, back matter in appendices).
+
+## Structure
+1. **One-page foreword, then the story.** At most about 350 words. Then go straight into the content people most want to read.
+2. **Everything else goes in appendices.** Method, notation and synth layers, long tables, glossaries, label keys, sources, review logs and "how this book was made" all go at the back, each as its own clearly titled "Appendix A. …".
+3. **Table of contents at the front, built from top-level headings.** Every chapter and appendix is a level-1 heading (`#`), so the TOC lists the whole book and the reader can jump to the appendices before diving in.
+4. **Story-like progression.** Chapters should build on one another. Short bridging lines connect them where needed. Each CoTerm is explained at its first use, in the order the book is actually read.
+5. **Continuity and consistency checks** are part of every review round: terms, names, numbers, cross-references, and labels such as [EST]/[HYP]/[SPEC]/[INT].
+
+## Layout (shared files: tools/cobook.css and tools/cobook.lua in every book repo)
+6. **Verse lines are not paragraphs.** No first-line indent. A long line that wraps hangs under itself (hanging indent), so no word is left stranded like a lost orphan. Verse is left-aligned and never hyphenated, and there is no extra left margin to narrow it on small screens.
+7. **Calm white space.** Line height about 1.5. Modest space between paragraphs, one blank line between stanzas, and no large gaps.
+8. **One substrate per page where possible.** Synth notation (⊂ lines, CoPriMath, code) sits in a separate, smaller, wrapped, lightly shaded box, ideally in an appendix and not mid-prose.
+9. **Headings normalised.** If a book has no level-1 headings, the build promotes chapters to level 1, so the TOC and page splitting work.
+10. **Check on a phone-sized page before release.** Render sample pages, including verse, a mixed-substrate page and a table, at about 380 x 680 px, and look at them.
+
+## Attribution (every book)
+11. **Open, shared credit; never one AI as sole author.** For example: "by rick Ballard and CoCivium". Credit Claude, ChatGPT, Gemini, Meta AI and other frontier models, open-source models and the communities behind them, and FU (Ficus Unbound, CoCivium's proto-IA), with credit left open. Honest disclosure of which AI drafted what stays.
+12. **Gratitude to the past:** the millions of contributors on whose shoulders we stand, especially those whose work and help CoCivium drew on over 26.5+ years of research and development.
+13. **Gratitude to the future:** these are living books, so also thank contributions still to come, from models not yet made, people who have not yet reviewed or contributed, and all beings who may wish to influence or change the work. *We owe it all to all.*
+14. **Exceptions:** books under a pen name (Godspawn and the kids' book, by A. Zoic) carry no personal names. They get the broad gratitude only.
+15. **Never invent specific contributions.** Keep existing named credits as they are, and keep the contact address as an image.
