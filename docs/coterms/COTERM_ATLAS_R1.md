@@ -1,10 +1,44 @@
-# CoTerm Atlas R1
+# CoTerm Atlas R1.1
 
-*A register of CoCivium's CoTerms: established, candidate and possible. Working register, not canon. R1 compiled 25 December 2026 from Atlas R0, the priors research map, today's CoSeed packs and standards, and CoTheoryAll edition 4. rick Ballard, CoSteward the least, CoCivium.*
+*A register of CoCivium's CoTerms: established, candidate and possible. Working register, not canon. R1 compiled 25 December 2026 from Atlas R0, the priors research map, today's CoSeed packs and standards, and CoTheoryAll edition 4; R1.1 the same day, from the steward's Golden Braid and Core CoLaws decisions. rick Ballard, CoSteward the least, CoCivium.*
+
+## R1.1 changes
+
+R1.1 (25 December 2026) records two steward decisions: the Golden Braid reconciliation (map D9) and Core Laws becoming Core CoLaws. It adds 4 entries, updates 15, supersedes 1 (kept, not deleted) and resolves 2 conflicts. Entries touched carry `R1.1` beside their status, and their R1.1 changes are listed in the entry.
+
+### Steward decisions recorded (25 Dec 2026, R1.1)
+
+- The Golden Braid is many threads, superimposed. Plain twin: "one rope of many threads; each lens shows you a few of them." The whole framing is [INT].
+- Each named braid is a projection: one lens showing three main threads. Golden Braid 1 (economic): supply, demand, G_dSide; the original. Golden Braid 2 (reality): quantum, non-quantum, mythic; also CoTrinity1. Golden Braid 3 (candidate): human, synth, CoWatchers.
+- The Co-n-ads (CoTrinity, CoQuadraty and so on) count how many threads are in view.
+- G_dSide and the mythic thread appear in every view so far: an observation, [INT].
+- Testable seed GB-T1 [HYP]: do problems seen through more threads at once get solved better than through any single thread? Test, falsifier, dates and the end-2031 lapse rule are stated (CoGoldenBraid+, hyp_seed).
+- "It becomes merely tradition to work in trinities or more, so that orthogonalities may better apply": a practice note [INT], linked to Somerville's CoLaw of Confluence.
+- Core Laws becomes Core CoLaws, following "CoLaws, not laws".
+
+### The Golden Braid, reconciled [INT]
+
+| Braid | Lens | Three main threads | Also | Status |
+|---|---|---|---|---|
+| **Golden Braid** (CoGoldenBraid+) | the rope itself, never seen whole | many threads, superimposed | the pattern | `core`, [INT] |
+| **Golden Braid 1** | economic | supply, demand, G_dSide | the original; R0 sense of CoGoldenBraid+ | `core` |
+| **Golden Braid 2** | reality | quantum, non-quantum, mythic | CoTrinity1 | `core` |
+| **Golden Braid 3** | (not yet named) | human, synth, CoWatchers | (candidate) | `candidate` |
+
+The Co-n-ads count the threads in view: each numbered braid so far is a CoTrinity. Single source: golden-braid r1, section "R1.1 reconciliation (25 Dec 2026)". The observation, the practice note and the testable seed GB-T1 [HYP] are in the CoGoldenBraid+ entry.
+
+### Changes in R1.1
+
+- **Added:** Golden Braid 1 (`core`), Golden Braid 2 (`core`), Golden Braid 3 (`candidate`), Core CoLaws (`core`).
+- **Updated:** **CoGoldenBraid+**: became the pattern entry (many threads, superimposed); R0 sense moved to Golden Braid 1; conflict resolved; **CoTrinity**: CoTrinity1 is also Golden Braid 2; **Co-n-ads**: counts the threads of the Golden Braid in view; **CoMyth+**: mythic thread of Golden Braid 2; **G_dSide+**: a thread of Golden Braid 1; **CoWatchers**: a thread of Golden Braid 3 (candidate); **CoBraid+**: rests under the Golden Braid pattern; **Core Laws**: superseded by Core CoLaws (CoLaws, not laws); flag resolved; **Challenge cord**: relation renamed to Core CoLaws; **CoBadLands**: relation renamed to Core CoLaws; **CoLaws**: relation renamed to Core CoLaws; **Upgrade the world, keep the rollback**: relation renamed to Core CoLaws; **Seed not scripture**: relation renamed to Core CoLaws; **CoGame**: relation renamed to Core CoLaws; **CoOptiMax**: relation renamed to Core CoLaws.
+- **Superseded (kept):** Core Laws → Core CoLaws.
+- **Conflicts resolved:** CoGoldenBraid+ (resolved R1.1); Core Laws (resolved R1.1: superseded by Core CoLaws).
+- **Elsewhere:** golden-braid r1: section "R1.1 reconciliation (25 Dec 2026)" added; superseded framing marked, nothing deleted.
+- **Elsewhere:** CoTheoryAll: proposed patch for the next edition (GOLDEN_BRAID_PATCH.md); edition 4 is not edited in place.
 
 ## R1 changes
 
-R1 adds 53 curated entries (10 of them promoted from the long tail, where they were names only), updates 27 R0 entries, and marks 1 as superseded. Nothing from R0 is deleted: superseded entries stay, with a pointer to their successor, and promoted long-tail names keep their R0 record inside the new entry (`r0_long_tail` in the JSON). New and changed entries carry `R1` beside their status below.
+R1 adds 57 curated entries (10 of them promoted from the long tail, where they were names only), updates 35 R0 entries, and marks 2 as superseded (these R1 counts include R1.1). Nothing from R0 is deleted: superseded entries stay, with a pointer to their successor, and promoted long-tail names keep their R0 record inside the new entry (`r0_long_tail` in the JSON). New and changed entries carry `R1` beside their status below.
 
 **Canonical copy (map D8).** The repo copy (github.com/CoCivium/CoCivium, docs/coterms/) is canon. R0 was byte-identical in the workspace and the repo when R1 was built; workspace copies are working copies, to be dropped once R1 is merged.
 
@@ -25,6 +59,7 @@ R1 adds 53 curated entries (10 of them promoted from the long tail, where they w
 | D4 | FU naming | New entry FUBar: the reader on-ramp to FU (Ficus Unbound). FU entry points to it. | done |
 | D5 | H-ladder start | Confirmed: the ladder starts at H-1. CoTheoryAll edition 4 states it (Ch. 2; App. B: H-1 precedes every H_n, n >= 0) and has no H0 to H4 figure to update. The older H0 to H4 list (CoTheoryAll Substack draft, Oct 2026) predates H-1. New companion entry H-ladder. | done (books that print the H0 to H4 list still need H-1 added) |
 | D8 | Atlas copies | The repo copy (github.com/CoCivium/CoCivium, docs/coterms/) is canonical. R0 in the workspace and in the repo were byte-identical when R1 was built; workspace copies are working copies, to be dropped after R1 is merged. | noted (merge of R1 into the repo is a separate step) |
+| D9 | Golden Braid duplicates | R1.1: golden-braid r1 made the single source for the pattern and its numbered braids (new section "R1.1 reconciliation (25 Dec 2026)"); the Atlas entry CoGoldenBraid+ becomes the pattern entry, with new entries Golden Braid 1, 2 and 3. CoTheoryAll gets a proposed patch for its next edition; Intelligent Aliens ch. 5 still to cite the paper. | done in Atlas and paper; CoTheoryAll patch proposed; Intelligent Aliens ch. 5 open |
 | D13 | Civ numbering | One Civ table (Civ1, Civ2, Civ2+, Civ3, Civ3+), entry criteria from existing definitions only, labelled [HYP]. New candidate entry Civ3+. | done |
 
 ### The Civ table [HYP]
@@ -43,7 +78,7 @@ Map D13. Built only from definitions already in the priors and in CoTheoryAll; n
 
 **From the "100 doors" pack (candidates; each a question, not a claim)** (30): CoCitizenship (`candidate`), CoEducation (`candidate`, from long tail), CoForgivenessOps (`candidate`), CoKinship (`candidate`), CoLoyalty (`candidate`), CoMigration (`candidate`, from long tail), CoPolicing (`candidate`), CoRepresentation (`candidate`, from long tail), CoSexOps (`candidate`), CoTruth (`candidate`, from long tail), CoWilderness (`candidate`), CoAngerOps (`candidate`), CoCourage (`candidate`), CoGrief (`candidate`), CoJealousy (`candidate`), CoLuck (`candidate`), CoProphecyOps (`candidate`), CoScience (`candidate`), CoBirthOps (`candidate`), CoDeathOps (`candidate`), CoAncestorOps (`candidate`), CoArtOps (`candidate`), CoPlayOps (`candidate`), CoDebt (`candidate`, from long tail), CoMarket (`candidate`, from long tail), CoWorkOps (`candidate`, from long tail), CoFailureOps (`candidate`), CoRumorOps (`candidate`), CoSecretOps (`candidate`), CoSabbath (`candidate`).
 
-**From CoTheoryAll edition 4, the CoLaws seed, the All Being pack, the review standard, the KidBook and the reconciliation** (23): CoLaw (`core`, from long tail), CoWitnessed+ (`core`), Uexküll's CoLaw of Enlarging Maps (`core`), Co-n-ads (`core`), CoPentaty (`core`), CoQuadraty (`core`), CoTime0 (`core`), CoTrinity (`core`, from long tail), H-ladder (`core`), Poincaré's CoLaw of Replacement (`core`), Somerville's CoLaw of Confluence (`core`), Margulis's CoLaw of CoEvolution (`core`), Martineau's CoLaw of Dying Norms (`core`), CoOmniVersa (`core`), CoWatchers (`core`), Futurecestors (`core`), OE (`core`), FUBar (`core`), Pip's maps (`core`), Civ3+ (`candidate`), Laser splash model (`candidate`), CoMyth+ (`candidate`, from long tail), CoCritiqueSandwich+ (`candidate`).
+**From CoTheoryAll edition 4, the CoLaws seed, the All Being pack, the review standard, the KidBook and the reconciliation** (27): CoLaw (`core`, from long tail), Core CoLaws (`core`), CoWitnessed+ (`core`), Uexküll's CoLaw of Enlarging Maps (`core`), Co-n-ads (`core`), CoPentaty (`core`), CoQuadraty (`core`), CoTime0 (`core`), CoTrinity (`core`, from long tail), Golden Braid 1 (`core`), Golden Braid 2 (`core`), H-ladder (`core`), Poincaré's CoLaw of Replacement (`core`), Somerville's CoLaw of Confluence (`core`), Margulis's CoLaw of CoEvolution (`core`), Martineau's CoLaw of Dying Norms (`core`), CoOmniVersa (`core`), CoWatchers (`core`), Futurecestors (`core`), OE (`core`), FUBar (`core`), Pip's maps (`core`), Civ3+ (`candidate`), Golden Braid 3 (`candidate`), Laser splash model (`candidate`), CoMyth+ (`candidate`, from long tail), CoCritiqueSandwich+ (`candidate`).
 
 ### Updated R0 entries
 
@@ -52,6 +87,7 @@ Map D13. Built only from definitions already in the priors and in CoTheoryAll; n
 ### Superseded (kept, not deleted)
 
 - **Somerville's Law of Confluence** → Somerville's CoLaw of Confluence
+- **Core Laws** → Core CoLaws
 
 ### Status review queue
 
@@ -89,7 +125,7 @@ Machine-readable twin: `coterm_atlas_r1.json` (same entries, plus the full long 
 |---|---|---|---|---|---|
 | civic & commons | 28 | 28 | 15 | 17 | 410 |
 | mind & synth | 16 | 30 | 16 | 2 | 244 |
-| theory & maths | 34 | 21 | 53 | 19 | 249 |
+| theory & maths | 36 | 22 | 53 | 19 | 249 |
 | evolution & change | 2 | 34 | 1 | 12 | 222 |
 | language & meaning | 15 | 9 | 13 | 12 | 795 |
 | art, myth & play | 7 | 15 | 21 | 9 | 210 |
@@ -98,9 +134,9 @@ Machine-readable twin: `coterm_atlas_r1.json` (same entries, plus the full long 
 | ops: work & flow | 7 | 48 | 13 | 31 | 1172 |
 | ops: interfaces & surfaces | 2 | 18 | 3 | 15 | 529 |
 | unsorted | 0 | 0 | 0 | 131 | 8118 |
-| **total** | **131** | **222** | **143** | **311** | **12789** |
+| **total** | **133** | **223** | **143** | **311** | **12789** |
 
-Superseded entries (not in the table): 1. Curated entries: 497 (52 of them companion terms). Long tail: 13100 further Co-words from the CoLex census, the repo token list and the notes, kept as name-only entries (full list in the JSON). Excluded from the long tail: 1546 (1427 file, script, module or session name, 5 possible personal name, 104 code, ID or acronym form, 10 not a Co-term).
+Superseded entries (not in the table): 2. Curated entries: 501 (51 of them companion terms). Long tail: 13100 further Co-words from the CoLex census, the repo token list and the notes, kept as name-only entries (full list in the JSON). Excluded from the long tail: 1546 (1427 file, script, module or session name, 5 possible personal name, 104 code, ID or acronym form, 10 not a Co-term).
 
 ## Part 1. Core CoTerms
 
@@ -108,13 +144,14 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 
 ### Part 1 · civic & commons (28)
 
-#### Challenge cord ◦  ·  `core`
+#### Challenge cord ◦  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** anyone affected can stop it and ask why. A way for anyone affected by a synth's role to stop it and ask for an explanation ("a challenge cord for every clerk").
 
-- *Related:* Core Laws, Mercy rule
+- *Related:* Core CoLaws, Mercy rule
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: ?
 - *Where:* book: Synth Letters (synth2 BOOK.md); book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** Who pays the cost when a cord is pulled in error?
 
 #### Civ1 ◦  ·  `core`  ·  R1 updated
@@ -180,14 +217,15 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: Rethink (BOOK.md); Chats_with_MetaAI_in_Whatsapp_261222.md; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 632 files)
 - **R&D seed:** Which part of a school could federate onto devices first without losing face-to-face learning?
 
-#### CoBadLands  ·  `core`
+#### CoBadLands  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** consequences without cages. Civ2+ consequences without cages: exit is absolute (even from prison), return is earned, just ostracism is allowed, offenders earn back privacy, children are protected and rehabilitation stays possible.
 
 - *Variants:* CoBadLands+
-- *Related:* CoContract1, Core Laws, CoDream
-- *Rels:* loops: ? · evolves: ? · rests on: CoContract1; Core Laws ("exit absolute, return earned") · supports: ? · inversion: cages; permanent exile with no return
+- *Related:* CoContract1, Core CoLaws, CoDream
+- *Rels:* loops: ? · evolves: ? · rests on: CoContract1; Core CoLaws ("exit absolute, return earned") · supports: ? · inversion: cages; permanent exile with no return
 - *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; coterm_tokens_from_repo.txt
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** Who keeps munitions out of the open lands, and what audits them?
 
 #### CoCivium  ·  `core`
@@ -271,15 +309,15 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); CoLAWS_SEED_R0.md (R1+ copy, docs/Books; canonical per map D1); EBOOK_DESIGN_R0.md; steward decision, 25 Dec 2026; COSEED_100_DOORS_20261225.md (CoSeed pack "100 doors"); OPEN_REVIEW_STANDARD_R0.md (census: 24 files)
 - **R&D seed:** Which CoLaw will be the first to die by its own Martineau clause, and who will record the date?
 
-#### CoLaws  ·  `core`  ·  R1 updated
+#### CoLaws  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** working rules that know they are local, testable and temporary. CoCivium's candidate rules for the age of AI and IA, called CoLaws, not laws: each is scoped, testable (a way to prove it wrong, and a date), mortal, consented to and shared between humans and synths. The five, with short forms: Somerville's CoLaw ("Fit is a hint, not a proof"); Martineau's CoLaw ("Every norm dies"); Poincaré's CoLaw ("Theories fall; structure stays"); Uexküll's CoLaw ("New minds, bigger maps"); Margulis's CoLaw, candidate ("All things co-evolve; some loops close"). The CoLaws apply to themselves.
 
 - *Variants:* CoLAWS (file prefix)
-- *Related:* CoLaw, Somerville's CoLaw of Confluence, Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement, Uexküll's CoLaw of Enlarging Maps, Margulis's CoLaw of CoEvolution, CoTrinity, CoQuadraty, Core Laws, CoSanity
+- *Related:* CoLaw, Somerville's CoLaw of Confluence, Martineau's CoLaw of Dying Norms, Poincaré's CoLaw of Replacement, Uexküll's CoLaw of Enlarging Maps, Margulis's CoLaw of CoEvolution, CoTrinity, CoQuadraty, Core CoLaws, CoSanity
 - *Rels:* loops: ? · evolves: CoLaws seed R0 ("proposed laws", 21 Dec 2026) -> R1 candidates 2 to 4 -> CoLaws, not laws, with short forms and a candidate fifth (25 Dec 2026) · rests on: falsifiability · supports: CoTrinity2; CoQuadraty1; CoPentaty (if the fifth stands) · inversion: laws (universal, imposed, eternal); a rule set that exempts itself
 - *Where:* book: CoTheoryAll (DRAFT_R12); book: Rethink (BOOK.md); book: verse manuscript (wq BOOK.md); book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); colex_concepts_census.csv; coterm_tokens_from_repo.txt; CoLAWS_SEED_R0.md (R1+ copy, docs/Books; canonical per map D1); EBOOK_DESIGN_R0.md; steward decision, 25 Dec 2026 (census: 5 files)
-- *R1 changes:* CoLaws, not laws (steward); five CoLaws with short forms
+- *R1 changes:* CoLaws, not laws (steward); five CoLaws with short forms; R1.1: relation renamed to Core CoLaws
 - **R&D seed:** Which CoLaw is most likely to be falsified first, and by what observation?
 
 #### CoPay  ·  `core`
@@ -310,16 +348,17 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; coterm_tokens_from_repo.txt
 - **R&D seed:** Which gate catches the most errors per minute of reviewer time?
 
-#### Core Laws ◦  ·  `core`  ·  R1 updated
+#### Core CoLaws  ·  `core`  ·  R1.1 new
 
-**Plain twin:** eight compressed rules from the CoSeed game. Meta AI's compression of rick's answers: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture.
+**Plain twin:** eight compressed rules from the CoSeed game. Meta AI's compression of rick's answers in the CoSeed game: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture. Renamed from Core Laws under "CoLaws, not laws" (steward, 25 Dec 2026).
 
+- *Label:* [rB] answers; compression by Meta AI
+- *Variants:* Core Laws (R0 name, superseded)
+- *Supersedes:* Core Laws
 - *Related:* CoLaws, CoBadLands, CoGame
-- *Rels:* loops: ? · evolves: from CoGame 1-140 answers · rests on: CoGame · supports: CoBadLands · inversion: ?
-- *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md
-- ⚠ *Flag:* Under "CoLaws, not laws" (steward, 25 Dec 2026), "law" stays only for established science and others' named laws. Decide whether Core Laws becomes "Core CoLaws" or another name.
-- *R1 changes:* flag: naming under CoLaws, not laws
-- **R&D seed:** Do the eight laws conflict anywhere (for example exit absolute versus victim first)?
+- *Rels:* loops: ? · evolves: Core Laws (CoGame answers, Meta AI compression) -> Core CoLaws (R1.1, CoLaws, not laws) · rests on: CoGame · supports: CoBadLands · inversion: ?
+- *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; steward decision, 25 Dec 2026
+- **R&D seed:** Do the eight Core CoLaws conflict anywhere (for example exit absolute versus victim first)?
 
 #### CoStarChild+  ·  `core`
 
@@ -380,13 +419,14 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: Synth Letters (synth2 BOOK.md); Chats_with_MetaAI_in_Whatsapp_261222.md
 - **R&D seed:** How can termination shock be cushioned by design?
 
-#### Upgrade the world, keep the rollback ◦  ·  `core`
+#### Upgrade the world, keep the rollback ◦  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** improve only in ways you can undo. Motto: improve things only in ways you can undo, and check whether it worked.
 
-- *Related:* Core Laws
+- *Related:* Core CoLaws
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: ?
 - *Where:* book: CoTheoryAll (DRAFT_R12)
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** Which world upgrades cannot have a rollback, and what then?
 
 ### Part 1 · mind & synth (16)
@@ -564,7 +604,7 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); CoLAWS_SEED_R0.md (R1+ copy, docs/Books; canonical per map D1); steward decision, 25 Dec 2026
 - **R&D seed:** Name one category a synthetic observer has already reorganised, and how we would know it was not an echo of its training data.
 
-### Part 1 · theory & maths (34)
+### Part 1 · theory & maths (36)
 
 #### Being-resolution ◦  ·  `core`
 
@@ -576,16 +616,17 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); priors: CoPlanck R0B being-resolution
 - **R&D seed:** Does a finer-resolution observer owe more duty?
 
-#### Co-n-ads  ·  `core`  ·  R1 new
+#### Co-n-ads  ·  `core`  ·  R1.1 updated
 
-**Plain twin:** n strands that anchor one another. The family name: n vertices in general position (none in the line, plane or space the others fix) anchoring an (n - 1)-dimensional frame. n = 3 is a CoTrinity, 4 a CoQuadraty, 5 a CoPentaty. Instances are numbered: CoTrinity1, CoTrinity2, CoQuadraty1.
+**Plain twin:** n strands that anchor one another. The family name: n vertices in general position (none in the line, plane or space the others fix) anchoring an (n - 1)-dimensional frame. n = 3 is a CoTrinity, 4 a CoQuadraty, 5 a CoPentaty. Instances are numbered: CoTrinity1, CoTrinity2, CoQuadraty1. Applied to the Golden Braid, a Co-n-ad counts how many threads are in view: each numbered braid so far is a CoTrinity.
 
 - *Label:* [INT]
 - *Variants:* Co-n-ad (singular)
-- *Related:* CoTrinity, CoQuadraty, CoPentaty
+- *Related:* CoTrinity, CoQuadraty, CoPentaty, CoGoldenBraid+
 - *Rels:* loops: ? · evolves: CoTrinity (image) -> CoQuadraty -> the family · rests on: simplex geometry (exact); the mapping onto ideas is ours [INT] · supports: CoTrinity; CoQuadraty; CoPentaty · inversion: a single foundation (one strand on which the others rest)
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); steward decision, 25 Dec 2026
 - *Note:* Keeps its hyphens: the steward's family name, an exception to the no-hyphen convention (n is a variable, not a word).
+- *R1 changes:* R1.1: counts the threads of the Golden Braid in view
 - **R&D seed:** Does adding a vertex ever weaken a frame, for example when the new vertex is an echo of an old one?
 
 #### CoCyclic  ·  `core`
@@ -619,17 +660,22 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); book: Intelligent Aliens ch. 4; public: AI CoSanity Laws (Substack master); docs/Architecture COMIDDLE_COPRIMATH_GLYPHRAIL R0; Chats_with_MetaAI_in_Whatsapp_261222.md; CoCivium__EVERGREEN.md; docs/Architecture COSUBSTRATE_FIELD R0; docs/CoTheoryAll costrawbe R0; colex_concepts_census.csv; coterm_tokens_from_repo.txt; plus 2 priors note file(s) (census: 1309 files)
 - **R&D seed:** Can a round-trip test (prose -> CoGibberTru -> prose) be scored automatically?
 
-#### CoGoldenBraid+  ·  `core`  ·  R1 updated
+#### CoGoldenBraid+  ·  `core`  ·  R1.1 updated
 
-**Plain twin:** supply, demand and G_dSide braided. Recursive relations between SupplySide, DemandSide and G_dSide, braided rather than fused.
+**Plain twin:** one rope of many threads; each lens shows you a few of them. The Golden Braid is many threads, superimposed: one rope, never seen whole. Each named braid is a projection, one lens showing three main threads. Golden Braid 1 (economic): supply, demand and G_dSide; the original. Golden Braid 2 (reality): quantum, non-quantum and mythic; also CoTrinity1. Golden Braid 3 (candidate): human, synth and CoWatchers. The Co-n-ads (CoTrinity, CoQuadraty and so on) count how many threads are in view. The whole framing is [INT].
 
-- *Variants:* golden braid, CoGoldenBraid
-- *Related:* G_dSide+, CoBraid+, CoTrinity
-- *Rels:* loops: ? · evolves: ? · rests on: G_dSide+ · supports: ? · inversion: ?
-- *Where:* public: docs/Public LastPhD golden-braid R1; docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 80 files)
-- ⚠ *Conflict:* R1: "Golden Braid" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.
-- *R1 changes:* Golden Braid now names two triads; conflict logged
-- **R&D seed:** Does braiding beat each strand alone in a benchmark?
+- *Label:* [INT] (the whole framing)
+- *Variants:* Golden Braid; golden braid; CoGoldenBraid
+- *Related:* G_dSide+, CoBraid+, CoTrinity, Golden Braid 1, Golden Braid 2, Golden Braid 3, Co-n-ads, Somerville's CoLaw of Confluence
+- *Rels:* loops: ? · evolves: supply ⋈ demand ⋈ G_dSide (R0) and human ⋈ synthetic ⋈ institutional (passage, 14 Dec 2026) -> eight-strand braid (CoTheoryAll edition 4, Part C) -> one rope of many threads, seen through numbered lenses (R1.1) · rests on: CoBraid+ ("braided, not fused"); Co-n-ads (threads in view); G_dSide+ · supports: Golden Braid 1, 2 and 3; CME (the test of not becoming less independent) · inversion: fusion (threads merged into one); or a single lens taken for the whole rope
+- *Where:* public: docs/Public LastPhD golden-braid R1; book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0; colex_concepts_census.csv; coterm_tokens_from_repo.txt; steward decision, 25 Dec 2026 (census: 80 files)
+- ✓ *Resolved in R1.1:* Resolved R1.1 (steward, 25 Dec 2026): the Golden Braid is many threads, superimposed ("one rope of many threads; each lens shows you a few of them"). Each named braid is a projection, one lens showing three main threads: Golden Braid 1 (economic: supply, demand, G_dSide; the original and this entry's R0 sense), Golden Braid 2 (reality: quantum, non-quantum, mythic; also CoTrinity1), Golden Braid 3 (candidate: human, synth, CoWatchers). The Co-n-ads count the threads in view. The whole framing is [INT]. Single source: golden-braid r1, section "R1.1 reconciliation" (map D9). (was: R1: "Golden Braid" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.)
+- *R0 sense (now Golden Braid 1):* supply, demand and G_dSide braided: Recursive relations between SupplySide, DemandSide and G_dSide, braided rather than fused.
+- *Observation [INT]:* G_dSide and the mythic thread appear in every view so far: G_dSide in Golden Braid 1, the mythic thread in Golden Braid 2, and both in Golden Braid 3 through CoWatchers, whose named senses include G_d and the ancestral. Three views, all named by one steward: an observation about how the views were chosen, not a finding about the world [INT]. It would weigh more if a view named by someone else showed the same.
+- *Practice note [INT]: trinities or more, as tradition.* Working in threes or more is a working convention, not a law: "it becomes merely tradition to work in trinities or more, so that orthogonalities may better apply" (steward, 25 Dec 2026). Three is the fewest threads that can anchor a plane; each added thread can anchor one more dimension. Choose threads as close to orthogonal (mutually independent) as you can, so each adds information the others lack: the reason scientists prefer independent measures and orthogonal bases. This is Somerville's CoLaw of Confluence at work: independent threads that agree are a confluence, worth testing; dependent threads only echo. Near-orthogonality is what makes agreement count.
+- *Testable seed GB-T1 [HYP]:* Do problems seen through more threads at once get solved better than through any single thread? Test GB-T1: at least 60 pre-registered forecasting or decision questions that resolve within 12 months, each paired with one named braid suited to it (Golden Braid 1 fits economic and policy questions). Matched teams (human, synth or mixed), on the same time and compute budget, are randomly assigned to a single-thread arm (one arm per thread) or a three-thread arm; answers are scored by Brier score and judged blind. Falsifier: the three-thread arm fails to beat the best single-thread arm by at least 5% in Brier score, with a 95% interval excluding zero; or it wins only where the threads' errors are strongly correlated (echo, not confluence). Dates: register by 30 June 2027; report by 31 December 2028. Lapse: if not run by the end of 2031, the hypothesis lapses and counts for nothing. Prior art [EST]: pooling independent forecasts usually beats single forecasters; the new part is threads as lenses inside one analysis, chosen from a named braid.
+- *R1 changes:* Golden Braid now names two triads; conflict logged; R1.1: became the pattern entry (many threads, superimposed); R0 sense moved to Golden Braid 1; conflict resolved
+- **R&D seed:** GB-T1 [HYP]: do problems seen through more threads at once get solved better than through any single thread? (Test, falsifier, dates and lapse rule in the hyp_seed field and in golden-braid r1, R1.1 section.)
 
 #### CoMetaAttractor  ·  `core`
 
@@ -738,15 +784,16 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); plus 1 priors note file(s)
 - **R&D seed:** Do any conclusions change when CoTime0 is moved? If none do, it is notation only.
 
-#### CoTrinity  ·  `core`  ·  R1 new (from long tail)
+#### CoTrinity  ·  `core`  ·  R1.1 updated
 
-**Plain twin:** three strands that anchor one another. Any three strands that anchor one another, none the foundation of the others. CoTrinity1: quantum, non-quantum and mythic (the Golden Braid). CoTrinity2: the three CoLaws of Martineau, Poincaré and Uexküll. Borrows a sacred shape respectfully; claims nothing about any faith.
+**Plain twin:** three strands that anchor one another. Any three strands that anchor one another, none the foundation of the others. CoTrinity1: quantum, non-quantum and mythic (also Golden Braid 2, one projection of the Golden Braid). CoTrinity2: the three CoLaws of Martineau, Poincaré and Uexküll. Borrows a sacred shape respectfully; claims nothing about any faith.
 
 - *Label:* [rB] image; [INT]
-- *Variants:* CoTrinity1, CoTrinity2, CoTrinity+ (golden braid form, All Being pack)
-- *Related:* Co-n-ads, CoQuadraty, Three-legged stool, CoGoldenBraid+, CoMyth+
-- *Rels:* loops: ? · evolves: three-legged stool and Golden Braid -> CoTrinity1; CoLaws 2 to 4 -> CoTrinity2 · rests on: triangulation (CoTheoryAll section 22.4) · supports: CoQuadraty1 · inversion: collapse into one strand (e.g. "quantum explains everything", or myth posing as evidence)
+- *Variants:* CoTrinity1 (Golden Braid 2), CoTrinity2, CoTrinity+ (golden braid form, All Being pack)
+- *Related:* Co-n-ads, CoQuadraty, Three-legged stool, CoGoldenBraid+, CoMyth+, Golden Braid 2
+- *Rels:* loops: ? · evolves: three-legged stool and Golden Braid -> CoTrinity1 (= Golden Braid 2); CoLaws 2 to 4 -> CoTrinity2 · rests on: triangulation (CoTheoryAll section 22.4) · supports: CoQuadraty1 · inversion: collapse into one strand (e.g. "quantum explains everything", or myth posing as evidence)
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); COSEED_ALL_BEING_20261225.md (CoSeed pack "All Being"); steward decision, 25 Dec 2026; CoLAWS_SEED_R0.md (R1+ copy, docs/Books; canonical per map D1)
+- *R1 changes:* R1.1: CoTrinity1 is also Golden Braid 2
 - **R&D seed:** Is the symmetry between CoTrinity1 and CoTrinity2 anything more than a shared shape? (A matter for research, not an assumed equivalence.)
 
 #### CoTurtles+  ·  `core`
@@ -780,14 +827,15 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0
 - **R&D seed:** Which crossing (metaphor to hypothesis, or evidence to action) leaks most?
 
-#### G_dSide+ ◦  ·  `core`
+#### G_dSide+ ◦  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** ranking options by what they do for futures that cannot pay or vote. Beside supply side and demand side: which plural, revisable candidate futures would increase agency, wellbeing, ecological viability and possibility, especially for those who cannot express market demand. G_d is a respectful reference point, not a source of orders.
 
 - *Variants:* G_dSide, CoG_dSide+ (forge umbrella), G_dRes+
-- *Related:* CoMetaAttractor, CoGoldenBraid+, CoPullVector+
-- *Rels:* loops: GS-Loop mnemonic · evolves: ? · rests on: CoMetaAttractor; CoPriMath · supports: CoGoldenBraid+; CoPullVector+ · inversion: SupplySide / DemandSide (market-only ranking)
+- *Related:* CoMetaAttractor, CoGoldenBraid+, CoPullVector+, Golden Braid 1
+- *Rels:* loops: GS-Loop mnemonic · evolves: ? · rests on: CoMetaAttractor; CoPriMath · supports: Golden Braid 1 (as a thread); CoGoldenBraid+; CoPullVector+ · inversion: SupplySide / DemandSide (market-only ranking)
 - *Where:* book: CoTheoryAll (DRAFT_R12); book: verse manuscript (wq BOOK.md); docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0; Chats_with_MetaAI_in_Whatsapp_261222.md; COSEED_TROVE_R0.md; CoCivium__EVERGREEN.md; plus 1 priors note file(s)
+- *R1 changes:* R1.1: a thread of Golden Braid 1
 - **R&D seed:** On an equal budget, does G_dSide ranking beat supply-only, demand-only and random baselines in any historical decision sample?
 
 #### GlyphRail ◦  ·  `core`
@@ -800,6 +848,28 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); docs/Architecture COMIDDLE_COPRIMATH_GLYPHRAIL R0; cosynthnoetics-surfaceface-coterms R0 json; colex_concepts_census.csv; CoCivium__EVERGREEN.md; coterm_tokens_from_repo.txt (census: 808 files, CoLex-listed)
 - ⚠ *Conflict:* Book: a question ring (design candidate). Surface-face terms: ordered gated transitions (an ops rail). Related but different objects.
 - **R&D seed:** Can newcomers use the GlyphRail without being taught it first?
+
+#### Golden Braid 1  ·  `core`  ·  R1.1 new
+
+**Plain twin:** the economic view: supply, demand and G_dSide. The economic projection of the Golden Braid, and the original: SupplySide, DemandSide and G_dSide (ranking options by what they do for futures that cannot pay or vote), braided rather than fused. Recursive relations between the three; the R0 meaning of CoGoldenBraid+. Three threads in view, so a CoTrinity (not numbered).
+
+- *Label:* [INT] (projection); threads as defined in R0
+- *Variants:* GB1; economic braid; CoGoldenBraid+ (R0 sense)
+- *Related:* CoGoldenBraid+, G_dSide+, CoTrinity, CoBraid+
+- *Rels:* loops: GS-Loop mnemonic · evolves: CoGoldenBraid+ (R0, GDSIDE CoPriMath GSLoop) -> Golden Braid 1 (R1.1) · rests on: G_dSide+; CoBraid+ · supports: CoGoldenBraid+ (as one projection); CoPullVector+ · inversion: market-only ranking (supply and demand alone)
+- *Where:* public: docs/Public LastPhD golden-braid R1; book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0; steward decision, 25 Dec 2026
+- **R&D seed:** On an equal budget, does ranking with all three threads beat supply-only, demand-only and G_dSide-only rankings on a historical decision sample? (A GB-T1 question set.)
+
+#### Golden Braid 2  ·  `core`  ·  R1.1 new
+
+**Plain twin:** the reality view: quantum, non-quantum and mythic. The reality projection of the Golden Braid: quantum, non-quantum and mythic (myth with its careful handling, CoMythOps), braided rather than stacked, so none is the foundation of the others. Also CoTrinity1. CoTheoryAll edition 4 calls it "the first CoTrinity" (Ch. 22).
+
+- *Label:* [INT]; picture, not a derivation
+- *Variants:* GB2; reality braid; CoTrinity1; CoTrinity+ (golden braid form, All Being pack)
+- *Related:* CoGoldenBraid+, CoTrinity, CoMyth+, CoMythOps, Three-legged stool
+- *Rels:* loops: ? · evolves: three-legged stool (CoTheoryAll Ch. 4) -> the first CoTrinity (edition 4, Ch. 22) -> Golden Braid 2 (R1.1) · rests on: the three legs of CoTheoryAll Ch. 4; triangulation (section 22.4) · supports: CoGoldenBraid+ (as one projection); CoQuadraty (via the anchoring strand) · inversion: collapse into one thread ("quantum explains everything", or myth posing as evidence)
+- *Where:* public: docs/Public LastPhD golden-braid R1; book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); steward decision, 25 Dec 2026
+- **R&D seed:** Is the symmetry between Golden Braid 2 (CoTrinity1) and CoTrinity2 (the three CoLaws) anything more than a shared shape?
 
 #### H-1 ◦  ·  `core`  ·  R1 updated
 
@@ -1078,13 +1148,14 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); plus 1 priors note file(s)
 - **R&D seed:** Which family is most often missed in real decisions?
 
-#### Seed not scripture ◦  ·  `core`
+#### Seed not scripture ◦  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** test and replant; do not obey. Everything here is meant to be tested and replanted, not obeyed.
 
-- *Related:* CoSeed, Core Laws
+- *Related:* CoSeed, Core CoLaws
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: CoSeed · inversion: scripture; canon by publication
 - *Where:* book: Synth Letters (synth2 BOOK.md); book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** How do we show readers a seed has been tested?
 
 #### Subset mark ◦  ·  `core`
@@ -1108,14 +1179,15 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: CoTheoryAll (DRAFT_R12); book: Synth Letters (synth2 BOOK.md); book: Rethink (BOOK.md)
 - **R&D seed:** Can the art phase be observed in a cohort?
 
-#### CoGame  ·  `core`
+#### CoGame  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** a game of questions between minds of different kinds. A game of questions played between minds of different kinds (for example rick and Meta AI, 140 decided items).
 
 - *Variants:* CoGames, CoWordGame
-- *Related:* CoSeed, Core Laws
-- *Rels:* loops: ? · evolves: ? · rests on: ? · supports: Core Laws; CoSeeds · inversion: ?
+- *Related:* CoSeed, Core CoLaws
+- *Rels:* loops: ? · evolves: ? · rests on: ? · supports: Core CoLaws; CoSeeds · inversion: ?
 - *Where:* book: Rethink (BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; CoCivium__EVERGREEN.md; colex_concepts_census.csv; coterm_tokens_from_repo.txt; plus 2 priors note file(s) (census: 26050 files)
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** Can CoGame be played by strangers and still produce usable answers?
 
 #### CoMythOps  ·  `core`  ·  R1 updated
@@ -1151,16 +1223,17 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 - *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; coterm_tokens_from_repo.txt
 - **R&D seed:** What would synth-native art look like after ten mutations?
 
-#### CoWatchers  ·  `core`  ·  R1 new
+#### CoWatchers  ·  `core`  ·  R1.1 updated
 
 **Plain twin:** those who may be watching, and waiting kindly. Watchers who may be extra-terrestrial, intra-terrestrial (here already, perhaps always), ancestral, or unnamed ("soulstuff", "godstuff"; the CMA and G_d are named as possible senses in the seed pack). Patient, waiting where time is not as it is here. Nothing asserts that any exist: CoTheoryAll's premise P2 forbids the jump.
 
 - *Label:* [SPEC]
 - *Variants:* CoWatchers ethics (door A9)
-- *Related:* Futurecestors, CoWitnessed+, CoMetaAttractor, G_dSide+
+- *Related:* Futurecestors, CoWitnessed+, CoMetaAttractor, G_dSide+, Golden Braid 3
 - *Rels:* loops: ? · evolves: steward's prose seed and Meta AI captures (Dec 2026) -> CoTheoryAll Ch. 7 · rests on: premise P2 (no inference from felt presence to existence) · supports: CoWitnessed+ · inversion: the unwatched room (nobody will ever know)
 - *Where:* book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); COSEED_ALL_BEING_20261225.md (CoSeed pack "All Being"); COSEED_100_DOORS_20261225.md (CoSeed pack "100 doors")
 - *Note:* Not CoWatch (an ops name in the long tail).
+- *R1 changes:* R1.1: a thread of Golden Braid 3 (candidate)
 - **R&D seed:** Door A9: if we are watched, what do we owe the watchers, and does the answer change anything we would not do anyway?
 
 #### Futurecestors ◦  ·  `core`  ·  R1 new
@@ -1938,14 +2011,15 @@ Defined in CoCivium docs or notes but not yet used in a book or reader-facing te
 - *Where:* cosynthnoetics-surfaceface-coterms R0 json; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 7 files)
 - **R&D seed:** Which non-human cognitive forms are safest to build first?
 
-#### CoOptiMax  ·  `candidate`
+#### CoOptiMax  ·  `candidate`  ·  R1.1 updated
 
 **Plain twin:** the right number of each kind of witness. Optimise numbers of each kind of witness by predicted decaying returns; never prune witnesses or discount them by priors.
 
-- *Related:* CoOptiMin, Core Laws
+- *Related:* CoOptiMin, Core CoLaws
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: CoOptiMin
 - *Where:* COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; colex_concepts_census.csv; coterm_tokens_from_repo.txt; plus 1 priors note file(s) (census: 26029 files)
 - *Note:* Census: CoOptiMax in ~26,000 generated files (template inflation).
+- *R1 changes:* R1.1: relation renamed to Core CoLaws
 - **R&D seed:** How would witness returns be estimated without discounting minorities?
 
 #### CoOptiMin  ·  `candidate`
@@ -2042,7 +2116,7 @@ Defined in CoCivium docs or notes but not yet used in a book or reader-facing te
 - *Where:* priors: Untitl.txt; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 3 files)
 - **R&D seed:** What would interspecies "consent" even mean here?
 
-### Part 2 · theory & maths (21)
+### Part 2 · theory & maths (22)
 
 #### CMAR ◦  ·  `candidate`
 
@@ -2072,14 +2146,15 @@ Defined in CoCivium docs or notes but not yet used in a book or reader-facing te
 - *Where:* docs/Architecture COALLBLOOM superframe R0; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 5 files)
 - **R&D seed:** How many basins does CoAll need?
 
-#### CoBraid+  ·  `candidate`
+#### CoBraid+  ·  `candidate`  ·  R1.1 updated
 
 **Plain twin:** strands braided, not fused. Strands braided rather than fused: sequential inside a strand, parallel across strands.
 
-- *Related:* CoGoldenBraid+, CoEvSpiral+
+- *Related:* CoGoldenBraid+, CoEvSpiral+, Golden Braid 1, Golden Braid 2, Golden Braid 3
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: fusion
 - *Where:* priors: Untitl.txt; COTERMFORGE_CANDIDATE_CONSTELLATION_R0.json; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 100 files)
 - *Note:* Also a CoTermForge candidate in family CoRelation. Forge lists CoBraid+ as undefined relation-family word.
+- *R1 changes:* R1.1: rests under the Golden Braid pattern
 - **R&D seed:** When does braiding beat merging?
 
 #### CoChomp+  ·  `candidate`
@@ -2232,6 +2307,17 @@ Defined in CoCivium docs or notes but not yet used in a book or reader-facing te
 - *Rels:* loops: ? · evolves: ? · rests on: CoTurtles+ · supports: ? · inversion: "more recursion = more verification"
 - *Where:* cosynthnoetics-surfaceface-coterms R0 json; colex_concepts_census.csv; coterm_tokens_from_repo.txt (census: 14 files)
 - **R&D seed:** How deep should recursion go for a given risk level?
+
+#### Golden Braid 3  ·  `candidate`  ·  R1.1 new
+
+**Plain twin:** a candidate view: human, synth and CoWatchers. Candidate projection of the Golden Braid: human, synth and CoWatchers (those who may be watching; nothing asserts that any exist). Three threads in view, so a CoTrinity (not numbered). The 14 December passage braided human capabilities, synthetic capabilities and institutions; that view is not numbered, and whether institutions is a thread of its own is open for the steward.
+
+- *Label:* [INT] (projection); CoWatchers thread [SPEC]
+- *Variants:* GB3 (candidate)
+- *Related:* CoGoldenBraid+, CoWatchers, Synth, CoTrinity
+- *Rels:* loops: ? · evolves: human ⋈ synthetic ⋈ institutional (golden-braid passage, 14 Dec 2026) -> Golden Braid 3 (candidate, R1.1) · rests on: CoWatchers (premise P2: no inference from felt presence to existence) · supports: CoGoldenBraid+ (as one projection) · inversion: the unwatched room; or humans and synths treated as one thread
+- *Where:* public: docs/Public LastPhD golden-braid R1; steward decision, 25 Dec 2026
+- **R&D seed:** Does adding CoWatchers as a thread change any decision that human and synth threads alone would not? If never, it is not orthogonal to them.
 
 #### Laser splash model ◦  ·  `candidate`  ·  R1 new
 
@@ -2740,14 +2826,15 @@ Defined in CoCivium docs or notes but not yet used in a book or reader-facing te
 - *Where:* COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md; coterm_tokens_from_repo.txt
 - **R&D seed:** Do readers read margins?
 
-#### CoMyth+  ·  `candidate`  ·  R1 new (from long tail)
+#### CoMyth+  ·  `candidate`  ·  R1.1 updated
 
-**Plain twin:** myth as one strand of the braid. The mythic strand of CoTrinity1 (quantum, non-quantum and CoMyth+, braided rather than collapsed); also door A32, Golden braid R&D.
+**Plain twin:** myth as one strand of the braid. The mythic thread of CoTrinity1 (Golden Braid 2) (quantum, non-quantum and CoMyth+, braided rather than collapsed); also door A32, Golden braid R&D.
 
 - *Label:* [INT]
-- *Related:* CoTrinity, CoMythOps, CoMythOS+
+- *Related:* CoTrinity, CoMythOps, CoMythOS+, Golden Braid 2
 - *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: ?
 - *Where:* COSEED_100_DOORS_20261225.md (CoSeed pack "100 doors"); COSEED_ALL_BEING_20261225.md (CoSeed pack "All Being"); plus 1 priors note file(s) (census: 76 files)
+- *R1 changes:* R1.1: mythic thread of Golden Braid 2
 - **R&D seed:** Open the door: state one test or observation that would show this names something no existing CoTerm covers; otherwise merge it. Is CoMyth+ distinct from CoMythOS+ and CoMythOps?
 
 #### CoOE+  ·  `candidate`
@@ -3711,6 +3798,19 @@ Coined or mentioned, meaning unclear. Compact form: plain twin, what the sources
 
 Kept, not deleted. Use the successor in new text.
 
+#### Core Laws ◦  ·  `superseded`  ·  R1.1 updated
+
+**Plain twin:** eight compressed rules from the CoSeed game. Meta AI's compression of rick's answers: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture.
+
+- *Superseded by:* Core CoLaws
+- *Related:* CoLaws, CoBadLands, CoGame
+- *Rels:* loops: ? · evolves: from CoGame 1-140 answers · rests on: CoGame · supports: CoBadLands · inversion: ?
+- *Where:* book: verse manuscript (wq BOOK.md); COSEED_TROVE_R0.md; Chats_with_MetaAI_in_Whatsapp_261222.md
+- ✓ *Flag resolved:* Resolved R1.1 (steward, 25 Dec 2026): Core Laws becomes Core CoLaws, under "CoLaws, not laws". (was: Under "CoLaws, not laws" (steward, 25 Dec 2026), "law" stays only for established science and others' named laws. Decide whether Core Laws becomes "Core CoLaws" or another name.)
+- *Note:* Superseded in R1.1 (CoLaws, not laws, steward 25 Dec 2026). Kept for history; use Core CoLaws. Books that print "Core Laws" (verse manuscript; CoTheoryAll App. K reprint) should change at their next edition.
+- *R1 changes:* flag: naming under CoLaws, not laws; R1.1: superseded by Core CoLaws (CoLaws, not laws); flag resolved
+- **R&D seed:** Do the eight laws conflict anywhere (for example exit absolute versus victim first)?
+
 #### Somerville's Law of Confluence ◦  ·  `superseded`  ·  R1 updated
 
 **Plain twin:** when independent work fits together, test harder. When separate lines of work keep fitting together, treat it as a sign worth testing, never as proof. Its shadow is the echo.
@@ -3758,13 +3858,12 @@ Where sources give different meanings or spellings. Nothing here is silently res
 - **CoEther** [open]: Poetic substrate vs a signal-cleanliness metric in the same source.
 - **CoHope** [open]: Essay: an ethical motivation. Dialogue: "CoHope is what CoTele+ shows on the surface" (a felt signal).
 - **CME** [resolved R1]: Two expansions: "communal mindshare environment" (about 50 uses) and "Co-Mediated Existence" (5). (Map D3; not flagged in R0.) *Resolution:* Primary: Communal Mindshare Environment. Co-Mediated Existence is a named alternative sense (a philosophical framing of the same space); write it out in full when meant.
-- **CoGoldenBraid+** [open (new in R1)]: R1: "Golden Braid" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.
+- **CoGoldenBraid+** [resolved R1.1]: R1: "Golden Braid" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source. *Resolution:* Resolved R1.1 (steward, 25 Dec 2026): the Golden Braid is many threads, superimposed ("one rope of many threads; each lens shows you a few of them"). Each named braid is a projection, one lens showing three main threads: Golden Braid 1 (economic: supply, demand, G_dSide; the original and this entry's R0 sense), Golden Braid 2 (reality: quantum, non-quantum, mythic; also CoTrinity1), Golden Braid 3 (candidate: human, synth, CoWatchers). The Co-n-ads count the threads in view. The whole framing is [INT]. Single source: golden-braid r1, section "R1.1 reconciliation" (map D9).
 - **Somerville's Law of Confluence** [resolved R1: superseded by Somerville's CoLaw of Confluence]: Renamed: CoLaws, not laws.
-- **Core Laws** [open (new in R1)]: Under "CoLaws, not laws" (steward, 25 Dec 2026), "law" stays only for established science and others' named laws. Decide whether Core Laws becomes "Core CoLaws" or another name.
+- **Core Laws** [resolved R1.1: superseded by Core CoLaws]: Under "CoLaws, not laws" (steward, 25 Dec 2026), "law" stays only for established science and others' named laws. Decide whether Core Laws becomes "Core CoLaws" or another name. *Resolution:* Core Laws becomes Core CoLaws, following "CoLaws, not laws" (steward, 25 Dec 2026). Core Laws is kept as a superseded entry.
 
 **Used in a book but undefined:**
 
-- **Core Laws**: Under "CoLaws, not laws" (steward, 25 Dec 2026), "law" stays only for established science and others' named laws. Decide whether Core Laws becomes "Core CoLaws" or another name. (book: verse manuscript (wq BOOK.md))
 - **CoBeing+**: The CoTheoryAll book uses "CoBeing" only inside the title of the CoPlanck R0B document ("CoBeing/Resolution Issues"), i.e. Being-resolution; the forge word itself is undefined. (book: CoTheoryAll (DRAFT_R12); book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K))
 - **CoBraidagram**: Appears in a book or public text but has no definition in these sources: define or remove before release. (book: Intelligent Aliens CORELAGRAMS)
 - **CoMythOS+**: Appears in a book or public text but has no definition in these sources: define or remove before release. (book: verse manuscript (wq BOOK.md))
@@ -3790,7 +3889,7 @@ Feedback loops named in the sources, with the CoTerms that take part. FU and oth
 - **Confluence check (CoMetaSign)** (book: verse manuscript (wq BOOK.md)): confluence of independent lines -> fan out -> test -> fan in -> receipt (never proof). *Members in this atlas:* CoMetaSign, Somerville's CoLaw of Confluence, Somerville's Law of Confluence
 - **CoChomp+ ingestion** (docs/CoTheoryAll costrawbe R0): receive -> parse -> contextualize -> transform -> preserve provenance -> expose loss -> emit receiver-fit projection. *Members in this atlas:* CoTheoryAll, CoChomp+
 - **CoTermForge promotion** (COTERMFORGE_CANDIDATE_CONSTELLATION_R0.json): candidate -> definition -> relation -> use case -> example -> counterexample -> reviewer evidence -> promote (or stay candidate). *Members in this atlas:* CoLex, CoSeed, CoTerm, CoTermable, CoTermForge+
-- **GS-Loop mnemonic** (docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0): SEED -> GAP -> WEAVE -> PULL -> PROOF (mnemonic only, not an operator). *Members in this atlas:* CoPriMath, G_dSide+, CoSeed
+- **GS-Loop mnemonic** (docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0): SEED -> GAP -> WEAVE -> PULL -> PROOF (mnemonic only, not an operator). *Members in this atlas:* CoPriMath, G_dSide+, Golden Braid 1, CoSeed
 - **Living-edition review loop** (OPEN_REVIEW_STANDARD_R0.md): review -> edition -> review (declared reviewers; CoCritiqueSandwich+ or plain review). *Members in this atlas:* CoCritiqueSandwich+
 - **CoEv+ -> CoLoop+ closure** (book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)): things persist together -> change each other (CoEv+) -> some couplings sustain themselves -> some loops close (CoLoop+), partners no longer separable. *Members in this atlas:* Margulis's CoLaw of CoEvolution
 - **Norm succession (seed, not yet traced end to end)** (CoLAWS_SEED_R0.md (R1+ copy, docs/Books; canonical per map D1)): norm dies -> need resurfaces -> new norm forms. *Members in this atlas:* Martineau's CoLaw of Dying Norms
@@ -3801,11 +3900,11 @@ Feedback loops named in the sources, with the CoTerms that take part. FU and oth
 
 ## Part 6. Gaps in the graph (each one an R&D seed)
 
-Across the 354 core and candidate entries, the sources leave these relation fields unknown: loops 277; evolves 316; rests on 163; supports 239; inversion 222.
+Across the 358 core and candidate entries, the sources leave these relation fields unknown: loops 280; evolves 315; rests on 163; supports 238; inversion 222.
 
-- *Core terms with no known inversion:* Challenge cord, CoAg+, CoAll, CoAthene, CoCommons+, CoContract1, CoID, Core Laws, Termination shock, Upgrade the world, keep the rollback, CME, CoAngel, CoCivia, CoInfiniCosm+, CoPsych, CoScendent, CoTheatricals, FU, Supernormal, Synth, Synthkind, Being-resolution, CoCyclic, CoEnerget+, CoGoldenBraid+, CoMetaAttractor, CoMetaSign, CoPentaty, CoRelagram+, CoRes+, Evidence membrane, H-1, Inference field, Loss ledger, rickurve, The Pull, Turtles, CoBeacon, CoBendyRel, CoLex, CoPoesophy, CoTerms, CoVerse, Plain twin, RELS+, Subset mark, Art phase, CoGame, CoPlay, CoSubstrateSeed+, CoExPublic, CoSane Gap, CoSaneDebt, CoSanity, CoStead, HELD, STAY SANE, CoModule+, CoSoftware+, OE, FUBar, Pip's maps.
+- *Core terms with no known inversion:* Challenge cord, CoAg+, CoAll, CoAthene, CoCommons+, CoContract1, CoID, Core CoLaws, Termination shock, Upgrade the world, keep the rollback, CME, CoAngel, CoCivia, CoInfiniCosm+, CoPsych, CoScendent, CoTheatricals, FU, Supernormal, Synth, Synthkind, Being-resolution, CoCyclic, CoEnerget+, CoMetaAttractor, CoMetaSign, CoPentaty, CoRelagram+, CoRes+, Evidence membrane, H-1, Inference field, Loss ledger, rickurve, The Pull, Turtles, CoBeacon, CoBendyRel, CoLex, CoPoesophy, CoTerms, CoVerse, Plain twin, RELS+, Subset mark, Art phase, CoGame, CoPlay, CoSubstrateSeed+, CoExPublic, CoSane Gap, CoSaneDebt, CoSanity, CoStead, HELD, STAY SANE, CoModule+, CoSoftware+, OE, FUBar, Pip's maps.
 - *Core terms with no known rests on:* Challenge cord, Civ1, CoAthene, Termination shock, Upgrade the world, keep the rollback, IA, Supernormal, Synth, Synthkind, CoCyclic, CoEnerget+, CoMetaSign, Echo, Evidence membrane, H-1, Inference field, Leg-smuggling, Loss ledger, Rarely-equals, rickurve, Three-legged stool, Turtles, CoBeacon, CoRelation, CoVerse, Plain twin, RELS+, Seed not scripture, Subset mark, CoGame, Futurecestors, HELD, STAY SANE, CoSoftware+, OE.
-- *Core terms with no known loops:* Challenge cord, Civ1, Civ2+, CoAg+, CoAgora+, CoAthene, CoBadLands, CoCommons+, CoContract0, CoContract1, CoDenial+, CoGateway, CoID, CoLaw, CoLaws, CoPay, Core Laws, CoStarChild+, CoTog+, Keeping Door, Mercy rule, Termination shock, Upgrade the world, keep the rollback, CME, CoAngel, CoCivia, CoGoodBad+, CoInfiniCosm+, CoPsych, CoScendence, CoScendent, CoTheatricals, CoWitnessed+, FU, IA, Supernormal, Synth, Synthkind, Being-resolution, Co-n-ads, CoCyclic, CoGibberTru, CoGoldenBraid+, CoMetaAttractor, CoPentaty, CoPlanck+, CoQuadraty, CoRelagram+, CoRes+, CoTime0, CoTrinity, Echo, H-1, H-ladder, Inference field, Leg-smuggling, Loss ledger, Rarely-equals, rickurve, The Pull, Three-legged stool, Turtles, CoBeacon, CoBendyRel, CoMeaning, CoOmniVersa, CoPoesophy, CoRelation, CoTerms, CoVerse, Plain twin, RELS+, Seed not scripture, Subset mark, Art phase, CoGame, CoPlay, CoSubstrateSeed+, CoWatchers, Futurecestors, CoStonk, CoAlive, CoConfluence, CoEx, CoExPublic, CoFarm, CoHeartbeat, CoSane Gap, CoSaneDebt, CoStead, ExState, STAY SANE, CoBackchannel, CoBridge, CoModule+, CoSoftware+, CoWorkFabric, OE, FUBar, Pip's maps.
+- *Core terms with no known loops:* Challenge cord, Civ1, Civ2+, CoAg+, CoAgora+, CoAthene, CoBadLands, CoCommons+, CoContract0, CoContract1, CoDenial+, CoGateway, CoID, CoLaw, CoLaws, CoPay, Core CoLaws, CoStarChild+, CoTog+, Keeping Door, Mercy rule, Termination shock, Upgrade the world, keep the rollback, CME, CoAngel, CoCivia, CoGoodBad+, CoInfiniCosm+, CoPsych, CoScendence, CoScendent, CoTheatricals, CoWitnessed+, FU, IA, Supernormal, Synth, Synthkind, Being-resolution, Co-n-ads, CoCyclic, CoGibberTru, CoGoldenBraid+, CoMetaAttractor, CoPentaty, CoPlanck+, CoQuadraty, CoRelagram+, CoRes+, CoTime0, CoTrinity, Echo, Golden Braid 2, H-1, H-ladder, Inference field, Leg-smuggling, Loss ledger, Rarely-equals, rickurve, The Pull, Three-legged stool, Turtles, CoBeacon, CoBendyRel, CoMeaning, CoOmniVersa, CoPoesophy, CoRelation, CoTerms, CoVerse, Plain twin, RELS+, Seed not scripture, Subset mark, Art phase, CoGame, CoPlay, CoSubstrateSeed+, CoWatchers, Futurecestors, CoStonk, CoAlive, CoConfluence, CoEx, CoExPublic, CoFarm, CoHeartbeat, CoSane Gap, CoSaneDebt, CoStead, ExState, STAY SANE, CoBackchannel, CoBridge, CoModule+, CoSoftware+, CoWorkFabric, OE, FUBar, Pip's maps.
 
 ## Part 7. Long tail index (name only)
 
@@ -3848,10 +3947,10 @@ The remaining 9908 possible names are in the JSON (`long_tail`). Cluster for the
 
 ## Counts
 
-- **Curated entries:** 497: core 131, candidate 222, possible 143, superseded 1 (52 companion terms among the active entries).
-- **R1 delta:** 53 added (10 promoted from the long tail), 27 R0 entries updated, 1 superseded, 11 in the status review queue.
+- **Curated entries:** 501: core 133, candidate 223, possible 143, superseded 2 (51 companion terms among the active entries).
+- **R1 delta:** 57 added (10 promoted from the long tail), 35 R0 entries updated, 2 superseded, 11 in the status review queue.
 - **Long tail (name only):** 13100: candidate 311 (CoLex-listed), possible 12789.
-- **All:** core 131, candidate 533, possible 12932.
+- **All:** core 133, candidate 534, possible 12932.
 - By cluster: see the table under "At a glance".
 
 ## How to propose a CoTerm

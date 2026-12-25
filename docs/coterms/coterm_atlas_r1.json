@@ -1,8 +1,8 @@
 {
  "schema": "cocivium.coterm_atlas.r1",
- "title": "CoTerm Atlas R1",
+ "title": "CoTerm Atlas R1.1",
  "date": "2026-12-25",
- "previous": "CoTerm Atlas R0 (2026-12-25)",
+ "previous": "CoTerm Atlas R1 (2026-12-25), itself from R0 (2026-12-25)",
  "state": "WORKING_REGISTER__NOT_CANON",
  "steward": "rick Ballard, CoSteward the least, CoCivium",
  "canonical_copy": "github.com/CoCivium/CoCivium, docs/coterms/ (repo copy is canon; workspace copies are working copies)",
@@ -19,7 +19,9 @@
   "colaws": "CoLaws, not laws: CoCivium's own candidate rules are CoLaws; \"law\" stays for established science and others' named laws (steward, 25 Dec 2026).",
   "co_n_ads": "Co-n-ads keeps its hyphens (n is a variable); instances are numbered: CoTrinity1, CoTrinity2, CoQuadraty1.",
   "labels": "label carries the epistemic tag ([EST] [HYP] [SPEC] [INT] [PRED] [rB]) where the source gives one; status is about usage, not truth.",
-  "eponyms": "CoLaw names honour historical figures (Somerville, Martineau, Poincaré, Uexküll, Margulis); no other personal names are recorded except rick Ballard."
+  "eponyms": "CoLaw names honour historical figures (Somerville, Martineau, Poincaré, Uexküll, Margulis); no other personal names are recorded except rick Ballard.",
+  "golden_braid": "The Golden Braid is one rope of many threads, superimposed; each numbered braid (Golden Braid 1, 2, 3...) is a projection showing three main threads. Name the braid you mean. golden-braid r1 (docs/Public/LastPhD/20261214) is the single source (map D9). [INT]",
+  "threes": "Practice note [INT]: Working in threes or more is a working convention, not a law: \"it becomes merely tradition to work in trinities or more, so that orthogonalities may better apply\" (steward, 25 Dec 2026). Three is the fewest threads that can anchor a plane; each added thread can anchor one more dimension. Choose threads as close to orthogonal (mutually independent) as you can, so each adds information the others lack: the reason scientists prefer independent measures and orthogonal bases. This is Somerville's CoLaw of Confluence at work: independent threads that agree are a confluence, worth testing; dependent threads only echo. Near-orthogonality is what makes agreement count."
  },
  "r1_changes": {
   "steward_decisions": [
@@ -59,6 +61,12 @@
     "item": "Atlas copies",
     "action": "The repo copy (github.com/CoCivium/CoCivium, docs/coterms/) is canonical. R0 in the workspace and in the repo were byte-identical when R1 was built; workspace copies are working copies, to be dropped after R1 is merged.",
     "status": "noted (merge of R1 into the repo is a separate step)"
+   },
+   {
+    "id": "D9",
+    "item": "Golden Braid duplicates",
+    "action": "R1.1: golden-braid r1 made the single source for the pattern and its numbered braids (new section \"R1.1 reconciliation (25 Dec 2026)\"); the Atlas entry CoGoldenBraid+ becomes the pattern entry, with new entries Golden Braid 1, 2 and 3. CoTheoryAll gets a proposed patch for its next edition; Intelligent Aliens ch. 5 still to cite the paper.",
+    "status": "done in Atlas and paper; CoTheoryAll patch proposed; Intelligent Aliens ch. 5 open"
    },
    {
     "id": "D13",
@@ -445,6 +453,10 @@
    {
     "term": "Somerville's Law of Confluence",
     "superseded_by": "Somerville's CoLaw of Confluence"
+   },
+   {
+    "term": "Core Laws",
+    "superseded_by": "Core CoLaws"
    }
   ],
   "status_review_queue": [
@@ -672,28 +684,28 @@
  },
  "counts": {
   "curated_by_status": {
-   "core": 131,
-   "candidate": 222,
+   "core": 133,
+   "candidate": 223,
    "possible": 143,
-   "superseded": 1
+   "superseded": 2
   },
-  "curated_companion_terms": 52,
+  "curated_companion_terms": 51,
   "long_tail_by_status": {
    "possible": 12789,
    "candidate": 311
   },
   "all_by_status": {
-   "core": 131,
-   "candidate": 533,
+   "core": 133,
+   "candidate": 534,
    "possible": 12932,
-   "superseded": 1
+   "superseded": 2
   },
   "curated_by_cluster_status": {
    "civic & commons": {
     "core": 28,
     "candidate": 28,
     "possible": 15,
-    "superseded": 0
+    "superseded": 1
    },
    "mind & synth": {
     "core": 16,
@@ -702,8 +714,8 @@
     "superseded": 0
    },
    "theory & maths": {
-    "core": 34,
-    "candidate": 21,
+    "core": 36,
+    "candidate": 22,
     "possible": 53,
     "superseded": 1
    },
@@ -810,11 +822,17 @@
   },
   "forge_terms_seen": 120,
   "r1": {
-   "added": 53,
+   "added": 57,
    "of_which_promoted_from_long_tail": 10,
-   "updated_entries": 27,
-   "superseded": 1,
+   "updated_entries": 35,
+   "superseded": 2,
    "status_review_queue": 11
+  },
+  "r1_1": {
+   "added": 4,
+   "updated_entries": 15,
+   "superseded": 1,
+   "conflicts_resolved": 2
   }
  },
  "civ_table": {
@@ -1024,7 +1042,8 @@
   {
    "term": "CoGoldenBraid+",
    "conflict": "R1: \"Golden Braid\" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.",
-   "status": "open (new in R1)"
+   "status": "resolved R1.1",
+   "resolution": "Resolved R1.1 (steward, 25 Dec 2026): the Golden Braid is many threads, superimposed (\"one rope of many threads; each lens shows you a few of them\"). Each named braid is a projection, one lens showing three main threads: Golden Braid 1 (economic: supply, demand, G_dSide; the original and this entry's R0 sense), Golden Braid 2 (reality: quantum, non-quantum, mythic; also CoTrinity1), Golden Braid 3 (candidate: human, synth, CoWatchers). The Co-n-ads count the threads in view. The whole framing is [INT]. Single source: golden-braid r1, section \"R1.1 reconciliation\" (map D9)."
   },
   {
    "term": "Somerville's Law of Confluence",
@@ -1034,7 +1053,8 @@
   {
    "term": "Core Laws",
    "conflict": "Under \"CoLaws, not laws\" (steward, 25 Dec 2026), \"law\" stays only for established science and others' named laws. Decide whether Core Laws becomes \"Core CoLaws\" or another name.",
-   "status": "open (new in R1)"
+   "status": "resolved R1.1: superseded by Core CoLaws",
+   "resolution": "Core Laws becomes Core CoLaws, following \"CoLaws, not laws\" (steward, 25 Dec 2026). Core Laws is kept as a superseded entry."
   }
  ],
  "terms": [
@@ -1048,7 +1068,7 @@
    "cluster": "civic & commons",
    "companion_term": true,
    "related": [
-    "Core Laws",
+    "Core CoLaws",
     "Mercy rule"
    ],
    "defined_in": [
@@ -1080,7 +1100,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "Who pays the cost when a cord is pulled in error?"
+   "rnd_seed": "Who pays the cost when a cord is pulled in error?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "Civ1",
@@ -1434,7 +1459,7 @@
    "companion_term": false,
    "related": [
     "CoContract1",
-    "Core Laws",
+    "Core CoLaws",
     "CoDream"
    ],
    "defined_in": [
@@ -1457,7 +1482,7 @@
     "loop_ids": [],
     "evolves": "?",
     "turtles": {
-     "rests_on": "CoContract1; Core Laws (\"exit absolute, return earned\")",
+     "rests_on": "CoContract1; Core CoLaws (\"exit absolute, return earned\")",
      "supports": "?"
     },
     "inversion": "cages; permanent exile with no return"
@@ -1466,7 +1491,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "Who keeps munitions out of the open lands, and what audits them?"
+   "rnd_seed": "Who keeps munitions out of the open lands, and what audits them?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoCivium",
@@ -1969,7 +1999,7 @@
     "Margulis's CoLaw of CoEvolution",
     "CoTrinity",
     "CoQuadraty",
-    "Core Laws",
+    "Core CoLaws",
     "CoSanity"
    ],
    "defined_in": [
@@ -2020,8 +2050,10 @@
    "rnd_seed": "Which CoLaw is most likely to be falsified first, and by what observation?",
    "r1": "updated",
    "r1_changes": [
-    "CoLaws, not laws (steward); five CoLaws with short forms"
-   ]
+    "CoLaws, not laws (steward); five CoLaws with short forms",
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoPay",
@@ -2173,14 +2205,14 @@
    "rnd_seed": "Which gate catches the most errors per minute of reviewer time?"
   },
   {
-   "term": "Core Laws",
-   "variants": "",
+   "term": "Core CoLaws",
+   "variants": "Core Laws (R0 name, superseded)",
    "plus_form": false,
    "plain_twin": "eight compressed rules from the CoSeed game",
-   "meaning": "Meta AI's compression of rick's answers: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture.",
+   "meaning": "Meta AI's compression of rick's answers in the CoSeed game: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture. Renamed from Core Laws under \"CoLaws, not laws\" (steward, 25 Dec 2026).",
    "status": "core",
    "cluster": "civic & commons",
-   "companion_term": true,
+   "companion_term": false,
    "related": [
     "CoLaws",
     "CoBadLands",
@@ -2189,12 +2221,14 @@
    "defined_in": [
     "COSEED_TROVE_R0.md",
     "book: verse manuscript (wq BOOK.md)",
-    "Chats_with_MetaAI_in_Whatsapp_261222.md"
+    "Chats_with_MetaAI_in_Whatsapp_261222.md",
+    "steward decision, 25 Dec 2026"
    ],
    "appears_in": [
     "COSEED_TROVE_R0.md",
     "book: verse manuscript (wq BOOK.md)",
-    "Chats_with_MetaAI_in_Whatsapp_261222.md"
+    "Chats_with_MetaAI_in_Whatsapp_261222.md",
+    "steward decision, 25 Dec 2026"
    ],
    "public_in": [
     "book: verse manuscript (wq BOOK.md)"
@@ -2203,7 +2237,7 @@
    "rels": {
     "loops": "?",
     "loop_ids": [],
-    "evolves": "from CoGame 1-140 answers",
+    "evolves": "Core Laws (CoGame answers, Meta AI compression) -> Core CoLaws (R1.1, CoLaws, not laws)",
     "turtles": {
      "rests_on": "CoGame",
      "supports": "CoBadLands"
@@ -2212,13 +2246,13 @@
    },
    "conflict": null,
    "note": null,
-   "flag": "Under \"CoLaws, not laws\" (steward, 25 Dec 2026), \"law\" stays only for established science and others' named laws. Decide whether Core Laws becomes \"Core CoLaws\" or another name.",
+   "flag": null,
    "forge_family": null,
-   "rnd_seed": "Do the eight laws conflict anywhere (for example exit absolute versus victim first)?",
-   "r1": "updated",
-   "r1_changes": [
-    "flag: naming under CoLaws, not laws"
-   ]
+   "rnd_seed": "Do the eight Core CoLaws conflict anywhere (for example exit absolute versus victim first)?",
+   "label": "[rB] answers; compression by Meta AI",
+   "r1": "added",
+   "r1_1": "added",
+   "supersedes": "Core Laws"
   },
   {
    "term": "CoStarChild+",
@@ -2513,7 +2547,7 @@
    "cluster": "civic & commons",
    "companion_term": true,
    "related": [
-    "Core Laws"
+    "Core CoLaws"
    ],
    "defined_in": [
     "book: CoTheoryAll (DRAFT_R12)"
@@ -2539,7 +2573,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "Which world upgrades cannot have a rollback, and what then?"
+   "rnd_seed": "Which world upgrades cannot have a rollback, and what then?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CME",
@@ -3480,14 +3519,15 @@
    "variants": "Co-n-ad (singular)",
    "plus_form": false,
    "plain_twin": "n strands that anchor one another",
-   "meaning": "The family name: n vertices in general position (none in the line, plane or space the others fix) anchoring an (n - 1)-dimensional frame. n = 3 is a CoTrinity, 4 a CoQuadraty, 5 a CoPentaty. Instances are numbered: CoTrinity1, CoTrinity2, CoQuadraty1.",
+   "meaning": "The family name: n vertices in general position (none in the line, plane or space the others fix) anchoring an (n - 1)-dimensional frame. n = 3 is a CoTrinity, 4 a CoQuadraty, 5 a CoPentaty. Instances are numbered: CoTrinity1, CoTrinity2, CoQuadraty1. Applied to the Golden Braid, a Co-n-ad counts how many threads are in view: each numbered braid so far is a CoTrinity.",
    "status": "core",
    "cluster": "theory & maths",
    "companion_term": false,
    "related": [
     "CoTrinity",
     "CoQuadraty",
-    "CoPentaty"
+    "CoPentaty",
+    "CoGoldenBraid+"
    ],
    "defined_in": [
     "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)",
@@ -3517,7 +3557,11 @@
    "forge_family": null,
    "rnd_seed": "Does adding a vertex ever weaken a frame, for example when the new vertex is an echo of an old one?",
    "label": "[INT]",
-   "r1": "added"
+   "r1": "added",
+   "r1_changes": [
+    "R1.1: counts the threads of the Golden Braid in view"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoCyclic",
@@ -3684,30 +3728,40 @@
   },
   {
    "term": "CoGoldenBraid+",
-   "variants": "golden braid, CoGoldenBraid",
+   "variants": "Golden Braid; golden braid; CoGoldenBraid",
    "plus_form": true,
-   "plain_twin": "supply, demand and G_dSide braided",
-   "meaning": "Recursive relations between SupplySide, DemandSide and G_dSide, braided rather than fused.",
+   "plain_twin": "one rope of many threads; each lens shows you a few of them",
+   "meaning": "The Golden Braid is many threads, superimposed: one rope, never seen whole. Each named braid is a projection, one lens showing three main threads. Golden Braid 1 (economic): supply, demand and G_dSide; the original. Golden Braid 2 (reality): quantum, non-quantum and mythic; also CoTrinity1. Golden Braid 3 (candidate): human, synth and CoWatchers. The Co-n-ads (CoTrinity, CoQuadraty and so on) count how many threads are in view. The whole framing is [INT].",
    "status": "core",
    "cluster": "theory & maths",
    "companion_term": false,
    "related": [
     "G_dSide+",
     "CoBraid+",
-    "CoTrinity"
+    "CoTrinity",
+    "Golden Braid 1",
+    "Golden Braid 2",
+    "Golden Braid 3",
+    "Co-n-ads",
+    "Somerville's CoLaw of Confluence"
    ],
    "defined_in": [
     "docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0",
-    "public: docs/Public LastPhD golden-braid R1"
+    "public: docs/Public LastPhD golden-braid R1",
+    "steward decision, 25 Dec 2026",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
    ],
    "appears_in": [
     "docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0",
     "public: docs/Public LastPhD golden-braid R1",
     "colex_concepts_census.csv",
-    "coterm_tokens_from_repo.txt"
+    "coterm_tokens_from_repo.txt",
+    "steward decision, 25 Dec 2026",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
    ],
    "public_in": [
-    "public: docs/Public LastPhD golden-braid R1"
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
    ],
    "census": {
     "term": "CoGoldenBraid",
@@ -3718,22 +3772,45 @@
    "rels": {
     "loops": "?",
     "loop_ids": [],
-    "evolves": "?",
+    "evolves": "supply ⋈ demand ⋈ G_dSide (R0) and human ⋈ synthetic ⋈ institutional (passage, 14 Dec 2026) -> eight-strand braid (CoTheoryAll edition 4, Part C) -> one rope of many threads, seen through numbered lenses (R1.1)",
     "turtles": {
-     "rests_on": "G_dSide+",
-     "supports": "?"
+     "rests_on": "CoBraid+ (\"braided, not fused\"); Co-n-ads (threads in view); G_dSide+",
+     "supports": "Golden Braid 1, 2 and 3; CME (the test of not becoming less independent)"
     },
-    "inversion": "?"
+    "inversion": "fusion (threads merged into one); or a single lens taken for the whole rope"
    },
-   "conflict": "R1: \"Golden Braid\" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.",
+   "conflict": null,
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "Does braiding beat each strand alone in a benchmark?",
+   "rnd_seed": "GB-T1 [HYP]: do problems seen through more threads at once get solved better than through any single thread? (Test, falsifier, dates and lapse rule in the hyp_seed field and in golden-braid r1, R1.1 section.)",
    "r1": "updated",
    "r1_changes": [
-    "Golden Braid now names two triads; conflict logged"
-   ]
+    "Golden Braid now names two triads; conflict logged",
+    "R1.1: became the pattern entry (many threads, superimposed); R0 sense moved to Golden Braid 1; conflict resolved"
+   ],
+   "r1_1": "updated",
+   "r0_sense": {
+    "plain_twin": "supply, demand and G_dSide braided",
+    "meaning": "Recursive relations between SupplySide, DemandSide and G_dSide, braided rather than fused.",
+    "now": "Golden Braid 1"
+   },
+   "label": "[INT] (the whole framing)",
+   "observation": "G_dSide and the mythic thread appear in every view so far: G_dSide in Golden Braid 1, the mythic thread in Golden Braid 2, and both in Golden Braid 3 through CoWatchers, whose named senses include G_d and the ancestral. Three views, all named by one steward: an observation about how the views were chosen, not a finding about the world [INT]. It would weigh more if a view named by someone else showed the same.",
+   "practice_note": "Working in threes or more is a working convention, not a law: \"it becomes merely tradition to work in trinities or more, so that orthogonalities may better apply\" (steward, 25 Dec 2026). Three is the fewest threads that can anchor a plane; each added thread can anchor one more dimension. Choose threads as close to orthogonal (mutually independent) as you can, so each adds information the others lack: the reason scientists prefer independent measures and orthogonal bases. This is Somerville's CoLaw of Confluence at work: independent threads that agree are a confluence, worth testing; dependent threads only echo. Near-orthogonality is what makes agreement count.",
+   "hyp_seed": {
+    "label": "[HYP]",
+    "id": "GB-T1",
+    "text": "Do problems seen through more threads at once get solved better than through any single thread? Test GB-T1: at least 60 pre-registered forecasting or decision questions that resolve within 12 months, each paired with one named braid suited to it (Golden Braid 1 fits economic and policy questions). Matched teams (human, synth or mixed), on the same time and compute budget, are randomly assigned to a single-thread arm (one arm per thread) or a three-thread arm; answers are scored by Brier score and judged blind. Falsifier: the three-thread arm fails to beat the best single-thread arm by at least 5% in Brier score, with a 95% interval excluding zero; or it wins only where the threads' errors are strongly correlated (echo, not confluence). Dates: register by 30 June 2027; report by 31 December 2028. Lapse: if not run by the end of 2031, the hypothesis lapses and counts for nothing. Prior art [EST]: pooling independent forecasts usually beats single forecasters; the new part is threads as lenses inside one analysis, chosen from a named braid.",
+    "register_by": "2027-06-30",
+    "report_by": "2028-12-31",
+    "lapses": "end of 2031 if not run"
+   },
+   "conflict_resolved": {
+    "was": "R1: \"Golden Braid\" now names two triads: supply, demand and G_dSide (this entry, R0) and quantum, non-quantum and mythic (CoTrinity1, steward 25 Dec 2026). Say which braid is meant; map D9 asks for one Golden Braid source.",
+    "by": "STEWARD; PMAP D9",
+    "resolution": "Resolved R1.1 (steward, 25 Dec 2026): the Golden Braid is many threads, superimposed (\"one rope of many threads; each lens shows you a few of them\"). Each named braid is a projection, one lens showing three main threads: Golden Braid 1 (economic: supply, demand, G_dSide; the original and this entry's R0 sense), Golden Braid 2 (reality: quantum, non-quantum, mythic; also CoTrinity1), Golden Braid 3 (candidate: human, synth, CoWatchers). The Co-n-ads count the threads in view. The whole framing is [INT]. Single source: golden-braid r1, section \"R1.1 reconciliation\" (map D9)."
+   }
   },
   {
    "term": "CoMetaAttractor",
@@ -4291,10 +4368,10 @@
   },
   {
    "term": "CoTrinity",
-   "variants": "CoTrinity1, CoTrinity2, CoTrinity+ (golden braid form, All Being pack)",
+   "variants": "CoTrinity1 (Golden Braid 2), CoTrinity2, CoTrinity+ (golden braid form, All Being pack)",
    "plus_form": true,
    "plain_twin": "three strands that anchor one another",
-   "meaning": "Any three strands that anchor one another, none the foundation of the others. CoTrinity1: quantum, non-quantum and mythic (the Golden Braid). CoTrinity2: the three CoLaws of Martineau, Poincaré and Uexküll. Borrows a sacred shape respectfully; claims nothing about any faith.",
+   "meaning": "Any three strands that anchor one another, none the foundation of the others. CoTrinity1: quantum, non-quantum and mythic (also Golden Braid 2, one projection of the Golden Braid). CoTrinity2: the three CoLaws of Martineau, Poincaré and Uexküll. Borrows a sacred shape respectfully; claims nothing about any faith.",
    "status": "core",
    "cluster": "theory & maths",
    "companion_term": false,
@@ -4303,7 +4380,8 @@
     "CoQuadraty",
     "Three-legged stool",
     "CoGoldenBraid+",
-    "CoMyth+"
+    "CoMyth+",
+    "Golden Braid 2"
    ],
    "defined_in": [
     "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)",
@@ -4323,7 +4401,7 @@
    "rels": {
     "loops": "?",
     "loop_ids": [],
-    "evolves": "three-legged stool and Golden Braid -> CoTrinity1; CoLaws 2 to 4 -> CoTrinity2",
+    "evolves": "three-legged stool and Golden Braid -> CoTrinity1 (= Golden Braid 2); CoLaws 2 to 4 -> CoTrinity2",
     "turtles": {
      "rests_on": "triangulation (CoTheoryAll section 22.4)",
      "supports": "CoQuadraty1"
@@ -4349,7 +4427,11 @@
      "REPO"
     ],
     "public_in": []
-   }
+   },
+   "r1_changes": [
+    "R1.1: CoTrinity1 is also Golden Braid 2"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoTurtles+",
@@ -4520,7 +4602,8 @@
    "related": [
     "CoMetaAttractor",
     "CoGoldenBraid+",
-    "CoPullVector+"
+    "CoPullVector+",
+    "Golden Braid 1"
    ],
    "defined_in": [
     "book: CoTheoryAll (DRAFT_R12)",
@@ -4552,7 +4635,7 @@
     "evolves": "?",
     "turtles": {
      "rests_on": "CoMetaAttractor; CoPriMath",
-     "supports": "CoGoldenBraid+; CoPullVector+"
+     "supports": "Golden Braid 1 (as a thread); CoGoldenBraid+; CoPullVector+"
     },
     "inversion": "SupplySide / DemandSide (market-only ranking)"
    },
@@ -4560,7 +4643,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "On an equal budget, does G_dSide ranking beat supply-only, demand-only and random baselines in any historical decision sample?"
+   "rnd_seed": "On an equal budget, does G_dSide ranking beat supply-only, demand-only and random baselines in any historical decision sample?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: a thread of Golden Braid 1"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "GlyphRail",
@@ -4618,6 +4706,111 @@
    "flag": null,
    "forge_family": null,
    "rnd_seed": "Can newcomers use the GlyphRail without being taught it first?"
+  },
+  {
+   "term": "Golden Braid 1",
+   "variants": "GB1; economic braid; CoGoldenBraid+ (R0 sense)",
+   "plus_form": false,
+   "plain_twin": "the economic view: supply, demand and G_dSide",
+   "meaning": "The economic projection of the Golden Braid, and the original: SupplySide, DemandSide and G_dSide (ranking options by what they do for futures that cannot pay or vote), braided rather than fused. Recursive relations between the three; the R0 meaning of CoGoldenBraid+. Three threads in view, so a CoTrinity (not numbered).",
+   "status": "core",
+   "cluster": "theory & maths",
+   "companion_term": false,
+   "related": [
+    "CoGoldenBraid+",
+    "G_dSide+",
+    "CoTrinity",
+    "CoBraid+"
+   ],
+   "defined_in": [
+    "docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0",
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "appears_in": [
+    "docs/Evolution GDSIDE_COPRIMATH_GSLOOP R0",
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "public_in": [
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "census": null,
+   "rels": {
+    "loops": [
+     "GS-Loop mnemonic: SEED -> GAP -> WEAVE -> PULL -> PROOF (mnemonic only, not an operator)"
+    ],
+    "loop_ids": [
+     "L_GS"
+    ],
+    "evolves": "CoGoldenBraid+ (R0, GDSIDE CoPriMath GSLoop) -> Golden Braid 1 (R1.1)",
+    "turtles": {
+     "rests_on": "G_dSide+; CoBraid+",
+     "supports": "CoGoldenBraid+ (as one projection); CoPullVector+"
+    },
+    "inversion": "market-only ranking (supply and demand alone)"
+   },
+   "conflict": null,
+   "note": null,
+   "flag": null,
+   "forge_family": null,
+   "rnd_seed": "On an equal budget, does ranking with all three threads beat supply-only, demand-only and G_dSide-only rankings on a historical decision sample? (A GB-T1 question set.)",
+   "label": "[INT] (projection); threads as defined in R0",
+   "r1": "added",
+   "r1_1": "added"
+  },
+  {
+   "term": "Golden Braid 2",
+   "variants": "GB2; reality braid; CoTrinity1; CoTrinity+ (golden braid form, All Being pack)",
+   "plus_form": false,
+   "plain_twin": "the reality view: quantum, non-quantum and mythic",
+   "meaning": "The reality projection of the Golden Braid: quantum, non-quantum and mythic (myth with its careful handling, CoMythOps), braided rather than stacked, so none is the foundation of the others. Also CoTrinity1. CoTheoryAll edition 4 calls it \"the first CoTrinity\" (Ch. 22).",
+   "status": "core",
+   "cluster": "theory & maths",
+   "companion_term": false,
+   "related": [
+    "CoGoldenBraid+",
+    "CoTrinity",
+    "CoMyth+",
+    "CoMythOps",
+    "Three-legged stool"
+   ],
+   "defined_in": [
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "appears_in": [
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "public_in": [
+    "public: docs/Public LastPhD golden-braid R1",
+    "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)"
+   ],
+   "census": null,
+   "rels": {
+    "loops": "?",
+    "loop_ids": [],
+    "evolves": "three-legged stool (CoTheoryAll Ch. 4) -> the first CoTrinity (edition 4, Ch. 22) -> Golden Braid 2 (R1.1)",
+    "turtles": {
+     "rests_on": "the three legs of CoTheoryAll Ch. 4; triangulation (section 22.4)",
+     "supports": "CoGoldenBraid+ (as one projection); CoQuadraty (via the anchoring strand)"
+    },
+    "inversion": "collapse into one thread (\"quantum explains everything\", or myth posing as evidence)"
+   },
+   "conflict": null,
+   "note": null,
+   "flag": null,
+   "forge_family": null,
+   "rnd_seed": "Is the symmetry between Golden Braid 2 (CoTrinity1) and CoTrinity2 (the three CoLaws) anything more than a shared shape?",
+   "label": "[INT]; picture, not a derivation",
+   "r1": "added",
+   "r1_1": "added"
   },
   {
    "term": "H-1",
@@ -5947,7 +6140,7 @@
    "companion_term": true,
    "related": [
     "CoSeed",
-    "Core Laws"
+    "Core CoLaws"
    ],
    "defined_in": [
     "book: Synth Letters (synth2 BOOK.md)",
@@ -5979,7 +6172,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "How do we show readers a seed has been tested?"
+   "rnd_seed": "How do we show readers a seed has been tested?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "Subset mark",
@@ -6083,7 +6281,7 @@
    "companion_term": false,
    "related": [
     "CoSeed",
-    "Core Laws"
+    "Core CoLaws"
    ],
    "defined_in": [
     "book: Rethink (BOOK.md)",
@@ -6115,7 +6313,7 @@
     "evolves": "?",
     "turtles": {
      "rests_on": "?",
-     "supports": "Core Laws; CoSeeds"
+     "supports": "Core CoLaws; CoSeeds"
     },
     "inversion": "?"
    },
@@ -6123,7 +6321,12 @@
    "note": null,
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "Can CoGame be played by strangers and still produce usable answers?"
+   "rnd_seed": "Can CoGame be played by strangers and still produce usable answers?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoMythOps",
@@ -6316,7 +6519,8 @@
     "Futurecestors",
     "CoWitnessed+",
     "CoMetaAttractor",
-    "G_dSide+"
+    "G_dSide+",
+    "Golden Braid 3"
    ],
    "defined_in": [
     "book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K)",
@@ -6348,7 +6552,11 @@
    "forge_family": null,
    "rnd_seed": "Door A9: if we are watched, what do we owe the watchers, and does the answer change anything we would not do anyway?",
    "label": "[SPEC]",
-   "r1": "added"
+   "r1": "added",
+   "r1_changes": [
+    "R1.1: a thread of Golden Braid 3 (candidate)"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "Futurecestors",
@@ -10053,7 +10261,7 @@
    "companion_term": false,
    "related": [
     "CoOptiMin",
-    "Core Laws"
+    "Core CoLaws"
    ],
    "defined_in": [
     "COSEED_TROVE_R0.md",
@@ -10087,7 +10295,12 @@
    "note": "Census: CoOptiMax in ~26,000 generated files (template inflation).",
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "How would witness returns be estimated without discounting minorities?"
+   "rnd_seed": "How would witness returns be estimated without discounting minorities?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: relation renamed to Core CoLaws"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoOptiMin",
@@ -10677,7 +10890,10 @@
    "companion_term": false,
    "related": [
     "CoGoldenBraid+",
-    "CoEvSpiral+"
+    "CoEvSpiral+",
+    "Golden Braid 1",
+    "Golden Braid 2",
+    "Golden Braid 3"
    ],
    "defined_in": [
     "priors: Untitl.txt",
@@ -10710,7 +10926,12 @@
    "note": "Also a CoTermForge candidate in family CoRelation. Forge lists CoBraid+ as undefined relation-family word.",
    "flag": null,
    "forge_family": null,
-   "rnd_seed": "When does braiding beat merging?"
+   "rnd_seed": "When does braiding beat merging?",
+   "r1": "updated",
+   "r1_changes": [
+    "R1.1: rests under the Golden Braid pattern"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoChomp+",
@@ -11425,6 +11646,52 @@
    "flag": null,
    "forge_family": null,
    "rnd_seed": "How deep should recursion go for a given risk level?"
+  },
+  {
+   "term": "Golden Braid 3",
+   "variants": "GB3 (candidate)",
+   "plus_form": false,
+   "plain_twin": "a candidate view: human, synth and CoWatchers",
+   "meaning": "Candidate projection of the Golden Braid: human, synth and CoWatchers (those who may be watching; nothing asserts that any exist). Three threads in view, so a CoTrinity (not numbered). The 14 December passage braided human capabilities, synthetic capabilities and institutions; that view is not numbered, and whether institutions is a thread of its own is open for the steward.",
+   "status": "candidate",
+   "cluster": "theory & maths",
+   "companion_term": false,
+   "related": [
+    "CoGoldenBraid+",
+    "CoWatchers",
+    "Synth",
+    "CoTrinity"
+   ],
+   "defined_in": [
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1"
+   ],
+   "appears_in": [
+    "steward decision, 25 Dec 2026",
+    "public: docs/Public LastPhD golden-braid R1"
+   ],
+   "public_in": [
+    "public: docs/Public LastPhD golden-braid R1"
+   ],
+   "census": null,
+   "rels": {
+    "loops": "?",
+    "loop_ids": [],
+    "evolves": "human ⋈ synthetic ⋈ institutional (golden-braid passage, 14 Dec 2026) -> Golden Braid 3 (candidate, R1.1)",
+    "turtles": {
+     "rests_on": "CoWatchers (premise P2: no inference from felt presence to existence)",
+     "supports": "CoGoldenBraid+ (as one projection)"
+    },
+    "inversion": "the unwatched room; or humans and synths treated as one thread"
+   },
+   "conflict": null,
+   "note": null,
+   "flag": null,
+   "forge_family": null,
+   "rnd_seed": "Does adding CoWatchers as a thread change any decision that human and synth threads alone would not? If never, it is not orthogonal to them.",
+   "label": "[INT] (projection); CoWatchers thread [SPEC]",
+   "r1": "added",
+   "r1_1": "added"
   },
   {
    "term": "Laser splash model",
@@ -13850,14 +14117,15 @@
    "variants": "",
    "plus_form": true,
    "plain_twin": "myth as one strand of the braid",
-   "meaning": "The mythic strand of CoTrinity1 (quantum, non-quantum and CoMyth+, braided rather than collapsed); also door A32, Golden braid R&D.",
+   "meaning": "The mythic thread of CoTrinity1 (Golden Braid 2) (quantum, non-quantum and CoMyth+, braided rather than collapsed); also door A32, Golden braid R&D.",
    "status": "candidate",
    "cluster": "art, myth & play",
    "companion_term": false,
    "related": [
     "CoTrinity",
     "CoMythOps",
-    "CoMythOS+"
+    "CoMythOS+",
+    "Golden Braid 2"
    ],
    "defined_in": [
     "COSEED_100_DOORS_20261225.md (CoSeed pack \"100 doors\")",
@@ -13906,7 +14174,11 @@
      "PRI_NEXT"
     ],
     "public_in": []
-   }
+   },
+   "r1_changes": [
+    "R1.1: mythic thread of Golden Braid 2"
+   ],
+   "r1_1": "updated"
   },
   {
    "term": "CoOE+",
@@ -24221,6 +24493,62 @@
    "rnd_seed": "Is one hop per cycle too slow?"
   },
   {
+   "term": "Core Laws",
+   "variants": "",
+   "plus_form": false,
+   "plain_twin": "eight compressed rules from the CoSeed game",
+   "meaning": "Meta AI's compression of rick's answers: exit absolute, return earned; imposed deletion forbidden, reversible before irreversible; options not force; protect only; victim first; uncertainty favours witness; consent and supervision gradients; seed not scripture.",
+   "status": "superseded",
+   "cluster": "civic & commons",
+   "companion_term": true,
+   "related": [
+    "CoLaws",
+    "CoBadLands",
+    "CoGame"
+   ],
+   "defined_in": [
+    "COSEED_TROVE_R0.md",
+    "book: verse manuscript (wq BOOK.md)",
+    "Chats_with_MetaAI_in_Whatsapp_261222.md"
+   ],
+   "appears_in": [
+    "COSEED_TROVE_R0.md",
+    "book: verse manuscript (wq BOOK.md)",
+    "Chats_with_MetaAI_in_Whatsapp_261222.md"
+   ],
+   "public_in": [
+    "book: verse manuscript (wq BOOK.md)"
+   ],
+   "census": null,
+   "rels": {
+    "loops": "?",
+    "loop_ids": [],
+    "evolves": "from CoGame 1-140 answers",
+    "turtles": {
+     "rests_on": "CoGame",
+     "supports": "CoBadLands"
+    },
+    "inversion": "?"
+   },
+   "conflict": null,
+   "note": "Superseded in R1.1 (CoLaws, not laws, steward 25 Dec 2026). Kept for history; use Core CoLaws. Books that print \"Core Laws\" (verse manuscript; CoTheoryAll App. K reprint) should change at their next edition.",
+   "flag": null,
+   "forge_family": null,
+   "rnd_seed": "Do the eight laws conflict anywhere (for example exit absolute versus victim first)?",
+   "r1": "updated",
+   "r1_changes": [
+    "flag: naming under CoLaws, not laws",
+    "R1.1: superseded by Core CoLaws (CoLaws, not laws); flag resolved"
+   ],
+   "r1_1": "updated",
+   "status_r0": "core",
+   "superseded_by": "Core CoLaws",
+   "flag_resolved": {
+    "was": "Under \"CoLaws, not laws\" (steward, 25 Dec 2026), \"law\" stays only for established science and others' named laws. Decide whether Core Laws becomes \"Core CoLaws\" or another name.",
+    "resolution": "Resolved R1.1 (steward, 25 Dec 2026): Core Laws becomes Core CoLaws, under \"CoLaws, not laws\"."
+   }
+  },
+  {
    "term": "Somerville's Law of Confluence",
    "variants": "",
    "plus_form": false,
@@ -24294,6 +24622,113 @@
   },
   "rnd_seed": "Does this name something no existing CoTerm covers? If yes, define it with a plain twin and a test; if not, merge it.",
   "appears_keys": "source keys; see sources"
+ },
+ "revision": "R1.1",
+ "r1_1_changes": {
+  "date": "2026-12-25",
+  "steward_decisions": [
+   "The Golden Braid is many threads, superimposed. Plain twin: \"one rope of many threads; each lens shows you a few of them.\" The whole framing is [INT].",
+   "Each named braid is a projection: one lens showing three main threads. Golden Braid 1 (economic): supply, demand, G_dSide; the original. Golden Braid 2 (reality): quantum, non-quantum, mythic; also CoTrinity1. Golden Braid 3 (candidate): human, synth, CoWatchers.",
+   "The Co-n-ads (CoTrinity, CoQuadraty and so on) count how many threads are in view.",
+   "G_dSide and the mythic thread appear in every view so far: an observation, [INT].",
+   "Testable seed GB-T1 [HYP]: do problems seen through more threads at once get solved better than through any single thread? Test, falsifier, dates and the end-2031 lapse rule are stated (CoGoldenBraid+, hyp_seed).",
+   "\"It becomes merely tradition to work in trinities or more, so that orthogonalities may better apply\": a practice note [INT], linked to Somerville's CoLaw of Confluence.",
+   "Core Laws becomes Core CoLaws, following \"CoLaws, not laws\"."
+  ],
+  "conflicts_resolved": [
+   "CoGoldenBraid+ (resolved R1.1)",
+   "Core Laws (resolved R1.1: superseded by Core CoLaws)"
+  ],
+  "added": [
+   {
+    "term": "Golden Braid 1",
+    "status": "core"
+   },
+   {
+    "term": "Golden Braid 2",
+    "status": "core"
+   },
+   {
+    "term": "Golden Braid 3",
+    "status": "candidate"
+   },
+   {
+    "term": "Core CoLaws",
+    "status": "core"
+   }
+  ],
+  "updated": [
+   {
+    "term": "CoGoldenBraid+",
+    "change": "became the pattern entry (many threads, superimposed); R0 sense moved to Golden Braid 1; conflict resolved"
+   },
+   {
+    "term": "CoTrinity",
+    "change": "CoTrinity1 is also Golden Braid 2"
+   },
+   {
+    "term": "Co-n-ads",
+    "change": "counts the threads of the Golden Braid in view"
+   },
+   {
+    "term": "CoMyth+",
+    "change": "mythic thread of Golden Braid 2"
+   },
+   {
+    "term": "G_dSide+",
+    "change": "a thread of Golden Braid 1"
+   },
+   {
+    "term": "CoWatchers",
+    "change": "a thread of Golden Braid 3 (candidate)"
+   },
+   {
+    "term": "CoBraid+",
+    "change": "rests under the Golden Braid pattern"
+   },
+   {
+    "term": "Core Laws",
+    "change": "superseded by Core CoLaws (CoLaws, not laws); flag resolved"
+   },
+   {
+    "term": "Challenge cord",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "CoBadLands",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "CoLaws",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "Upgrade the world, keep the rollback",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "Seed not scripture",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "CoGame",
+    "change": "relation renamed to Core CoLaws"
+   },
+   {
+    "term": "CoOptiMax",
+    "change": "relation renamed to Core CoLaws"
+   }
+  ],
+  "superseded": [
+   {
+    "term": "Core Laws",
+    "superseded_by": "Core CoLaws"
+   }
+  ],
+  "elsewhere": [
+   "golden-braid r1: section \"R1.1 reconciliation (25 Dec 2026)\" added; superseded framing marked, nothing deleted.",
+   "CoTheoryAll: proposed patch for the next edition (GOLDEN_BRAID_PATCH.md); edition 4 is not edited in place."
+  ]
  },
  "long_tail": [
 {"term":"CoModuleEcology","plain":"module ecology","cluster":"ops: work & flow","status":"possible","census_files":38233,"census_mentions":51498,"in_colex":false,"appears":["CENSUS"],"public_in":[]},
