@@ -25,3 +25,8 @@ Global prior: this is the "feedback sandwich". It is widely taught, and criticis
 - **Loops:** review → edition → review (the living-edition loop).
 - **Evolves:** from the feedback sandwich.
 - **Turtles:** rests on honest AI disclosure and consent. It supports CoCivium's review gate, and Somerville's CoLaw of Confluence, because independent reviewers count and echoes do not.
+
+## Three kinds of beings per workflow (steward, 25 Dec 2026)
+Every review or production workflow aims for at least three kinds of being, chosen to be as independent (near-orthogonal) as possible: (1) humans; (2) a synth of one lineage; (3) a synth of a clearly different lineage (another model family, or an open-source model run locally through FU). Agreement across independent kinds is confluence; agreement within one lineage is partly echo (Somerville's CoLaw).
+
+**Honest status, 25 Dec 2026:** the cold reviewers used so far were all one lineage (Claude). They found real issues, but their agreement is not independent. **Hybrid stand-in:** until a genuinely third kind of being can be verified, a hybrid (a human-and-synth review, or a mix of different-lineage synths) may fill the third slot, labelled as a stand-in, not counted as fully independent. From now on, each release adds at least one review round from a different model family, plus the steward's own read.
