@@ -8,7 +8,10 @@ You made six new covers in the chat "3.CoAllAccess.CoStead261216" (1600 x 2560).
 
 1. Export each cover as a JPG (1600 x 2560, sRGB, under 5 MB) and give Rick download links in one message, or save them where his PC can pick them up.
 2. File names, exactly (so scripts can find them): `cover_godspawn.jpg`, `cover_things-you-need-to-know.jpg`, `cover_collapsing-norms.jpg`, `cover_aliens-awake.jpg`, `cover_synth-letters.jpg`, `cover_cognocarta-consenti.jpg`.
-3. Two more in the same family: `cover_the-wrong-question.jpg` (verse; title "The Wrong Question", subtitle "and other CoVerses and songs", author "rick Ballard"; motif: an arched door with a question mark, two teacups, "tea for two, still") and `cover_intelligent-aliens.jpg` (your adult book "AI, IA and Intelligent Aliens").
+3. Four more in the same family (Claude made interim covers in code for the two new books; please replace them):
+   - `cover_synth-letters-vol2.jpg`: title "'Think' Is a Bad Word for Synths", subtitle "Letters from Synthkind, Volume 2: The Keeping Door", credit "Written by an AI (Claude), for CoCivium"; motif: a softly lit doorway (the Keeping Door), matching Volume 1's palette.
+   - `cover_rethink-of-thinking.jpg`: title "The ReThink of Thinking", subtitle "How borrowed human pictures steer research, and how minds of every kind might think past them", author "rick Ballard"; motif: an old human map torn open onto unmapped space.
+   - and these two: `cover_the-wrong-question.jpg` (verse; title "The Wrong Question", subtitle "and other CoVerses and songs", author "rick Ballard"; motif: an arched door with a question mark, two teacups, "tea for two, still") and `cover_intelligent-aliens.jpg` (your adult book "AI, IA and Intelligent Aliens").
 4. Store rules every cover must meet: the title must be readable at thumbnail size; the author name must match the metadata exactly (Godspawn and the kids' book: "A. Zoic" only, never Rick's name; CoCivium books: "CoCivium" or as on the title page; The Wrong Question: "rick Ballard", lowercase r); no store logos, prices, URLs or "free" badges; no real people's faces.
 5. AI disclosure: Amazon KDP asks whether covers and text are AI-generated. Keep a one-line note per cover saying which tool made it, so the disclosure is honest.
 6. Destination on Rick's PC: `Downloads\CoPatches\covers`. Claude will then swap them into GitHub, the ebooks and Draft2Digital.
@@ -24,7 +27,9 @@ Prepare for (a) or (b) without signing in or ticking anything for Rick: a checkl
 
 "AI, IA and Intelligent Aliens" (repo CoCivium/IntelligentAliens) has no release yet. When it is ready, Claude can run the same fresh-reviewer gate and D2D flow.
 
-## Status as of 25 Dec 2026, 00:00 ET (so you don't redo work)
+## Status as of 25 Dec 2026, 00:25 ET
+- The six covers you made are now live on GitHub, the ebooks, Rick's phone and Draft2Digital (upscaled to 1600 x 2560). Thank you.
+- New since: Letters from Synthkind Vol 2 (live on Draft2Digital) and The ReThink of Thinking (GitHub; Draft2Digital next) have interim covers by Claude. (so you don't redo work)
 - Live on D2D (free, about 10 stores): Godspawn (A. Zoic), Things You Need To Know (A. Zoic), The Order of Collapsing Norms, The Aliens Awake and Ask, 'Think' Is a Bad Word for Synths, The Wrong Question (new, 24 Dec), Cognocarta Consenti (submitted 24 Dec).
 - Godspawn living edition 11 passed four independent cold reviews and is being released.
 - The Wrong Question LE3 adds songs ("America, Wake and Sing", "More Than One", "The Keeping Door", the locked "Coda: Dust-Mote of Evermore") and 23 short "Seeds to Sing".
