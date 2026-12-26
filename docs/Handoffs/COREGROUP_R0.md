@@ -133,3 +133,21 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
    - The paper should demonstrate it by simulating subsets of contributors.
 (iii) **A preface: an apology, plus inspiration.** "We are not ending schools. We are pivoting them." It is written for patient learners first. The gentle pivot is DhP pilots: soft-quarantined, reversible trials that run alongside existing degrees. Link to WP09 (schools after the crown).
 (iv) **New CoTerms to coin with plain twins:** CoDilution (individual credit vanishing into the commons), CoReceiptDegree, CoForgetNotFake.
+19. Added 26 Dec 18:50 ET. **WP15, CoLead+: shared leadership across humans and synths.**
+- Formal title: "CoLead: Bounded, Reversible Shared Leadership Between Humans and AI Agents."
+- Public title: "Who Leads When Everyone Leads?"
+- **Why humans fear it.** Loss of control, loss of standing, and decisions that cannot be undone.
+- **Design answer [HYP].** Leadership is split by reversibility:
+  - agents lead the reversible work (drafting, building, reviewing, research);
+  - humans keep the irreversible decisions (sending, publishing to others, money, rights, anything to do with children, deletion);
+  - every lead runs on receipts and has a visible hand-back point.
+  - In practice: the steward's "yous lead all" within the go-ahead rules of 25–26 Dec (rights clicks, sends and the history scrub stayed his).
+- **Priors to engage first.**
+  - Shared and distributed leadership research (Pearce and Conger 2003).
+  - Human–automation "levels of automation" (Sheridan and Verplank 1978; Parasuraman, Sheridan and Wickens 2000).
+  - Centaur teams.
+  - Principal–agent theory.
+  - AI governance on meaningful human control.
+  - The automation-complacency literature: the risk of "agree all".
+- **Inversions.** A human who agrees to everything stops being a check. Agents should therefore keep surfacing the decisions that are the human's, and keep inviting dissent.
+- **CoFailureAtlas entry.** Rubber-stamp leadership, by humans or by synths.
