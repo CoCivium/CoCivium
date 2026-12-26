@@ -105,3 +105,21 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
    - human failure modes too (overload, rushing, pace that outruns rest).
    Look global first: the AI Incident Database, the MAST taxonomy of multi-agent failures (Cemri et al. 2025), hallucination taxonomies, catalogues of human cognitive biases, and safety-engineering methods (FMEA, STPA). For each mode, record: signature, example, detector, prevention, and recovery.
 17. Added 26 Dec 17:10 ET. CoBreather+: Claude paused, at the steward's choice, until ChatGPT relays back or the allowances reset. ChatGPT relay addendum: docs/Handoffs/CHATGPT_RELAY_ADDENDUM_20261226.md. Inbox for any model's output: Downloads\CoPatches\inbox. FU idea: agents may ask for a CoBreather with visible humour (emulated tiredness, clearly labelled as a joke) to pace humans. Pacing is a real need for humans and for the hand-off between parallel and serial work.
+
+18. Added 26 Dec 17:30 ET. **WP14, a two-title paper on attribution.**
+- Formal title: "Attribution Under Entanglement: Limits of Authorship Assessment in AI-Assisted Scholarship, and a Receipts-Based Alternative".
+- Public title: "Nobody Wrote This Alone: Why 'Who Did It' Can No Longer Decide a PhD".
+- The paper comes in two layers: an everyday piece in front, and the academic paper as an appendix.
+- **Claim.** Attribution of intellectual contribution in AI-assisted work is unreliable in principle, not just in practice [HYP, with a proof sketch under stated assumptions]. Degrees should instead rest on demonstrated capability, anchored to verifiable records: receipts, live defence, timed reasoning, public presentation, and a reproducible body of work.
+- **Formal tools.**
+  - Shapley-value attribution is not unique when contributions interact, and it depends on the counterfactual baseline chosen.
+  - An information-theoretic indistinguishability argument: two different human/AI mixes can produce the same output.
+  - A CoPriMath and CoRelagram rendering of entangled contribution.
+- **Evidence and test harness.**
+  - Published studies on AI-text detectors (false positives, including on non-native English writers; evasion by paraphrase).
+  - The limits of watermark robustness.
+  - A harness: blind panels try to recover the true human share from mixed drafts with a known mix. The prediction is accuracy close to chance. The falsifier: panels or tools recover the share reliably.
+- **Honesty rails.**
+  - It cannot be proven "for almost certain" in general. The proof holds under its stated assumptions, and the empirical part is a test that could fail.
+  - Engage the strongest counterpoints: viva or oral defence as a long-standing capability test, process logs and version history, and the value of apprenticeship.
+- **Links.** WP08 (DhP), WP06 (receipts), and the CoFailureAtlas ("false credit").
