@@ -396,3 +396,26 @@ Not checked here: the links in `FRONTS.md` (the session's network settings block
 The categories of `privacy_check.py` (local paths, addresses, postcodes, emails, phone-like strings, family, health and money words, private names, and unlisted capitalised name pairs) were run over this file before it was finished. The scanner's private name list is kept locally and is not reproduced here. Run on 25 December 2026: 49 hits, none unexplained. No emails, addresses, postcodes or local paths. 12 phone-like strings are arXiv identifiers and one advisory ID. 18 sensitive-word hits are the technical phrases "model family" and "health checks" and this appendix's own method text. 19 capitalised pairs are project, organisation and publication titles (for example Linux Foundation, Model Context Protocol, Registered Reports). Two historical figures appear only in CoLaw titles, as named by the steward in the CoLaws seed; they are not private persons. The only personal name of a living person is rick Ballard's.
 
 *End of FU Capability Categories R0. Challenge, correct or contribute: https://github.com/CoCivium/CoCivium/issues/new*
+
+## Category 16 (added 26 Dec 2026): the everlasting session, with fork and merge
+**Steward:** "an open source session that can be cleaned to restart it, or memory managed, and/or DOM rels managed."
+
+The idea [SPEC → R1 target] is one lasting identity, made of four parts:
+1. **An append-only event log** in plain files: every turn, tool call and decision, each with a receipt.
+2. **Working context assembled per turn** from that log: summaries, pinned facts, the open regroup list and relevant files, never the whole history. "Cleaning to restart" means rebuilding a fresh context from the log without losing anything.
+3. **Fork:** start any number of workers, on any model from any maker, from a named checkpoint.
+4. **Merge:** fold their results back through a CoRegroup step, with conflicts kept as a historical record rather than overwritten.
+
+The session belongs to the person, not the vendor. Model calls can be swapped between providers, and no allowance reset ends the session.
+
+**Look global first** (fork these before building):
+- MemGPT / Letta (agent memory paging)
+- LangGraph checkpointing and time travel
+- Event sourcing
+- Git's branch and merge model
+- CRDTs and local-first software (Kleppmann et al.)
+- The Model Context Protocol, for tool access
+
+**Already in hand:** the CoCivium repo as the lasting record; the regroup list as the resume point; receipts; and parallel workers, as on 25–26 Dec.
+
+**Falsifier for R1:** a session that has been cleaned and restarted from the log must continue a multi-day task as well as one that never stopped, judged blind on a set task.
