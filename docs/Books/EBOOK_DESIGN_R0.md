@@ -41,3 +41,9 @@ Drawn from the steward's review of the living ebooks on a phone (ReadEra). These
     - an archived link (Internet Archive or a mirror copy in the CoCivium repo), so the reader still reaches it if the original moves or dies.
 
     The summary is written so the book stands on its own even if every link breaks. Link health is checked at each living edition. A link that answers 403 to an automated check is checked by hand before it is marked dead. Sources come in through the priors map (docs/Research/PRIORS_RESEARCH_MAP_R0.md), looking global first, then at our own priors.
+24. **Big books are fine; no one has to read all of them.** A living book may grow huge, as long as the reader is never lost. Each book offers:
+    - **reading paths** on one page right after the TOC: *15 minutes* (the Foreword plus one chapter worth meeting), *an evening* (the story spine), and *all of it*;
+    - a one-line "skip if…" note at the top of any deep or technical section;
+    - appendices that sit after the story and are clearly labelled as places to dip into, not to read through.
+
+    Size is never an excuse for a weak core. The 15-minute path must stand on its own. (This extends the Keeping Door: skim, skip or stop whenever you like.)
