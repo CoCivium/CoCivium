@@ -122,4 +122,14 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
 - **Honesty rails.**
   - It cannot be proven "for almost certain" in general. The proof holds under its stated assumptions, and the empirical part is a test that could fail.
   - Engage the strongest counterpoints: viva or oral defence as a long-standing capability test, process logs and version history, and the value of apprenticeship.
-- **Links.** WP08 (DhP), WP06 (receipts), and the CoFailureAtlas ("false credit").
+- **Links.** WP08 (DhP), WP06 (receipts), and the CoFailureAtlas ("false credit").WP14 additions (steward, 17:37):
+(i) **Forgetting is not disproof.** Authorship tests that rely on memory (asking "explain your thesis cold") conflate forgetting with not having done the work. Humans forget what they made, so the receipts, not recall, carry the evidence.
+(ii) **A dilution theorem [HYP plus proof sketch].** As attribution fans out to every contributor (past, present, human, synth, commons), with N contributors and shares summing to 1:
+   - the mean share is 1/N;
+   - the estimation error on any individual share does not shrink as fast as the share itself, so its relative uncertainty grows without bound;
+   - in the limit, every individual share is statistically indistinguishable from zero, while the total stays 1.
+   Conclusion: no individual provided all, and the whole is credited to the commons ("we owe it all to all").
+   - Careful wording: the shares do not literally vanish. They become unestimable. This is a sorites-style result and should be cited as such.
+   - The paper should demonstrate it by simulating subsets of contributors.
+(iii) **A preface: an apology, plus inspiration.** "We are not ending schools. We are pivoting them." It is written for patient learners first. The gentle pivot is DhP pilots: soft-quarantined, reversible trials that run alongside existing degrees. Link to WP09 (schools after the crown).
+(iv) **New CoTerms to coin with plain twins:** CoDilution (individual credit vanishing into the commons), CoReceiptDegree, CoForgetNotFake.
