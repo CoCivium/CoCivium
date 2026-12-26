@@ -56,3 +56,4 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
 3. ChatGPT renders plates from each book's images/MANIFEST.md, starting with the CoRelagram worst-case and best-case pair.
 4. Do B2 (translate the kids' fr/es editions to 1.14) and P1 (redaction script for the July exports).
 5. H1 is extended: the CoPip git history also holds a child's initials and a local path, now cleaned from the current tree. Scrub the history in a quiet window.
+6. Next deep wave adds design rule 23 (living sources) to every book, CoTheoryAll first. CoTheoryAll today has 59 outside links, about 10 of which refuse automated checks (mostly 403 bot blocks, not dead), and only two Substack links, both third-party, so CoCivium's own priors are under-cited. Also: kids' book content depth and the ideas from the steward's 25 Dec screenshots.
