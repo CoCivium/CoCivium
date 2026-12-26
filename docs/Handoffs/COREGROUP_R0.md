@@ -104,3 +104,4 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
    - rate limits as an outage mode;
    - human failure modes too (overload, rushing, pace that outruns rest).
    Look global first: the AI Incident Database, the MAST taxonomy of multi-agent failures (Cemri et al. 2025), hallucination taxonomies, catalogues of human cognitive biases, and safety-engineering methods (FMEA, STPA). For each mode, record: signature, example, detector, prevention, and recovery.
+17. Added 26 Dec 17:10 ET. CoBreather+: Claude paused, at the steward's choice, until ChatGPT relays back or the allowances reset. ChatGPT relay addendum: docs/Handoffs/CHATGPT_RELAY_ADDENDUM_20261226.md. Inbox for any model's output: Downloads\CoPatches\inbox. FU idea: agents may ask for a CoBreather with visible humour (emulated tiredness, clearly labelled as a joke) to pace humans. Pacing is a real need for humans and for the hand-off between parallel and serial work.
