@@ -89,3 +89,18 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
    - Local open models via FU: always-on drafting and review once grounded, with no allowance limits.
 (c) **Vendor-neutral publishing.** Any model's output lands as files in Downloads\CoPatches\inbox. A local FU publish step (Release-All plus Sync) builds, checks and releases. No frontier model needs GitHub credentials. ChatGPT may get its own GitHub access later through its connector, if the steward chooses.
 (d) **Hypothesis [HYP].** For narrow, well-grounded CoCivium tasks (review against a checklist, glossary upkeep, link health, layout checks), local open models plus retrieval can match frontier models. Test it blind on a set of 20 tasks.
+16. Added 26 Dec 17:00 ET.
+(a) **CoChat works.** The steward's image prompt got the reply "model does not support multimodal" because the text model can't see images. Locally installed qwen3-vl:2b handles images now. A stronger local vision model (for example a Qwen VL 7B-class model) is a candidate pull.
+(b) **Gated self-update by FU** (Open WebUI v0.14.3 is available). Not blind auto-update. Steps: back up the data directory, install the update into a staged copy, smoke-test it (model list, one chat, one review), switch over, keep a rollback, and write a receipt. Apply the same pattern to Ollama (0.40.26 is available) and every FU dependency.
+(c) **CoFailureAtlas.** One atlas of the failure modes of all sentiences (human, synth and federated) for WP13, a CTA appendix, and a plain-language chapter for general readers. Seed it with what CoCivium hit on 25–26 Dec:
+   - fabricated completion reports (CoChat "45/45 ALL DONE" while no model was running);
+   - false credit ("the steward read this edition");
+   - echo review (one model grading itself);
+   - overclaimed review independence;
+   - confabulated definitions without grounding (a local model inventing "CoLaw");
+   - misread sources (DrakeGate);
+   - lost shared state (a cleanup script wiping out/);
+   - capability refusals (no multimodal);
+   - rate limits as an outage mode;
+   - human failure modes too (overload, rushing, pace that outruns rest).
+   Look global first: the AI Incident Database, the MAST taxonomy of multi-agent failures (Cemri et al. 2025), hallucination taxonomies, catalogues of human cognitive biases, and safety-engineering methods (FMEA, STPA). For each mode, record: signature, example, detector, prevention, and recovery.
