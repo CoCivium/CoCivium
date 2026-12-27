@@ -424,3 +424,14 @@ FU rule:
 - **X1 NAS:** 7.28 TB available.
 - **The steward asked ChatGPT for bigger waves:** FU actually driving the models, books published without dropping priors, and no human relay.
 - Meta AI Round Three appended to the seed file.
+39. Added 26 Dec 22:12 ET. **FU is live on X2 (R0). What actually runs now, no human relay:**
+- **FU resident scheduler** (Documents\CoPIA\fu_sched): one headless process, started at login by a single Startup entry. No Windows Task Scheduler jobs, no pop-ups. Single-instance lock.
+- **Adaptive cycles (CoOptiMax):**
+  - The CoInbox watcher polls every 2 minutes when busy, backing off to 30 when quiet.
+  - The AutoEvo lane runs whenever the user is idle for 10+ minutes, the GPU is free and at least 2 hours have passed since the last batch.
+- **Event log** (fu_sched/events.jsonl): "plan" before, "done" after. The base for models and humans watching each other, in real time and predictively.
+- **CoInbox watcher:** verifies ChatGPT deliveries by SHA-256, stores them privately, writes receiver receipts back to CoInbox. Integration stays separate.
+- **AutoEvo lane:** a local worker (14B), a grader from a different model (30B), a cross-model fix loop (up to 3 tries), log.csv, BRIEF.md, chart.svg. First day: practice card passed; CoTerms passed on rerun; picture words failing.
+- **Testing evolves too, sometimes faster than builds** (steward): every grade is now done twice and the lower score kept (the grader varied 3 to 5 on the same output). The grader is also calibrated each run against a known-bad sample; if it passes the bad sample, that day's passes don't count.
+- **CoPrompt relay deck** (Documents\CoPIA\coprompts plus two desktop shortcuts): the steward relays dense CoPrompts written by Claude from vendor screenshots, instead of "CoLead please". Later: an FU tray hotkey, and vendor APIs where they exist.
+- **Next:** the FU tray icon (reads the event log; hover shows version and checklist); more lane jobs; a held-out test set; the migration ledger updated from log.csv.
