@@ -527,3 +527,7 @@ FU rule:
 7. Supply chains: "Just in time becomes just too late." Weak link: single points (one canal, one chip plant).
 8. Neighbourhoods: "You can't download a neighbour." Weak link: knowing names. The last block standing, and the first block of Civ2.
 - **Rails:** each meme must be true at its core and backed by the block's sourced seed; no party, person or group as the butt; no fear without that block's "this week" duty. The test: a meme people share should still be accurate when shared without the chapter.
+45. Added 27 Dec 00:57 ET. **The steward clears all RickPublic Substack essays for at least citing.** This supersedes the 18 DO-NOT-CITE entries in docs/Research/LIVING_SOURCES_RICKPUBLIC_R0.md; all 79 posts are now citable.
+- **How:** rule 23, living sources: a 2–3 line summary, the live link and an archive link.
+- **For posts earlier marked DO-NOT-CITE or CITE-WITH-UPDATE:** the summary states the essay's date and says plainly where the book's current view differs ("written in 2025; the book now argues…").
+- **The politically charged post** (Trump / "Trumpezeula"): cite with a neutral, dated summary of its argument, per the earlier "dereverence" note and the OCN evenhandedness rail. Name mechanisms, not villains.
