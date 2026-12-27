@@ -165,4 +165,9 @@ FU rule:
 - Vendor suggestions are treated as inspiration only.
 - A visible marker shows when the text came from predictive typing.
 - Ties: CoOwnership ("CoOwmed"), the CoFailureAtlas entry "steered input", and WP14 (attribution).
-- Look global first: research on autocomplete influencing opinions (Jakesch et al., CHI 2023, "Co-writing with opinionated language models affects users' views").
+- Look global first: research on autocomplete influencing opinions (Jakesch et al., CHI 2023, "Co-writing with opinionated language models affects users' views").21b. Steward refinement: FU shows **its own CoPrompts**, not the vendors'.
+- Each CoPrompt is written in a dense-payload substrate: compact seed lines, such as a CoTerm plus a pointer to a prior, plus an open question.
+- A CoPrompt sits beside the input as an optional seed. The human appends or writes freely, in any way.
+- If the human's text ends up echoing a CoPrompt, even unknowingly, that is fine. The overlap is recorded as shared commons, not as the AI taking over.
+- CoPrompts are drawn from CoCivium's own Atlas, regroup list and priors, and they are versioned and forkable.
+- Vendor-generated suggestions are never displayed as CoPrompts.
