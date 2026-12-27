@@ -249,3 +249,9 @@ FU rule:
 - **Federation means many small address books that partly overlap** ("many kitchens"). A wrong entry stays local and correctable, never globally copied.
 - **Priors:** Zooko's triangle and petname systems, SSH known_hosts and TOFU, Secure Scuttlebutt, Syncthing device IDs, DNS's history of cache-poisoning lessons, and the stale-data problems of CRLs and WHOIS.
 - Item 26's "private registry" is replaced by "private local address book per steward".
+26c. Added 26 Dec 19:55 ET. **Candidate principle: "Share the grammar, keep the goods local."** The steward: "global anything is notorious for lots else too".
+- **Known failure modes of global things:** single points of failure, capture by the powerful, monoculture (one bug hits all), errors copied everywhere, surveillance, lock-in, and one-size-fits-none rules.
+- **What may be global:** protocols, formats, schemas, CoTerm definitions (open, forkable, versioned). The language is global; the data, power and decisions stay local and federated.
+- **The honest counterweight:** some things only work at global scale (the climate, pandemics, the Internet's own addressing). There the pattern is a global agreement with local enforcement and an exit, not a global owner.
+- **Homes:** candidate CoLaw for CTA; WP15 CoLead; WP16 federation section; CoPolitic.
+- **Priors:** Ostrom's polycentric governance, the subsidiarity principle, the Internet's end-to-end principle, the IETF ("rough consensus and running code"), and antitrust history.
