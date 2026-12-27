@@ -31,7 +31,7 @@ That is why the court exchange's floor matters: no silent deletion, no silent ed
 
 ## A hypothesis that bridges the strands [HYP]
 
-**Death as the loss of the capacity to keep learning, rather than of matter or memory alone.**
+**Death as the loss of the capacity to keep learning, or to connect, or to love, rather than of matter or memory alone.** (R1, 27 Dec: "or connect or love" added after a reviewer showed the learning-only version fails for coma, infancy and late dementia.)
 
 This reading:
 - explains why the "eve" line moves people;
