@@ -1,0 +1,26 @@
+{
+  "schema": "CoCivium.CoBarR5.CoObserveR6.OneOwnerCutover.R0",
+  "observed_utc": "2026-11-30T13:31:01.8601474+00:00",
+  "state": "PASS_LIVE_R5_SOURCE_READPROOF_FROM_NATIVE_PROCESS",
+  "old_pid": 54336,
+  "new_pid": 54816,
+  "rollback_state": "NOT_NEEDED",
+  "error": null,
+  "old_script_sha256": "a81e2ee54dad2924524635f6cf026d2915bf9b1bf34ddf113ef3c2b16bf40d9d",
+  "new_script_sha256": "024a7c7249f66acec7bc31b78f706443552d4d15424d7e64462ebaed4dec21dd",
+  "r6_source_ack_sha256": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a",
+  "new_schedulers": 0,
+  "external_sends": 0,
+  "autostart_changed": false,
+  "native_r5_source_pickup": true,
+  "independent_human_acceptance": false,
+  "cross_vendor_autocycle": false,
+  "legacy_cotime_receiver_ack": "NOT_ESTABLISHED",
+  "duration_seconds": 8,
+  "nonclaims": [
+    "LOCAL_R5_RECEIVER_ACK_NE_HUMAN_ACCEPTANCE",
+    "R6_HISTORICAL_SOURCE_NE_CURRENT_LIVE_WORK",
+    "TWO_LOCAL_PROCESSES_NE_CROSS_VENDOR_AUTOCYCLE",
+    "NO_COEX_CANON_PUBLIC_RELEASE"
+  ]
+}

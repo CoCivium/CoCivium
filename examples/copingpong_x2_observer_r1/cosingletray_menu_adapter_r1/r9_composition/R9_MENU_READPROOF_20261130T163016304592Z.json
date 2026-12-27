@@ -1,0 +1,45 @@
+{
+  "CoEx": "NOT_PROVEN",
+  "CoTime_ack": "NOT_ESTABLISHED",
+  "R8_exit_intent": "NOT_COMPOSED",
+  "R9_release_fence": "HOLD_NO_LIVE_CUTOVER",
+  "R9_unresolved": [
+    "GUARDIAN_R9_LEASE",
+    "TRANSACTIONAL_ROLLBACK",
+    "EXPLICIT_CUTOVER_PERMISSION",
+    "BRIEF_IDLE"
+  ],
+  "build_receipt_sha256": "34c804b51c356bb024d108c0d23345da8d80d332ea7a2b478996dffb0fc3683f",
+  "composed_host_sha256": "3860fe7a9798a7b6869b512eb531c8d5054f0a71b6c4f008e0b82617cac0090e",
+  "external_sends": 0,
+  "guardian_modified": false,
+  "human_consent": "NOT_VERIFIED",
+  "live_R7_pid": 59440,
+  "live_r7_modified": false,
+  "menu_adapter": {
+    "passed": 19,
+    "total": 19
+  },
+  "native_r9_started": false,
+  "native_workpad": {
+    "passed": 15,
+    "total": 15
+  },
+  "new_schedulers": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "TESTED_SOURCE_NE_ELECTED_R9_NATIVE_HOST",
+    "R9_WORKPAD_QA_NE_REAL_CONSENT"
+  ],
+  "observed_utc": "2026-11-30T16:30:12.772413+00:00",
+  "reader": "SEPARATE_X2_PYTHON_PROCESS",
+  "schema": "CoCivium.CoSingleTray.R9MenuComposition.IndependentQA.R0",
+  "source_load": "SOURCE_LOAD_OK",
+  "state": "PASS_R9_MENU_SOURCE_COMPOSED_WITH_CUTOVER_HELD",
+  "user_intent_not_substituted": true
+}

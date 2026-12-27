@@ -1,0 +1,212 @@
+{
+  "schema": "CoAll.CoBarR8.ExplicitExitIntentCandidate.R0",
+  "observed_utc": "2026-11-30T15:46:35Z",
+  "state": "PASS_SOURCE_AND_SYNTHETIC_POLICY__NOT_DEPLOYED",
+  "coverage": {
+    "local_source_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoBarR8_ExitIntentCandidate_20261130_R0",
+    "predecessor": "D:\\CoCivium\\CoFarm\\CoDesktop\\20261130_CoBarR5_AutoObserve_R7",
+    "running_host_at_test": {
+      "pid": 59440,
+      "script": "Start-CoDesktopR5_R7.ps1"
+    },
+    "elected_receiver": "Existing CoBar R7 native host, not a new R8 runtime",
+    "collision_domain": "Windows X2 native CoBar, one host and one writer",
+    "scope_limit": "SOURCE_STAGING_ONLY_NO_LIVE_TASK_OR_WINDOWS_CHANGE"
+  },
+  "objects": [
+    {
+      "Identity": "Start-CoDesktopR5_R8.ps1",
+      "Provenance": "Versioned source successor of exact pinned R7 starter",
+      "ContentHash": "ca3d30a28dca14fbc0442d647f6f6e4dd2a6e3065e9ff2a3e8ee2ff97f6d4d3e",
+      "LifecycleState": "VERIFIED_LOCAL_AND_DRAFT_REVIEW_SOURCE",
+      "Authority": "Local versioned candidate only",
+      "Owner": "CoCivium",
+      "Receiver": null,
+      "Dependencies": [
+        "CoBarWorkPadR7.ps1",
+        "CoAutoObserveR7.ps1",
+        "CoDockNative.cs",
+        "CoBarStatusModel.ps1"
+      ],
+      "CollisionDomain": "Native CoBar",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "None live",
+      "ProofGate": "Exact live cutover plus clean stop/session event test",
+      "NextDeed": "Prepare one-owner source-pinned cutover, no live effect in this wave",
+      "RetirementCondition": "Superseded by verified better intent producer"
+    },
+    {
+      "Identity": "Resolve-CoR8PostBootDecision_R0.ps1",
+      "Provenance": "Pure policy for R8 typed exit receipts",
+      "ContentHash": "a0b448aac1c963974f87a1e099c6680dc4f28f73ffe82a647c21de877763af05",
+      "LifecycleState": "VERIFIED_LOCAL_AND_DRAFT_REVIEW_SOURCE",
+      "Authority": "Simulation only",
+      "Owner": "CoCivium",
+      "Receiver": null,
+      "Dependencies": [
+        "Typed exit receipt",
+        "R8 source readproof",
+        "Windows boot epoch"
+      ],
+      "CollisionDomain": "Future R8 Guardian decision policy",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "None",
+      "ProofGate": "Integrate only when R8 receiver is actually elected",
+      "NextDeed": "Test R8 clean native exit under verified bounded window",
+      "RetirementCondition": "Accepted successor with stronger user intent proof"
+    },
+    {
+      "Identity": "R8SourceQA_20261130T1545547367Z.json",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "ProofGate": "9 of 9 checked",
+      "Receiver": "Local test process"
+    },
+    {
+      "Identity": "R8PolicyQA_20261130T1546350220Z.json",
+      "LifecycleState": "VERIFIED_LOCAL",
+      "ProofGate": "32 of 32 checked",
+      "Receiver": "Local test process"
+    }
+  ],
+  "hashes": {
+    "R7_starter_predecessor_sha256": "f0a36b87eb129dca05790412b1272399d4c16cad5a0a796844f4d9c78be99e23",
+    "R8_candidate_starter_sha256": "ca3d30a28dca14fbc0442d647f6f6e4dd2a6e3065e9ff2a3e8ee2ff97f6d4d3e",
+    "policy_sha256": "a0b448aac1c963974f87a1e099c6680dc4f28f73ffe82a647c21de877763af05",
+    "source_qa_sha256": "883fdcbed98e4d59809dbe4b1d7bf4ad6f003f2e270bd90d6a7d67b1a6067193",
+    "policy_qa_sha256": "4125df322f266cc4f79295f05ea9f085b08546294e6f7c4a0d9473e25debc71c"
+  },
+  "duplicates": {
+    "new_scheduler_count": 0,
+    "simultaneous_live_native_host_count_at_test": 1,
+    "directory_full_history_deduplicated": false
+  },
+  "graph_validation": {
+    "R7_starter_to_R8_source": "EXACT_PREDECESSOR_PIN_AND_ADDITIVE_PATCH",
+    "Native_WPF_SessionEnding_event_to_R8_source": "TYPE_REFLECTION_PASS__REAL_EVENT_NOT_FIRED",
+    "UI_exit_to_reason_USER_EXIT": "SITE_CHECK_ONLY",
+    "Windows_session_end_to_reason_OS_SESSION_ENDING": "SOURCE_HOOK_CHECK_ONLY__EVENT_NOT_OBSERVED",
+    "Guardian_R3_to_R8_policy": "NOT_INTEGRATED",
+    "R8_policy_to_synthetic_cases": "PASS_32_OF_32",
+    "R8_native_WorkPad_compatibility": "PASS_15_OF_15_SYNTHETIC",
+    "R8_source_to_running_X2_CoBar": "NOT_PICKED_UP_BY_RUNNING_HOST"
+  },
+  "missing_relations": [
+    {
+      "from": "Human explicit Exit UI action",
+      "to": "persisted real R8 exit receipt",
+      "status": "NOT_OBSERVED"
+    },
+    {
+      "from": "Real Windows session ending",
+      "to": "R8 OS_SESSION_ENDING receipt",
+      "status": "NOT_OBSERVED"
+    },
+    {
+      "from": "R8 source candidate",
+      "to": "actual elected native CoBar process",
+      "status": "NOT_ACTIVATED"
+    },
+    {
+      "from": "Actual Owner logon",
+      "to": "Guardian versioned R8 receiver",
+      "status": "NOT_OBSERVED"
+    },
+    {
+      "from": "Windows shutdown/reboot",
+      "to": "native R8 recovery",
+      "status": "NOT_PROVEN"
+    }
+  ],
+  "content_classes": {
+    "SUBSTANTIVE_TEXT_CANDIDATE": 4,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "TRANSIENT_CONTROL_FILE": 2,
+    "UPLOAD_SIDECAR": 0
+  },
+  "semantic_coverage": {
+    "source_review": "Source sites and pure decision semantics inspected",
+    "qa": "Synthetic source/native/policy verification observed",
+    "exact_GitHub_text_readback": "PENDING_VERIFY",
+    "coverage": "NAMED_CANDIDATE_SOURCE_ONLY"
+  },
+  "claim_evidence_audit": [
+    {
+      "Claim": "Native WorkPad source compatible",
+      "ExactObject": "Start-CoDesktopR5_R8.ps1",
+      "Evidence": "15/15 synthetic native UI checks",
+      "VerifiedState": "VERIFIED_LOCAL_TEST",
+      "Contradiction": null,
+      "Downgrade": "Not deployed and no R8 live UI",
+      "NextProof": "Real controlled host cutover"
+    },
+    {
+      "Claim": "R8 explicit intent mapping",
+      "ExactObject": "R8SourceQA_20261130T1545547367Z.json",
+      "Evidence": "9/9 parse, WPF event type and site checks",
+      "VerifiedState": "VERIFIED_LOCAL_SOURCE",
+      "Contradiction": null,
+      "Downgrade": "Real OS event not observed",
+      "NextProof": "Real session-ending event readproof"
+    },
+    {
+      "Claim": "R8 simulated recovery decision",
+      "ExactObject": "R8PolicyQA_20261130T1546350220Z.json",
+      "Evidence": "32/32 structured classifier cases",
+      "VerifiedState": "VERIFIED_LOCAL_SYNTHETIC",
+      "Contradiction": null,
+      "Downgrade": "No deployed Guardian R8",
+      "NextProof": "Controlled actual exit receipt and one-owner integration"
+    },
+    {
+      "Claim": "R7 remains the only running native host",
+      "ExactObject": "R8PolicyQA_20261130T1546350220Z.json",
+      "Evidence": "Live process identity checks",
+      "VerifiedState": "VERIFIED_LOCAL_AT_TEST",
+      "Contradiction": null,
+      "Downgrade": "Point-in-time only",
+      "NextProof": "Recheck before any future effect"
+    }
+  ],
+  "lifecycle_evidence": {
+    "R7_previous_receiver": "PICKED_UP_LOCAL_HISTORICAL_R6",
+    "R8_candidate": "VERIFIED_LOCAL_SOURCE_WITH_DRAFT_GITHUB_CUSTODY",
+    "R8_native_runtime": "NOT_ACTIVATED",
+    "R8_Guardian_binding": "NOT_ACTIVATED",
+    "OS_reboot": "NOT_TESTED",
+    "human_ux": "UX_ACCEPTANCE_UNPROVEN",
+    "CoEx": "NOT_PROVEN"
+  },
+  "eligible_next_transitions": [
+    "Qualified native R8 controlled cutover after collision/rollback preflight",
+    "Verify real explicit user stop without accidental autorestart",
+    "Verify real OS SessionEnding event against new typed last_exit receipt",
+    "Actual Owner logon when interruption window is authorized"
+  ],
+  "blocked_transitions": [
+    "DECLARE_R8_DEPLOYED",
+    "DECLARE_COLD_REBOOT_PROVEN",
+    "OVERRIDE_UNCLASSIFIED_EXIT_AS_OS_SHUTDOWN",
+    "CREATE_SECOND_COBAR_OWNER",
+    "CHANGE_SCHEDULED_TASK_WITHOUT_NEW_SOURCE_PIN_AND_ROLLBACK",
+    "DECLARE_COTIME_OR_HOSTED_MODEL_ACK"
+  ],
+  "ux_summary": {
+    "state": "UX_ACCEPTANCE_UNPROVEN",
+    "CoHereNow": "R7 still live; R8 candidate staged",
+    "NextSafeAction": "One-owner preflight and controlled R8 receiver test, no reboot without interruption approval",
+    "actual_user_acceptance": "NOT_TESTED"
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SYNTHETIC_R8_NE_DEPLOYED_RUNTIME",
+    "SESSION_ENDING_EVENT_PRESENT_NE_EVENT_FIRED"
+  ]
+}

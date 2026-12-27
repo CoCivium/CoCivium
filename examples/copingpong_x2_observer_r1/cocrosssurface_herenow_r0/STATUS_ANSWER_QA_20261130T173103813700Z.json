@@ -1,0 +1,48 @@
+{
+  "answer_source_sha256": "4bc367180abe10be93dd50b235b578940af746bdb70ff1fc28aaf890f7d1eb25",
+  "checks": {
+    "R7_owner_routed": true,
+    "cotime_ack_not_invented": true,
+    "cross_provider_ack_not_invented": true,
+    "current_source_bound": true,
+    "empty_question_rejected": true,
+    "excess_question_rejected": true,
+    "expired_source_holds": true,
+    "future_clock_holds": true,
+    "guardian_qualified": true,
+    "local_rickbar_not_claimed_integrated": true,
+    "model_output_review_explicit": true,
+    "no_live_actions": true,
+    "one_shot_time_visible": true,
+    "requires_recheck": true,
+    "source_hash_tampering_holds": true,
+    "unsupported_topic_rejected": true,
+    "zero_model_requests": true
+  },
+  "external_sends": 0,
+  "live_rickbar_mutated": false,
+  "live_rickbar_turns_sent": 0,
+  "model_qa": {
+    "analysis_leak": true,
+    "unfinished_response": true,
+    "user_facing_concise": false
+  },
+  "model_source_sha256": "2d04f2b7a671062d020223114444161469de151280646738cc72d522f49157e9",
+  "model_ux_state": "HOLD_ANALYSIS_LEAK_AND_INCOMPLETE_VISIBLE_OUTPUT",
+  "new_tasks": 0,
+  "nonclaims": [
+    "SIMULATED_STATUS_ANSWER_NE_LIVE_RICKBAR_TURN",
+    "LOCAL_MODEL_RECEIPT_NE_USER_ACCEPTED_ANSWER",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T17:31:03.813700+00:00",
+  "passed": 17,
+  "schema": "CoCivium.CoCrossSurfaceHereNow.DeterministicAnswerAndModelQA.R0",
+  "state": "PASS_DETERMINISTIC_ANSWER_TESTS__MODEL_UX_HELD",
+  "total": 17
+}

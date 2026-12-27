@@ -1,0 +1,28 @@
+{
+  "schema": "CoCivium.CoBarR7.GuardianRecoveryDecisionUnitQA.R1",
+  "state": "PASS_GUARDIAN_DECISION_NEGATIVE_CONTROLS",
+  "tested_utc": "2026-11-30T14:21:07.7056919+00:00",
+  "passed": 12,
+  "total": 12,
+  "checks": {
+    "healthy_noop": true,
+    "duplicate_hosts_hold": true,
+    "older_host_hold": true,
+    "healthy_stale_hold": true,
+    "healthy_wrong_pid_hold": true,
+    "missing_predecessor_hold": true,
+    "intentional_exit_hold": true,
+    "stale_dead_hold": true,
+    "future_dead_hold": true,
+    "unexpected_recent_eligible": true,
+    "mismatched_old_exit_eligible": true,
+    "semantic_hold": true
+  },
+  "real_os_process_killed": false,
+  "live_r7_modified": false,
+  "scheduled_task_modified": false,
+  "nonclaims": [
+    "SYNTHETIC_DECISION_TEST_NE_ACTUAL_FAILURE_RECOVERY",
+    "ONE_PROCESS_NE_UI_ACCEPTANCE"
+  ]
+}

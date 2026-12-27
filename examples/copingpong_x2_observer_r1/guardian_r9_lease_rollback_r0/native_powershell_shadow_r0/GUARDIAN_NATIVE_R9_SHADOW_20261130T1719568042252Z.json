@@ -1,0 +1,53 @@
+{
+  "schema": "CoCivium.CoGuardian.R9NativeShadow.ReadonlyObservation.R1",
+  "observed_utc": "2026-11-30T17:19:54.8105226+00:00",
+  "state": "PASS_R7_NATIVE_OWNER_R9_LEASE_HELD",
+  "process_count": 1,
+  "owner_versions": [
+    "R7"
+  ],
+  "verdict": "HEALTHY_R7_NOOP_R9_RELEASE_HELD",
+  "scheduler_changed": false,
+  "task_changed": false,
+  "new_worker": 0,
+  "external_send": 0,
+  "error": null,
+  "R9_lease_issued": false,
+  "native_host_started": false,
+  "CoTime_receiver_ack": "NOT_ESTABLISHED",
+  "nonclaims": [
+    "READONLY_GUARDIAN_CANDIDATE_NE_ELECTED_TASK",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "elected_R7_pid": 59440,
+  "status_observed_at": "2026-11-30T12:19:55.9530929-05:00",
+  "guardian_status_observed_at": "2026-11-30T12:19:03.1377569-05:00",
+  "source_age_seconds": 355.7,
+  "evidence": {
+    "GuardianRecent": true,
+    "CoTimeAckUnestablished": true,
+    "TaskTriggersValid": true,
+    "R7Visible": true,
+    "TaskSettingsValid": true,
+    "OwnerCount": 1,
+    "TaskActionR7": true,
+    "SourcePinned": true,
+    "R7PidMatches": true,
+    "R9ReleaseFenceHeld": true,
+    "GuardianPassing": true,
+    "TaskRecent": true,
+    "R7StatusRecent": true,
+    "OwnerKind": "R7"
+  },
+  "source_pins": {
+    "R7Launcher": true,
+    "R9Launcher": true,
+    "GuardianR7Wrapper": true
+  },
+  "task_last_result": 0
+}

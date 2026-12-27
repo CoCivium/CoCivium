@@ -1,0 +1,70 @@
+{
+  "CoTime_receiver_ack": "NOT_ESTABLISHED",
+  "Guardian_R9_receiver_ack": "NOT_ESTABLISHED",
+  "Guardian_observed_utc": "2026-11-30T16:56:02.9667636+00:00",
+  "R7_brief_visible": true,
+  "R7_heartbeat_utc": "2026-11-30T16:56:25.4331477+00:00",
+  "R7_sample_age_seconds": 148.3865,
+  "R7_source_sample_utc": "2026-11-30T16:54:02.3690360+00:00",
+  "R7_status_pid": 59440,
+  "R9_current_release_fence": "HOLD_NO_LIVE_CUTOVER",
+  "TaskScheduler_last_result": 0,
+  "TaskScheduler_last_run_utc": "2026-11-30T16:56:01.0000000Z",
+  "effect": "ONE_IMMUTABLE_LOCAL_RECEIPT_ONLY",
+  "elected_R7_pid": 59440,
+  "external_sends": 0,
+  "guardian_live_action_modified": false,
+  "guardian_versioned_lease_issued": false,
+  "last_exit_reason_source": "UNVERIFIED_FOR_ACTUATION",
+  "live_native_process_count": 1,
+  "live_native_process_types": [
+    "R7"
+  ],
+  "native_processes_started": 0,
+  "native_processes_stopped": 0,
+  "new_tasks": 0,
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "POLICY_SHADOW_NOT_A_LIVE_GUARDIAN_SERVICE",
+    "HISTORICAL_R6_PICKUP_NE_CURRENT_COTIME_ACK",
+    "ABSENCE_OF_COBAR_NE_PERMISSION_TO_RESTART",
+    "SANDBOX_ROLLBACK_NE_LIVE_R7_R9_CUTOVER"
+  ],
+  "observed_utc": "2026-11-30T16:56:30.755536+00:00",
+  "rollback_qualified": "DISABLED_NOOP_SANDBOX_TRANSACTION_ONLY",
+  "scheduler_created": 0,
+  "schema": "CoCivium.CoGuardian.R9VersionedSuccessorShadow.R0",
+  "source_hashes": {
+    "Guardian_current_wrapper": "dfd12854fb8001f5250892336bde622e516698a7aea04f138a3595bb2efdcaa3",
+    "R7_launcher": "f0a36b87eb129dca05790412b1272399d4c16cad5a0a796844f4d9c78be99e23",
+    "R9_composed_launcher": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "policy": "bdd60a8c3fe1b627a6f16dbde54d8c0f3ec92af7ec7379e67691d754549efe49",
+    "rollback_reader": "d3b2db9ccd56feef72eac57796283ee39632acfaf45d57b3489fcc6eb209f737",
+    "synthetic_QA": "45ccb4987f9119b1d69b14521220b3df744fbf355266a3f38437ebf0a0415660"
+  },
+  "source_pin_checks": {
+    "guardian_R7_wrapper": true,
+    "pure_policy_QA": true,
+    "r7": true,
+    "r9": true,
+    "rollback_exact_reader": true
+  },
+  "state": "PASS_OBSERVED_R7_SINGLE_OWNER_AND_R9_HOLD",
+  "task_action_R7_pinned": true,
+  "task_settings_exact": true,
+  "task_trigger_pair_exact": true,
+  "tasks_mutated": 0,
+  "ux_summary": {
+    "CoHereNow": "R7 native bar elected; Guardian recovers R7",
+    "Evidence": "Local exact source pins and Task Scheduler readback",
+    "Meaning": "R9 versioned successor has no lease; no hosted session recovery inferred",
+    "NextSafeAction": "Reconcile R9 lease target to a single authorized task and native owner, with stop/rollback proof",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  },
+  "verdict": "HEALTHY_R7_NOOP_R9_RELEASE_HELD"
+}

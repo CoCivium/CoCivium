@@ -1,0 +1,25 @@
+{
+  "schema": "CoCivium.CoSingleTray.MenuAdapterNativeWorkPadRegression.R1",
+  "observed_utc": "2026-11-30T16:26:19.2092899+00:00",
+  "state": "PASS_MENU_CANDIDATE_WORKPAD_FRESH_FIXTURE",
+  "predecessor_R7_pid": 59440,
+  "fixture_source_sha256": "329ad89fd75e144736fca3195e763c6515d67a6abce25ab79f99f105e656edcc",
+  "fixture_age_seconds_at_preflight": 8.54,
+  "passed": 15,
+  "total": 15,
+  "failure": null,
+  "fixture_removed_after_test": true,
+  "candidate_source_sha256": "8319f49ec3b7bc05b9e24ae53811b1b8fbdd79acc2abf8b5e300a7b881151e2a",
+  "live_native_host_started": false,
+  "live_R7_mutated": false,
+  "windows_task_mutated": false,
+  "new_notifyicon": false,
+  "external_sends": 0,
+  "effects": "SHADOW_FIXTURE_COPY_THEN_DELETE_OWN_TEMPORARY_ONLY",
+  "inheritance": "LIVE_R7_WORKPAD_SOURCE_TEST_NOT_AUTHORIZED_RUNTIME_ELECTION",
+  "noclaims": [
+    "FIXTURE_QUA_TEST_NE_PRODUCTION_SOURCE",
+    "SOURCE_CANDIDATE_NE_RUNTIME",
+    "VALIDATION_IS_NOT_ACCEPTANCE"
+  ]
+}

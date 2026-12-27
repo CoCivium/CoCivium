@@ -1,0 +1,295 @@
+{
+  "cases": {
+    "Guardian_heartbeat_invalid_-21": {
+      "got": "HOLD_GUARDIAN_RECEIPT_STALE",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_STALE"
+    },
+    "Guardian_heartbeat_invalid_156": {
+      "got": "HOLD_GUARDIAN_RECEIPT_STALE",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_STALE"
+    },
+    "Guardian_heartbeat_invalid_9999": {
+      "got": "HOLD_GUARDIAN_RECEIPT_STALE",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_STALE"
+    },
+    "Guardian_heartbeat_invalid_None": {
+      "got": "HOLD_GUARDIAN_RECEIPT_STALE",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_STALE"
+    },
+    "Guardian_heartbeat_invalid_nan": {
+      "got": "HOLD_GUARDIAN_RECEIPT_STALE",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_STALE"
+    },
+    "R7_PID_mismatch_0": {
+      "got": "HOLD_R7_PID_MISMATCH",
+      "ok": true,
+      "want": "HOLD_R7_PID_MISMATCH"
+    },
+    "R7_PID_mismatch_59441": {
+      "got": "HOLD_R7_PID_MISMATCH",
+      "ok": true,
+      "want": "HOLD_R7_PID_MISMATCH"
+    },
+    "R7_PID_mismatch_None": {
+      "got": "HOLD_R7_PID_MISMATCH",
+      "ok": true,
+      "want": "HOLD_R7_PID_MISMATCH"
+    },
+    "R7_heartbeat_invalid_-21": {
+      "got": "HOLD_R7_HEARTBEAT_STALE",
+      "ok": true,
+      "want": "HOLD_R7_HEARTBEAT_STALE"
+    },
+    "R7_heartbeat_invalid_6000": {
+      "got": "HOLD_R7_HEARTBEAT_STALE",
+      "ok": true,
+      "want": "HOLD_R7_HEARTBEAT_STALE"
+    },
+    "R7_heartbeat_invalid_96": {
+      "got": "HOLD_R7_HEARTBEAT_STALE",
+      "ok": true,
+      "want": "HOLD_R7_HEARTBEAT_STALE"
+    },
+    "R7_heartbeat_invalid_None": {
+      "got": "HOLD_R7_HEARTBEAT_STALE",
+      "ok": true,
+      "want": "HOLD_R7_HEARTBEAT_STALE"
+    },
+    "R7_heartbeat_invalid_nan": {
+      "got": "HOLD_R7_HEARTBEAT_STALE",
+      "ok": true,
+      "want": "HOLD_R7_HEARTBEAT_STALE"
+    },
+    "R9_process_not_elected": {
+      "got": "HOLD_R9_NOT_ELECTED",
+      "ok": true,
+      "want": "HOLD_R9_NOT_ELECTED"
+    },
+    "actual_R7_healthy_is_noop_not_R9_promotion": {
+      "got": "HEALTHY_R7_NOOP_R9_RELEASE_HELD",
+      "ok": true,
+      "want": "HEALTHY_R7_NOOP_R9_RELEASE_HELD"
+    },
+    "actual_pid_missing": {
+      "got": "HOLD_R7_PID_MISMATCH",
+      "ok": true,
+      "want": "HOLD_R7_PID_MISMATCH"
+    },
+    "dual_R7_R9_processes": {
+      "got": "HOLD_MULTIPLE_NATIVE_OWNERS",
+      "ok": true,
+      "want": "HOLD_MULTIPLE_NATIVE_OWNERS"
+    },
+    "dual_R7_processes": {
+      "got": "HOLD_MULTIPLE_NATIVE_OWNERS",
+      "ok": true,
+      "want": "HOLD_MULTIPLE_NATIVE_OWNERS"
+    },
+    "fail_closed_guardian_receipt_pass": {
+      "got": "HOLD_GUARDIAN_RECEIPT_FAILED",
+      "ok": true,
+      "want": "HOLD_GUARDIAN_RECEIPT_FAILED"
+    },
+    "fail_closed_r7_appbar_registered": {
+      "got": "HOLD_R7_NATIVE_UNQUALIFIED",
+      "ok": true,
+      "want": "HOLD_R7_NATIVE_UNQUALIFIED"
+    },
+    "fail_closed_r7_orb_visible": {
+      "got": "HOLD_R7_NATIVE_UNQUALIFIED",
+      "ok": true,
+      "want": "HOLD_R7_NATIVE_UNQUALIFIED"
+    },
+    "fail_closed_r7_visible": {
+      "got": "HOLD_R7_NATIVE_UNQUALIFIED",
+      "ok": true,
+      "want": "HOLD_R7_NATIVE_UNQUALIFIED"
+    },
+    "fail_closed_r9_fence_hold_exact": {
+      "got": "HOLD_RELEASE_FENCE_NOT_VERIFIED",
+      "ok": true,
+      "want": "HOLD_RELEASE_FENCE_NOT_VERIFIED"
+    },
+    "fail_closed_source_pins_exact": {
+      "got": "HOLD_SOURCE_PIN_DRIFT",
+      "ok": true,
+      "want": "HOLD_SOURCE_PIN_DRIFT"
+    },
+    "fail_closed_task_action_incumbent": {
+      "got": "HOLD_TASK_NOT_INCUMBENT",
+      "ok": true,
+      "want": "HOLD_TASK_NOT_INCUMBENT"
+    },
+    "fail_closed_task_last_result_zero": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "fail_closed_task_settings_exact": {
+      "got": "HOLD_TASK_SETTINGS_CHANGED",
+      "ok": true,
+      "want": "HOLD_TASK_SETTINGS_CHANGED"
+    },
+    "fail_closed_task_triggers_exact": {
+      "got": "HOLD_TASK_TRIGGERS_CHANGED",
+      "ok": true,
+      "want": "HOLD_TASK_TRIGGERS_CHANGED"
+    },
+    "future_native_R7_15_seconds_is_not_disallowed": {
+      "got": "HEALTHY_R7_NOOP_R9_RELEASE_HELD",
+      "ok": true,
+      "want": "HEALTHY_R7_NOOP_R9_RELEASE_HELD"
+    },
+    "future_task_run_15_seconds_is_not_disallowed": {
+      "got": "HEALTHY_R7_NOOP_R9_RELEASE_HELD",
+      "ok": true,
+      "want": "HEALTHY_R7_NOOP_R9_RELEASE_HELD"
+    },
+    "source_failure_precedes_owner_shortcut": {
+      "got": "HOLD_SOURCE_PIN_DRIFT",
+      "ok": true,
+      "want": "HOLD_SOURCE_PIN_DRIFT"
+    },
+    "suspicious_r9_lease_with_r7_still_elected": {
+      "got": "HOLD_RELEASE_FENCE_NOT_VERIFIED",
+      "ok": true,
+      "want": "HOLD_RELEASE_FENCE_NOT_VERIFIED"
+    },
+    "task_drift_precedes_owner_shortcut": {
+      "got": "HOLD_TASK_NOT_INCUMBENT",
+      "ok": true,
+      "want": "HOLD_TASK_NOT_INCUMBENT"
+    },
+    "task_timing_invalid_-21": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "task_timing_invalid_181": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "task_timing_invalid_99999": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "task_timing_invalid_None": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "task_timing_invalid_nan": {
+      "got": "HOLD_TASK_LAST_RUN_UNVERIFIED",
+      "ok": true,
+      "want": "HOLD_TASK_LAST_RUN_UNVERIFIED"
+    },
+    "unclassified_process_present": {
+      "got": "HOLD_UNKNOWN_NATIVE_PROCESS",
+      "ok": true,
+      "want": "HOLD_UNKNOWN_NATIVE_PROCESS"
+    },
+    "unknown_candidate_source": {
+      "got": "HOLD_UNKNOWN_NATIVE_PROCESS",
+      "ok": true,
+      "want": "HOLD_UNKNOWN_NATIVE_PROCESS"
+    },
+    "unproven_cotime_ack_": {
+      "got": "HOLD_COTIME_ACK_UNPROVEN",
+      "ok": true,
+      "want": "HOLD_COTIME_ACK_UNPROVEN"
+    },
+    "unproven_cotime_ack_ESTABLISHED": {
+      "got": "HOLD_COTIME_ACK_UNPROVEN",
+      "ok": true,
+      "want": "HOLD_COTIME_ACK_UNPROVEN"
+    },
+    "unproven_cotime_ack_None": {
+      "got": "HOLD_COTIME_ACK_UNPROVEN",
+      "ok": true,
+      "want": "HOLD_COTIME_ACK_UNPROVEN"
+    },
+    "unproven_cotime_ack_TRUE": {
+      "got": "HOLD_COTIME_ACK_UNPROVEN",
+      "ok": true,
+      "want": "HOLD_COTIME_ACK_UNPROVEN"
+    },
+    "unproven_cotime_ack_UNKNOWN": {
+      "got": "HOLD_COTIME_ACK_UNPROVEN",
+      "ok": true,
+      "want": "HOLD_COTIME_ACK_UNPROVEN"
+    },
+    "untrusted_native_process_precedes_R9": {
+      "got": "HOLD_UNKNOWN_NATIVE_PROCESS",
+      "ok": true,
+      "want": "HOLD_UNKNOWN_NATIVE_PROCESS"
+    },
+    "zero_owner_intentional_CONTROLLED_STOP": {
+      "got": "HOLD_NO_OWNER_INTENTIONAL_EXIT",
+      "ok": true,
+      "want": "HOLD_NO_OWNER_INTENTIONAL_EXIT"
+    },
+    "zero_owner_intentional_OS_SESSION_ENDING": {
+      "got": "HOLD_NO_OWNER_INTENTIONAL_EXIT",
+      "ok": true,
+      "want": "HOLD_NO_OWNER_INTENTIONAL_EXIT"
+    },
+    "zero_owner_intentional_SMOKE_STOP": {
+      "got": "HOLD_NO_OWNER_INTENTIONAL_EXIT",
+      "ok": true,
+      "want": "HOLD_NO_OWNER_INTENTIONAL_EXIT"
+    },
+    "zero_owner_intentional_USER_EXIT": {
+      "got": "HOLD_NO_OWNER_INTENTIONAL_EXIT",
+      "ok": true,
+      "want": "HOLD_NO_OWNER_INTENTIONAL_EXIT"
+    },
+    "zero_owner_no_receipt": {
+      "got": "HOLD_PRIOR_BOOT_UNKNOWN",
+      "ok": true,
+      "want": "HOLD_PRIOR_BOOT_UNKNOWN"
+    },
+    "zero_owner_unclassified_exit": {
+      "got": "HOLD_NO_OWNER_UNKNOWN_EXIT",
+      "ok": true,
+      "want": "HOLD_NO_OWNER_UNKNOWN_EXIT"
+    },
+    "zero_owner_unmatched_exit": {
+      "got": "HOLD_PRIOR_BOOT_UNKNOWN",
+      "ok": true,
+      "want": "HOLD_PRIOR_BOOT_UNKNOWN"
+    },
+    "zero_owner_verified_prior_boot_still_no_start": {
+      "got": "HOLD_UNEXPECTED_R7_DEATH_NO_AUTHORITY",
+      "ok": true,
+      "want": "HOLD_UNEXPECTED_R7_DEATH_NO_AUTHORITY"
+    }
+  },
+  "external_send": 0,
+  "live_task_changed": false,
+  "native_process_started": false,
+  "no_auto_restart": true,
+  "no_lease_issued": true,
+  "nonclaims": [
+    "SYNTHETIC_TEST_NE_RUNNING_WATCHDOG",
+    "NO_AUTORESTART_OR_TASK_ELECTION",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T16:55:54.506144+00:00",
+  "passed": 54,
+  "schema": "CoCivium.CoGuardian.R9OneOwnerShadowPolicy.SyntheticQA.R0",
+  "source_sha256": "bdd60a8c3fe1b627a6f16dbde54d8c0f3ec92af7ec7379e67691d754549efe49",
+  "state": "PASS_PURE_ONE_OWNER_POLICY_NEGATIVE_CONTROLS",
+  "total": 54
+}

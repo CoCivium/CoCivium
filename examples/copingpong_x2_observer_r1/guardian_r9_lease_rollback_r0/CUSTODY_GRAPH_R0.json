@@ -1,0 +1,229 @@
+{
+  "schema": "CoCivium.CoGuardian.R9LeaseRollback.CustodyGraph.R0",
+  "observed_utc": "2026-11-30T16:44:35Z",
+  "state": "PASS_SELECTED_SOURCE_AND_NATIVE_MEMORY_PARSE__LIVE_LEASE_HOLD",
+  "coverage": {
+    "device": "X2",
+    "scope": "bounded selected R7 Guardian task + R9 candidate + local lease preflight, not full CoFarm history",
+    "private_source_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR9LeaseRollback_20261130_R0",
+    "private_task_xml": "NOT_PUBLISHED_IN_GITHUB",
+    "selected_test_groups": 3
+  },
+  "objects": [
+    {
+      "Identity": "GuardianR9 lease no-effect preflight",
+      "Provenance": "Existing live Guardian task and exact R7/R9 source pins",
+      "ContentHash": "5c82815d5e91f340abee5b834b4496d635a2cd53e8809bd239b3517f9d102da7",
+      "LifecycleState": "VERIFIED_LOCAL_SOURCE",
+      "Authority": "READ_ONLY_PREFLIGHT",
+      "Owner": "CoCivium X2",
+      "Receiver": "Separate X2 readback",
+      "Dependencies": [
+        "CoGuardianTrayWatchdogR0",
+        "CoBar R7 PID 59440",
+        "R9+R8+CoTray source"
+      ],
+      "CollisionDomain": "Existing Guardian task and native CoBar",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "No new UI",
+      "ProofGate": "Guardian lease and rollback execution separately approved and proven",
+      "NextDeed": "Rehearse normalized XML in an isolated disposable task scope",
+      "RetirementCondition": "Qualified R9 lease receiver implemented"
+    },
+    {
+      "Identity": "Guardian R9 lease-and-rollback policy",
+      "Provenance": "Pure source-based fail-closed decision; 38 synthetic negative controls",
+      "ContentHash": "13d95aaaeb2414eaac39c9da03a8751de54636145251dac974c8f4f3aed68682",
+      "LifecycleState": "VERIFIED_LOCAL_SOURCE",
+      "Authority": "NO_EFFECT_DECISION",
+      "Owner": "CoCivium X2",
+      "Receiver": "Synthetic test process",
+      "Dependencies": [
+        "Source pins",
+        "Task trigger/settings equality",
+        "Exact rollback proof",
+        "Human interruption gate"
+      ],
+      "CollisionDomain": "R9 election and R7 rollback",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "None",
+      "ProofGate": "Current receiver authority and controlled transaction",
+      "NextDeed": "Integrate into versioned R9 Guardian candidate, preserving R7",
+      "RetirementCondition": "Accepted source-bounded successor"
+    },
+    {
+      "Identity": "Normalized private task XML",
+      "Provenance": "Original task XML with corrected UTF-8 declaration only",
+      "ContentHash": "06cad508f350eb3fba3659d5faecaaf5d7c4e709ab25c38d5a6a7aed3c0d954b",
+      "LifecycleState": "VERIFIED_LOCAL_PARSE_ONLY",
+      "Authority": "PRIVATE_RESTORE_CANDIDATE_NOT_EXECUTED",
+      "Owner": "X2 CoFarm",
+      "Receiver": "Windows Task Scheduler COM in-memory NewTask(0) only",
+      "Dependencies": [
+        "Original XML SHA 86a20f...",
+        "Guardian pinned R7 action"
+      ],
+      "CollisionDomain": "Task Scheduler restore",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "None",
+      "ProofGate": "Isolated disposable task registration/restore and exact rollback receipts",
+      "NextDeed": "Perform isolated compatibility/rollback rehearsal without touching Guardian",
+      "RetirementCondition": "Accepted transactional restore artifact"
+    }
+  ],
+  "hashes": {
+    "original_private_task_xml_sha256": "86a20f809b1f3b3f1638283bdf7e2790f19de003b2811fa1f60b113573981a5e",
+    "normalized_private_task_xml_sha256": "06cad508f350eb3fba3659d5faecaaf5d7c4e709ab25c38d5a6a7aed3c0d954b",
+    "preflight_receipt_sha256": "26ce4c4f760dc696b04e52e5f5d6cc17baaec87f65462774e5bad91eab429f98",
+    "negative_control_receipt_sha256": "5301931b8cff4b784d165629a1318bc9410d17043d41214b432897c1657b4676",
+    "R9_composed_source_sha256": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "R9_boot_policy_sha256": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3",
+    "disposable_independent_receipt_sha256": "d3b2db9ccd56feef72eac57796283ee39632acfaf45d57b3489fcc6eb209f737",
+    "shadow_lease_receipt_sha256": "832e0771e97147a81aef2a7e0552a71f06ac0acd1b72428bbdfb4a142b4a8efd"
+  },
+  "duplicates": {
+    "new_schedulers": 0,
+    "new_windows_tasks": 0,
+    "new_native_bar_owners": 0,
+    "unreviewed_prior_duplicates": "NOT_SCANNED"
+  },
+  "graph_validation": {
+    "live_Guardian_to_R7": "PINNED_ACTION_AND_RUNNING_TASK_RESULT_0",
+    "live_R7_to_owner": "PID_59440_MATCHED_AT_1644Z",
+    "preflight_to_task_settings": "23_OF_23_PASS",
+    "lease_policy_to_negative_controls": "38_OF_38_PASS",
+    "original_XML_to_normalized_XML": "BYTE_BODY_UNCHANGED_DECLARATION_ENCODING_FIXED",
+    "normalized_XML_to_Windows_TaskScheduler": "13_OF_13_IN_MEMORY_COM_PASS_NO_REGISTRATION",
+    "independent_reader_to_selected_local_receipts": "EXACT_SOURCE_READPROOF_PASS_SAME_X2",
+    "Guardian_to_live_R9_lease": "NOT_CONNECTED",
+    "TaskScheduler_to_rollback_effect": "NOT_EXECUTED",
+    "disposable_task_transaction": "PASS_DISABLED_SANDBOX_CREATE_UPDATE_ROLLBACK_DELETE",
+    "disposable_transaction_to_independent_X2_receiver": "PASS_EXACT_WRITER_RECEIPT_AND_ZERO_RESIDUAL_TASKS",
+    "shadow_R9_lease_observation": "PASS_RECONCILED_R7_GUARDIAN__RELEASE_HELD",
+    "live_Guardian_R9_lease": "NOT_ISSUED",
+    "live_R7_to_R9_rollback": "NOT_EXECUTED"
+  },
+  "missing_relations": [
+    {
+      "from": "GuardianR9 lease",
+      "to": "elected Task Scheduler binding",
+      "state": "NOT_ISSUED"
+    },
+    {
+      "from": "R9 composed host",
+      "to": "single elected native owner",
+      "state": "NOT_DEPLOYED"
+    },
+    {
+      "from": "Windows SessionEnding",
+      "to": "receiver-authorized postboot restart",
+      "state": "NOT_TESTED"
+    },
+    {
+      "from": "User idle and authorization",
+      "to": "release actuation",
+      "state": "NOT_PROVEN"
+    },
+    {
+      "from": "Normalized task XML",
+      "to": "live Guardian R9 rollback",
+      "state": "ONLY_DISPOSABLE_DISABLED_NOOP_TASK_REHEARSED"
+    }
+  ],
+  "content_classes": {
+    "SUBSTANTIVE_TEXT_CANDIDATE": 6,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "TRANSIENT_CONTROL_FILE": 7,
+    "UPLOAD_SIDECAR": 0
+  },
+  "semantic_coverage": {
+    "reviewed": "Selected R7 Guardian implementation, current task XML, R9 composed source/exit origin, lease policy and receipts",
+    "not_reviewed": "Full CoFarm, full Windows startup graph, third-party tray ownership or off-host receivers",
+    "tests": "23 live no-effect preflight, 38 pure policy negatives, 13 native in-memory XML"
+  },
+  "claim_evidence_audit": [
+    {
+      "Claim": "R9 Guardian lease issued",
+      "ExactObject": "GUARDIAN_R9_PREFLIGHT_20261130T1639168301074Z.json",
+      "Evidence": "23/23 preflight checks, five explicit live holds",
+      "VerifiedState": "SOURCE_PREPARED_ONLY",
+      "Contradiction": "No R9 Guardian version lease/rollback/idle/authority",
+      "Downgrade": "HOLD_NO_LIVE_CUTOVER",
+      "NextProof": "Source-pinned Guardian successor and separate release actuation"
+    },
+    {
+      "Claim": "Original frozen XML can be restored directly",
+      "ExactObject": "GuardianTaskSnapshot_20261130T1639167633393Z.xml",
+      "Evidence": "Strict XML parser failed due UTF-16 prolog with UTF-8 bytes",
+      "VerifiedState": "CONTRADICTED_RAW_PARSE",
+      "Contradiction": "Encoding mismatch",
+      "Downgrade": "ORIGINAL_XML_NOT_DIRECTLY_RESTORABLE_AS_FILE",
+      "NextProof": "Use exact normalized UTF-8 candidate"
+    },
+    {
+      "Claim": "Corrected task XML can restore task",
+      "ExactObject": "NATIVE_INMEM_XML_QA_R2_20261130T1644226822845Z.json",
+      "Evidence": "13/13 native Task Scheduler COM in-memory checks, no task registration",
+      "VerifiedState": "IN_MEMORY_NATIVE_PARSER_PASS",
+      "Contradiction": null,
+      "Downgrade": "ACTUAL_TASK_RESTORE_NOT_PROVEN",
+      "NextProof": "Isolated disposable task restore rehearsal"
+    },
+    {
+      "Claim": "A disposable task was updated, rolled back and removed without touching Guardian R7",
+      "ExactObject": "disposable_rehearsal_r0/DISPOSABLE_INDEPENDENT_20261130T165043738744Z.json",
+      "Evidence": "Writer PASS create/update/restore/delete; independent X2 check found no residual sandbox tasks, Guardian XML hash identical, R7 PID 59440",
+      "VerifiedState": "PICKED_UP_EXACT_SAME_X2_RECEIVER",
+      "Contradiction": "This did not change the real Guardian or run its executable action",
+      "Downgrade": "DISPOSABLE_TASK_REHEARSAL_ONLY_NOT_REAL_R7_R9_CUTOVER",
+      "NextProof": "Versioned R9 Guardian successor lease and live transactional rollback under authorized interruption"
+    }
+  ],
+  "lifecycle_evidence": {
+    "source": "VERIFIED_LOCAL",
+    "same_host_reader": "PICKED_UP_EXACT_LOCAL_HASH",
+    "github": "DRAFT_REVIEW_CUSTODY",
+    "normalized_xml": "PRIVATE_LOCAL_ONLY",
+    "lease": "NOT_ISSUED",
+    "rollback": "NOT_EXECUTED",
+    "R7": "LIVE_ELECTED_AT_1644Z",
+    "R9": "NOT_ELECTED",
+    "UX": "UX_ACCEPTANCE_UNPROVEN",
+    "CoEx": "NOT_PROVEN",
+    "disposable_task_rollback": "EXECUTED_ISOLATED_DISABLED_NOOP_TASK_AND_INDEPENDENT_SAME_X2_READPROOF",
+    "live_Guardian_task_rollback": "NOT_EXECUTED",
+    "shadow_lease": "PASS_SOURCE_RECONCILIATION__NOT_SCHEDULED"
+  },
+  "eligible_next_transitions": [
+    "Build a single no-effect Guardian R9 lease wrapper reconciled with R8 exit-intent and current R7 task owner; do not schedule or elect until verified",
+    "Source-pinned versioned Guardian R9 lease wrapper under existing task identity",
+    "Independent idle and rollback currentness recheck before separately authorized native cutover"
+  ],
+  "blocked_transitions": [
+    "Modify existing live Guardian task",
+    "Restart or stop CoBar R7 to test source",
+    "Launch competing R9 native host",
+    "Assume user approval from apostrophe for destructive desktop effect",
+    "Declare cold reboot recovery or CoTime hosted receiver ACK"
+  ],
+  "ux_summary": {
+    "CoHereNow": "R7 and Guardian healthy; sandbox Task Scheduler update/rollback/deletion independently verified; live R9 lease still HOLD",
+    "Meaning": "23 task preflight checks, 38 fail-closed policy cases, 13 native XML in-memory checks, and one actual disabled disposable-task transaction; live tray remains unchanged",
+    "NextSafeAction": "Source-pin R9 Guardian successor and validate lease/rollback in shadow mode, retaining R7 and live release HOLD",
+    "Evidence": "Private X2 XML and receipts; draft PR exact reader; shadow source sample 515 seconds old",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "IN_MEMORY_TASK_PARSE_NE_ROLLBACK_COMPLETED"
+  ]
+}

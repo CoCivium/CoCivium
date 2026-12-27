@@ -1,0 +1,209 @@
+{
+  "schema": "CoCivium.CoBar.R9R8CoTray.CustodyAndReleaseHold.R0",
+  "observed_utc": "2026-11-30T16:35:15.791851Z",
+  "state": "VERIFIED_LOCAL_SOURCE_PICKED_UP_BY_SEPARATE_SAME_X2_READER__LIVE_RELEASE_HELD",
+  "coverage": {
+    "device": "X2",
+    "source_root": "D:\\CoCivium\\CoFarm\\CoDesktop\\CoBarR9_R8_CoTray_20261130_R0",
+    "selected_root_count": 3,
+    "upstreams": [
+      "R9 source with CoTray menu",
+      "R8 typed exit source and pure decision",
+      "Live R7/Guardian scoped currentness"
+    ],
+    "exhaustive_prior_inventory": false,
+    "recovery_handoff": "CoSessionContinuity_20261130_R0/HEAD.json"
+  },
+  "objects": [
+    {
+      "Identity": "Start-CoDesktopR5_R9_R8_CoTray_R0.ps1",
+      "Provenance": "Exact pinned R9+CoTray source plus seven R8-exit source-site modifications",
+      "ContentHash": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+      "LifecycleState": "VERIFIED_LOCAL_AND_SAME_X2_READER_PROOF",
+      "Authority": "SOURCE_ONLY",
+      "Owner": "CoCivium X2 candidate",
+      "Receiver": "independent X2 Python exact-hash reader",
+      "Dependencies": [
+        "CoBarWorkPadR9.ps1",
+        "CoTrayToolsAdapter_R1.ps1",
+        "CoR9WpfGateway.ps1",
+        "CoFreshWorkIDR8.ps1",
+        "CoDockNative.cs",
+        "CoAutoObserveR7.ps1",
+        "CoBarStatusModel.ps1"
+      ],
+      "CollisionDomain": "CoBar X2 one native projection host",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "NOT_DEPLOYED",
+      "ProofGate": "Guardian R9 lease, rollback, idle, explicit interruption, real OS event",
+      "NextDeed": "Run transaction preflight without changing R7",
+      "RetirementCondition": "Only after accepted native successor"
+    },
+    {
+      "Identity": "Resolve-CoR9ComposedPostBootDecision_R0.ps1",
+      "Provenance": "Typed R8 recovery policy adapted to exact R9 source tag",
+      "ContentHash": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3",
+      "LifecycleState": "VERIFIED_LOCAL_AND_SAME_X2_READER_PROOF",
+      "Authority": "SYNTHETIC_POLICY_ONLY",
+      "Owner": "CoCivium X2 candidate",
+      "Receiver": "synthetic test process",
+      "Dependencies": [
+        "source qualified prior status",
+        "source-qualified ACK",
+        "typed exit origin and PID",
+        "actual OS boot time"
+      ],
+      "CollisionDomain": "Guardian postboot recovery source election",
+      "DuplicateOf": null,
+      "Supersedes": null,
+      "VisibleSurface": "NONE",
+      "ProofGate": "Real OS SessionEnding and Guardian successor with fail-closed binding",
+      "NextDeed": "Negative control for stale, tampered, or conflicting boot evidence",
+      "RetirementCondition": "Verified versioned Guardian replacement"
+    }
+  ],
+  "hashes": {
+    "composed_host_sha256": "114104fadbc473ba83e6ff0063319a282e0080b66d071bc0b5eb4ee886ee932f",
+    "composed_policy_sha256": "7fdd11ef4babc56bf12e2f4f510e0323457257759e829fd554bc9d2298e03cc3",
+    "independent_local_reader_receipt_sha256": "6dfa2307083cb50e85190945430813ff4bd48f01d2f9122501a7912f2c21c863",
+    "upstream_r9_menu_sha256": "3860fe7a9798a7b6869b512eb531c8d5054f0a71b6c4f008e0b82617cac0090e",
+    "upstream_r8_starter_sha256": "ca3d30a28dca14fbc0442d647f6f6e4dd2a6e3065e9ff2a3e8ee2ff97f6d4d3e"
+  },
+  "duplicates": {
+    "resident_composed_hosts": 0,
+    "new_schedulers": 0,
+    "additional_tray_icons": 0,
+    "elected_R7_owner_PID": 59440,
+    "github_branch_new": "NO_REUSES_DRAFT_PR_509"
+  },
+  "graph_validation": {
+    "R9_and_CoTray_to_composed_source": "EXACT_HASH_CHECK_AND_SEVEN_SOURCE_SITES",
+    "R8_exit_to_R9_source": "7_SOURCE_SITES_EXACT_REPLACEMENT",
+    "R9_WPF_consent_to_composed": "BYTE_IDENTICAL_PINNED_MODULE",
+    "R9_native_WorkPad_to_composed": "15/15_SOURCE_TEST_PASS",
+    "CoTray_menu_to_composed": "19/19_ISOLATED_NATIVE_MENU_PASS",
+    "R9_typed_exit_to_pure_decision": "32/32_SYNTHETIC_POLICY_PASS",
+    "WPF_event_and_original_source_checks": "23/23_SOURCE_QA_PASS",
+    "composed_source_to_exact_local_receiver": "PASS_20261130T163519244022Z_EXACT_SHA",
+    "composed_source_to_elected_running_CoBar": "NOT_CONNECTED",
+    "Guardian_R3_to_new_policy": "NOT_CONNECTED",
+    "hosted_cross_vendor_session": "NOT_CONNECTED"
+  },
+  "missing_relations": [
+    {
+      "from": "Native R9 session-ending event",
+      "to": "actual typed exit receipt",
+      "state": "NOT_TESTED"
+    },
+    {
+      "from": "Guardian R9 successor",
+      "to": "exact versioned task lease",
+      "state": "NOT_ESTABLISHED"
+    },
+    {
+      "from": "native R7",
+      "to": "R9 rollback transaction",
+      "state": "NOT_PREPARED"
+    },
+    {
+      "from": "source consent WPF",
+      "to": "actual user authorization",
+      "state": "NOT_OBSERVED"
+    },
+    {
+      "from": "CoTime local source",
+      "to": "current independent receiver ACK",
+      "state": "NOT_ESTABLISHED"
+    },
+    {
+      "from": "CoFarm checkpoint",
+      "to": "new hosted-provider session receiver",
+      "state": "NOT_ESTABLISHED"
+    }
+  ],
+  "content_classes": {
+    "SUBSTANTIVE_TEXT_CANDIDATE": 5,
+    "SUBSTANTIVE_BINARY_CANDIDATE": 0,
+    "IMAGE_EVIDENCE_CANDIDATE": 0,
+    "TRANSIENT_CONTROL_FILE": 4,
+    "UPLOAD_SIDECAR": 0
+  },
+  "semantic_coverage": {
+    "source": "R8 typed intent + R9 consent/one-owner and Tools seam inspected",
+    "tests": "23+32+19+15 selected deterministic/synthetic tests",
+    "actual_user_exit": "NOT_REPLAYED",
+    "actual_reboot": "NOT_REPLAYED",
+    "full_machine_inventory": "NOT_ATTEMPTED"
+  },
+  "claim_evidence_audit": [
+    {
+      "Claim": "One composed R9 source contains CoTray/R8 intent",
+      "ExactObject": "Start-CoDesktopR5_R9_R8_CoTray_R0.ps1",
+      "Evidence": "SHA pin + 23 source checks + independent reader",
+      "VerifiedState": "VERIFIED_LOCAL_SOURCE",
+      "Contradiction": null,
+      "Downgrade": "NOT_ACTIVE_NATIVE_BAR",
+      "NextProof": "Controlled one-owner election"
+    },
+    {
+      "Claim": "R8 decision logic is trustworthy for the R9 source origin",
+      "ExactObject": "Resolve-CoR9ComposedPostBootDecision_R0.ps1",
+      "Evidence": "32 synthetic fail-closed cases",
+      "VerifiedState": "SYNTHETIC_POLICY_QUALIFIED",
+      "Contradiction": "No real Windows SessionEnding event or qualified Guardian lease",
+      "Downgrade": "NOT_BOOT_RECOVERY_PROVEN",
+      "NextProof": "Real shutdown testing under authorized interruption"
+    },
+    {
+      "Claim": "R9 can be swapped into live desktop now",
+      "ExactObject": "R2_FinalCommitFence_20261130/RELEASE_FENCE_R2.json",
+      "Evidence": "Historical read-only cutover fence 8/12",
+      "VerifiedState": "HOLD_NO_LIVE_CUTOVER",
+      "Contradiction": "Missing idle, Guardian lease, rollback and explicit interruption permission",
+      "Downgrade": "DO_NOT_CUT_OVER",
+      "NextProof": "Qualified Guardian lease and rollback before live authorization"
+    }
+  ],
+  "lifecycle_evidence": {
+    "local_source": "VERIFIED_LOCAL",
+    "same_X2_reader": "PICKED_UP_EXACT_SOURCE_SHA256",
+    "github_branch": "DRAFT_REVIEW_SOURCE_PENDING_WRITE",
+    "live_native_election": "R7_NOT_REPLACED",
+    "Guardian_successor": "NOT_BOUND",
+    "human_ux": "UX_ACCEPTANCE_UNPROVEN",
+    "CoEx": "NOT_PROVEN",
+    "canon": "NOT_PROVEN",
+    "public_release": "NOT_PROVEN"
+  },
+  "eligible_next_transitions": [
+    "Review commit exact source and evidence into draft PR 509",
+    "Versioned Guardian lease+rollback preflight in no-effect mode",
+    "Source-defined and currentness-qualified idle gate before explicit interruption trial"
+  ],
+  "blocked_transitions": [
+    "Launch competing R9 native appbar",
+    "Turn off R7, Guardian, or older tray without exact rollback",
+    "Infer cold reboot from WPF event source test",
+    "Spend release WorkID or consent without user interaction",
+    "Claim cross-provider session relaunch"
+  ],
+  "ux_summary": {
+    "CoHereNow": "R7 running; three-strand R9/R8/CoTray source candidate independently qualified",
+    "Meaning": "Fewer source branches to reconcile; no new live icon or work relay",
+    "NextSafeAction": "Revalidate latest Guardian lease, transactional rollback and idle gates; hold live cutover",
+    "Evidence": "X2 SHA-bound source and independent reader",
+    "state": "UX_ACCEPTANCE_UNPROVEN"
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SOURCE_COMPOSITION_NE_RUNTIME",
+    "INDEPENDENT_SAME_X2_READER_NE_OFFHOST",
+    "WPF_EVENT_SOURCE_NE_REAL_WINDOWS_SIGNOUT"
+  ]
+}

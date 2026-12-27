@@ -1,0 +1,36 @@
+{
+  "actual_live_R5_receives_R6": false,
+  "external_sends": 0,
+  "human_ux_accepted": false,
+  "live_owner_pid_observed": 54336,
+  "live_runtime_mutation": false,
+  "native_staged_tests": {
+    "actual_observe_click": true,
+    "passed": 14,
+    "total": 14
+  },
+  "new_schedulers": 0,
+  "nonclaims": [
+    "STAGED_NATIVE_TEST_NE_LIVE_CO_BAR_ADOPTION",
+    "R6_ISOLATED_ACK_NE_R5_RECEIVER_ACK",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "observed_utc": "2026-11-30T13:13:33.173628+00:00",
+  "remaining_gate": "Authorized single-owner R5 cutover with preflight, rollback, live native UI exact display and separate receiver ACK",
+  "schema": "CoCivium.CoBarR5.CoObserveR6.StagedNativeReadback.R0",
+  "sha256": {
+    "CoBarWorkPadR2.ps1": "efa8ac15d39f0623a2af7162add5a733476d2d9cd1b6d98a0873ec3ce2f49e07",
+    "CoBarWorkPadR4.ps1": "ebc515f5d8f669a5c3c9331b63c32721b649cd54b62c91d7fc35b93d7f10d794",
+    "CoR6ShadowAdapterR1.ps1": "7b256d6ab2c05b755aa4228d5a58432dc4d754dc84a6fd863bd4e716325c9d4c",
+    "RECEIVER_ACK_R6.json": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a",
+    "Start-CoDesktopR5_R2.ps1": "a81e2ee54dad2924524635f6cf026d2915bf9b1bf34ddf113ef3c2b16bf40d9d",
+    "Start-CoDesktopR5_R4.ps1": "4a75e5bb70f1f80db5f99244d8ecf84e162e06f1c8de9d12faa3604d28816f9a"
+  },
+  "source_mutation": false,
+  "state": "PASS_R5_R6_STAGED_NATIVE_SOURCE_READBACK__LIVE_ADOPTION_HELD"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "CoCivium.CoBarR8.ExitIntentSourceQualification.R0",
+  "state": "PASS_R8_SOURCE_SYNTAX_EVENT_AND_INTENT_SITE_CHECKS",
+  "observed_utc": "2026-11-30T15:45:54.7337172+00:00",
+  "passed": 9,
+  "total": 9,
+  "checks": {
+    "session_ending_event_exists": true,
+    "candidate_parses": true,
+    "real_reboot_not_performed": true,
+    "explicit_ui_exit": true,
+    "stop_request_controlled": true,
+    "smoke_stop_controlled": true,
+    "os_session_event": true,
+    "default_unknown": true,
+    "receiver_module_unchanged": true
+  },
+  "session_event_type": "System.Windows.SessionEndingCancelEventHandler",
+  "live_owner_changed": false,
+  "new_schedulers": 0,
+  "reboot_tested": false
+}

@@ -1,0 +1,222 @@
+{
+  "schema": "CoAll.CoGuardianR7Recovery.CustodyAndEffectManifest.R0",
+  "observed_utc": "2026-11-30T14:32:42Z",
+  "state": "PASS_EXISTING_WINDOWS_TASK_AUTOMATIC_R7_RECOVERY_AFTER_UNEXPECTED_PROCESS_EXIT",
+  "coverage": {
+    "exact_roots": [
+      "D:\\CoCivium\\CoFarm\\CoDesktop\\CoGuardianR7Recovery_20261130_R0",
+      "D:\\CoCivium\\CoFarm\\CoDesktop\\20261130_CoBarR5_AutoObserve_R7"
+    ],
+    "file_scope": "NAMED_SOURCE_AND_RECEIPT_SUBSET_NOT_COMPLETE_COFARM_HISTORY",
+    "task": "CoGuardianTrayWatchdogR0",
+    "user": "Owner",
+    "platform": "Windows X2 interactive session",
+    "time_window": "2026-11-30 14:17-14:33 UTC",
+    "effects": "REUSE_EXISTING_ONE_MINUTE_TASK_AND_RESTART_ONE_NATIVE_R7_HOST",
+    "externally_addressed_receivers": 0,
+    "scope_limit": "ONE_WINDOWS_MACHINE_HISTORICAL_R6_ONLY"
+  },
+  "objects": [
+    {
+      "id": "guardian_task",
+      "type": "WINDOWS_SCHEDULED_TASK",
+      "name": "CoGuardianTrayWatchdogR0",
+      "status": "MODIFIED_EXISTING_ACTION_VERIFIED",
+      "original_action_saved": true
+    },
+    {
+      "id": "guardian_original",
+      "type": "SOURCE",
+      "name": "CoGuardianWatchdog_R0.vbs",
+      "status": "EXACT_HASH_RETAINED"
+    },
+    {
+      "id": "guardian_plus_r7_wrapper",
+      "type": "SOURCE",
+      "name": "CoGuardianPlusR7_R5.vbs",
+      "status": "TASK_ACTION_VERIFIED"
+    },
+    {
+      "id": "guardian_plus_r7_combined",
+      "type": "SOURCE",
+      "name": "Invoke-CoGuardianAndR7_R5.ps1",
+      "status": "EXACT_SOURCE_READBACK"
+    },
+    {
+      "id": "r7_recovery_actuator",
+      "type": "SOURCE",
+      "name": "Invoke-CoBarR7Recovery_R2.ps1",
+      "status": "ACTED_WITH_AUTHORIZED_SCOPE"
+    },
+    {
+      "id": "r7_owner_previous",
+      "type": "PROCESS",
+      "pid": 60000,
+      "status": "FORCE_TERMINATED_ONCE_FOR_CANARY"
+    },
+    {
+      "id": "r7_owner_new",
+      "type": "PROCESS",
+      "pid": 59440,
+      "status": "LIVE_AT_LAST_VERIFICATION"
+    },
+    {
+      "id": "r7_ack_new",
+      "type": "RECEIVER_ACK",
+      "name": "r5_r6_receiver_ack_59440.json",
+      "status": "RECEIVER_AUTHORED_EXACT_READPROOF"
+    }
+  ],
+  "hashes": {
+    "original_guardian_vbs_sha256": "fb6b0b7725b7497d3dc042cf7ca04eb14b0e735169e303649cac096f475f532b",
+    "selected_vbs_sha256": "0c9cfd9bff91333b4ac1e416ab71151c8b4a813229d0026f907800314fbdaa1b",
+    "combined_ps_sha256": "dceb30cfaf337cf2d7acbce4506b5e76c505a0284aac1dae3832221db2c02380",
+    "recovery_ps_sha256": "e451485d38cb067b99354f0e62753b9582a4c61cd6860734f84cd56dc35dc71e",
+    "r7_new_ack_sha256": "b4ba1a64d3242e30a2aae1c95eb035186dcc57541d79386bf8498440284ff735",
+    "upstream_r6_ack_sha256": "84b0a890e7f7aa4bb3a8f8fcc3363338d576a108886ec5d9d31c4b9fbef4ac3a",
+    "independent_qa_receipt_sha256": "cd6e79153d1a0b5ea18d0be712c8245909673b9d2c4d454f967f2d48dffac03a",
+    "prior_task_xml_backup_sha256": "fe1f4f30b8ec5fe5e0a3034fa75a3b96b7e77ac138b9bf49412fd1c1008d122d"
+  },
+  "duplicates": {
+    "content_hash_collisions": "NOT_EVALUATED_AS_FULL_INVENTORY",
+    "runtime_native_owner_count_at_last_check": 1,
+    "task_name_duplicate_count_at_last_check": 0
+  },
+  "graph_validation": {
+    "old_60000_to_unexpected_exit": "CONFIRMED_NO_CLEAN_EXIT_FOR_PID_60000",
+    "scheduled_task_to_guardian_r5_wrapper": "EXACT_ACTION_READBACK",
+    "new_wrapper_to_original_guardian": "PINNED_AND_EXECUTED",
+    "new_wrapper_to_r7_r2": "PINNED_AND_EXECUTED",
+    "r7_r2_to_new_pid_59440": "RECEIVER_RESTART_EVENT_PROOF",
+    "new_pid_to_r6_work_id": "RECEIVER_AUTHORED_SHA_MATCHED_ACK",
+    "source_to_live_bar": "VISIBLE_NATIVE_UI_STATUS",
+    "next_scheduled_noop": "OBSERVED_TASK_PASS_14_32_UTC",
+    "original_task_triggers_principals_settings": "UNCHANGED_BY_INDEPENDENT_XML_COMPARISON"
+  },
+  "missing_relations": [
+    {
+      "from": "Windows cold reboot",
+      "to": "R7 automatic restored front",
+      "reason": "No actual cold reboot executed"
+    },
+    {
+      "from": "Owner logon without live R7",
+      "to": "R7 recovery",
+      "reason": "Interactive task provenance observed, no logon replay tested"
+    },
+    {
+      "from": "X2 whole-machine failure",
+      "to": "off-host CoStead recovery",
+      "reason": "No independent receiver/hardware tested"
+    },
+    {
+      "from": "hosted vendor session A",
+      "to": "hosted vendor session B",
+      "reason": "No external provider authorization or readproof"
+    },
+    {
+      "from": "current CoTime sample",
+      "to": "CoBar CoTime_receiver_ack",
+      "reason": "Still NOT_ESTABLISHED"
+    }
+  ],
+  "content_classes": {
+    "substantive_text_candidate": "R7 and Guardian PowerShell/VBS sources, test code, README",
+    "substantive_binary_candidate": "NOT_DISCOVERED_WITHIN_NAMED_SUBSET",
+    "image_evidence_candidate": "NONE_COPIED_TO_THIS_WORKSPACE",
+    "transient_control_file": "recovery_election.lock, rolling guardian_r7_task_status.json",
+    "upload_sidecar": "NOT_IN_SCOPE"
+  },
+  "semantic_coverage": {
+    "selected_sources": "INSPECTED_FOR_SCOPE_AND_EFFECT_BOUNDARIES",
+    "full_machine_sources": "NOT_SEMANTICALLY_REVIEWED",
+    "source_byte_verification": "SHA256_SELECTED_FILES",
+    "receiver_effect_verification": "INDEPENDENT_READBACK_AND_WINDOWS_TASK_OBSERVATION"
+  },
+  "claim_evidence_audit": [
+    {
+      "claim": "Scheduled Guardian recovers killed R7",
+      "exact_object": "recovery_event_20261130T142906Z.json",
+      "evidence": "Source-pinned task + receiver PID 59440 ACK",
+      "verified_state": "PICKED_UP_LOCAL",
+      "contradiction": null,
+      "downgrade": "NOT_REBOOT_RECOVERY",
+      "next_proof": "Logon/cold reboot test"
+    },
+    {
+      "claim": "First attempted canary passed",
+      "exact_object": "crash_recovery_receipt_20261130T1428428963891Z.json",
+      "evidence": "HOLD and failed manual fallback",
+      "verified_state": "FAILED",
+      "contradiction": "R4 wrapper helper mishandled zero-process list",
+      "downgrade": "FIRST_ATTEMPT_FAILED",
+      "next_proof": "R5 corrected task succeeded at 14:29 UTC"
+    },
+    {
+      "claim": "No duplicate native host",
+      "exact_object": "IndependentGuardianQA_20261130T143006727402Z.json",
+      "evidence": "1 owned process with exact PID/source",
+      "verified_state": "VERIFIED_LOCAL",
+      "contradiction": null,
+      "downgrade": "ONE_TIME_X2_CHECK_ONLY",
+      "next_proof": "Cross-reboot owner election"
+    },
+    {
+      "claim": "Guardian task unchanged except action",
+      "exact_object": "task_envelope_qa_20261130.json",
+      "evidence": "Triggers, Principal, Settings exact XML compare pass",
+      "verified_state": "VERIFIED_LOCAL",
+      "contradiction": null,
+      "downgrade": "ACTION_CHANGED_INTENTIONALLY",
+      "next_proof": "Review task XML before future supersession"
+    }
+  ],
+  "lifecycle_evidence": {
+    "selected_public_review_branch": "SOURCE_CUSTODY_ONLY__NOT_CANON_OR_COEX",
+    "guardian_existing_task": "EXACT_CURRENT_ACTION_AND_SCHEDULED_INVOCATION_VERIFIED",
+    "new_r7_work_id": "PICKED_UP_BY_LIVE_NATIVE_R7_WITH_RECEIVER_ACK",
+    "user_acceptance": "UNPROVEN",
+    "reboot_recovery": "UNPROVEN",
+    "offhost_failover": "UNPROVEN",
+    "source_semantics": "HISTORICAL_R6_NOT_CURRENT_WORK"
+  },
+  "eligible_next_transitions": [
+    "TEST_OWNER_LOGON_WAKE_WITHIN_EXISTING_AUTHORITY_AND_FULL_ROLLBACK",
+    "ESTABLISH_COLD_REBOOT_RECOVERY_WITHOUT_DUPLICATE_OWNER_IF_USER_AUTHORIZES_REBOOT",
+    "BIND_CURRENT_COTIME_WITH_DISTINCT_RECEIVER_READPROOF",
+    "CHECK_CRASH_RECOVERY_ALERT_FATIGUE_AND_ACTUAL_USER_UX"
+  ],
+  "blocked_transitions": [
+    "DECLARE_WINDOWS_COLD_REBOOT_RECOVERY_PASS",
+    "DECLARE_HOSTED_CROSS_PROVIDER_AUTOCYCLE",
+    "DECLARE_COEX_CANON_PUBLIC_RELEASE",
+    "GENERAL_WORKID_INGRESS_USING_UNSAFE_FILE_FETCH_BRIDGE",
+    "ENABLE_SECOND_WATCHDOG_OR_COMPETING_TASK",
+    "ACCEPT_HISTORIC_R6_AS_CURRENT_COTIME"
+  ],
+  "ux_summary": {
+    "state": "UX_ACCEPTANCE_UNPROVEN",
+    "visible_front": "Native CoBar/CoOrb reported on X2",
+    "human_feedback": "NOT_TESTED_AFTER_CRASH",
+    "recovery_effect": "Brief forced process gap, subsequent recovery with brief hidden to avoid focus takeover"
+  },
+  "rollback": {
+    "action_script": "Restore-GuardianAction_R1.ps1",
+    "dryrun_verified": true,
+    "previous_task_xml_saved_locally": true,
+    "recovery_helper_self_suppresses_clean_exit": true,
+    "actual_intentional_exit_test": "NOT_TESTED"
+  },
+  "next_elected_deed": "Qualify already-running owner logon trigger and cold-restart mechanism without changing tasks until source authority, session identity, intent suppression, rollback and receiver readproof are proven.",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "COLD_REBOOT_NE_TESTED",
+    "OWNER_INTERACTIVE_SESSION_REQUIRED",
+    "NO_EXTERNAL_VENDOR_RECEIVER_ACK"
+  ]
+}
