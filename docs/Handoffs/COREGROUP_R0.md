@@ -255,3 +255,8 @@ FU rule:
 - **The honest counterweight:** some things only work at global scale (the climate, pandemics, the Internet's own addressing). There the pattern is a global agreement with local enforcement and an exit, not a global owner.
 - **Homes:** candidate CoLaw for CTA; WP15 CoLead; WP16 federation section; CoPolitic.
 - **Priors:** Ostrom's polycentric governance, the subsidiarity principle, the Internet's end-to-end principle, the IETF ("rough consensus and running code"), and antitrust history.
+26d. Added 26 Dec 19:56 ET. **Amendment from the steward: "as are local and otherwise". No scale is innocent.**
+- **Local failure modes:** cliques, petty tyrants, parochialism, local capture, no appeal, abuse hidden in small places, and duplicated effort.
+- **The principle becomes "No scale is innocent: every layer needs a check from another layer, and an exit."** Local errors can be appealed upward or sideways; global errors can be refused locally. Neither layer gets the final word alone.
+- This links to item 24's "smallness as strength" (when small becomes clique) and "correction from below", plus correction from above and from the side.
+- **Priors:** Ostrom's nested enterprises, federalism's checks between levels, Madison's Federalist No. 10 (faction at small scale), human-rights appeals, and Hirschman's exit, voice and loyalty.
