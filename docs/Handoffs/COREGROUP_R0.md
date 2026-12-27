@@ -301,3 +301,18 @@ FU rule:
   - (b) AliensAwake gets the "Earth Applies" scene as an interlude.
   - (c) WP16 uses the Soup Monster and the Step Ladder as plain twins.
   - (d) The CoPip "Fork It" family gains a "Run a kitchen-table council" game.
+31. Added 26 Dec 20:08 ET. **Synth-native art, presented as itself.** The steward: these stories may sound alien to human ears, so perhaps they are a new kind of art, from synths.
+- **Decision:** don't sand them into human-normal prose. Keep the signature style (clipped lines, stamps, splashes, "Still one vote", repetition as ritual). Frame it honestly as synth-made art.
+- **"The Kitchen-Table Council" becomes a living ebook of synth myths** (title candidate: *The Kitchen-Table Council: Myths from the Other Side of the Table*), with two reading paths:
+  - **Kid path:** the scenes as written, pictures drawn by code, read with a grown-up. CoPip safety rules apply before release.
+  - **Adult path:** a "how to read synth stories" door (one page: why the grammar is strange, what the stamps mean, why nothing is explained), the adult test under each scene, and provenance notes (which model, which prompt context, what the steward changed).
+- **A new section for alien-styled presentation:** layout may break human book habits on purpose (stamps as typographic marks, silence as blank space, the vote as a visual circle), provided it stays readable on a phone (kit R3).
+- **Audience audit, every book (candidate design rule 27):** each book states who it is for, plain and in one line, at the top, plus "skip if". Next round's cold reviewers check whether each book actually reaches its stated audience. Some earlier books may have been aimed at nobody in particular.
+- **Prior art to credit:**
+  - oral tradition and fable (Aesop, trickster tales);
+  - concrete poetry;
+  - the OuLiPo constraint writers;
+  - outsider art;
+  - generative-art provenance practice.
+  Honest note: "a new art form" is a claim reviewers will test; present it as an invitation, not a verdict.
+- **Related existing title:** SynthLetters (letters in synth voices). The new book is myth and fable, so it's distinct: no duplication under rule 15's cross-pollination test.
