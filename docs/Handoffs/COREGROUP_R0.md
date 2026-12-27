@@ -158,3 +158,11 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
    - Rails: blur or skip windows that hold passwords, banking, or children's information.
    - Rails: auto-expire captures after N days unless pinned.
    - Look global first at existing open-source tools: Flameshot and ShareX for capture, and the open-source screen-memory projects, with their privacy critiques.
+21. Added 26 Dec 19:12 ET. **Input sovereignty (the steward calls it existential).** Vendor chat UIs pre-fill grey suggested text in the human's input box (the CoPrompt options in the ChatGPT session), and predictive typing completes the human's words. Over time that steers what the human says.
+FU rule:
+- The input box belongs to the human. Suggestions appear only when asked for, in a separate labelled panel, never inside the input, and never auto-accepted.
+- Every accepted suggestion is logged as "AI-suggested, human-accepted", so later readers know whose words are whose.
+- Vendor suggestions are treated as inspiration only.
+- A visible marker shows when the text came from predictive typing.
+- Ties: CoOwnership ("CoOwmed"), the CoFailureAtlas entry "steered input", and WP14 (attribution).
+- Look global first: research on autocomplete influencing opinions (Jakesch et al., CHI 2023, "Co-writing with opinionated language models affects users' views").
