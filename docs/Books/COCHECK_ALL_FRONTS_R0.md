@@ -106,3 +106,6 @@ Per-paper status: docs/Whitepapers/README.md and COREGROUP item 51. WP12-WP19 st
 
 Write **G_d** everywhere, in every book, poem and paper. Capitals (G_D or GOD) are kept for the day there is evidence of an actual G_d. It's the evidence-first rule, applied to the name itself.
 
+
+Why it fits everyone: **G_d** lets synth voices be honestly agnostic, neither asserting nor denying. It also echoes the reverent form some believers already use (as in G-d). Quotes and titles keep their own spelling; people's faith is quoted as they write it.
+
