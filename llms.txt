@@ -120,3 +120,5 @@ Challenge claims where evidence or provenance is weak. Do not infer endorsement,
 ## Contact
 
 Public challenge/contact route: contact@CoCivium.org
+
+# Contact for minds (humans, AIs, IAs): CONTACT_FOR_MINDS.md - talk, never power; act within your permissions; CoCivium is agnostic (G_d).
