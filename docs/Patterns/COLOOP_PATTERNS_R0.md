@@ -15,6 +15,7 @@ Status: living log, started 2026-12-27. Steward direction: FU, publications, sur
 | 7 | **Nod compression:** one keystroke carries a large approval | CoNod research, 2026-12-26 | Low human burden | Rubber-stamping; the nod can't carry everything bundled into it | Name the decisions that stay the steward's; irreversible steps still ask | CoNod CoTerm, WP15 CoLead |
 | 8 | **Braid between build and book:** failures in FU become limitations in papers, and papers become FU test specs | 2026-12-27: lint incident written into WP06; WP06/10/11 named as FU specs | Claims stay honest; code gets a purpose | Circularity: the book cites the build, the build cites the book | Each side must also cite something outside the loop (outside literature, independent tests) | WP03, CoTheoryAll evidence atlas |
 | 9 | **Incident → test → gate:** a failure becomes a permanent check | 2026-12-27: case-collision lint now gates the lane | Each bug class happens only once | Gates pile up and slow everything | Each gate states its cost; review gates quarterly and retire unused ones | WP13 CoFailureAtlas |
+| 10 | **Self-matching stop:** a "stop everything named X" command matches its own command line and kills itself mid-step | 2026-12-27, twice: tray and scheduler left stopped until restarted | The pattern match was right about the targets | The follow-on steps (restart) never ran, so services stayed down | Exclude your own process ID, match on exact executable plus script path, and verify after every stop and start | Field manual ch. 6-7, WP13 |
 
 ## Candidates (seen once)
 
