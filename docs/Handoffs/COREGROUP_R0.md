@@ -554,3 +554,8 @@ Steward direction: sites become opt-in federation demonstration nodes: fork-from
 
 41 domains (surface registry 2026-12-14) as tiered forkable Civ2+ commerce exemplars; InSeed.com the honest commercial outlier (talks/seminars cover costs); Godspawn kept off the cross-link ring. Probe: 24 answer over HTTPS, 17 do not (registrar forwards without TLS or timeouts). Design: docs/Business/SITE_CONSTELLATION_R0.md.
 
+
+## 50. Context budget: send manifests, not payloads (2026-12-27)
+
+Observed: steward shared an 86 MB, 180-file archive (about 100 superseded editions) with a frontier model; the whole corpus is about 700k tokens, beyond any single context window. Pattern: (1) latest-only packs, plain text, with an INDEX of words and tokens; (2) one book or chapter per session; (3) links or hashes to the rest, fetched on demand; (4) receivers state their budget up front and refuse silent truncation. First instance: CoReviewPack_latest_20261227.zip (1.1 MB). Candidate white paper: 'Context is the new bandwidth'.
+
