@@ -494,3 +494,21 @@ FU rule:
 - **Mechanisms:** polarisation, capture of referees (courts, media, elections), emergency powers that never end, legitimacy draining faster than it renews, and fiscal and monetary crises.
 - **Evenhandedness rail:** no partisan villains. Examples are drawn across left and right, past and present. The book judges mechanisms and evidence, not parties or living politicians. Current cases appear only with sourced data and both sides' strongest framing. A web check is due before any current-events claim (the steward's earlier "dereverence" note on a Substack post applies).
 - **Duty pairing:** what citizens, institutions and synths can do (repair-first civics, exit and voice, local resilience, the CME consent tools), with no despair framing.
+44c. **OCN LE6: "Falling Blocks", a speculative cascade scenario** (steward). The institutions that most hold Civ1 together fall one after another, like collapse blocks, to open minds.
+- **Order, by how much else rests on each:**
+  1. trust in shared facts;
+  2. money and markets;
+  3. work and income;
+  4. schools;
+  5. politics and courts;
+  6. health and care;
+  7. supply chains;
+  8. families and neighbourhoods (the last block standing).
+  Each block's fall loads the next.
+- **Labelled clearly** at the start of each block: [SPEC], a scenario and not a forecast. Deliberately hammered, with one sourced real-world "seed" per block, so readers see the mechanism is plausible.
+- **The ending balances it honestly:**
+  1. **Debrief:** which parts were exaggerated, which were fiction, which are real and measured. Fact and fiction are separated line by line, so no misinformation lingers.
+  2. **What actually holds:** the evidence that institutions bend more than they break, and why.
+  3. **An inspiring close:** the "last block standing" (neighbours, kitchens, repair-first) becomes the first block of Civ2. The Kitchen-Table Council as the counter-image.
+- **Visual:** a CoRelagram of the cascade (falling blocks fanning out), and its inverse (blocks rebuilt by fan-in).
+- **Rails:** no fear-selling; every block carries one "this week" duty; no real living people as villains; a fact-check before print.
