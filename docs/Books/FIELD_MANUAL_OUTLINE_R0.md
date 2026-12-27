@@ -1,6 +1,6 @@
 # Field manual R0 (outline): building with minds, for people who don't code
 
-Status: outline, steward idea 2026-12-27. Working titles (Rick picks): *The Steward's Field Manual*; *Building With Minds*; *No Code, Many Minds*.
+Status: outline, steward idea 2026-12-27. Working title: *The Steward's Field Manual*, subtitle *Building With Minds You Do Not Own, No Code Required* (picked by a reviewer model; Rick may change it).
 
 ## Why peel it off
 

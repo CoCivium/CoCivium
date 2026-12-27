@@ -569,3 +569,8 @@ Source: CoInbox CoBook_CrossLineage_FU_Critique_R0_20261227 (ChatGPT lineage). D
 
 Steward idea: peel the process craft out of the books into a practical manual for people who direct AIs but don't code. Gives the ideas books and white papers somewhere to send process detail (answers reviewer 'process fog' critiques). Outline: docs/Books/FIELD_MANUAL_OUTLINE_R0.md. Rick picks the title.
 
+
+## 53. FU as the relayer (2026-12-27)
+
+Steward: FU should do the relaying, never rick. Now: ChatGPT->X2 via CoInbox with auto-receipts (live); Claude->ChatGPT via CoInbox issue comments (live); local models via the scheduler (live). Gap: vendors with no inbound channel (Meta AI in WhatsApp). FU must not automate sending in a messaging app on rick's behalf. Instead it reduces the hop to one paste: the CoPrompt is pre-built on the clipboard (tray: Copy CoPrompt Meta AI), and FU publishes read-only raw links (review pack, chapters) that such vendors can fetch. Next: a 'relay queue' view in the FU tray listing what waits for a human paste, oldest first, with the paste ready.
+

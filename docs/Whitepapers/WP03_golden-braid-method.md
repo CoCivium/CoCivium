@@ -156,6 +156,21 @@ The method also faces its own echo test. G_dSide or the mythic thread appears in
 *Test:* 40 short arguments, half with a planted leg-smuggle, randomised across two groups of trained reviewers.
 *Falsifier:* the staff group's detection rate is not higher at the 5% level, or its false-alarm rate rises enough to cancel the gain (pre-registered threshold).
 
+### 7.1 Echo test R0: a runnable protocol (added 27 December 2026)
+
+Proposed by a reviewer model from another lineage and adopted here. Nothing has been run yet.
+
+- **Question.** When several models agree, is it genuine convergence or a shared error that looks like agreement?
+- **Prompt set (30).** Ten factual prompts with a known trap; ten reasoning prompts with a tempting wrong answer; ten open-judgement prompts with no ground truth.
+- **Models.** At least three families. Blind runs with the same prompt and no shared context. Temperature, date and model version are recorded.
+- **Scoring.** A grader from a different family, or a human, scores correctness. The lower of two grades is kept. Agreement is scored separately from correctness.
+- **Four outcomes.** Agree and right = convergence. Agree and wrong = echo. Disagree with one right = diversity value. Disagree and all wrong = frontier.
+- **Controls.** Paraphrase half the prompts; swap the order; include five prompts the models probably saw in training, flagged as contamination checks; inject known duplicated sources to measure false-positive and false-negative rates.
+- **Pass line.** Publish the echo rate, not just accuracy. If agree-and-wrong exceeds 20% on the trap set, the braid may not claim independent confirmation for that model set.
+- **Receipt.** Prompts, raw outputs, hashes and the grader rubric are published, and failures are kept.
+
+This test feeds WP10 (H2, independence over number) and the field manual chapter "Two families, lower grade wins".
+
 ## 8. Prior work
 
 **Hofstadter.** Section 1 credits the name, the image and the habit of braiding unlike strands. GEB's subject is self-reference and the origin of the self. This method's subject is the handling of many theories at once. The debt is in the image and the conviction, not the content.
