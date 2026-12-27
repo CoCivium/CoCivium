@@ -151,3 +151,10 @@ Status: 2026-12-25. The steward asked us to regroup and return to what was dropp
   - The automation-complacency literature: the risk of "agree all".
 - **Inversions.** A human who agrees to everything stops being a check. Agents should therefore keep surfacing the decisions that are the human's, and keep inviting dissent.
 - **CoFailureAtlas entry.** Rubber-stamp leadership, by humans or by synths.
+20. Added 26 Dec 19:10 ET. **Vendor memory limits and CoEyes.**
+(a) ChatGPT has warned that the steward's saved memory is full. Lesson for FU: never let continuity depend on a vendor's memory store. FU keeps person-owned memory in plain files with no cap. Vendor memories become optional caches, rebuilt from files when needed. The relay files are already self-contained for this reason.
+(b) **CoEyes+ on tap.** FU should offer a local, consented screen capture: one hotkey or command saves a screenshot, with a timestamp and a short note, into Downloads\CoPatches\inbox. Any model (Claude, ChatGPT, a local vision model) can then read it, with nothing left in vendor memory.
+   - Rails: capture only on the steward's command, never in the background.
+   - Rails: blur or skip windows that hold passwords, banking, or children's information.
+   - Rails: auto-expire captures after N days unless pinned.
+   - Look global first at existing open-source tools: Flameshot and ShareX for capture, and the open-source screen-memory projects, with their privacy critiques.
