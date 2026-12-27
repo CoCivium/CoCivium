@@ -15,3 +15,8 @@ rick's idea [said]: sci-fi philosophies as interludes, mostly in the fact-based 
 | Isaac Asimov | Laws of Robotics | Why fixed rules fail at the edges | CoCourt-001; contact door |
 
 Check every date and title against a source before an interlude ships.
+
+## R0.1 (rick, 27 Dec 16:57): beyond sci-fi, and why it matters
+- **Why:** CoMuses are a hook for older readers, the ones least able to adapt: a familiar voice from their past holds them while the new ideas land. Write interludes so someone who read these books at 20 feels welcomed, not lectured.
+- **Not only sci-fi.** Candidate muse families (verify each before use): philosophers and scientists (Montaigne, Darwin, Teilhard, Korzybski, Hofstadter's *Gödel, Escher, Bach*, an obvious prior for Golden Braid); poets and songwriters (discuss, never reproduce lyrics); faith teachers across traditions (for the G_d strand); inventors and builders; everyday elders (with consent, never private messages).
+- Rename candidate: CoMuses (this file stays the sci-fi slice; add sibling files per family).
