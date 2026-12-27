@@ -294,3 +294,10 @@ FU rule:
 - **Honesty:** the consent-circle vote maps to real practice (sociocracy's consent decisions, Quaker discernment, Indigenous talking circles). Credit those, and don't appropriate them.
 
 29. **CoFailureAtlas counter-case (a good sign).** Asked for queue status, CoChat's local model this time said "Failed to search knowledge files… no accessible knowledge bases" instead of inventing a status. Honest failure counts as a pass. Next step: give it real read-only access to COREGROUP_R0.md through RAG.
+30. Added 26 Dec 20:05 ET. **The steward commits to always review, after the fact.** Content work proceeds on that basis; his review is assumed to follow. Unchanged: only Rick sends email, makes D2D rights clicks, deletes, or rewrites history; and CoPip's kids' safety rules are checked before release, not after.
+- **MythOps+ IGC scenes saved:** docs/CoSeeds/MYTHOPS_IGC_SCENES_20261226.md, 18 scenes, credited to Meta AI.
+- **Claude's binding decision:**
+  - (a) A new short **kids' picture book, "The Kitchen-Table Council"**, one scene per page, a small adult note at the bottom, built on the CoPip kit. Plates drawn by code; image manifests for ChatGPT. A candidate 11th title for the deep round. Credit: the CoCivium line plus Meta AI and all. Not A. Zoic, so that CoPip's pen-name separation stays clean.
+  - (b) AliensAwake gets the "Earth Applies" scene as an interlude.
+  - (c) WP16 uses the Soup Monster and the Step Ladder as plain twins.
+  - (d) The CoPip "Fork It" family gains a "Run a kitchen-table council" game.
