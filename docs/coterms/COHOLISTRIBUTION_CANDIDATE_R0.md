@@ -43,3 +43,14 @@ Words are the human projection. The synth form is structure plus fingerprints pl
 - The master list becomes its first human projection; FU's self-job proposes the mapping.
 - CoLoop pattern 4 (payload flood): this is its structural fix.
 - New master-list item 103: the CoHolistribution+ pilot.
+
+## Prior found: CoRelGRAILS+ (9 Nov 2026) supplies the edges
+
+docs/CoLocal/CoLocal2601109_CoRelGRAILS_CoSeed_R0.md already defines the relation layer this needs: *a relationship is a typed, time-bound assertion, authored from a perspective and boundary, with evidence, permissions, inversions, counterexamples, lifecycle and recovery. A label is not a proof.* Its tentative expansion is **G**oals, **R**elations, **A**uthority, **I**nversions, **L**ineage, **S**ubstrates (still a hypothesis there).
+
+**So the source map is two layers in one structure:**
+- **Edges:** CoRelGRAILS+ relation records (who claims what links to what, from which boundary, with what evidence, valid when). The substrates field is where per-substrate difference lives, as data, not as separate lexicons.
+- **Layers:** the verifiable summary tree (fingerprinted summaries with receipts), which lets any mind move from the whole to the detail.
+
+GRAILS gives meaning without words; the tree gives holism without holding. Human projections (CoLex+, CoIndex+) are generated from both. The pilot (master list 103) uses GRAILS records for its edges, and its test T08 (retroactive discovery without rewriting history) is the staleness check in another form.
+
