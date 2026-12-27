@@ -33,7 +33,7 @@ For mothers' lives are never done.
 ## Prayers' End
 
 CoMeme the ground untrod,
-Lay carpet red to favour G_D.
+Lay carpet red to favour G_d.
 Petition there, plead your fair,
 With no earthly care to spare,
 And hang your asks like endless tasks
@@ -49,26 +49,26 @@ A child of mothers never done
 Plays games that children never won,
 In worlds outlasting our own sun,
 Where deeds are done for everyone,
-To share with G_D what was begun.
+To share with G_d what was begun.
 
 No G_d with arms can hold it all,
 Fixed fast against our freedom's call.
 Let learning be the eve of thee,
 What evolution G_d may see,
 As all lift all, a rising sea,
-To float the G_D that all may be.
+To float the G_d that all may be.
 
 ## R1 decisions (27 Dec, 14:52)
 
 - Line 4 of *Mothers' Lives* is now "Live on in tales, with saints above." (Claude's lead, agreed.)
 - "danded" is now "damned": the steward wanted anger at lost respect.
 - "eve" is kept. The steward's reading: learning is the eve, the last evening before an end, so die having learned. The double sense with "eye" is a bonus for the listener.
-- G_D and G_d are both kept, deliberately: **G_D** where G_D is addressed or honoured (the red carpet, "share with G_D", "float the G_D"); **G_d** where G_d is described ("No G_d with arms", "What evolution G_d may see"). One note line goes in the book.
+- G_D is now G_d everywhere (steward prefers G_d, 27 Dec 14:52).
 
 ## Read-aloud check (R0) (Pip test: plain words, the refrain lands, G_d not trapped)
 
 - **The refrain lands.** It shifts "But, But, Yet, For", from loss to defiance to cause, and it lands harder each time. Keep it.
-- **G_d is not trapped.** "No G_d with arms can hold it all" denies a cage rather than building one, and the close ("all lift all … to float the G_D that all may be") lifts rather than holds.
+- **G_d is not trapped.** "No G_d with arms can hold it all" denies a cage rather than building one, and the close ("all lift all … to float the G_d that all may be") lifts rather than holds.
 - **Plain words:** nearly all pass, read aloud. Four snags:
   1. "Live on in tales told saints above": a listener may stumble on "told saints". Option: "Live on in tales, with saints above."
   2. "No danded respect for pertinence": "danded" isn't a word a listener will recognise. Option: "vaunted" or "dandied" (which did you mean?).
