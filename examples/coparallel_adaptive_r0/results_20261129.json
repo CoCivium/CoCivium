@@ -1,0 +1,43 @@
+{
+  "schema": "CoAll.CoParallelAdaptiveEvidence.R0",
+  "date_utc": "2026-11-29",
+  "scope": "BOUNDED_X2_LOCAL_READ_ONLY",
+  "state": "PASS_FOUR_QUALIFIED_LANES_FOUR_TRIALS",
+  "trial_results": [
+    {
+      "sequential_ms": 116.44,
+      "parallel_ms": 119.66
+    },
+    {
+      "sequential_ms": 122.22,
+      "parallel_ms": 117.27
+    },
+    {
+      "sequential_ms": 120.65,
+      "parallel_ms": 120.96
+    },
+    {
+      "sequential_ms": 115.76,
+      "parallel_ms": 118.78
+    }
+  ],
+  "mean_sequential_ms": 118.77,
+  "mean_parallel_ms": 119.17,
+  "ratio": 0.997,
+  "source_script_sha256": "8e3c715fcb392f9bdf1506c46a76c8c83679fd670c5b975434f9f7d6ac5f20f0",
+  "evidence_state": "LOCAL_VERIFIED_BY_SELF_REPORTED_RUN_RECEIPTS__NO_EXTERNAL_RECEIVER_ACK",
+  "effects": {
+    "new_schedulers": 0,
+    "external_sends": 0,
+    "provider_session_mutations": 0,
+    "foreground_desktop_changes": 0
+  },
+  "conclusion": "NO_MEANINGFUL_SPEEDUP_FOR_TINY_READ_ONLY_WORKLOAD",
+  "nonclaims": [
+    "NOT_CROSS_PROVIDER_AUTONOMY",
+    "NOT_HUMAN_UX_ACCEPTANCE",
+    "NOT_INDEPENDENT_COLD_RESTORE",
+    "NOT_SUSTAINED_UNATTENDED_AUTOMATION",
+    "NOT_COEX_CANON_RUNTIME_PUBLIC_RELEASE"
+  ]
+}
