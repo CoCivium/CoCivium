@@ -1,3 +1,5 @@
+> **Update 27 Dec 2026:** the steward cleared ALL posts for at least citing (see COREGROUP item 45). DO-NOT-CITE labels below are historical; use dated summaries where the view has moved on.
+
 # Living Sources: RickPublic ("An Unbalanced World"), R0
 
 Harvest of rick Ballard's public Substack, rickpublic.substack.com, as living-source summaries for the CoCivium ebooks (design rule 23: every source gets a summary plus a link that stays alive). 79 posts, from 2025-02-12 to 2026-12-18, newest first. Source: local text and HTML snapshot, Dec 2026.
@@ -1208,3 +1210,4 @@ Shares a ChatGPT-suggested truthfulness rating that scores Source, Factuality, C
 Informs: CTA, OCN, RTT
 
 Aged: Holds up as an early precursor of RepTags and CrownMeter. Credit its AI origin.
+
