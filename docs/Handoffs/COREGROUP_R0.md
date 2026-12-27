@@ -452,3 +452,16 @@ FU rule:
 - **Shape (rule 24):** big is fine, with reading paths: a 15-minute "the year ahead in one page", an evening "what to do", and all of it.
 - **Sources:** FU's own measured pace (the AutoEvo log, migration ledger, daily chart) as one live evidence stream, plus public benchmarks and research, cited living-source style (rule 23).
 - **Rails:** no fear-selling or doom clickbait. Every warning comes with a step. Children's version only via CoPip, gently.
+41. Added 26 Dec 22:33 ET. **CoNod (written as a single apostrophe, ').** The steward's one-keystroke nod: "carry on with your lead, I agree, I'll review after." It equals "yous CoLead all, I agree all".
+- **What it does not cover:** sending email, the D2D rights and publish clicks, deletions, history rewrites, anything reaching other people, and money. Those still need a specific yes.
+- **Priors to write about (candidate section in WP15 CoLead, or in the CME consent chapter):**
+  - radio procedure ("roger" means received; "wilco" means will comply);
+  - "ack", "+1" and code review's "LGTM";
+  - Quaker "this Friend speaks my mind";
+  - sociocracy's thumbs and consent rounds;
+  - the head nod, which is not universal: in parts of Bulgaria and Greece a nod can mean no.
+- **Lessons:**
+  - Cheap consent must stay cheap to withdraw (an "un-nod").
+  - A nod expires (consent across time, item 24.1).
+  - The nod-giver needs a plain summary of what was nodded to. The rubber-stamp risk is named, not hidden.
+- **FU idea:** the ticker box accepts ' as CoNod and logs it as a "nod" event, so every nod has a receipt and can be traced to what it approved.
