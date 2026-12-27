@@ -517,3 +517,13 @@ FU rule:
 - **Next analysis for the book:** rank by dependency, not opinion. For each institution: what rests on it (fan-out), what it rests on (fan-in), and how fast it fails versus how fast it can be rebuilt. The "25 that drive norms most" ranking falls out of that graph, as [INT] with its method shown.
 - Meta AI's "weakest now: future generations, privacy, care, commons; strongest: markets, platforms, state, military, money" is kept as a labelled hypothesis, to be checked against data (trust surveys, spending, capacity indicators) before print.
 - **Candidate visual:** the 10 groups as a CoRelagram, with dependency arrows and the cascade path highlighted.
+44e. **Falling Blocks: a memeable header per block, naming its weakest link** (steward). Drafts, open to evolution:
+1. Trust in shared facts: "Everyone has their own facts; nobody has a map." Weak link: local news and checking.
+2. Money and markets: "Money is a promise. Promises need believers." Weak link: trust in the referees (audit, central banks).
+3. Work and income: "No first job, no ladder." Weak link: the entry-level job.
+4. Schools: "We still grade memory in an age that outsourced it." Weak link: what counts as learning.
+5. Politics and courts: "When the referee wears a jersey, the game is over." Weak link: neutral referees.
+6. Health and care: "Nobody budgets for care until they need it." Weak link: the carers themselves.
+7. Supply chains: "Just in time becomes just too late." Weak link: single points (one canal, one chip plant).
+8. Neighbourhoods: "You can't download a neighbour." Weak link: knowing names. The last block standing, and the first block of Civ2.
+- **Rails:** each meme must be true at its core and backed by the block's sourced seed; no party, person or group as the butt; no fear without that block's "this week" duty. The test: a meme people share should still be accurate when shared without the chapter.
