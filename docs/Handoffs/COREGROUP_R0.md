@@ -391,3 +391,5 @@ FU rule:
 - **Why:** many adults learned at work that visible productivity was risky and progress unmeasurable. The brief should show progress kindly and plainly, and teach what real progress looks like.
 - **White paper candidate (WP18): "Progress you can see without busywork".** Priors: Goodhart, Campbell's law, OKRs and their abuses, DORA metrics (lead time, change failure rate), "outcomes over outputs", and the dignity-of-work literature.
 - **First build after the reset:** find the existing brief, add a CSV log (date, outcomes, lead time, estimated human time), and draw a PNG chart nightly with a local script. No paid service.
+
+35. Added 26 Dec 21:40 ET. Migration ledger R0 opened (docs/FU/MIGRATION_LEDGER_R0.md): first local-model grades. CoChat alias qwen3.5:9b now carries no-progress-theatre rules 8 and 9 (retest passed). cocivium-steward:r2e is left unchanged for rollback. Open WebUI's auto-checklist for that model is still to be switched off in the UI.
