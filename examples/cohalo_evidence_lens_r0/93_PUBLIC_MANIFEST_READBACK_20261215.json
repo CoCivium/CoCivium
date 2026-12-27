@@ -1,0 +1,106 @@
+{
+  "exact_matched": 17,
+  "executor_identity": "X2_PROCESS_FROM_PUBLIC_GIT_CLONE",
+  "held_count": 0,
+  "held_objects": [],
+  "independent_physical_receiver": false,
+  "nonclaims": [
+    "PUBLIC_SOURCE_HOSTING_NE_COEX",
+    "HASH_MATCH_NE_SEMANTIC_INGESTION",
+    "GITHUB_READBY_X2_NE_INDEPENDENT_RECEIVER",
+    "NO_MERGE_COEX_CANON_RUNTIME"
+  ],
+  "observed_utc": "2026-12-15T17:38:47.038687+00:00",
+  "public_checkout_head": "f1c3cd4c95a848bc31b6b498356ce87da3fb79cc",
+  "schema": "CoCivium.CoParallel.PublicReceiverObjectReadback.R0",
+  "source_count": 17,
+  "source_manifest_sha256": "feafbef7f86c7869200970ff436a57b80a12cea79a7aa0a129b3390a8046fb70",
+  "source_results": [
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/90_EXTERNAL_ANTECEDENTS_QA.json",
+      "sha256": "a84350866c7c0c0c7060297ae856e163c686c77c4d12ecc194c087a34b1cbd62",
+      "source_scope": "antecedents/90_EXTERNAL_ANTECEDENTS_QA.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/EXTERNAL_ANTECEDENTS_R0.json",
+      "sha256": "31ab8a0dccf358db6bb8c7018bb2e47daea1aac2062e6787d96d5bd8e75b920c",
+      "source_scope": "antecedents/EXTERNAL_ANTECEDENTS_R0.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/EXTERNAL_ANTECEDENTS_R0.md",
+      "sha256": "864f0adb224291820161091e80ba157cf8d1c1002a5806888563c5fc79f41cc7",
+      "source_scope": "antecedents/EXTERNAL_ANTECEDENTS_R0.md"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/check_external_crosswalk_r1.py",
+      "sha256": "dd47078e8d9e0745af9da728d9a42ad894fc2e655669b653c37d1bbc8d41decf",
+      "source_scope": "antecedents/check_external_crosswalk_r1.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/90_BUILD_SECURITY_QA.json",
+      "sha256": "90d3f0c3317adcaa23fb1efb29914f536eb1c1b3a0b27031b0e5e21f319da145",
+      "source_scope": "app_validation/90_BUILD_SECURITY_QA.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/91_PREFLIGHT_UNIT_RECEIPT.json",
+      "sha256": "fe545aa42f7fde89430c88e88bf45b6ce3d32d469c99e749c6c97b70903bbe49",
+      "source_scope": "app_validation/91_PREFLIGHT_UNIT_RECEIPT.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/BUILD_PREFLIGHT_REVIEW_20261214.md",
+      "sha256": "a4b8d1bcc6df4aa7444065079da5f471288e68b5150680a36306bfa34e483642",
+      "source_scope": "app_validation/BUILD_PREFLIGHT_REVIEW_20261214.md"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/build.py",
+      "sha256": "acff3b342b075fdc2ce3595dcbb1cc549a1a9528d2ff22c91deb9ffbcfc375cc",
+      "source_scope": "app_validation/build.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/test_build_security.py",
+      "sha256": "ef72953dafc457c91662ed40a14b2117659054a7cc145625cc058dcbe5bc1289",
+      "source_scope": "app_validation/test_build_security.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/test_ledger_preflight.py",
+      "sha256": "4bec96760d1388957d7f6feda9ce4432f0497faa71dd5ebd7658b4a8d350b43b",
+      "source_scope": "app_validation/test_ledger_preflight.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/validate_ledger.py",
+      "sha256": "1d682bd2dc1efd706fb2cb62077d05e8ac2da907fe08e4b2f10c1cfccac27b87",
+      "source_scope": "app_validation/validate_ledger.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/90_COMPARATOR_QA_R0.json",
+      "sha256": "9e817d5254a4373ba6c9afb738426a7755704e137e514bd9dd1a8867813868ea",
+      "source_scope": "onboarding/90_COMPARATOR_QA_R0.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/FIRST_USE_CHALLENGE_PROTOCOL_R0.md",
+      "sha256": "85b12e7ab4a5c2215fd5f6016066e8ad2fefb70a55e5341604908754f4c3a78e",
+      "source_scope": "onboarding/FIRST_USE_CHALLENGE_PROTOCOL_R0.md"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/FIRST_USE_TASKS_R0.json",
+      "sha256": "f94a761332333dbb3430f2e8263b6ec06e24f0450ecc20254759c7dd7cd50366",
+      "source_scope": "onboarding/FIRST_USE_TASKS_R0.json"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/baseline_plain_evidence_link_r0.html",
+      "sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+      "source_scope": "onboarding/baseline_plain_evidence_link_r0.html"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/make_baseline_portable.py",
+      "sha256": "4a7ba856012c4831d8bfeddf0d784107cd5ae5bda8d3cff209a9ca238542c7fd",
+      "source_scope": "onboarding/make_baseline_portable.py"
+    },
+    {
+      "public_rel": "examples/cohalo_evidence_lens_r0/test_comparator_r0.cjs",
+      "sha256": "bc4b8939df64e1952d2d178a49ccfc936e6375093da33f706bd831f62090e2e1",
+      "source_scope": "onboarding/test_comparator_r0.cjs"
+    }
+  ],
+  "state": "PASS_ALL_17_PUBLIC_MANIFEST_OBJECTS_EXACT"
+}

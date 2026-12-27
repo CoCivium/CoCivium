@@ -1,0 +1,24 @@
+{
+  "files_checked": 42,
+  "findings": [],
+  "limitations": [
+    "HEURISTIC_NOT_SECURITY_CERTIFICATION",
+    "NO_COMPLETE_SECRET_DETECTION",
+    "NOT_INDEPENDENT_PRIVACY_REVIEWER",
+    "NO_REVIEW_OF_UNTRACKED_FILES",
+    "NO_COEX_CANON_RUNTIME"
+  ],
+  "observed_utc": "2026-12-15T17:39:04.720021+00:00",
+  "pattern_types": [
+    "private_key_block",
+    "github_token",
+    "openai_secret",
+    "aws_key",
+    "home_user_path",
+    "local_config_credentials"
+  ],
+  "schema": "CoCivium.CoHalo.PublicSourceLeakHeuristicR0",
+  "scope": "PR_569_PUBLIC_CANDIDATE_FILES_IN_COLD_CLONE",
+  "status": "NO_PATTERN_MATCHES_FOUND",
+  "warning_count": 0
+}

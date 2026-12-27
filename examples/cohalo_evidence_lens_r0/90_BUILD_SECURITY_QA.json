@@ -1,0 +1,67 @@
+{
+  "checks": [
+    {
+      "builder_exit": 0,
+      "case": "exact_original_produces_same_bytes",
+      "error_prefix": null,
+      "html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+      "pass": true
+    },
+    {
+      "builder_exit": 1,
+      "case": "unsafe_javascript_link_refused",
+      "error_prefix": "validate_ledger.CoHaloLedgerHold: URL_NOT_PLAIN_HTTPS",
+      "html_sha256": null,
+      "pass": true
+    },
+    {
+      "builder_exit": 1,
+      "case": "false_issuer_signed_refused",
+      "error_prefix": "validate_ledger.CoHaloLedgerHold: FALSE_CERTIFICATION_OR_REPUTATION_METADATA",
+      "html_sha256": null,
+      "pass": true
+    },
+    {
+      "builder_exit": 1,
+      "case": "held_historical_priority_not_silently_promoted",
+      "error_prefix": "validate_ledger.CoHaloLedgerHold: SILENT_PRIORITY_PROMOTION:cotog",
+      "html_sha256": null,
+      "pass": true
+    },
+    {
+      "builder_exit": 1,
+      "case": "duplicate_top_level_JSON_key_refused",
+      "error_prefix": "validate_ledger.CoHaloLedgerHold: DUPLICATE_JSON_KEY:signed",
+      "html_sha256": null,
+      "pass": true
+    },
+    {
+      "builder_exit": 0,
+      "case": "script_termination_is_escaped_in_working_page",
+      "error_prefix": null,
+      "html_sha256": "b5cb2b3fa7f9381149e78f5a85efab6c1fc001a4de672fa2aaeee55b7abb7fe3",
+      "pass": true
+    },
+    {
+      "builder_exit": 1,
+      "case": "unsafe_url_userinfo_refused",
+      "error_prefix": "validate_ledger.CoHaloLedgerHold: URL_NOT_PLAIN_HTTPS",
+      "html_sha256": null,
+      "pass": true
+    }
+  ],
+  "count": 7,
+  "date": "2026-12-14",
+  "nonclaims": [
+    "NO_SAFETY_OF_ALL_URLS",
+    "NO_INDEPENDENT_HUMAN_SECURITY_AUDIT",
+    "NO_CERTIFICATION",
+    "NO_RUNTIME_PRODUCT_RELEASE",
+    "NO_COEX_CANON"
+  ],
+  "passed": 7,
+  "same_legitimate_html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "schema": "CoCivium.CoHalo.BuilderSecurityRegression.R0",
+  "scope": "X2_SYNTHETIC_BUILDER_PREFLIGHT__NOT_BROWSER_SANDBOX",
+  "state": "PASS_SEVEN_BUILDER_SECURITY_CONTROLS"
+}

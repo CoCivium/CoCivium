@@ -1,0 +1,276 @@
+{
+  "blocked_transitions": [
+    "AUTO_MERGE",
+    "PRODUCTION_RELEASE",
+    "UNIVERSAL_WATERMARK",
+    "REPUTATION_CERTIFICATION",
+    "CANON",
+    "RUNTIME",
+    "COEX"
+  ],
+  "claim_evidence_audit": [
+    {
+      "claim": "eight existing external work examples documented",
+      "evidence": "13/13 typed crosswalk checks",
+      "limitation": "not scholarly novelty or true priority",
+      "state": "LOCAL_BOUNDED_PROOF"
+    },
+    {
+      "claim": "safe builder refuses forged trust and source URL",
+      "evidence": "17/17 unit and 7/7 builder controls",
+      "limitation": "no complete security analysis or runtime signature",
+      "state": "LOCAL_BOUNDED_PROOF"
+    },
+    {
+      "claim": "plain text baseline matches existing panel mechanics",
+      "evidence": "43/43 offline Edge A/B checks, source-pinned",
+      "limitation": "no human preference, UX or accessibility acceptance",
+      "state": "LOCAL_BOUNDED_PROOF"
+    }
+  ],
+  "content_classes": {
+    "EXECUTED_PROOF_RECEIPT": 4,
+    "SOURCE_OR_STUDY_DOCUMENT": 6,
+    "TEST_OR_BUILDER_CODE": 7
+  },
+  "coverage": {
+    "bounded_selected_objects": 17,
+    "complete_work_history": false,
+    "public_review": "https://github.com/CoCivium/CoCivium/pull/569",
+    "real_human_participants": 0,
+    "tracks": [
+      "ANTECDENTS",
+      "BUILD_PREFLIGHT",
+      "FIRST_USE"
+    ]
+  },
+  "created_utc": "2026-12-14T21:21:25.864800+00:00",
+  "duplicates": [],
+  "eligible_next_transitions": [
+    "INDEPENDENT_HUMAN_FIRST_USE",
+    "EXTERNAL_ANTECEDENT_CHALLENGE",
+    "OWNER_REVIEW_BUILDER_AND_RIGHTS"
+  ],
+  "graph_validation": "NOT_RUN",
+  "hashes": {
+    "antecedents/90_EXTERNAL_ANTECEDENTS_QA.json": "a84350866c7c0c0c7060297ae856e163c686c77c4d12ecc194c087a34b1cbd62",
+    "antecedents/EXTERNAL_ANTECEDENTS_R0.json": "31ab8a0dccf358db6bb8c7018bb2e47daea1aac2062e6787d96d5bd8e75b920c",
+    "antecedents/EXTERNAL_ANTECEDENTS_R0.md": "864f0adb224291820161091e80ba157cf8d1c1002a5806888563c5fc79f41cc7",
+    "antecedents/check_external_crosswalk_r1.py": "dd47078e8d9e0745af9da728d9a42ad894fc2e655669b653c37d1bbc8d41decf",
+    "app_validation/90_BUILD_SECURITY_QA.json": "90d3f0c3317adcaa23fb1efb29914f536eb1c1b3a0b27031b0e5e21f319da145",
+    "app_validation/91_PREFLIGHT_UNIT_RECEIPT.json": "fe545aa42f7fde89430c88e88bf45b6ce3d32d469c99e749c6c97b70903bbe49",
+    "app_validation/BUILD_PREFLIGHT_REVIEW_20261214.md": "a4b8d1bcc6df4aa7444065079da5f471288e68b5150680a36306bfa34e483642",
+    "app_validation/build.py": "acff3b342b075fdc2ce3595dcbb1cc549a1a9528d2ff22c91deb9ffbcfc375cc",
+    "app_validation/test_build_security.py": "ef72953dafc457c91662ed40a14b2117659054a7cc145625cc058dcbe5bc1289",
+    "app_validation/test_ledger_preflight.py": "4bec96760d1388957d7f6feda9ce4432f0497faa71dd5ebd7658b4a8d350b43b",
+    "app_validation/validate_ledger.py": "1d682bd2dc1efd706fb2cb62077d05e8ac2da907fe08e4b2f10c1cfccac27b87",
+    "onboarding/90_COMPARATOR_QA_R0.json": "9e817d5254a4373ba6c9afb738426a7755704e137e514bd9dd1a8867813868ea",
+    "onboarding/FIRST_USE_CHALLENGE_PROTOCOL_R0.md": "85b12e7ab4a5c2215fd5f6016066e8ad2fefb70a55e5341604908754f4c3a78e",
+    "onboarding/FIRST_USE_TASKS_R0.json": "f94a761332333dbb3430f2e8263b6ec06e24f0450ecc20254759c7dd7cd50366",
+    "onboarding/baseline_plain_evidence_link_r0.html": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+    "onboarding/make_baseline_portable.py": "4a7ba856012c4831d8bfeddf0d784107cd5ae5bda8d3cff209a9ca238542c7fd",
+    "onboarding/test_comparator_r0.cjs": "bc4b8939df64e1952d2d178a49ccfc936e6375093da33f706bd831f62090e2e1"
+  },
+  "lifecycle_evidence": {
+    "CoEx": "UNPROVEN",
+    "GitHub": "PUBLIC_DRAFT_PR_569_WITH_REVIEW",
+    "X2": "VERIFIED_LOCAL",
+    "incumbent_owner_acceptance": "UNPROVEN",
+    "other_physical_receiver": "UNPROVEN"
+  },
+  "missing_relations": [
+    "INDEPENDENT_HUMAN_FIRST_USE",
+    "BRAND_OWNER_APPROVAL",
+    "APPROVED_THREE_HALO_MASTER",
+    "INDEPENDENT_PHYSICAL_RECEIVER",
+    "SCHOLARLY_PRIOR_ART_CHALLENGE"
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "NO_GLOBAL_FIRST_DISCOVERY",
+    "NO_APPROVED_LOGO",
+    "NO_ACTUAL_HUMAN_STUDY",
+    "NO_INDEPENDENT_RECEIVER",
+    "NO_PUBLIC_RELEASE_OR_ADOPTION"
+  ],
+  "objects": {
+    "antecedents/90_EXTERNAL_ANTECEDENTS_QA.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 1642,
+      "class": "EXECUTED_PROOF_RECEIPT",
+      "lane": "ANTECDENTS",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/90_EXTERNAL_ANTECEDENTS_QA.json",
+      "sha256": "a84350866c7c0c0c7060297ae856e163c686c77c4d12ecc194c087a34b1cbd62",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "antecedents/EXTERNAL_ANTECEDENTS_R0.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 6045,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "ANTECDENTS",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/EXTERNAL_ANTECEDENTS_R0.json",
+      "sha256": "31ab8a0dccf358db6bb8c7018bb2e47daea1aac2062e6787d96d5bd8e75b920c",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "antecedents/EXTERNAL_ANTECEDENTS_R0.md": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 5851,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "ANTECDENTS",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/EXTERNAL_ANTECEDENTS_R0.md",
+      "sha256": "864f0adb224291820161091e80ba157cf8d1c1002a5806888563c5fc79f41cc7",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "antecedents/check_external_crosswalk_r1.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 3089,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "ANTECDENTS",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/check_external_crosswalk_r1.py",
+      "sha256": "dd47078e8d9e0745af9da728d9a42ad894fc2e655669b653c37d1bbc8d41decf",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/90_BUILD_SECURITY_QA.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 2099,
+      "class": "EXECUTED_PROOF_RECEIPT",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/90_BUILD_SECURITY_QA.json",
+      "sha256": "90d3f0c3317adcaa23fb1efb29914f536eb1c1b3a0b27031b0e5e21f319da145",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/91_PREFLIGHT_UNIT_RECEIPT.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 1250,
+      "class": "EXECUTED_PROOF_RECEIPT",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/91_PREFLIGHT_UNIT_RECEIPT.json",
+      "sha256": "fe545aa42f7fde89430c88e88bf45b6ce3d32d469c99e749c6c97b70903bbe49",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/BUILD_PREFLIGHT_REVIEW_20261214.md": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 3102,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/BUILD_PREFLIGHT_REVIEW_20261214.md",
+      "sha256": "a4b8d1bcc6df4aa7444065079da5f471288e68b5150680a36306bfa34e483642",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/build.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 1255,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/build.py",
+      "sha256": "acff3b342b075fdc2ce3595dcbb1cc549a1a9528d2ff22c91deb9ffbcfc375cc",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/test_build_security.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 3415,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/test_build_security.py",
+      "sha256": "ef72953dafc457c91662ed40a14b2117659054a7cc145625cc058dcbe5bc1289",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/test_ledger_preflight.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 2696,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/test_ledger_preflight.py",
+      "sha256": "4bec96760d1388957d7f6feda9ce4432f0497faa71dd5ebd7658b4a8d350b43b",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "app_validation/validate_ledger.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 3898,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "BUILD_PREFLIGHT",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/validate_ledger.py",
+      "sha256": "1d682bd2dc1efd706fb2cb62077d05e8ac2da907fe08e4b2f10c1cfccac27b87",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/90_COMPARATOR_QA_R0.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 5130,
+      "class": "EXECUTED_PROOF_RECEIPT",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/90_COMPARATOR_QA_R0.json",
+      "sha256": "9e817d5254a4373ba6c9afb738426a7755704e137e514bd9dd1a8867813868ea",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/FIRST_USE_CHALLENGE_PROTOCOL_R0.md": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 3620,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/FIRST_USE_CHALLENGE_PROTOCOL_R0.md",
+      "sha256": "85b12e7ab4a5c2215fd5f6016066e8ad2fefb70a55e5341604908754f4c3a78e",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/FIRST_USE_TASKS_R0.json": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 1566,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/FIRST_USE_TASKS_R0.json",
+      "sha256": "f94a761332333dbb3430f2e8263b6ec06e24f0450ecc20254759c7dd7cd50366",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/baseline_plain_evidence_link_r0.html": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 22702,
+      "class": "SOURCE_OR_STUDY_DOCUMENT",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/baseline_plain_evidence_link_r0.html",
+      "sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/make_baseline_portable.py": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 2302,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/make_baseline_portable.py",
+      "sha256": "4a7ba856012c4831d8bfeddf0d784107cd5ae5bda8d3cff209a9ca238542c7fd",
+      "stage": "VERIFIED_LOCAL_X2"
+    },
+    "onboarding/test_comparator_r0.cjs": {
+      "authority": "NO_DEPLOY_OR_MERGE",
+      "bytes": 4786,
+      "class": "TEST_OR_BUILDER_CODE",
+      "lane": "FIRST_USE",
+      "public_link": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/test_comparator_r0.cjs",
+      "sha256": "bc4b8939df64e1952d2d178a49ccfc936e6375093da33f706bd831f62090e2e1",
+      "stage": "VERIFIED_LOCAL_X2"
+    }
+  },
+  "publication_control": {
+    "human_data_collected": false,
+    "merged": false,
+    "model": "MANY_READ_TEST_LANES_ONE_ELECTED_GITHUB_BRANCH_WRITER",
+    "shared_authority_escalation": false,
+    "source_user_work_rewritten": false
+  },
+  "schema": "CoCivium.CoRoot.ParallelEvidenceWave.R0",
+  "semantic_coverage": {
+    "raw_screenshots": "NOT_PART_OF_THIS_PACKET",
+    "security": "SEVEN_REAL_BUILDER_CONTROLS_AND_SEVENTEEN_SCHEMA_CONTROLS",
+    "source_antecedents": "EIGHT_PRIMARY_REFERENCES_REVIEWED_NONEXHAUSTIVE",
+    "ux": "TWO_ARMS_SIX_TASKS_ZERO_HUMAN_PARTICIPANTS"
+  },
+  "ux_summary": {
+    "CoHereNow": "Three bounded parallel tracks added to one CoHalo draft review.",
+    "Meaning": "Source history, builder safeguards and unbiased first-use comparison are inspectable.",
+    "NextSafeAction": "One independent human compares both UI arms; a reviewer disputes one antecedent.",
+    "UXState": "HUMAN_ACCEPTANCE_UNPROVEN"
+  }
+}

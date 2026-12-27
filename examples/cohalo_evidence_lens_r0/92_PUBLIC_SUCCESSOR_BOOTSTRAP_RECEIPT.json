@@ -1,0 +1,43 @@
+{
+  "clean_git_checkout_after_execution": true,
+  "date_utc": "2026-12-15T17:37:13.843186+00:00",
+  "execution_origin": "X2_NEW_PROCESS_NEW_SHALLOW_PUBLIC_GIT_CLONE",
+  "held_jobs": 0,
+  "independent_physical_machine": false,
+  "job_count": 11,
+  "job_names": [
+    "ab_mechanical_43",
+    "accessibility_sample_24",
+    "browser_ui_25",
+    "builder_7",
+    "contract_16",
+    "preflight_17",
+    "prior_art_contract_13",
+    "regenerated_AB_baseline",
+    "regenerated_html",
+    "source_bytes_5_edges_6",
+    "source_negative_7"
+  ],
+  "new_public_checkout_head": "f1c3cd4c95a848bc31b6b498356ce87da3fb79cc",
+  "next_safe_action": "Independent trusted operator on a different physical host repeats the published command and provides own receipt; human first-use study remains separate.",
+  "nonclaims": [
+    "NO_INDEPENDENT_MACHINE",
+    "NO_OFFHOST_RECEIVER_PICKUP",
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_GLOBAL_ORIGINALITY",
+    "NO_LOGO_MASTER_APPROVAL",
+    "NO_PUBLIC_RELEASE_COEX_CANON_RUNTIME"
+  ],
+  "parallel_workers": 4,
+  "passed_jobs": 11,
+  "previous_historical_replay_commit": "766493eccf3cfca3cd589623f871e1bb438fd5a1",
+  "previous_historical_replay_public_receipt": "https://github.com/CoCivium/CoCivium/blob/candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214/examples/cohalo_evidence_lens_r0/91_PUBLIC_FRESH_REPLAY_SUMMARY.json",
+  "private_full_raw_receipt_not_published": true,
+  "private_full_raw_receipt_sha256": "04025ef3f02f9d43e2cc30e48530e789a128049a19a5acde59b4b785a639a498",
+  "public_replay_runner_git_source_sha256": "a74a80f820775b31cb714d7e8759966345e1ee1021762327da0cf14d7460c5d5",
+  "purpose": "Verify that a successor can independently obtain the public branch and run the published tool without private source bundle or chat memory.",
+  "schema": "CoCivium.CoHalo.PublicSuccessorColdStartReceipt.R0",
+  "source_baseline_sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+  "source_html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "state": "PASS_PUBLIC_SUCCESSOR_BOOTSTRAP_X2_SINGLE_HOST"
+}

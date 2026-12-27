@@ -1,0 +1,122 @@
+{
+  "schema": "CoCivium.CoFreeze.PublicContinuationState.R0",
+  "created_utc": "2026-12-15",
+  "visibility": "PUBLIC_DRAFT_REVIEW",
+  "source_of_truth": "READ_PR_HEAD_AT_TIME_OF_USE",
+  "authoring_session": "SINGLE_ELECTED_WRITER__NO_BACKGROUND_WORK",
+  "rails": {
+    "brand": {
+      "pr": 569,
+      "repository": "CoCivium/CoCivium",
+      "branch": "candidate/cocivium-coroot-cohalo-evidence-lens-r0-20261214",
+      "head_observed_before_this_file": "1308b2ebdb9fcc811f12a74e53910c41dad9bdbb",
+      "review_url": "https://github.com/CoCivium/CoCivium/pull/569",
+      "release_status": "OPEN_DRAFT_UNMERGED_AT_OBSERVATION",
+      "source_html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+      "baseline_html_sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+      "replay_source": "examples/cohalo_evidence_lens_r0/verify_cold_replay_r0.py",
+      "receipts": [
+        "examples/cohalo_evidence_lens_r0/91_PUBLIC_FRESH_REPLAY_SUMMARY.json",
+        "examples/cohalo_evidence_lens_r0/92_PUBLIC_SUCCESSOR_BOOTSTRAP_RECEIPT.json",
+        "examples/cohalo_evidence_lens_r0/93_PUBLIC_MANIFEST_READBACK_20261215.json",
+        "examples/cohalo_evidence_lens_r0/94_PUBLIC_DISCLOSURE_HEURISTIC_20261215.json"
+      ],
+      "verified_state": "TWO_FRESH_PUBLIC_CLONES_ON_SAME_X2_HOST__11_JOBS_EACH_PASS",
+      "caveats": [
+        "NO_HUMAN_FIRST_USE",
+        "NO_APPROVED_ORIGINAL_LOGO",
+        "NO_INDEPENDENT_PHYSICAL_MACHINE",
+        "NO_MERGE_OR_PRODUCT_DEPLOYMENT"
+      ]
+    },
+    "fu": {
+      "pr": 552,
+      "repository": "CoCivium/CoCivium",
+      "branch": "test/fu-portable-offline-browser-crosscontext-r0-20261210",
+      "head_observed_before_this_file": "3624cc9f70b80fd52f0433c08d72d4d138dc19d4",
+      "review_url": "https://github.com/CoCivium/CoCivium/pull/552",
+      "release_status": "OPEN_DRAFT_UNMERGED_AT_OBSERVATION",
+      "note": "DTI conversational export is related prior art but not equivalent to a FU work envelope; product implementation unchanged here.",
+      "caveats": [
+        "READER_SOURCE_LINEAGE_OWNER_REVIEW",
+        "FIRST_USE_STABILITY",
+        "INDEPENDENT_RECEIVER",
+        "NO_RUNTIME"
+      ]
+    }
+  },
+  "artifacts": {
+    "public_human_handoff": "docs/Public/COFREEZE_RESCUE_20261215_R0.md",
+    "public_external_research": "docs/Public/COEXTERNAL_ANTECDENTS_AND_DTI_20261215_R0.md",
+    "public_prior_manifest": "examples/cohalo_evidence_lens_r0/S1_PARALLEL_WAVE_MANIFEST.json",
+    "public_replay_tool": "examples/cohalo_evidence_lens_r0/verify_cold_replay_r0.py",
+    "private_X2_recovery_root": "PRIVATE_X2_LOCAL_RECEIPT_ROOT__NOT_PUBLICLY_LOCATABLE",
+    "raw_X2_replay_receipts_public": false,
+    "private_receipt_boundary": "Exact local storage paths are intentionally not a public lookup or permission grant."
+  },
+  "last_bounded_wave": {
+    "source_tests": "16/16",
+    "authoring_preflight": "17/17",
+    "builder_security": "7/7",
+    "antecedent_contract": "13/13",
+    "source_integrity": "5/5 sources 6/6 edges",
+    "adversarial_source": "7/7",
+    "browser": "25/25",
+    "accessibility_sample": "24/24",
+    "A_B_mechanics": "43/43",
+    "exact_regenerations": "2/2",
+    "cold_replay_jobs": "11/11 twice on X2",
+    "earlier_manifest_readproof": "17/17 exact in public checkout",
+    "public_source_pattern_scan": "42 checked 0 matches on limited configured heuristic",
+    "real_human_study_participants": 0,
+    "independently_executing_offhost_receivers": 0
+  },
+  "next_elected_safe_deed": {
+    "action": "Uncoached, consented first-time human comparisons of schematic halo versus ordinary evidence link; preserve negative cases",
+    "dependency": "BRAND_REVIEW_CONSENT_AND_LOGO_MASTER_PROVENANCE",
+    "can_parallelize": [
+      "INDEPENDENT_HISTORICAL_ANTECEDENT_CHALLENGE",
+      "UNSIGNED_DTI_IMPORT_QUARANTINE_DESIGN",
+      "OFFHOST_READ_ONLY_REPLAY_BY_INDEPENDENT_OPERATOR"
+    ],
+    "automatic_action_authority": "NONE"
+  },
+  "lifecycle_evidence": {
+    "public_GitHub": "SOURCE_AND_DRAFT_REVIEW_CANDIDATE",
+    "X2": "SOURCE_BOUND_SYNTHETIC_EXECUTION",
+    "CoStead": "THIS_WAVE_EXACT_STORAGE_READBACK_BY_X2__NOT_HOST_EXECUTION",
+    "GitHub_comments": "POINTERS_ONLY",
+    "receiver": "UNPROVEN",
+    "integration": "UNPROVEN",
+    "CoEx": "UNPROVEN",
+    "Server": "THIS_WAVE_EXACT_STORAGE_READBACK_BY_X2__NOT_HOST_EXECUTION"
+  },
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "NO_BACKGROUND_WATCHER_INSTALLED",
+    "NO_GLOBAL_FIRST_THEORY_PRIORITY",
+    "NO_CERTIFICATION_OR_TRUST_SCORE",
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_PUBLIC_PRODUCT_RELEASE"
+  ],
+  "private_custody_snapshot": {
+    "storage_sites": [
+      "X2",
+      "CoStead",
+      "Server"
+    ],
+    "source_packet_objects": 13,
+    "fresh_X2_exact_object_readbacks": 39,
+    "fresh_X2_readproof_state": "PASS_39_EXACT_OBJECT_READBACKS_X2_ONLY",
+    "private_manifest_sha256": "c2780db8fbbe0fb8ff1e1f18c2dad24e483e661a208f5c86030f05067126eb2e",
+    "private_fresh_receipt_sha256": "b5aee35c67bf2dc6cc17eb725e23dc7a45a94e0f62fa689c8642c6108a8225aa",
+    "private_raw_source_not_in_public_git": true,
+    "independent_receiver_process_observed": false,
+    "proof_limit": "X2 process read-back of stored bytes, not another machine's ACK or product integration"
+  }
+}

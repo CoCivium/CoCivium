@@ -1,0 +1,83 @@
+{
+  "browser_scope": "OFFLINE_EDGE_X2_ONLY",
+  "fresh_public_checkout_commit": "766493eccf3cfca3cd589623f871e1bb438fd5a1",
+  "limitations": [
+    "ONE_X2_HOST_NOT_AN_INDEPENDENT_MACHINE",
+    "NO_HUMAN_FIRST_USE_OR_UX_ACCEPTANCE",
+    "NO_INDEPENDENT_RECEIVER_PICKUP",
+    "NO_APPROVED_ORIGINAL_LOGO_RIGHTS",
+    "NO_MERGE_COEX_CANON_RUNTIME_OR_PUBLIC_RELEASE"
+  ],
+  "mode": "FRESH_GIT_CHECKOUT__ISOLATED_TEMP_COPY",
+  "network_scope": "EXPLICIT_PUBLIC_GITHUB_DOCUMENT_READS_ONLY",
+  "next_safe_action": "Reproduce on another independently operated machine then human-test both UI arms.",
+  "observed_utc": "2026-12-15T17:35:53.163809+00:00",
+  "parallel_workers": 4,
+  "passed_jobs": 11,
+  "raw_private_receipt_not_published": true,
+  "raw_private_receipt_sha256": "746527514a6fe50df1ac123d1e4f189f26821b4c7885f50abba3e77a48add891",
+  "schema": "CoCivium.CoHalo.PublicColdReplaySummary.R0",
+  "source_baseline_sha256": "f3b1086e7ab847c63f0d318062502ef0cea1f7aa2e84d5facc2538829fc03670",
+  "source_clone_clean_after_replay": true,
+  "source_html_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "state": "PASS_BOUNDED_FRESH_CHECKOUT_REPLAY",
+  "test_jobs": [
+    {
+      "name": "ab_mechanical_43",
+      "seconds": 2.05,
+      "status": "PASS"
+    },
+    {
+      "name": "accessibility_sample_24",
+      "seconds": 1.84,
+      "status": "PASS"
+    },
+    {
+      "name": "browser_ui_25",
+      "seconds": 2.55,
+      "status": "PASS"
+    },
+    {
+      "name": "builder_7",
+      "seconds": 0.9,
+      "status": "PASS"
+    },
+    {
+      "name": "contract_16",
+      "seconds": 0.16,
+      "status": "PASS"
+    },
+    {
+      "name": "preflight_17",
+      "seconds": 0.15,
+      "status": "PASS"
+    },
+    {
+      "name": "prior_art_contract_13",
+      "seconds": 0.08,
+      "status": "PASS"
+    },
+    {
+      "name": "regenerated_AB_baseline",
+      "seconds": 0.07,
+      "status": "PASS"
+    },
+    {
+      "name": "regenerated_html",
+      "seconds": 0.09,
+      "status": "PASS"
+    },
+    {
+      "name": "source_bytes_5_edges_6",
+      "seconds": 0.59,
+      "status": "PASS"
+    },
+    {
+      "name": "source_negative_7",
+      "seconds": 0.6,
+      "status": "PASS"
+    }
+  ],
+  "tested_pr": "https://github.com/CoCivium/CoCivium/pull/569",
+  "total_jobs": 11
+}

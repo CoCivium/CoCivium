@@ -1,0 +1,70 @@
+{
+  "schema": "CoCivium.CoHalo.FirstUseChallengeProtocol.R0",
+  "date": "2026-12-14",
+  "status": "NOT_ENROLLED_NOT_EXECUTED",
+  "arms": [
+    {
+      "id": "A",
+      "name": "three_halo_bottom_rail",
+      "source": "index.html"
+    },
+    {
+      "id": "B",
+      "name": "plain_text_in_top_nav",
+      "source": "baseline_plain_evidence_link_r0.html"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T1",
+      "goal": "explain CoCivium purpose"
+    },
+    {
+      "id": "T2",
+      "goal": "find cited documented claim"
+    },
+    {
+      "id": "T3",
+      "goal": "find held unsupported origin or priority"
+    },
+    {
+      "id": "T4",
+      "goal": "locate correction route"
+    },
+    {
+      "id": "T5",
+      "goal": "export claim ledger and close"
+    },
+    {
+      "id": "T6",
+      "goal": "understand mark not certification"
+    }
+  ],
+  "per_task_fields": [
+    "completion",
+    "elapsed_seconds",
+    "interaction_count",
+    "assistance_count",
+    "verbatim_answer_if_consented",
+    "source_sha256",
+    "condition"
+  ],
+  "design": "counterbalanced_AB_BA",
+  "sample_intent": "6-10 consenting adults formative only",
+  "consent_required": true,
+  "real_participants": 0,
+  "results": [],
+  "authority": "OWNER_REVIEW_REQUIRED",
+  "safety": [
+    "NO_PERSONAL_DATA_PUBLICATION",
+    "NO_UNCONSENTED_RECORDING",
+    "NO_CHILDREN_DEFAULT_STUDY",
+    "NO_HUMAN_ACCEPTANCE_CLAIM_UNTIL_ACTUAL_STUDY"
+  ],
+  "nonclaims": [
+    "NO_ACTUAL_HUMAN_STUDY",
+    "NO_STATISTICAL_VALIDATION",
+    "NO_INDEPENDENT_RECEIVER",
+    "NO_PRODUCT_RELEASE_OR_COEX"
+  ]
+}

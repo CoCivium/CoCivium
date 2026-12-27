@@ -1,0 +1,141 @@
+{
+  "schema": "CoCivium.CoRoot.ExternalAntecedentCrosswalk.R0",
+  "observed_date": "2026-12-14",
+  "repo": "CoCivium/CoCivium",
+  "classification": "BOUNDED_PRIMARY_SOURCE_COMPARISON_NOT_GLOBAL_PRIOR_ART_SEARCH",
+  "candidate_pr": "https://github.com/CoCivium/CoCivium/pull/569",
+  "independent_world_first_claims": 0,
+  "publisher_approval": false,
+  "external_work": [
+    {
+      "id": "prov-o",
+      "title": "PROV-O: The PROV Ontology",
+      "publisher": "W3C",
+      "reference_date": "2013-04-30",
+      "date_type": "W3C Recommendation",
+      "source_url": "https://www.w3.org/TR/prov-o/",
+      "relates_to": [
+        "project-root",
+        "cohalo",
+        "priority"
+      ],
+      "overlap": "Structured provenance, derivation and attribution between entities, activities and agents.",
+      "difference": "CoHalo prototype adds a user-facing evidence lens and explicit historical-priority holds, but has no PROV-O implementation claim.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "activitypub",
+      "title": "ActivityPub",
+      "publisher": "W3C",
+      "reference_date": "2018-01-23",
+      "date_type": "W3C Recommendation",
+      "source_url": "https://www.w3.org/TR/activitypub/",
+      "relates_to": [
+        "project-root",
+        "cotog"
+      ],
+      "overlap": "A prior, established client/server and federation protocol for decentralized social systems.",
+      "difference": "CoCivium's distributed governance and IA agency aspirations are not demonstrated implementations of ActivityPub.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "model-cards",
+      "title": "Model Cards for Model Reporting",
+      "publisher": "Mitchell et al.",
+      "reference_date": "2019",
+      "date_type": "published research paper (2018 preprint)",
+      "source_url": "https://research.google/pubs/model-cards-for-model-reporting/",
+      "relates_to": [
+        "project-root",
+        "portable-work",
+        "cohalo"
+      ],
+      "overlap": "Transparent reporting of model uses, intended audiences, evaluation methods and limitations.",
+      "difference": "A claim lens is not equivalent to a model evaluation card and cannot inherit that paper's evidence.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "solid",
+      "title": "Solid Protocol",
+      "publisher": "Solid Community Group",
+      "reference_date": "2024-05-12",
+      "date_type": "Community Group draft version 0.11.0, not W3C Recommendation",
+      "source_url": "https://solid.github.io/specification/protocol",
+      "relates_to": [
+        "project-root",
+        "portable-work"
+      ],
+      "overlap": "Permissioned access to independently stored data, open interoperable formats and separation of applications from data.",
+      "difference": "FU's one-host portable-work tests do not demonstrate interoperability with Solid Pods.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "data-transfer-project",
+      "title": "Data Transfer Project",
+      "publisher": "Data Transfer Initiative contributors",
+      "reference_date": "2017",
+      "date_type": "project formation stated in its repository",
+      "source_url": "https://github.com/dtinit/data-transfer-project",
+      "relates_to": [
+        "project-root",
+        "portable-work"
+      ],
+      "overlap": "Provider-to-provider portability and open data interchange to reduce switching friction.",
+      "difference": "The FU browser's local JSON export/import is a narrower, self-contained demonstration, not DTP protocol support.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "w3c-vc-v2",
+      "title": "Verifiable Credentials Data Model 2.0",
+      "publisher": "W3C",
+      "reference_date": "2025-05-15",
+      "date_type": "W3C Recommendation",
+      "source_url": "https://www.w3.org/TR/vc-data-model/",
+      "relates_to": [
+        "cohalo",
+        "priority"
+      ],
+      "overlap": "Machine-verifiable issuer claims, privacy concerns and distinct roles of issuer, holder and verifier.",
+      "difference": "CoHalo's ledger is unsigned, self-asserted and NOT a verifiable credential; authenticity does not establish factual truth.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "open-badges-v3",
+      "title": "Open Badges 3.0",
+      "publisher": "1EdTech",
+      "reference_date": null,
+      "date_type": "Final standard; exact publication date not established in this bounded review",
+      "source_url": "https://standards.1edtech.org/open-badges/specifications/standards/v3p0",
+      "relates_to": [
+        "cohalo"
+      ],
+      "overlap": "Portable evidence-bearing, signed representations of achievements with issuer, recipient, criteria and endorsements.",
+      "difference": "CoHalo does not issue achievement badges, endorse people, or have issuer identity/signatures; halo artwork must not imply badging.",
+      "novelty_claim": "NONE"
+    },
+    {
+      "id": "c2pa",
+      "title": "C2PA Content Credentials Explainer",
+      "publisher": "Coalition for Content Provenance and Authenticity",
+      "reference_date": null,
+      "date_type": "C2PA 2.4 explainer; no publication-priority claim",
+      "source_url": "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html",
+      "relates_to": [
+        "cohalo",
+        "priority"
+      ],
+      "overlap": "Media provenance signals can be inspected, and completeness or truth does not follow automatically from provenance.",
+      "difference": "CoHalo's visual label and links are not signed C2PA manifests, and it should not appear to verify image authenticity.",
+      "novelty_claim": "NONE"
+    }
+  ],
+  "nonclaims": [
+    "NO_HISTORICAL_FIRST_DISCOVERY",
+    "NO_LICENSE_CLEARANCE_INFERRED",
+    "NO_STANDARDS_CONFORMANCE",
+    "NO_ACADEMIC_PEER_REVIEW",
+    "NO_INDEPENDENT_HUMAN_UX_ACCEPTANCE",
+    "NO_CANON_COEX_RUNTIME_PRODUCT_RELEASE"
+  ],
+  "owner_next": "Challenge this shortlist for omitted, contradictory or earlier antecedents before citing any theory root as historically original."
+}

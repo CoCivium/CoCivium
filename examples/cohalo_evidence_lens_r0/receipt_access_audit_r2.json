@@ -1,0 +1,319 @@
+{
+  "schema": "CoCivium.CoHalo.AccessibilityAndOcclusionAudit.R0",
+  "created_utc": "2026-12-14T18:14:29.530Z",
+  "source_sha256": "8682e0345d857fae0a7bbd538a87b95929b2ffb23e4a08554787cbb022d3264a",
+  "viewports": [
+    {
+      "name": "mobile320",
+      "width": 320,
+      "overlap_samples": [],
+      "total_overlap_samples": 0,
+      "controls": [
+        {
+          "role": "dialog",
+          "name": "Claims need roots and receipts."
+        },
+        {
+          "role": "button",
+          "name": "Open CoCivium evidence and claim limits"
+        },
+        {
+          "role": "button",
+          "name": "Close evidence"
+        },
+        {
+          "role": "button",
+          "name": "Export claims JSON"
+        },
+        {
+          "role": "button",
+          "name": "All"
+        },
+        {
+          "role": "button",
+          "name": "Documented"
+        },
+        {
+          "role": "button",
+          "name": "Tested"
+        },
+        {
+          "role": "button",
+          "name": "Hypotheses"
+        },
+        {
+          "role": "button",
+          "name": "Held"
+        }
+      ],
+      "total_scroll_px": 2081
+    },
+    {
+      "name": "mobile390",
+      "width": 390,
+      "overlap_samples": [],
+      "total_overlap_samples": 0,
+      "controls": [
+        {
+          "role": "dialog",
+          "name": "Claims need roots and receipts."
+        },
+        {
+          "role": "button",
+          "name": "Open CoCivium evidence and claim limits"
+        },
+        {
+          "role": "button",
+          "name": "Close evidence"
+        },
+        {
+          "role": "button",
+          "name": "Export claims JSON"
+        },
+        {
+          "role": "button",
+          "name": "All"
+        },
+        {
+          "role": "button",
+          "name": "Documented"
+        },
+        {
+          "role": "button",
+          "name": "Tested"
+        },
+        {
+          "role": "button",
+          "name": "Hypotheses"
+        },
+        {
+          "role": "button",
+          "name": "Held"
+        }
+      ],
+      "total_scroll_px": 1649
+    },
+    {
+      "name": "desktop1280",
+      "width": 1280,
+      "overlap_samples": [],
+      "total_overlap_samples": 0,
+      "controls": [
+        {
+          "role": "dialog",
+          "name": "Claims need roots and receipts."
+        },
+        {
+          "role": "button",
+          "name": "Open CoCivium evidence and claim limits"
+        },
+        {
+          "role": "button",
+          "name": "Close evidence"
+        },
+        {
+          "role": "button",
+          "name": "Export claims JSON"
+        },
+        {
+          "role": "button",
+          "name": "All"
+        },
+        {
+          "role": "button",
+          "name": "Documented"
+        },
+        {
+          "role": "button",
+          "name": "Tested"
+        },
+        {
+          "role": "button",
+          "name": "Hypotheses"
+        },
+        {
+          "role": "button",
+          "name": "Held"
+        }
+      ],
+      "total_scroll_px": 953
+    }
+  ],
+  "checks": [
+    {
+      "name": "mobile320_initial_evidence_hidden",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile320_brand_accessible_name",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile320_no_horizontal_overflow",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile320_no_obscured_text_or_controls",
+      "pass": true,
+      "details": {
+        "counterexamples": []
+      }
+    },
+    {
+      "name": "mobile320_keyboard_launch",
+      "pass": true,
+      "details": {
+        "open": true,
+        "focus": "halo-panel",
+        "expanded": "true"
+      }
+    },
+    {
+      "name": "mobile320_ax_dialog_is_named",
+      "pass": true,
+      "details": {
+        "role": "dialog",
+        "name": "Claims need roots and receipts."
+      }
+    },
+    {
+      "name": "mobile320_first_tab_to_close",
+      "pass": true,
+      "details": {
+        "focused": "close-panel"
+      }
+    },
+    {
+      "name": "mobile320_escape_returns_launcher",
+      "pass": true,
+      "details": {
+        "hidden": true,
+        "focus": "halo-launch"
+      }
+    },
+    {
+      "name": "mobile390_initial_evidence_hidden",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile390_brand_accessible_name",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile390_no_horizontal_overflow",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "mobile390_no_obscured_text_or_controls",
+      "pass": true,
+      "details": {
+        "counterexamples": []
+      }
+    },
+    {
+      "name": "mobile390_keyboard_launch",
+      "pass": true,
+      "details": {
+        "open": true,
+        "focus": "halo-panel",
+        "expanded": "true"
+      }
+    },
+    {
+      "name": "mobile390_ax_dialog_is_named",
+      "pass": true,
+      "details": {
+        "role": "dialog",
+        "name": "Claims need roots and receipts."
+      }
+    },
+    {
+      "name": "mobile390_first_tab_to_close",
+      "pass": true,
+      "details": {
+        "focused": "close-panel"
+      }
+    },
+    {
+      "name": "mobile390_escape_returns_launcher",
+      "pass": true,
+      "details": {
+        "hidden": true,
+        "focus": "halo-launch"
+      }
+    },
+    {
+      "name": "desktop1280_initial_evidence_hidden",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "desktop1280_brand_accessible_name",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "desktop1280_no_horizontal_overflow",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "desktop1280_no_obscured_text_or_controls",
+      "pass": true,
+      "details": {
+        "counterexamples": []
+      }
+    },
+    {
+      "name": "desktop1280_keyboard_launch",
+      "pass": true,
+      "details": {
+        "open": true,
+        "focus": "halo-panel",
+        "expanded": "true"
+      }
+    },
+    {
+      "name": "desktop1280_ax_dialog_is_named",
+      "pass": true,
+      "details": {
+        "role": "dialog",
+        "name": "Claims need roots and receipts."
+      }
+    },
+    {
+      "name": "desktop1280_first_tab_to_close",
+      "pass": true,
+      "details": {
+        "focused": "close-panel"
+      }
+    },
+    {
+      "name": "desktop1280_escape_returns_launcher",
+      "pass": true,
+      "details": {
+        "hidden": true,
+        "focus": "halo-launch"
+      }
+    }
+  ],
+  "defects": [],
+  "scope": "SYNTHETIC_X2_EDGE_BROWSER_NOT_HUMAN_TEST",
+  "nonclaims": [
+    "NO_HUMAN_UX_ACCEPTANCE",
+    "NO_ACTUAL_SCREEN_READER_TEST",
+    "NO_PRODUCTION_ROLLOUT",
+    "NO_APPROVED_ORIGINAL_LOGO",
+    "NO_COEX_CANON_RUNTIME"
+  ],
+  "pass_count": 24,
+  "fail_count": 0,
+  "state": "PASS_ACCESS_AUDIT_CASES",
+  "finished_utc": "2026-12-14T18:14:31.559Z"
+}

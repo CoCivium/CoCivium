@@ -1,0 +1,135 @@
+{
+  "claim_support": "SOURCE_PRESENT_AND_BOUNDED_LITERALS_VERIFIED_ONLY",
+  "date_first_discovery": "NOT_ESTABLISHED",
+  "human_prior_art_review": "NOT_PERFORMED",
+  "ledger_declared_project_refs": 6,
+  "ledger_sha256": "d2370c9b275c504c10008dcfffc08cb431e75bdd75a13f169c17fde90e629bf7",
+  "lineage_cardinality": "FIVE_UNIQUE_PROJECT_DOCS__SIX_REFERENCE_EDGES",
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "SOURCE_HASH_NE_HISTORICAL_PRIORITY",
+    "SOURCE_TERM_NE_SCIENTIFIC_VALIDATION",
+    "NO_INDEPENDENT_REVIEWER_OR_HUMAN_USER_TEST"
+  ],
+  "observed_sources": [
+    {
+      "bytes": 7742,
+      "git_blob_sha1": "c0604230cb052bb3d3b639e3c8dc5abd0235594f",
+      "literal_witness_terms_present": [
+        "cohalo",
+        "health/currentness/boundary",
+        "projection"
+      ],
+      "path": "docs/Architecture/COCOPY_COACKREWISE_DAILY_CONTINUITY_R0_20261026.md",
+      "semantic_claim_validation": "NOT_AUTOMATICALLY_ESTABLISHED",
+      "sha256": "b440909f7ac6824a6e689afb0b15e4aafc005eb26ca3fdbc660bf7fa366a8623"
+    },
+    {
+      "bytes": 4288,
+      "git_blob_sha1": "ca80842148aeb526955bd3e46b4857c0d7cf5d6a",
+      "literal_witness_terms_present": [
+        "g_dside",
+        "optimization/design metaphor",
+        "not a verified physical force"
+      ],
+      "path": "docs/Evolution/COFUTUREPULL_GDSIDE_R0.md",
+      "semantic_claim_validation": "NOT_AUTOMATICALLY_ESTABLISHED",
+      "sha256": "ad69f44e5b6f41559cc7f6af9fe76ab71092d815a4147000b5567b79274582b4"
+    },
+    {
+      "bytes": 5629,
+      "git_blob_sha1": "d01d1ff74820c86d0f1ec88f1e78f1d7d4eb58a1",
+      "literal_witness_terms_present": [
+        "cohalo",
+        "opt-in evidence",
+        "community reputation"
+      ],
+      "path": "docs/Outreach/AI_WARS_YOU_WERE_NEVER_SUPPOSED_TO_BE_THE_OPERATING_SYSTEM_R1.md",
+      "semantic_claim_validation": "NOT_AUTOMATICALLY_ESTABLISHED",
+      "sha256": "0994ef6b133025e559175b2f331008f8908ffb8192e60190e0c6c0905ad8f6d0"
+    },
+    {
+      "bytes": 6553,
+      "git_blob_sha1": "cade1132ac3b3048bdb6458123f37f35238ef129",
+      "literal_witness_terms_present": [
+        "portable state",
+        "consent",
+        "revocation",
+        "separate operator"
+      ],
+      "path": "docs/Public/IA_FU_RESEARCH_HANDOFF_20261210_R0.md",
+      "semantic_claim_validation": "NOT_AUTOMATICALLY_ESTABLISHED",
+      "sha256": "2f79f25b230ada8659678318603984aa5bc5b0e5b03e08f36bfb45130c787a07"
+    },
+    {
+      "bytes": 12148,
+      "git_blob_sha1": "7c0cbf034e4ab436e6cd697712f3640ccad186cb",
+      "literal_witness_terms_present": [
+        "needs count even without buyers",
+        "g_dside",
+        "no coercion"
+      ],
+      "path": "fu/ROOT_ASSUMPTIONS.md",
+      "semantic_claim_validation": "NOT_AUTOMATICALLY_ESTABLISHED",
+      "sha256": "25c26335a1fa7bd190d25acff8618286a3eac68ec48f600efd407639dd7a48af"
+    }
+  ],
+  "other_references": [
+    {
+      "claim_id": "portable-work",
+      "kind": "ASSISTANT_TEST_EVIDENCE",
+      "proof": "NOT_EVALUATED_AS_SOURCE_BLOB",
+      "url": "https://github.com/CoCivium/CoCivium/pull/552"
+    },
+    {
+      "claim_id": "priority",
+      "kind": "EXTERNAL_PRECEDENT",
+      "proof": "NOT_EVALUATED_AS_SOURCE_BLOB",
+      "url": "https://www.w3.org/TR/prov-o/"
+    }
+  ],
+  "pinned_commit": "195245a8767d6742664cad2bff95a2f80f612e08",
+  "pinned_repository": "CoCivium/CoCivium",
+  "schema": "CoCivium.CoHalo.ActualSourceLineageAudit.R0",
+  "source_bindings": [
+    {
+      "claim_id": "project-root",
+      "expected_git_blob": "cade1132ac3b3048bdb6458123f37f35238ef129",
+      "source_path": "docs/Public/IA_FU_RESEARCH_HANDOFF_20261210_R0.md"
+    },
+    {
+      "claim_id": "project-root",
+      "expected_git_blob": "7c0cbf034e4ab436e6cd697712f3640ccad186cb",
+      "source_path": "fu/ROOT_ASSUMPTIONS.md"
+    },
+    {
+      "claim_id": "cohalo",
+      "expected_git_blob": "d01d1ff74820c86d0f1ec88f1e78f1d7d4eb58a1",
+      "source_path": "docs/Outreach/AI_WARS_YOU_WERE_NEVER_SUPPOSED_TO_BE_THE_OPERATING_SYSTEM_R1.md"
+    },
+    {
+      "claim_id": "cohalo",
+      "expected_git_blob": "c0604230cb052bb3d3b639e3c8dc5abd0235594f",
+      "source_path": "docs/Architecture/COCOPY_COACKREWISE_DAILY_CONTINUITY_R0_20261026.md"
+    },
+    {
+      "claim_id": "gdside",
+      "expected_git_blob": "ca80842148aeb526955bd3e46b4857c0d7cf5d6a",
+      "source_path": "docs/Evolution/COFUTUREPULL_GDSIDE_R0.md"
+    },
+    {
+      "claim_id": "gdside",
+      "expected_git_blob": "7c0cbf034e4ab436e6cd697712f3640ccad186cb",
+      "source_path": "fu/ROOT_ASSUMPTIONS.md"
+    }
+  ],
+  "source_mode": "NETWORK_EXPLICIT",
+  "state": "PASS_BLOB_AND_WITNESS_SOURCE_BOUNDING",
+  "unique_source_bytes_verified": 5,
+  "verified_utc": "2026-12-14T21:03:02.732394+00:00"
+}
