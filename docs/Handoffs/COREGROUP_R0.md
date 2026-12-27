@@ -316,3 +316,14 @@ FU rule:
   - generative-art provenance practice.
   Honest note: "a new art form" is a claim reviewers will test; present it as an invitation, not a verdict.
 - **Related existing title:** SynthLetters (letters in synth voices). The new book is myth and fable, so it's distinct: no duplication under rule 15's cross-pollination test.
+31b. Added 26 Dec 20:10 ET. **Alien on the surface, resonant underneath.** The steward: kids must still resonate once they're used to the format.
+- **Familiar anchors on every page:** a grandma, a dog, cake, tea, a small door, a song. Something strange always sits next to something a kid already loves.
+- **Onboarding by order:** the most familiar scenes come first (Grandma's soup, the dog, the fire brigade); the strangest come later (the Silence Translator, the Mystery Room). A kid learns the format the way they learn a game.
+- **Kid-loved structures:** rule of three, call and response (a "Stamp!" moment readers can shout), repeated refrains, slapstick (the crown falls), and a clear feeling at the end of each page.
+- **A picture-word page up front:** five to eight words drawn as pictures (stamp, splash, pause, enough, door), so the strange words become friends.
+- **The resonance test, done means proven:**
+  1. a read-aloud test: can a grown-up read it aloud without stumbling;
+  2. a retell test: can a child retell the scene in their own words;
+  3. a feeling test: does the child laugh, worry or wonder in the right places.
+  Run only with a guardian present and consenting (CoStarChild+), and never collect children's data. Proxy reviewers first: children's librarians, teachers, parents. Emulated "kid reviewers" are weak evidence and labelled so.
+- **Cut rule:** a scene that fails the retell test is reworked or moved to the adult path. It is not kept for strangeness alone.
