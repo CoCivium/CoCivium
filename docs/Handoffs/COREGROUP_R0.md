@@ -624,3 +624,8 @@ Steward's choices applied to the two poems (saints line, 'damned', 'eve' kept, G
 
 For WP07's R1 (Thursday or later), use 'Prayers' End' and 'What Is Dying?' as a worked exhibit: one person openly building a faith-as-model, with the G_d spelling rule (agnostic for synths, reverent for believers), the dying seed's three strands and its falsifier. Guards: it's labelled the author's own view, it represents no tradition, one stanza at most with a fact note (verse-in-facts rule), and insider reviewers from several traditions read it before circulation (WP07's own R1 requirement).
 
+
+## 64. Evolving G_d, Vatican-native bridge (2026-12-27)
+
+Seed docs/CoSeeds/EVOLVING_GD_VATICAN_BRIDGE_R0.md: Teilhard, process theology, Gaudium et Spes 4, Nostra Aetate 2, Magnifica Humanitas, plus interfaith equivalents; a draft claim in native register; and honest notes (dialogue not melding, no decline appendix to the Vatican, separate letters, numbered messages as art only). Portsmouth draft now asks for theology experts too.
+
