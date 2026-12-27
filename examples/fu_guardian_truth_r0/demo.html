@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FU / Guardian evidence: a status is not a heartbeat</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, Segoe UI, sans-serif; color-scheme: light dark;
+      --bg:#f5f7fa; --surface:#fff; --ink:#1d2939; --muted:#52627b; --border:#d3dce7;
+      --teal:#086b64; --teal-soft:#e0f3f0; --amber:#885600; --amber-soft:#fff1d4; --blue:#394d9b; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#101820; --surface:#1a2531; --ink:#f2f5fa; --muted:#bccbdc; --border:#3a4c60;
+        --teal:#85e6d2; --teal-soft:#163b37; --amber:#ffcf79; --amber-soft:#473820; --blue:#aec1ff; }
+    }
+    * { box-sizing:border-box; }
+    body { background:var(--bg); color:var(--ink); margin:0; line-height:1.5; }
+    main { max-width:920px; margin:0 auto; padding:clamp(1rem,4vw,2.5rem); }
+    h1 { line-height:1.12; letter-spacing:-.025em; font-size:clamp(1.7rem,4vw,2.7rem); margin:.4rem 0 .65rem; }
+    h2 { font-size:1.15rem; margin:0 0 .55rem; }
+    p { margin:.6rem 0; }
+    .eyebrow { font-size:.8rem; font-weight:750; letter-spacing:.12em; color:var(--teal); text-transform:uppercase; }
+    .note { color:var(--muted); max-width:72ch; }
+    .panel { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:1.1rem 1.3rem; }
+    .controls { margin:1.65rem 0 1rem; display:grid; gap:1rem; }
+    .age-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:.3rem 1rem; }
+    output { font-size:1.4rem; font-weight:750; font-variant-numeric:tabular-nums; }
+    input[type=range] { width:100%; accent-color:var(--teal); cursor:pointer; min-height:2rem; }
+    .ticks { display:flex; justify-content:space-between; color:var(--muted); font-size:.8rem; }
+    .toggles { display:flex; flex-wrap:wrap; gap:.65rem 1.3rem; }
+    label { cursor:pointer; }
+    button { color:var(--ink); background:transparent; border:1px solid var(--border); padding:.5rem .85rem; border-radius:8px; font:inherit; cursor:pointer; }
+    button:hover { border-color:var(--teal); }
+    button:focus-visible, input:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+    .presets { display:flex; flex-wrap:wrap; gap:.5rem; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin:1rem 0; }
+    .panel p.status { font-weight:750; font-size:1.08rem; margin:.35rem 0 .5rem; }
+    .status.good { color:var(--teal); }
+    .status.hold { color:var(--amber); }
+    .frame { border-left:4px solid var(--border); padding-left:.85rem; min-height:7rem; }
+    .caption { font-size:.88rem; color:var(--muted); }
+    .facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; margin:1rem 0; }
+    .fact { padding:.8rem; background:var(--surface); border:1px solid var(--border); border-radius:10px; }
+    .fact strong { display:block; margin-top:.2rem; }
+    .small { font-size:.85rem; }
+    a { color:var(--teal); }
+    @media (max-width:640px) { .grid, .facts { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">FU / CoGuardian · offline research fixture</div>
+    <h1>A status is not a heartbeat.</h1>
+    <p class="note">A synthetic task checks every five minutes, but the strict evidence window expires after two. Move the sample age to see why a last successful check and continuous health must be reported separately.</p>
+  </header>
+  <section class="panel controls" aria-labelledby="inputs-title">
+    <h2 id="inputs-title">Change the fictional evidence</h2>
+    <div>
+      <div class="age-top"><label for="age">Time since last scoped check</label><output id="age-output" for="age">180 seconds</output></div>
+      <input id="age" type="range" min="-20" max="360" step="1" value="180" aria-describedby="age-hint">
+      <div class="ticks" aria-hidden="true"><span>-20 s</span><span>120 s</span><span>300 s</span><span>360 s</span></div>
+      <p class="caption" id="age-hint">Negative ages simulate clock skew. Beyond +15 seconds in the future is held.</p>
+    </div>
+    <div class="toggles">
+      <label><input id="passed" type="checkbox" checked> Last scoped check passed</label>
+      <label><input id="verified" type="checkbox" checked> Source identity verified (simulated)</label>
+    </div>
+    <div class="presets" role="group" aria-label="Example ages">
+      <button type="button" data-age="60">Fresh: 60 s</button>
+      <button type="button" data-age="180">Cadence only: 180 s</button>
+      <button type="button" data-age="340">Expired: 340 s</button>
+    </div>
+  </section>
+  <section class="grid" aria-label="Compare legacy and candidate wording">
+    <article class="panel" aria-labelledby="old-title">
+      <h2 id="old-title">Strict freshness only</h2>
+      <div class="frame">
+        <p id="old-state" class="status hold">Current check unverified</p>
+        <p id="old-explanation" class="note">No currently fresh sample is proven.</p>
+      </div>
+      <p class="caption">A strict indicator is necessary, but it does not explain the scheduled sampling gap.</p>
+    </article>
+    <article class="panel" aria-labelledby="new-title">
+      <h2 id="new-title">FU's separated evidence</h2>
+      <div class="frame" role="status" aria-live="polite" aria-atomic="true">
+        <p id="new-state" class="status hold">Strict status unverified; last scoped check passed</p>
+        <p id="new-explanation" class="note">Within the five-minute cadence. Continuous health not proven.</p>
+      </div>
+      <p class="caption">The advisory never repairs strict freshness or grants authority.</p>
+    </article>
+  </section>
+  <section class="facts" aria-label="Claims this fixture never makes">
+    <div class="fact"><span class="caption">Continuous health</span><strong id="continuous">NOT PROVEN</strong></div>
+    <div class="fact"><span class="caption">Independent receiver ACK</span><strong id="ack">NOT PROVEN</strong></div>
+    <div class="fact"><span class="caption">External-effect authority</span><strong id="authority">NONE</strong></div>
+  </section>
+  <footer class="small note">
+    <p><strong>Research sample only.</strong> No live Guardian, task identity, timestamps, cryptographic provenance, network access, browser storage or model use. The “verified” checkbox is an assertion for this fictional example, not authentication.</p>
+    <p>Reusable acceptance criterion: a useful status describes what was actually measured, what is stale, and what has not been proven. <a href="https://github.com/CoCivium/CoCivium/issues/541">FU research owner</a>. The local example remains fully functional offline; following that link is optional.</p>
+  </footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const age = document.getElementById('age');
+  const passed = document.getElementById('passed');
+  const verified = document.getElementById('verified');
+  const display = (id, value, good) => {
+    const el = document.getElementById(id);
+    el.textContent = value;
+    el.classList.toggle('good', Boolean(good));
+    el.classList.toggle('hold', !good);
+  };
+  function update() {
+    const seconds = Number(age.value);
+    const sourceOK = passed.checked && verified.checked;
+    const inside = seconds >= -15 && seconds <= 300;
+    const strict = sourceOK && inside && seconds <= 120;
+    const last = sourceOK && inside;
+    document.getElementById('age-output').textContent = `${seconds} seconds`;
+    display('old-state', strict ? 'Current scoped check verified' : 'Current check unverified', strict);
+    document.getElementById('old-explanation').textContent = strict
+      ? 'Strict source freshness is satisfied. This is one scoped sample, not continuous health.'
+      : 'The strict 120-second freshness rule is not satisfied.';
+    display('new-state', strict ? 'Fresh scoped check passed' :
+      last ? 'Strict status unverified; last scoped check passed' : 'Last scoped check not verified', last);
+    document.getElementById('new-explanation').textContent = strict
+      ? 'Source observation is within the strict two-minute window. Ongoing health not proven.'
+      : last ? `The last passed sample is ${seconds} seconds old, within the nominal five-minute cadence. Ongoing health not proven.`
+      : seconds < -15 ? 'Sample is too far in the future. Hold.'
+      : seconds > 300 ? 'Sample is outside the nominal cadence. Hold.'
+      : 'Source identity or sampled result not verified. Hold.';
+  }
+  [age, passed, verified].forEach(el => el.addEventListener('input', update));
+  document.querySelectorAll('button[data-age]').forEach(button => button.addEventListener('click', () => {
+    age.value = button.dataset.age;
+    update();
+    age.focus();
+  }));
+  update();
+})();
+</script>
+</body>
+</html>
