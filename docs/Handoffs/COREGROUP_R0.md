@@ -535,3 +535,8 @@ FU rule:
 
 46. Added 27 Dec 01:27 ET. Contributors registry R0 (docs/Books/CONTRIBUTORS_R0.md): one source for every book's credits appendix (CTA first), with direct and indirect contributors by category. The steward to confirm any other assistants used historically.
 
+
+## 47. Sites as forkable exemplar nodes (2026-12-27)
+
+Steward direction: sites become opt-in federation demonstration nodes: fork-from-page, one-week WYSIWYG playground that resets, payback options shown but disabled on our nodes, contributors free to swap paybacks/pay-forwards among themselves, no upstream tax on forks that earn. Design: docs/Business/FORKABLE_EXEMPLAR_NODES_R0.md. Gap found: CoSites repo has no licence (cannot be forked lawfully yet). Rick's decisions: licence, playground domain, InSeed payback stance.
+
