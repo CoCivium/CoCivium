@@ -83,3 +83,13 @@ To float the G_d that all may be.
 
 For the book: one footnote after the trilogy, labelled [EST]. The poems stay art; the note just shows the refrain has a root in biology too.
 
+
+## Dedication for the trilogy (steward, 27 Dec, 14:58)
+
+The steward's intent: a tribute to mothers, and to the sacrifices of fathers too. Proposed dedication, printed above the three poems:
+
+> *For mothers, whose lives are never done,*
+> *and for fathers, who went to lands their children never knew.*
+
+It borrows the trilogy's own opening lines, so the dedication and the first stanza answer each other.
+
