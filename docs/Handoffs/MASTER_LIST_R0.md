@@ -132,3 +132,13 @@ This list was built from today's work. The older backlogs below hold more, and t
 104. **The case for transparent frontier models:** FU can see inside open models but only the outputs of closed ones. Write a short, fair argument for transparency (internals, training data provenance, memory export) into WP11's limitations and Intelligent Aliens, with the vendors' strongest counter-arguments (safety, misuse, competition).
 105. **Make CoChat FU-enabled:** point CoChat (Open WebUI) at FU's kernel as a model connection (OpenAI-compatible, http://127.0.0.1:4200/v1), so chats get FU's memory and receipts. One admin setting. Test on a separate model entry first, because every chat then writes to FU's real memory.
 
+
+## Added 27 Dec evening (106–113)
+106. FU positioning R0 (docs/FU/FU_POSITIONING_R0.md): harness + CoGuard, honest benchmark, release ladder.
+107. Read guardian/harness priors before positioning work.
+108. Landscape scan of open-source guardian/agent harnesses.
+109. FU research-preview README with limits ("not yet" label).
+110. CoChat rule 10 override check (Open WebUI system prompt vs Modelfile).
+111. CoCorpus+ census built automatically (docs/Concepts/COCORPUS_MAP_R0.md).
+112. CoMuses families beyond sci-fi (docs/CoMuses/).
+113. Covers: integrate ChatGPT's CoBook_CoverArt_Brief and CoMedia_VisualCollective packages; Keeping Door first; CoSteward's Field Manual cover; TWQ author field on D2D (rick's click).
