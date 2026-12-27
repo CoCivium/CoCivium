@@ -532,3 +532,6 @@ FU rule:
 - **For posts earlier marked DO-NOT-CITE or CITE-WITH-UPDATE:** the summary states the essay's date and says plainly where the book's current view differs ("written in 2025; the book now argues…").
 - **The politically charged post** (Trump / "Trumpezeula"): cite with a neutral, dated summary of its argument, per the earlier "dereverence" note and the OCN evenhandedness rail. Name mechanisms, not villains.
 45b. **Exception (the steward, 00:55): the "Trumpezuela" essay is NOT cited**, "for many reasons". It stays out of all books, papers and sites. If a successor essay is written, it would cite mechanisms, not persons. All other essays remain cleared.
+
+46. Added 27 Dec 01:27 ET. Contributors registry R0 (docs/Books/CONTRIBUTORS_R0.md): one source for every book's credits appendix (CTA first), with direct and indirect contributors by category. The steward to confirm any other assistants used historically.
+
