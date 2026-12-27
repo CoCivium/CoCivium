@@ -54,3 +54,22 @@ docs/CoLocal/CoLocal2601109_CoRelGRAILS_CoSeed_R0.md already defines the relatio
 
 GRAILS gives meaning without words; the tree gives holism without holding. Human projections (CoLex+, CoIndex+) are generated from both. The pilot (master list 103) uses GRAILS records for its edges, and its test T08 (retroactive discovery without rewriting history) is the staleness check in another form.
 
+
+## Third layer (steward, 27 Dec, 15:36): vector snapshots, models' internals made external
+
+**Idea:** snapshot models' internal vector states so that each model becomes a node, relations between nodes can be reconstructed from them, and the whole can be drawn as a CoRelagram.
+
+**What is possible today [EST]:**
+- **Embeddings, easy:** any local model can turn a document, claim or answer into a vector. X2 already has an embedding model installed (qwen3-embedding:0.6b, through Ollama's embed API). Nearness between vectors suggests a relation.
+- **Hidden states, harder but possible:** for open-weight models run locally, the internal activations at each layer can be saved. Interpretability research uses sparse autoencoders to find readable features inside them (e.g. Anthropic's monosemanticity work, 2023-24).
+- **Not possible:** a closed frontier model's internals. We only see its outputs (and its embeddings, where offered).
+
+**How it joins the map:** vector nearness proposes candidate GRAILS edges, labelled *inferred-by-embedding, unverified*. A human or a second model confirms or rejects them, and confirmed edges join the tree. Each model's snapshot of the same question becomes a comparable node, so where models' internals agree or diverge is visible: the echo test (WP03) at the level of internals, not only answers.
+
+**Guards:**
+- **Geometry is not belief.** Closeness in vector space is a hint, never a proof (GRAILS: a label is not a proof).
+- **Embeddings can leak text.** Research has shown text can be partly reconstructed from embeddings (e.g. Morris et al., 2023). So embeddings of private memory are never published; public maps use public text only.
+- **Snapshots get receipts:** model, version, layer, input fingerprint, date.
+
+**Pilot extension (master list 103):** embed the docs with the local embedding model, propose the top candidate edges, and measure the share a second model confirms. Pass: at least 60% of the top 100 confirmed, with every rejection kept.
+
