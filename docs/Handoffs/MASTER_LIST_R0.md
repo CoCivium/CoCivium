@@ -113,3 +113,12 @@
 96. Rest: a scheduled pause for the steward (field manual chapter 9).
 
 *Priority today: items 1-4, then whatever is easiest among 5-15. Everything in B waits for Thursday; C runs without you; D needs nothing from you.*
+
+## H. Priors this list must reconcile with (steward: 'much priors rels')
+
+This list was built from today's work. The older backlogs below hold more, and the next step is to merge them in rather than start over.
+97. **71 open pull requests** in CoCivium/CoCivium, the oldest from 24 Nov 2026: FU kernel and receipt work, CoRecognition, CoMail/CoNav, CoState, CoOSS, an adaptive-parallelism benchmark, a human-AI challenge bench, and READMEs drafted by a local model. Triage: merge, supersede by today's work, or close with a note. (A weekly CoPR-Triage task exists on X2 but hasn't cleared them.)
+98. **FU work packets** (docs/FU/FU_WORK_PACKETS_R0.md, 50 rows): map each to done, superseded or open.
+99. **The COREGROUP queue (items 1-66),** the frontier evidence index (docs/Evolution/FRONTIER_EVIDENCE_INDEX_R0.json) and the Substack seed queue (docs/publishing/series/rickpublic_substack_seed_v1/queue.json): fold their open items into this list, keeping one numbering.
+100. **One list, not many:** after reconciling, this file becomes the single living master list, and the others point here (retire at the source, applied to backlogs). Good first job for FU's overnight run: a proposed mapping of each prior item to a master-list number, graded by a second model.
+
