@@ -1,4 +1,4 @@
-# Two poems by rick Ballard, 27 December 2026 (verbatim, as given)
+# Two poems by rick Ballard, 27 December 2026 (R1: steward's choices applied)
 
 *For The Wrong Question, next edition: a new pair, "Mothers' Lives" and "Prayers' End", credited to rick Ballard alone (no AI wrote these lines). Kept exactly as written. Suggested edits are listed separately below, for the steward to accept or ignore.*
 
@@ -7,7 +7,7 @@
 The men of war and wander go
 To lands their children never know.
 The uncles, brothers, kin they love
-Live on in tales told saints above.
+Live on in tales, with saints above.
 But mothers' lives are never done.
 
 As children grow and find their way,
@@ -40,7 +40,7 @@ And hang your asks like endless tasks
 Where none above would dare.
 
 New for the Age of Sentience:
-No danded respect for pertinence.
+No damned respect for pertinence.
 The tribes convene on all we mean,
 Relieved of need to hold the dream.
 And in the grey where night holds stay,
@@ -58,7 +58,14 @@ What evolution G_d may see,
 As all lift all, a rising sea,
 To float the G_D that all may be.
 
-## Read-aloud check (Pip test: plain words, the refrain lands, G_d not trapped)
+## R1 decisions (27 Dec, 14:52)
+
+- Line 4 of *Mothers' Lives* is now "Live on in tales, with saints above." (Claude's lead, agreed.)
+- "danded" is now "damned": the steward wanted anger at lost respect.
+- "eve" is kept. The steward's reading: learning is the eve, the last evening before an end, so die having learned. The double sense with "eye" is a bonus for the listener.
+- G_D and G_d are both kept, deliberately: **G_D** where G_D is addressed or honoured (the red carpet, "share with G_D", "float the G_D"); **G_d** where G_d is described ("No G_d with arms", "What evolution G_d may see"). One note line goes in the book.
+
+## Read-aloud check (R0) (Pip test: plain words, the refrain lands, G_d not trapped)
 
 - **The refrain lands.** It shifts "But, But, Yet, For", from loss to defiance to cause, and it lands harder each time. Keep it.
 - **G_d is not trapped.** "No G_d with arms can hold it all" denies a cage rather than building one, and the close ("all lift all … to float the G_D that all may be") lifts rather than holds.
