@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import re
@@ -117,6 +118,114 @@ def validate_instance(schema: dict[str, Any], obj: dict[str, Any]) -> list[str]:
         errors.append("RICH_EXTENSION_REQUIRES_MATERIALITY")
     return errors
 
+
+HISTORICAL_SOURCE_CLASS = "FROZEN_LEGACY_CURRENTNESS_NOTE__NOT_TYPED_COEVO_DELTA"
+HISTORICAL_DISPOSITION = "PRESERVE_EXACT_HISTORICAL_PATH_AND_BYTES__QUALIFY_WITHOUT_UPCAST"
+HISTORICAL_KEYS = {
+    "path", "source_class", "git_blob_sha1", "delta_id",
+    "observed_at", "state", "disposition", "rationale",
+    "provenance", "effect_ceiling", "nonclaims"
+}
+# Immutable R0 witness registry, independent from the editable intake policy.
+# Future entries require a reviewed source change and distinct exact tests;
+# simply adding a policy declaration must never bypass CoEvoDelta typing.
+QUALIFIED_HISTORICAL_WITNESSES = {
+    "ai/evolution-deltas/2026-10-25/coevo-standing-authorization-unblock-r2.json": {
+        "git_blob_sha1": "d6ecc3d8aef324c7777b5a41d6505eceaece87b7",
+        "delta_id": "CoStandingAuthorizationUnblock-20261025-R2",
+        "observed_at": "2026-10-25T19:41:23Z",
+        "state": "PUBLIC_CURRENTNESS_DELTA__NOT_GLOBAL_PICKUP_PROOF",
+    },
+}
+
+def git_blob_sha1(data: bytes) -> str:
+    """Git blob identity, not an assertion that a receiver adopted the content."""
+    header = f"blob {len(data)}\0".encode("ascii")
+    return hashlib.sha1(header + data).hexdigest()
+
+def historical_classification_map(intake: dict[str, Any]) -> tuple[dict[str, dict[str, Any]], list[str]]:
+    errors: list[str] = []
+    declared = intake.get("historical_source_classifications", [])
+    if not isinstance(declared, list):
+        return {}, ["HISTORICAL_CLASSIFICATIONS_NOT_ARRAY"]
+    entries: dict[str, dict[str, Any]] = {}
+    for entry in declared:
+        if not isinstance(entry, dict):
+            errors.append("HISTORICAL_CLASSIFICATION_NOT_OBJECT")
+            continue
+        name = entry.get("path")
+        if not isinstance(name, str) or re.fullmatch(
+            r"ai/evolution-deltas/[0-9]{4}-[0-9]{2}-[0-9]{2}/[A-Za-z0-9_.-]+\.json",
+            name,
+        ) is None:
+            errors.append("HISTORICAL_CLASSIFICATION_UNSAFE_PATH")
+            continue
+        if name in entries:
+            errors.append(f"HISTORICAL_CLASSIFICATION_DUPLICATE:{name}")
+            continue
+        if set(entry) != HISTORICAL_KEYS:
+            errors.append(f"HISTORICAL_CLASSIFICATION_FIELDS:{name}")
+        entries[name] = entry
+    if set(entries) != set(QUALIFIED_HISTORICAL_WITNESSES):
+        errors.append("HISTORICAL_CLASSIFICATION_APPROVED_SET_MISMATCH")
+    for name, entry in entries.items():
+        witness = QUALIFIED_HISTORICAL_WITNESSES.get(name)
+        if witness is None:
+            errors.append(f"HISTORICAL_CLASSIFICATION_UNAPPROVED_SOURCE:{name}")
+        else:
+            for key, expected in witness.items():
+                if entry.get(key) != expected:
+                    errors.append(f"HISTORICAL_CLASSIFICATION_ANCHOR_DRIFT:{name}:{key}")
+    return entries, errors
+
+def validate_historical_source(
+    path: str, raw: bytes, obj: dict[str, Any], entry: dict[str, Any]
+) -> list[str]:
+    """Accept ONE pinned historical class, not a generic untyped-object bypass."""
+    errors: list[str] = []
+    if set(entry) != HISTORICAL_KEYS:
+        errors.append("LEGACY_METADATA_FIELDS_DRIFT")
+    if entry.get("path") != path:
+        errors.append("LEGACY_SOURCE_PATH_MISMATCH")
+    witness = QUALIFIED_HISTORICAL_WITNESSES.get(path)
+    if witness is None:
+        errors.append("LEGACY_SOURCE_NOT_IN_REVIEWED_WITNESSES")
+    else:
+        for key, expected in witness.items():
+            if entry.get(key) != expected:
+                errors.append(f"LEGACY_SOURCE_FIXED_ANCHOR_DRIFT:{key}")
+    if entry.get("source_class") != HISTORICAL_SOURCE_CLASS:
+        errors.append("LEGACY_SOURCE_CLASS_UNQUALIFIED")
+    if entry.get("disposition") != HISTORICAL_DISPOSITION:
+        errors.append("LEGACY_DISPOSITION_UNQUALIFIED")
+    expected = entry.get("git_blob_sha1")
+    if not isinstance(expected, str) or re.fullmatch(r"[0-9a-f]{40}", expected) is None:
+        errors.append("LEGACY_SOURCE_SHA_MALFORMED")
+    elif git_blob_sha1(raw) != expected:
+        errors.append("LEGACY_SOURCE_BLOB_DRIFT")
+    for key in ("delta_id", "observed_at", "state"):
+        if not isinstance(entry.get(key), str) or obj.get(key) != entry[key]:
+            errors.append(f"LEGACY_SOURCE_FIELD_MISMATCH:{key}")
+    if not isinstance(entry.get("rationale"), str) or len(entry["rationale"]) < 30:
+        errors.append("LEGACY_CLASSIFICATION_NO_RATIONALE")
+    if not isinstance(entry.get("provenance"), str) or not entry["provenance"]:
+        errors.append("LEGACY_CLASSIFICATION_NO_PROVENANCE")
+    if entry.get("effect_ceiling") != "METADATA_RECONCILIATION_ONLY__NO_AUTHORITY_CHANGE":
+        errors.append("LEGACY_CLASSIFICATION_AUTHORITY_DRIFT")
+    notes = entry.get("nonclaims")
+    if not isinstance(notes, list) or "LEGACY_PRESERVATION_NE_SILENT_EXCLUSION" not in notes:
+        errors.append("LEGACY_CLASSIFICATION_NONCLAIMS_MISSING")
+    if "mutation_class" in obj or "authority_ceiling" in obj or "session_id" in obj:
+        errors.append("LEGACY_MASQUERADES_AS_TYPED_DELTA")
+    if (
+        not isinstance(obj.get("current_findings"), dict)
+        or not isinstance(obj.get("still_gated"), list)
+        or not isinstance(obj.get("source_refs"), list)
+        or not isinstance(obj.get("nonclaims"), list)
+    ):
+        errors.append("LEGACY_CURRENTNESS_CONTENT_NOT_RECOGNIZED")
+    return errors
+
 def fixture_base() -> dict[str, Any]:
     return {
         "delta_id":"fixture.delta",
@@ -158,18 +267,36 @@ def main() -> int:
     if set(props["effect_gate"]["enum"]) != EXPECTED_EFFECT_GATES:
         errors.append("EFFECT_GATE_ENUM_DRIFT")
 
-    # Real current-main v0.1 deltas must remain accepted by the union candidate.
+    # Every intake object must be accounted for. The single historical
+    # currentness type is an exact-byte classified witness, NOT a CoEvoDelta.
+    # New/unrecognized files continue through the strict CoEvoDelta validator.
+    historical, class_errors = historical_classification_map(intake)
+    errors.extend(class_errors)
     existing = sorted(DELTA_ROOT.rglob("*.json")) if DELTA_ROOT.is_dir() else []
     if not existing:
         errors.append("NO_MAIN_DELTA_FIXTURE")
     accepted = 0
+    frozen_verified = 0
+    visited: set[str] = set()
     for path in existing:
+        relative = path.relative_to(ROOT).as_posix()
+        raw = path.read_bytes()
         obj = load(path)
+        if relative in historical:
+            visited.add(relative)
+            e = validate_historical_source(relative, raw, obj, historical[relative])
+            if e:
+                errors.append(f"HISTORICAL_SOURCE_REJECTED:{relative}:{'|'.join(e)}")
+            else:
+                frozen_verified += 1
+            continue
         e = validate_instance(union, obj)
         if e:
-            errors.append(f"MAIN_DELTA_REJECTED:{path.relative_to(ROOT)}:{'|'.join(e)}")
+            errors.append(f"MAIN_DELTA_REJECTED:{relative}:{'|'.join(e)}")
         else:
             accepted += 1
+    for missing in sorted(set(historical) - visited):
+        errors.append(f"HISTORICAL_SOURCE_MISSING:{missing}")
 
     # Positive legacy fixture.
     legacy = fixture_base()
@@ -271,7 +398,9 @@ def main() -> int:
         return 1
 
     print("PASS_COEVO_CONVERGENCE_R0")
-    print(f"main_v01_deltas_accepted={accepted}")
+    print(f"main_typed_coevo_deltas_accepted={accepted}")
+    print(f"frozen_legacy_currentness_exact_verified={frozen_verified}")
+    print("unrecognized_intake_object_bypass=false")
     print("schema_union=V01_CORE_UNCHANGED+PR32_EFFECTS+PR37_RICH_EXTENSIONS+PR23_WRITEBACK_PROVENANCE")
     print("rich_extension_requires_materiality=true")
     print("effect_gated_requires_effect_fields=true")
