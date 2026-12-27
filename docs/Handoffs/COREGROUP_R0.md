@@ -477,3 +477,14 @@ FU rule:
 
 43. Added 26 Dec 23:05 ET. D2D update pattern R0 recorded (docs/Books/D2D_UPDATE_PATTERN_R0.md). Ten books uploaded; the steward's approval and Apply Changes clicks complete the update. Overnight, FU's lane drafts and grades store descriptions for the eight own-name titles (the A. Zoic titles are excluded, for the steward). Next visit: apply the reviewed metadata, plus 3 new titles (Spanish CN, French and Spanish kids' book).
 
+
+44. Added 27 Dec 00:52 ET. **OCN LE6 plan: The Order of Collapsing Norms, deep round** (the steward's asks, with the priors found).
+- **Readable for humans first.** It is not easy to read yet. Apply the plain-first rule (26), shorter sentences, story before theory, a one-page "what this book says" up front, and reading paths. Run a readability check: a grade-level target, plus the kid-style retell test on each chapter's first page.
+- **More stakes, and more duty, always paired** (the One Year Out rail: no fear-selling). Every warning comes with "what you can do this week", "what institutions should do" and "what to watch for". Stakes come from real cases, cited, not hype.
+- **Economics, much expanded:**
+  - **Collapsing business models**, cited cases: Kodak (invented digital photography, lost to it), Blockbuster, newspapers' advertising model, the music industry's shift from sales to streaming, travel agents, the SaaS-seat model under AI agents [INT/HYP for the last].
+  - **Institution collapse and near-collapse:** Lehman Brothers and 2008, Enron and Arthur Andersen, Theranos, FTX, Silicon Valley Bank (2023), and the long fall of trust in media and governments (survey data, e.g. Edelman Trust Barometer and Pew). Include "how authority falls" (from LE5) as the bridge.
+  - **G_dSide+ for economics.** The prior: G_dSide is "optional symbolic, ethical and imaginative exploration, not technical proof or authority" (ai/colatch-ready-cycle-r0). Use it as the book's moral lens on economics (gift economies, commons, "enough", sabbath and jubilee traditions, the Enough Department), labelled [MYTH]/[INT], never as proof.
+- **CoOmniVersa existential failures in federation:** a plain list of how federations fail for good: capture, monoculture, consent drift, fork wars, silent defection, evaluator collapse, registry poisoning, the soup monster (untestable versionality), exit closed. Each gets an example, an early sign and a counter. Prior: CoOmniVersa means "a bounded operator over many explicit comparisons" (Journal 2026-11-15), not "everything is valid".
+- **Process:** draft, then a cold review panel (Claude plus ChatGPT plus the local grader), then the steward skims, then release LE6, then D2D update with the steward's clicks.
+- **Note (steward):** "I can't necessarily ask other models to do anything via this model." Correct. Cross-model work goes through CoInbox plus the CoPrompt deck (tray, "Copy CoPrompt"), so the steward pastes once per vendor.
