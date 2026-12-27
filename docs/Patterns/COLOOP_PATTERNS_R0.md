@@ -17,6 +17,8 @@ Status: living log, started 2026-12-27. Steward direction: FU, publications, sur
 | 9 | **Incident → test → gate:** a failure becomes a permanent check | 2026-12-27: case-collision lint now gates the lane | Each bug class happens only once | Gates pile up and slow everything | Each gate states its cost; review gates quarterly and retire unused ones | WP13 CoFailureAtlas |
 | 10 | **Self-matching stop:** a "stop everything named X" command matches its own command line and kills itself mid-step | 2026-12-27, twice: tray and scheduler left stopped until restarted | The pattern match was right about the targets | The follow-on steps (restart) never ran, so services stayed down | Exclude your own process ID, match on exact executable plus script path, and verify after every stop and start | Field manual ch. 6-7, WP13 |
 
+**Pattern 1, seen again (27 Dec, 11:37):** the same $R/$r clash hit a one-off script Claude wrote, not FU. The lint gate only protects scripts that pass through it. Guard: run ad hoc scripts through the lint too, or use names that can't collide.
+
 ## Candidates (seen once)
 
 - **Fabricated status from a small local model:** CoChat claimed "SMB mapping underway" (26 Dec) and "your desktop is KDE Plasma" (27 Dec). The guard is "state only what a tool receipt shows". If it happens again it becomes pattern 10, and if so it's a strong WP13 entry.
