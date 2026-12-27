@@ -242,3 +242,10 @@ FU rule:
 - **Surfaces show this:** the FU tray hover and the node list show "what this machine can do here", plain first.
 - **Privacy rail:** real addresses, IPs and owner names live only in the private registry (CoInbox or local). The public repo holds the schema and anonymised examples only.
 - **Priors to fork first:** Tailscale and Headscale (MagicDNS), Syncthing device IDs, the Kubernetes node labels and taints pattern, BOINC host capability matching, and ActivityPub actor addresses.
+26b. Added 26 Dec 19:54 ET. **Correction from the steward: global registries attract errors. So there is no global registry.**
+- **Each node describes itself:** a signed manifest that the node itself holds and serves. That is the only source of truth about the node.
+- **Each person keeps a local address book of petnames** ("X1", "Grandma's laptop") mapped to key fingerprints, like SSH known_hosts. Names are local; keys are global; nobody owns a central list.
+- **Trust comes from probes and peers:** an entry is believed only after a live probe or a peer attestation. Every entry expires (a TTL), and drift is flagged, never silently overwritten.
+- **Federation means many small address books that partly overlap** ("many kitchens"). A wrong entry stays local and correctable, never globally copied.
+- **Priors:** Zooko's triangle and petname systems, SSH known_hosts and TOFU, Secure Scuttlebutt, Syncthing device IDs, DNS's history of cache-poisoning lessons, and the stale-data problems of CRLs and WHOIS.
+- Item 26's "private registry" is replaced by "private local address book per steward".
