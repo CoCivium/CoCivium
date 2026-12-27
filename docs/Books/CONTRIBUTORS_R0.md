@@ -5,9 +5,9 @@ Every CoCivium book's credits appendix is generated from this file, so that attr
 **Steward:** rick Ballard, CoSteward the least, CoCivium. (A. Zoic titles carry the pen-name credit only, and this file is never linked from them by name.)
 
 ## Direct contributors: models that drafted, reviewed or graded text (known so far)
-- **Anthropic Claude** (several generations, including the current Opus): drafting, editing, reviews, builds, releases.
-- **OpenAI ChatGPT**: reviews, illustrations and covers (AI-generated, disclosed), audits, FU components, outreach drafting.
-- **Meta AI** (via WhatsApp): seeds: MythOps+ and Kitchen-Table Council scenes, lists, verses, CoTerm candidates.
+- **Anthropic Claude** (several generations)
+- **OpenAI ChatGPT**
+- **Meta AI** (via WhatsApp)
 - **Open models, run locally through FU and Ollama:** Qwen3 14B (as cocivium-steward), Qwen3 30B (as grader), Qwen3-VL, others as logged in the migration ledger.
 - **To be confirmed by the steward:** any further assistants used over the years (for example Gemini, Copilot, Grok, DeepSeek, Perplexity). Add only what was actually used.
 
@@ -18,5 +18,6 @@ Every CoCivium book's credits appendix is generated from this file, so that attr
 
 ## Rules
 - Categories are listed in full; individual models are named only when actually used. Nothing is inflated.
-- Each credits appendix says what kind of help each contributor gave, not just names.
+- **Attribute generically, without ranking roles** (steward, 27 Dec): saying what each model did implies the others could not have done the same. Credits list contributors by name and category only, in alphabetical order, with one shared line: "drafting, reviewing, illustrating, testing and checking were shared among all of these." Role detail stays in the private build receipts, not in the books, at least in the early stages of each work.
 - When a new model or tool contributes, add a line here; the next release of every book picks it up.
+**AI-generated images** are still disclosed per image (rule 22). That is a disclosure about the artefact, not a ranking of contributors.
