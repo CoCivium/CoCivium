@@ -327,3 +327,18 @@ FU rule:
   3. a feeling test: does the child laugh, worry or wonder in the right places.
   Run only with a guardian present and consenting (CoStarChild+), and never collect children's data. Proxy reviewers first: children's librarians, teachers, parents. Emulated "kid reviewers" are weak evidence and labelled so.
 - **Cut rule:** a scene that fails the retell test is reworked or moved to the adult path. It is not kept for strangeness alone.
+31c. Added 26 Dec 20:12 ET. **Idea, not decision: a metaphor ladder.** The steward notes that metaphor is Meta AI's main language, and kids learn metaphor progressively, with practice.
+- **The council book could double as a gentle metaphor primer**, climbing step by step:
+  1. Literal: "The river splashed."
+  2. Simile: "Silence is like a room."
+  3. Metaphor: "Silence is room."
+  4. Extended metaphor: the Version Soup Monster.
+  5. Allegory: the whole council.
+  6. "Make your own": the child invents a council member and says what it stands for.
+- **A "What is it really?" corner** after some scenes, with a plain twin (rule 26): "The soup monster is like updates that never stop." Kids guess first, then peek.
+- **Evidence to check before claiming [EST]:** developmental research suggests children grasp perceptual metaphors early and abstract or psychological ones later (e.g. Winner, *The Point of Words*, 1988; Gentner's work on relational shift). Verify and cite in the round; don't overstate.
+- **Alternatives to weigh:**
+  - a separate small "metaphor games" appendix in CoPip;
+  - pairing each alien metaphor with a familiar human proverb;
+  - a riddle format, where the kid decodes the alien's metaphor.
+- **Risk:** metaphor overload can hide meaning. Hence plain-first, and the retell test (31b).
