@@ -609,3 +609,8 @@ From ChatGPT, auto-receipted in Downloads\CoPatches\inbox: FU_CoCopy_RelayContra
 
 Inventory of 11 inbox/relay/intake tasks on X2, with a proposed fate for each and a safe retirement method (read first, back up, retire at source, verify for a day). docs/FU/LEGACY_INBOXES_R0.md. Thursday round.
 
+
+## 61. CoMeme+ citations; two new poems (2026-12-27)
+
+CoMeme+ citation format with honesty marks [said]/[evolved]/[in his spirit] (docs/Patterns/COMEME_CITATION_R0.md). Two poems by rick, 'Mothers' Lives' and 'Prayers' End', filed verbatim with a read-aloud check and four optional fixes (docs/CoSeeds/VERSES_MOTHERS_PRAYERS_20261227.md), for The Wrong Question in the next edition, credited rick Ballard alone.
+
