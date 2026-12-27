@@ -31,3 +31,11 @@ The CoCivia agent inbox (cocivia@agentmail.to) emailed real people in November. 
 4. Verify after one full day that nothing missed it, then log each one in the migration ledger.
 
 **No task is removed before step 1.** Several of these were built to keep sessions from being lost, and those may still hold the only copy of something.
+
+## Done 27 Dec 2026, 13:00 (reversible)
+
+- **Disabled (not deleted):** CoPing_CopyBlock_InboxProcessor_1min_V05. It had run every minute since June, but its inbox had received nothing since 15 Aug 2026.
+- **Disabled:** the three dead CoPingPong tasks.
+- **Backup and undo:** task XML backups plus REVERT.ps1 in Documents\CoPIA\ux_cleanup\legacy_20261227.
+- **Checked and left running:** CoHistoricalIntake. It is still writing state (CURRENT_R3.json at 12:54), so it's doing real work.
+
