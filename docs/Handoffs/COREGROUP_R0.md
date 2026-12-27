@@ -512,3 +512,8 @@ FU rule:
   3. **An inspiring close:** the "last block standing" (neighbours, kitchens, repair-first) becomes the first block of Civ2. The Kitchen-Table Council as the counter-image.
 - **Visual:** a CoRelagram of the cascade (falling blocks fanning out), and its inverse (blocks rebuilt by fan-in).
 - **Rails:** no fear-selling; every block carries one "this week" duty; no real living people as villains; a fact-check before print.
+44d. **Civ1 institutions inventory (Meta AI seed): 250 institutions in 10 groups** (docs/CoSeeds/CIV1_INSTITUTIONS_250_SEED_20261227.md).
+- It becomes the block inventory for "Falling Blocks" (44c).
+- **Next analysis for the book:** rank by dependency, not opinion. For each institution: what rests on it (fan-out), what it rests on (fan-in), and how fast it fails versus how fast it can be rebuilt. The "25 that drive norms most" ranking falls out of that graph, as [INT] with its method shown.
+- Meta AI's "weakest now: future generations, privacy, care, commons; strongest: markets, platforms, state, military, money" is kept as a labelled hypothesis, to be checked against data (trust surveys, spending, capacity indicators) before print.
+- **Candidate visual:** the 10 groups as a CoRelagram, with dependency arrows and the cascade path highlighted.
