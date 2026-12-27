@@ -73,17 +73,20 @@ The GDPR gives a right to receive personal data "in a structured, commonly used 
 ## 3. Hypotheses
 
 **H1, continuity survives a clean restart (the R1 test) [HYP].** A session cleaned and restarted from its log continues a multi-day task as well as one that never stopped, judged blind.
-*Falsifier:* blind judges rate the restarted arm worse than the continuous arm by more than a pre-registered margin (half a point on a 7-point scale), or pick out the restarted arm more than 65% of the time.
+*Falsifier:* blind judges rate the restarted arm worse than the continuous arm by more than a pre-registered non-inferiority margin (half a point on a 7-point scale; the unit of analysis is the task, not the judge).
+*Diagnostic, not falsifier:* judges also guess which arm was restarted. Chance is 50% with two arms and 33% with three, and the report states which applies. Detecting a restart is not by itself a loss of quality: a restarted session may be detectably different yet just as good. A detection rate well above chance is reported as a finding about *how* restarts show, not as failure of H1.
 *Test:* section 4. Category 16 sets no date; this paper proposes 30 April 2027, the date of FU's other R1 tests.
 
 **H2, context moves between model families [HYP].** Replaying a half-finished task's log into a model from another maker loses no more quality than the gap between the two models on fresh tasks of the same kind.
 *Falsifier:* the hand-over loss exceeds that gap by more than the H1 margin, showing the context is bound to the model that wrote it.
-*Test:* a third arm in section 4.
+*Test:* a third arm in section 4. To separate a mismatch between models from a poor summary, the swap is run in both directions (A to B and B to A). Each model also gets fresh-task controls under the same context and token budget and the same task set. A loss that appears only in one direction points to the model; a loss in both points to the hand-over record.
 
 **H3, real exit [HYP].** Ten volunteers each move their FU memory and work to another operator, or to no FU at all, in under an hour, with no loss found in an audit: marker M2 in FU's design note, due 31 December 2028 (CoCivium, 2026a).
 *Falsifier:* any volunteer loses data or needs the original operator's help.
 
-**The core claim's falsifier.** The claim fails if H1 fails, or if by the end of 2030 at least two major single-vendor assistants offer full session logs in an open format, verified replay into rival models, and exit that passes the H3 audit. That outcome would be welcome, and CoCivium should say so plainly.
+**Two claims, two falsifiers.** This paper makes a technical claim and a market forecast, and they fail differently.
+- *The technical claim* (owned sessions keep work going across restarts and models) fails if H1 or H2 fails.
+- *The market forecast* (vendors will not offer this themselves) expires if, by the end of 2030, at least two major single-vendor assistants offer full session logs in an open format, verified replay into rival models, and exit that passes the H3 audit. That would not mean local continuity failed. It would mean the need was met another way. That outcome would be welcome, and CoCivium should say so plainly.
 
 ## 4. Test design for H1 and H2
 
@@ -92,7 +95,8 @@ A design for review; nothing has been run.
 - **Tasks.** Twenty pre-registered tasks, each needing at least three working days (for example, revising a long document against reviewer comments), each with a rubric fixed in advance.
 - **Arms.** (A) *Continuous:* one session left running, with the harness's own context management; human input is scripted from the same brief in every arm. (B) *Clean restart:* context discarded at each day boundary and rebuilt from the log alone. (C) *Restart with model swap:* as B, alternating model families. A and B use one model.
 - **Judging.** Three judges per task, unconnected with CoCivium, score outputs blind to arm, and guess which came from a restarted session.
-- **Receipts.** Logs, prompts, model versions and hashes are published, so anyone, vendors included, can re-run the test.
+- **State the harness must show.** Each arm logs explicit states for lost context, rollback and unknown state; any dropped modality (an image or file the next model could not read); any denied network egress; and whether a paid route was needed. A run that silently fell back to a paid service is recorded as such.
+- **Receipts.** Prompts, model versions, rubrics and hashes are published, so anyone, vendors included, can re-run the test. Session logs are published only for synthetic tasks, or as redacted artefacts with the participant's consent. No real user's data is published.
 
 ## 5. Turtles and inversions
 

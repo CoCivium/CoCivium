@@ -83,16 +83,16 @@ The steward's "Glukey principle" names the discipline that holds the loop togeth
 - *Falsifier.* No difference, or a worse result, in success rate or time.
 - *Test.* A within-subjects study. Seed five false facts in each condition. Measure the share found and corrected within twenty minutes, and the share still present a week later. Pre-register the thresholds.
 
-**H2: forgetting is real [HYP].** After a "forget" command, the forgotten fact is not retrievable by the assistant through any recall path.
-- *Falsifier.* The fact can be retrieved. This test is scheduled in FU's plans for 30 April 2027 (CoCivium, 2026c).
-- *Test.* Red-team prompts and direct index queries after forgetting, run by someone other than the builder.
+**H2: forgetting is real, within a stated scope [HYP].** After a "forget" command, the forgotten fact cannot be retrieved by the assistant through any recall path *that FU controls*: the plain-file store, the search index, caches, backups FU made, sidecar files, prompts assembled for later turns, and exports. Raw logs held by a model provider, and model weights, are outside this scope and are named as such. H2 does not claim to reach them.
+- *Falsifier.* The fact can be retrieved through any in-scope path. This test is scheduled in FU's plans for 30 April 2027 (CoCivium, 2026c).
+- *Test.* Red-team prompts and direct queries against each in-scope path after forgetting, run by someone other than the builder. The report lists every path checked. It distinguishes a tombstone (the fact is marked forgotten but kept) from deletion (the bytes are gone), and it checks whether a restore from backup brings the fact back.
 
 **H3: anchored receipts expose tampering [HYP].** An independent auditor given receipts whose chain head is anchored externally detects deliberate alterations.
 - *Falsifier.* The auditor misses more than one in fifty seeded alterations.
 - *Test.* A red team seeds fifty alterations (edits, deletions, reorderings, model substitutions) in a receipt log. A separate auditor checks the log blind.
 
-**H4: receipts let outsiders reproduce verdicts [HYP].** Given only FU's receipts, an outside auditor reproduces at least 95% of a random sample of 100 verdicts.
-- *Falsifier.* 95% or fewer are reproduced. FU's map dates this test to 31 December 2029 (CoCivium, 2026c, marker M4).
+**H4: receipts let outsiders reproduce verdicts [HYP].** Given only FU's receipts, an outside auditor reaches the same *decision* (accept, reject or escalate), from the same recorded evidence, in at least 95% of a random sample of 100 verdicts. Identical prose is not required: models are stochastic, and the claim is about decisions and evidence, not wording.
+- *Pass and fail.* Pass if 95 or more of the 100 are reproduced; fail if 94 or fewer. The pass line and a 95% confidence interval are pre-registered. A borderline result is reported with its interval, not rounded into a pass. FU's map dates this test to 31 December 2029 (CoCivium, 2026c, marker M4).
 - *Test.* As stated, with the sample drawn by a third party.
 
 **H5: exit is real [HYP].** Ten volunteers each move their memory and work to a different operator in under one hour, with no loss found in an audit.
@@ -126,7 +126,8 @@ The steward's "Glukey principle" names the discipline that holds the loop togeth
 - The evidence presented is a handful of checks on a small prototype, run by its own builders. None is independent.
 - Plain files on a personal device can be stolen or lost. Encryption and backup are needed and are not yet specified.
 - Correctable retrieval memory does not touch model weights.
-- Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator.
+- Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator. Chaining alone does not stop a rollback, a fork of the chain, or an attacker who rewrites the whole chain. That needs external anchors, authenticated writers, a single elected writer (or transactional storage) and tested backup and restore.
+- **A warning from our own build.** On 27 December 2026, a case-only variable-name clash in FU's overnight script meant drafts were scored and logged but never saved. The log looked healthy, and only the missing files gave it away. A receipt that records a score without the hash of the thing scored is not a receipt. FU now writes the artefact's hash into every log row, and a lint gate blocks the run if the bug class returns.
 - A receipt for every action may produce more records than anyone reads. Usability is untested.
 - People with little time, skill or access may be burdened by ownership. CoCivium's design aims at the poorest user (CoCivium, 2026c), but that aim is untested.
 - The author's posts cited in section 5 are self-reported and unvalidated.
