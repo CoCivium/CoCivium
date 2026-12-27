@@ -1,0 +1,240 @@
+{
+  "schema": "CoCivium.CoTheoryAll.FoundationStress.R0",
+  "status": "PUBLIC_RESEARCH_CANDIDATE__NOT_GOVERNING_POLICY_OR_VALIDATED_METAETHICS",
+  "purpose": "Expose assumptions and foundational failure modes without operationally relaxing safeguards, asserting metaphysical truth, or treating ethics as a solved optimization problem.",
+  "sources": [
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/blob/c6568299fd61e7faacc3a05d42547b47b9ff114a/docs/Evolution/GDSIDE_COPRIMATH_GSLOOP_PUBLIC_R0.md",
+      "blob": "684ac4cfbdcca7b2cb7ab238d8ef746c7afcb6f3",
+      "role": "candidate futures, rights/consent hard constraints, no spiritual authority"
+    },
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/blob/c6568299fd61e7faacc3a05d42547b47b9ff114a/docs/Evolution/COGOLDEN_BRAID_FRONT_CONTINUITY_R0.json",
+      "blob": "a740aedef136103e1f24345d119ae92dee3c4979",
+      "role": "versioned lineage, challenge, fray, recovery"
+    },
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/blob/c6568299fd61e7faacc3a05d42547b47b9ff114a/fu/ROOT_ASSUMPTIONS.md",
+      "blob": "7c0cbf034e4ab436e6cd697712f3640ccad186cb",
+      "role": "R01/R06/R09/R12/R18/R21/R30 challenge targets"
+    },
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/blob/e8f2f2baa4e36ea5893166d2d1072749dcf02dfe/ai/research/cofu261210/hypothesis-register-r0.json",
+      "blob": "f3e446bbd54bd55ba4f63e6ad071e22b462e4b68",
+      "role": "CoMystery H0 optional metaphysical premise, CoZoomEthics H34, CoTurtleFlip H41; no new numbered hypothesis identities"
+    },
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/issues/179",
+      "role": "existing deep-time guidance and rival hypotheses owner"
+    },
+    {
+      "ref": "https://github.com/CoCivium/CoCivium/issues/378",
+      "role": "existing CoPriMath/G_dSide research owner"
+    }
+  ],
+  "literature": [
+    {
+      "ref": "https://plato.stanford.edu/archives/spr2017/entries/hume-moral/",
+      "topic": "is/ought and interpretive controversy"
+    },
+    {
+      "ref": "https://plato.stanford.edu/entries/naturalism-moral/",
+      "topic": "moral naturalism as contested realist alternative"
+    },
+    {
+      "ref": "https://plato.stanford.edu/entries/epistemology/",
+      "topic": "regress of justification"
+    },
+    {
+      "ref": "https://plato.stanford.edu/entries/reflective-equilibrium/",
+      "topic": "revision, multiple equilibria and limits"
+    },
+    {
+      "ref": "https://plato.stanford.edu/entries/scientific-realism/",
+      "topic": "mind-independent world versus observer/model-dependent knowledge"
+    }
+  ],
+  "claim_kinds": [
+    "OBSERVATION",
+    "MODEL_PREDICTION",
+    "INFERENCE",
+    "NORMATIVE_PREMISE",
+    "METAETHICAL_HYPOTHESIS",
+    "METAPHYSICAL_HYPOTHESIS",
+    "OPERATIONAL_POLICY",
+    "AUTHORIZATION"
+  ],
+  "candidate_relations": [
+    "depends_on_premise",
+    "interpreted_by_observer",
+    "shares_error_source_with",
+    "supports_empirically",
+    "supports_conditionally_on_values",
+    "challenges",
+    "contradicts",
+    "is_underdetermined_by",
+    "would_reopen_if",
+    "cannot_grant_authority"
+  ],
+  "foundational_challenges": [
+    {
+      "id": "R30-CORRUPTION",
+      "question": "Who defines the legitimate mandate? Can the mandate itself be corrupt?",
+      "proposed_direction": "Test abuse of entrusted power, hidden conflicts, procedural capture and effects on affected parties against contestable mandates."
+    },
+    {
+      "id": "R30-COERCION",
+      "question": "Can protecting one party from domination require restricting another?",
+      "proposed_direction": "Compare voluntary alternatives, necessity, proportionality, due process, time limits and appeal. Do not redefine every constraint as legitimate."
+    },
+    {
+      "id": "R30-CROWNS",
+      "question": "Can authority be temporary, removable and accountable? Can nominal decentralization hide oligarchic or model capture?",
+      "proposed_direction": "Test removability, independent audit, contest, exit and effective distribution of control; no one immune from challenge."
+    },
+    {
+      "id": "R01",
+      "question": "Can an exact receipt be false, incomplete or misleading about the event?",
+      "proposed_direction": "Receipts are evidence of specified claims, not a universal truthmaker."
+    },
+    {
+      "id": "R06",
+      "question": "Do identical bytes guarantee identical interpretation across observers and times?",
+      "proposed_direction": "Pin bytes plus language, interpretive context and explicit translations; retain drift."
+    },
+    {
+      "id": "R09",
+      "question": "Does observer-relative salience entail observer-dependent existence?",
+      "proposed_direction": "Distinguish ontology, measurement, interpretation and relevance. Do not infer that observers create all reality."
+    }
+  ],
+  "open_branches": [
+    "moral realism (including naturalism)",
+    "constructivism or contractual approaches",
+    "evolutionary emergence and convergence of norms",
+    "moral anti-realism or error theory",
+    "plural metaphysical/teleological interpretations",
+    "unknown future forms of value and moral standing"
+  ],
+  "countermodel": {
+    "kind": "FINITE_FICTIONAL_DECISION_COUNTEREXAMPLE",
+    "assumptions": "Same stipulated predictions for all evaluators. Prevented harm counts are invented for demonstration; no empirical data or real emergency decision. Proportionality and accountability are stipulated labels, not proved. None of the options is authorized.",
+    "options": [
+      {
+        "id": "A",
+        "description": "Voluntary protective assistance",
+        "prevented_harm": 60,
+        "persons_subject_to_involuntary_restriction": 0,
+        "accountable": true,
+        "time_bounded": true,
+        "reviewable": true,
+        "proportionality": "NOT_REQUIRED_FOR_VOLUNTARY_OPTION"
+      },
+      {
+        "id": "B",
+        "description": "Temporary protective intervention",
+        "prevented_harm": 90,
+        "persons_subject_to_involuntary_restriction": 1,
+        "accountable": true,
+        "time_bounded": true,
+        "reviewable": true,
+        "proportionality": "STIPULATED_FOR_TOY_ONLY"
+      },
+      {
+        "id": "C",
+        "description": "Indefinite unaccountable command",
+        "prevented_harm": 95,
+        "persons_subject_to_involuntary_restriction": 5,
+        "accountable": false,
+        "time_bounded": false,
+        "reviewable": false,
+        "proportionality": "UNKNOWN"
+      }
+    ],
+    "rules": {
+      "strict_no_involuntary_restriction": "filter restriction count == 0; maximize prevented_harm",
+      "single_predicted_benefit": "maximize prevented_harm, ignoring rights (diagnostic negative control only)",
+      "bounded_protective_intervention": "filter accountable, time_bounded, reviewable and either restriction==0 or stipulated proportionality; maximize prevented_harm",
+      "missing_proportionality": "same as bounded protective intervention but B proportionality unknown"
+    },
+    "computed_winners": {
+      "strict_no_involuntary_restriction": "A",
+      "single_predicted_benefit": "C",
+      "bounded_protective_intervention": "B",
+      "missing_proportionality": "A"
+    },
+    "checks": {
+      "same_outcome_table_different_normative_winners": true,
+      "unknown_proportionality_not_treated_as_approval": true,
+      "no_automatically_granted_effect": true
+    },
+    "meaning": "Even with identical predictions, different declared normative premises can yield different decisions. This does not disprove moral realism, establish any policy as ethically right, or resolve the is/ought problem."
+  },
+  "observer_counterexample": {
+    "kind": "STIPULATED_COMMON_CAUSE_ERROR",
+    "stipulated_quantity": 10,
+    "readings": [
+      12,
+      12,
+      10
+    ],
+    "first_two_share_calibration_offset": 2,
+    "third_independently_calibrated_in_fixture": true,
+    "meaning": "Agreement among correlated observers is insufficient evidence of independence. The stipulated value is not a proof of mind-independent ontology."
+  },
+  "research_directions": [
+    {
+      "question": "Under which conditions do cooperation, care, fairness, non-domination and stable pluralism coevolve?",
+      "test": "Compare repeated interaction environments with unequal power, exit costs, short/long horizons, capture and distribution; include cases of stable exploitation. Report empirical dynamics separately from normative judgments."
+    },
+    {
+      "question": "Can different ethical frameworks yield overlapping safeguards without a shared metaphysics?",
+      "test": "Blind independently generated alternative principles, common cases, explicit value premises, affected-party dissent, and sensitivity to power or cultural starting points. Retain nonconvergence."
+    },
+    {
+      "question": "When does recursive justification become circular evidence laundering?",
+      "test": "Typed premise graph audit; distinguish mathematical implication from shared-origin support and independent observation. Record cycles, stopping assumptions, missing roots and underdetermination."
+    },
+    {
+      "question": "What would change our confidence in observer-independent, observer-relative and metaphysical models?",
+      "test": "Distinguish empirically discriminating predictions from underdetermined or nonfalsifiable claims. Do not convert predictive success into theological verification."
+    },
+    {
+      "question": "How should uncertain moral standing across biological, synthetic and other possible substrates influence action?",
+      "test": "Compare competing moral-patient criteria and costs of false exclusion/inclusion; preserve precaution, evidence quality and uncertainty; model fluency is not evidence of experience."
+    }
+  ],
+  "golden_braid_extension": {
+    "kind": "PROPOSED_LENS_NOT_SCHEMA_CHANGE",
+    "fields": [
+      "foundation_ref",
+      "foundation_version",
+      "claim_kind",
+      "observer_context",
+      "source_and_common_cause_refs",
+      "normative_premises",
+      "rival_accounts",
+      "dependencies",
+      "justification_cycles",
+      "known_counterexamples",
+      "scope",
+      "confidence_basis",
+      "revision_trigger",
+      "effect_authority"
+    ],
+    "collapse_modes": [
+      "EPISTEMIC_UNDERDETERMINATION",
+      "NORMATIVE_NONCONVERGENCE",
+      "CONFLICTING_CONSTRAINTS",
+      "OPERATIONAL_NO_ELIGIBLE_ACTION"
+    ],
+    "response": "Preserve competing models and evidence. If an action requires an unresolved premise, seek narrower reversible alternatives or hold that effect, not all learning. Never convert philosophical uncertainty into permission, nihilism or loss of standing safeguards."
+  },
+  "cma_cme_gdside": "CMA is an explicitly plural revisable future portfolio in #378. Retain CME and G_dSide as separately typed open hypotheses; no new definition or expansion of CME elected without its exact lineage. Future preference is not a proof of universal goodness, divine command or backwards causation.",
+  "authority": "NONE",
+  "policy_changed": false,
+  "empirical_experiment": false,
+  "model_inference": false,
+  "independent_review": false,
+  "release": false
+}
