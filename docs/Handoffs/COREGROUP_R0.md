@@ -362,3 +362,19 @@ FU rule:
 - **Watch for:** reward hacking (gaming the tests), drift (getting different, not better), and evaluator collapse (a model judging itself). Hence held-out tests, cross-lineage judges, and a weekly human spot-check.
 - **First rung:** tonight's local job already logs draft v1 to v3 with critiques. Next, have FU propose edits to its own task prompts, and score them on held-out scenes it never saw.
 - **Priors:** Self-Refine, STaR, DSPy (prompt optimisation against an eval), the promotion gates in CI/CD, and AI-safety work on specification gaming.
+33. Added 26 Dec 20:16 ET. **CoTru headless AutoEvo** (steward's name). Local models run local jobs in sandboxes, ahead of the release gates.
+- **The loop, one rung per step:**
+  1. propose: many experiments in parallel;
+  2. sandbox run;
+  3. test harness: held-out, never self-edited;
+  4. inversion check: argue the opposite, try to break it;
+  5. synth review panel: cross-lineage, cold readers;
+  6. release gate: CoGuardian plus receipts;
+  7. publish or roll back;
+  8. the steward reviews after the fact.
+- **Parallel experiments are cheap locally.** Run several variants of a prompt, recipe or route side by side overnight and keep only the winners with receipts. GPU budget: one 14B model at a time on the RTX 5080, plus CPU jobs. Queue, don't overload.
+- **Inversion and turtles built in:** every promoted change records "what would prove this wrong" and "what it rests on". Changes that rest on an unchecked claim are held.
+- **Import global exemplars, evolve locally** (look global first). Agent harnesses: OpenHands, SWE-agent, Aider, AutoGen, LangGraph, smolagents. Optimisers: DSPy, TextGrad. Evaluation harnesses: lm-evaluation-harness, promptfoo, inspect_ai. Fork, run locally, keep what passes, credit the source.
+- **Scheduling, vendor-neutral:** Windows Task Scheduler on X2 (nightly window, idle-only, power-aware). No paid scheduler, no cloud dependency.
+- **Visible progress:** each night writes one plain summary (what was tried, what passed, what was rolled back) to the FU tray hover and a dated file. Humans see the checkboxes move.
+- **First build after the reset:** wrap tonight's mythops job and the self-evolve stage into the loop's first lane. Add a held-out scene set, a promptfoo-style scorecard and a nightly Task Scheduler entry.
