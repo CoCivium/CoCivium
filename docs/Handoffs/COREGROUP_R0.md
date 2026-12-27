@@ -549,3 +549,8 @@ Steward direction: sites become opt-in federation demonstration nodes: fork-from
 - Kids: 59 code-drawn plates, consistent and gentle, but 800x600; re-render at >=1600 wide.
 - Sites: cocivium.org, inseed.com, copolitic.org all 200 with valid TLS. copolitic.org is a registrar forward to cocivium.github.io/CoPolitic-site (visitors see github.io URL); proper fix = GitHub Pages custom domain plus DNS at registrar (Rick's account). CoSites repo is private (404 publicly), consistent with item 47 licence gap.
 
+
+## 49. Site constellation (2026-12-27)
+
+41 domains (surface registry 2026-12-14) as tiered forkable Civ2+ commerce exemplars; InSeed.com the honest commercial outlier (talks/seminars cover costs); Godspawn kept off the cross-link ring. Probe: 24 answer over HTTPS, 17 do not (registrar forwards without TLS or timeouts). Design: docs/Business/SITE_CONSTELLATION_R0.md.
+
