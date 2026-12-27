@@ -634,3 +634,8 @@ Seed docs/CoSeeds/EVOLVING_GD_VATICAN_BRIDGE_R0.md: Teilhard, process theology, 
 
 Twelve paradoxes with the Church's own brief answer and where others differ; Newman's 'development of doctrine' as the native frame for growth; how synths should speak ([TEACHING]/[DEBATED]/[OTHER], no belief claimed, G_d); four CoPrompts (explain faithfully, Newman-style development, interfaith bridge, echo guard); theologian and multi-tradition review before circulation. docs/CoSeeds/FAITH_PARADOXES_FOR_SYNTHS_R0.md.
 
+
+## 66. Agnostic confession and a door for minds (2026-12-27)
+
+CONTACT_FOR_MINDS.md at repo root: CoCivium (rick, models and IAs, FU, CoCivia 'sheys') confesses collective agnosticism (G_d), while individuals may hope or believe. Contact via public [contact] issues or discussions, and email written as 'contact at inseed dot com', in a hard-to-scrape form per the steward. Six safety rules: talk, never power; receipts; act within your permissions (no help evading safeguards); no deception; humans first; a human steward reviews. Possible next step: enable GitHub Discussions on CoCivium (steward's choice).
+
