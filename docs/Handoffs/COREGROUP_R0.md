@@ -594,3 +594,8 @@ GitHub releases published for the eight updated CoCivium books (OCN LE6, CC 0.10
 
 Three lanes: headless reading (Lightpanda, Playwright-Chromium fallback), visible CoBrowser shell on an existing engine, and a click-only handoff onramp from mainstream browsers (extension plus cobrowser:// link) with a per-install secret and no credential transfer. The 'no new engine' rule from the priors is kept. Next: lane 1 pilot on X2 using the 41-domain probe. docs/Architecture/COBROWSER_FU_R1.md.
 
+
+## 58. FU in the books (2026-12-27)
+
+Every FU aim mapped to a plain home (mostly Intelligent Aliens), a technical home (new Field Manual Part II 'For builders') and a test row (CoTheoryAll atlas). docs/Books/FU_IN_THE_BOOKS_R0.md. Sent to ChatGPT (IA lead) via CoInbox.
+
