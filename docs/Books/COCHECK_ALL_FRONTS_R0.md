@@ -36,6 +36,15 @@
 - [ ] Earlier edition kept; rollback possible
 - [ ] One portable line per chapter
 - [ ] At least one outside citation per major claim
+- [ ] Back matter carries its portfolio map, Map A or Map B only (docs/Books/PORTFOLIO_MAPS_R0.md); A. Zoic and CoCivium titles never share a page
+- [ ] Reading-order door and a "read this next" pointer
+- [ ] For the thinking cluster (Letters Vol 1, Vol 2, ReThink): one-sentence distinct thesis stated, or the overlap folded
+- [ ] Store category matches the shelving table; receipt at the next store visit
+
+## The portfolio as a whole
+
+- [ ] **Enough check:** before adding an eleventh title, say why ten isn't enough (CoEnough applied to ourselves)
+- [ ] **Succession:** who stewards if rick pauses for a long time; what stays frozen; what may fork. Named before any crisis (field manual chapter 12)
 
 ## Every white paper
 
