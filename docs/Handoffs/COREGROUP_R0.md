@@ -540,3 +540,12 @@ FU rule:
 
 Steward direction: sites become opt-in federation demonstration nodes: fork-from-page, one-week WYSIWYG playground that resets, payback options shown but disabled on our nodes, contributors free to swap paybacks/pay-forwards among themselves, no upstream tax on forks that earn. Design: docs/Business/FORKABLE_EXEMPLAR_NODES_R0.md. Gap found: CoSites repo has no licence (cannot be forked lawfully yet). Rick's decisions: licence, playground domain, InSeed payback stance.
 
+
+## 48. Covers, plates and site access audit (2026-12-27)
+
+- All 10 covers 1600x2560 (store spec met). Strongest thumbnails: Aliens, CN, OCN, Godspawn, SL1, Kids. Quieter typographic: CTA, SL2, RTT, TWQ (keep, but test at 160px thumbnail).
+- Cover credit lines predate the generic-attribution rule and disagree with it: SL1/SL2 'Written by an AI (Claude)', Aliens 'Claude and other willing AIs', OCN 'written with AI help', RTT names three. Fix: one shared line per rule 'rick Ballard, CoSteward the least, CoCivium' (A. Zoic titles unchanged) plus interior generic contributors page. Needs cover re-render from source.
+- Interiors: adult books carry no figures. Add few, real, code-drawn diagrams (CTA golden braid, CoEv+ step function; OCN Falling Blocks cascade; CN consent loop; Aliens question graph). No visible placeholder boxes in published editions; track wanted plates in each repo's PLATES_WANTED.md instead.
+- Kids: 59 code-drawn plates, consistent and gentle, but 800x600; re-render at >=1600 wide.
+- Sites: cocivium.org, inseed.com, copolitic.org all 200 with valid TLS. copolitic.org is a registrar forward to cocivium.github.io/CoPolitic-site (visitors see github.io URL); proper fix = GitHub Pages custom domain plus DNS at registrar (Rick's account). CoSites repo is private (404 publicly), consistent with item 47 licence gap.
+
