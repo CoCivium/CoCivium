@@ -129,3 +129,6 @@ This list was built from today's work. The older backlogs below hold more, and t
 
 103. **CoHolistribution+ pilot:** a verifiable summary tree over the CoCivium docs (recursive summaries plus Merkle fingerprints plus receipts). Test: 25 of 30 held-out questions found within 4 steps, and exact staleness detection. docs/coterms/COHOLISTRIBUTION_CANDIDATE_R0.md.
 
+104. **The case for transparent frontier models:** FU can see inside open models but only the outputs of closed ones. Write a short, fair argument for transparency (internals, training data provenance, memory export) into WP11's limitations and Intelligent Aliens, with the vendors' strongest counter-arguments (safety, misuse, competition).
+105. **Make CoChat FU-enabled:** point CoChat (Open WebUI) at FU's kernel as a model connection (OpenAI-compatible, http://127.0.0.1:4200/v1), so chats get FU's memory and receipts. One admin setting. Test on a separate model entry first, because every chat then writes to FU's real memory.
+
