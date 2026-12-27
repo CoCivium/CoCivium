@@ -378,3 +378,16 @@ FU rule:
 - **Scheduling, vendor-neutral:** Windows Task Scheduler on X2 (nightly window, idle-only, power-aware). No paid scheduler, no cloud dependency.
 - **Visible progress:** each night writes one plain summary (what was tried, what passed, what was rolled back) to the FU tray hover and a dated file. Humans see the checkboxes move.
 - **First build after the reset:** wrap tonight's mythops job and the self-evolve stage into the loop's first lane. Add a held-out scene set, a promptfoo-style scorecard and a nightly Task Scheduler entry.
+34. Added 26 Dec 20:22 ET. **The overnight summary gets a progress graph, and honest units.** The steward mostly ignores the current overnight brief (CoVista, or the "Morning brief" on the CoAll/Here bar; confirm which). Evolve it.
+- **One small chart per day:** work done headlessly (idle-time and other) per day, with a rolling trend line. The steward expects the curve to accelerate and will complain if it doesn't. Good: that complaint is a feedback signal.
+- **Units are estimates, not precise accounting:**
+  - **CoOomph+** = outcomes that passed a gate (releases, promoted changes, verified fixes);
+  - **CoSpeedo+** = time from idea to gated outcome (lower is better);
+  - **CoHUT+** = human-useful time saved or created (estimated, with the estimate's basis shown).
+  Each unit has a one-line plain definition, linked.
+- **Count outcomes, never activity.** Tokens, cycles, jobs started and "45/45 done" claims never count. Only gated, receipted results count. This is the guard against look-busy work (Goodhart's law: once a measure becomes a target, it stops measuring).
+- **Honest curve:** if the trend flattens or falls, the brief says so plainly and gives the likely reason. Never smooth it upward.
+- **CoOrb hints, gently:** occasional suggestions of how a person might grow as a contributor ("you approved 3 things today, here's what they unlocked"). Never rankings of people, never surveillance, never a boss-score. Opt-in.
+- **Why:** many adults learned at work that visible productivity was risky and progress unmeasurable. The brief should show progress kindly and plainly, and teach what real progress looks like.
+- **White paper candidate (WP18): "Progress you can see without busywork".** Priors: Goodhart, Campbell's law, OKRs and their abuses, DORA metrics (lead time, change failure rate), "outcomes over outputs", and the dignity-of-work literature.
+- **First build after the reset:** find the existing brief, add a CSV log (date, outcomes, lead time, estimated human time), and draw a PNG chart nightly with a local script. No paid service.
