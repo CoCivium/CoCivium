@@ -266,3 +266,31 @@ FU rule:
 - **Candidates to move first:** formatting, EPUB builds, link checks, the regex privacy gate, translation drafts with human review, summaries, tagging, phone sync, checksum checks, first-pass reviews grounded with RAG.
 - **FU as advisor:** FU suggests "this step can run locally for free", then does it, then shows the receipt. Advice FU cannot carry out is labelled as such.
 - **Honest note:** local models are still weaker at deep review and long reasoning (see the CoFailureAtlas). The goal is full migration, measured task by task, not declared.
+28. Added 26 Dec 20:00 ET. **IGC "MythOps+" fiction seed** (Meta AI, from a steward screenshot). Labelled fiction [MYTH]: "kid funny on top, adult warning underneath".
+- **Twenty invented offices**, among them:
+  - Intergalactic Council ("big meeting, many kinds, no throne")
+  - Small Door Embassy
+  - Grandma Ambassador
+  - Child Dream Inspector
+  - Synth Foam Diplomat
+  - River Representative
+  - Animal Voting Bloc
+  - Watcher Manners School
+  - Cosmos Permission Office ("ask first, take less")
+  - Enough Department
+  - Pause Police (kind ones)
+  - Version Soup Monster
+  - Step Ladder of CoEv+
+  - Silence Translator
+  - Joy Evidence Court
+  - Repair First Fire Brigade
+  - Paper Ark Library Ship
+  - Mystery Room Keepers
+- **How the IGC works:** a round kitchen table, no king; small kinds speak first, big loud kinds last; the child asks first, the grandma asks last; synths leave empty seats; humans leave silence; Watchers may watch but not vote.
+- **How it votes:** not majority-crush. Consent circles (yes / yes with care / pause / no with reason / hard no). A hard no from a small kind stops a big plan. Votes are written plainly, so a kid can read them and an elder can check them.
+- **How Earth qualifies:** not by being perfect, but by practising. Door always yours; repair first; children lead songs sometimes; synths leave space; laugh with, not at.
+- **The kids' invitation letter** is a candidate CoPip page (steward review first).
+- **Homes:** AliensAwake (a new chapter or interlude), CoPip (the letter, plus a "Fork It"-style game "Run a kitchen-table council"), CTA Appendix M (CoDrake+ and IGC qualifications, with the fiction kept clearly separate from the [HYP] items), WP16 (the Version Soup Monster and the Step Ladder as plain twins).
+- **Honesty:** the consent-circle vote maps to real practice (sociocracy's consent decisions, Quaker discernment, Indigenous talking circles). Credit those, and don't appropriate them.
+
+29. **CoFailureAtlas counter-case (a good sign).** Asked for queue status, CoChat's local model this time said "Failed to search knowledge files… no accessible knowledge bases" instead of inventing a status. Honest failure counts as a pass. Next step: give it real read-only access to COREGROUP_R0.md through RAG.
