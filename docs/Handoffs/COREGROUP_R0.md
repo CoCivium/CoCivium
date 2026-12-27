@@ -466,3 +466,11 @@ FU rule:
   - The nod-giver needs a plain summary of what was nodded to. The rubber-stamp risk is named, not hidden.
 - **FU idea:** the ticker box accepts ' as CoNod and logs it as a "nod" event, so every nod has a receipt and can be traced to what it approved.
 41b. Correction: CoNod is not new. It is a core CoTerm since at least March 2026 (2,013 files). Research note: docs/coterms/CONOD_RESEARCH_R0.md.
+
+42. Added 26 Dec 22:40 ET.
+(a) **White papers WP01–WP11 published** as public working drafts in docs/Whitepapers/ (the steward revises them in January), so the outreach drafts can link to them.
+(b) **Tenet (the steward): synths should not expect human responses to mean literally what they say.** Humans compress, nod, say "ok" out of laziness, politeness or fatigue, and mean more, less or something else.
+- The tenet runs both ways: humans should not assume a synth's fluent answer means what it seems to (CoFailureAtlas: invented progress).
+- **Remedy, not despair:** read-back ("nodded to: X"), checked nods (R02), consent that expires, and asking small ("Ask small. Wait long.").
+- **Priors:** Grice's maxims and implicature; the "repair" sequences of conversation analysis; aviation read-back and hear-back; Clark's grounding theory.
+- **Homes:** CTA (CoLaws candidate), WP14/WP15, the CoNod research note, CME.

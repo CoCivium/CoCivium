@@ -1,0 +1,199 @@
+# The DhP: A Doctorate Turned Upside Down
+
+## Assessing a whole public body of work and a way of thinking, with a bounded university trial and a first volunteer case
+
+rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+
+---
+
+**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written by Claude (Anthropic) for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+
+---
+
+## How to assess this paper
+
+This framework is offered beside, not in place of, any university's or journal's criteria. It is open: anyone may use it, adapt it or reject it. It asks six questions. A reviewer may score each 0 (absent), 1 (partial) or 2 (met), with one sentence of reasons. The scores are for discussion, not a pass mark.
+
+1. **Originality relative to the named prior work.** Does the paper name the strongest existing work on its question and say plainly what it adds? A new name for an old idea earns nothing.
+2. **Falsifiability.** Does every hypothesis state what observation would count against it, and how someone could make that observation?
+3. **Evidence actually presented.** What evidence does the paper itself contain, as distinct from evidence it proposes to gather? A study design is not a result.
+4. **Honest labelling.** Is each claim labelled by status ([EST] established in the cited literature, [HYP] a hypothesis with a stated falsifier and test, [INT] an interpretation or way of reading, [SPEC] speculation with no test yet), and does each label match the support given?
+5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
+6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
+
+A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+
+---
+
+## Abstract
+
+A PhD certifies one thesis and the apprenticeship that produced it. This paper proposes a complementary award, the DhP, that assesses a person's whole public body of work (books, code repositories, sites, talks) and their capabilities of mental approach, chiefly whether they can hold an argument together under sustained, informed challenge. AI-enabled analysis makes reading a large, mixed corpus feasible; recorded conversations with examiners test the person behind it. The name reverses "PhD" and carries a vision, labelled as such, in which those who lead also learn from those they teach. The paper sets the DhP beside its precedents: PhD by published work, higher doctorates, honorary degrees, recognition of prior learning and competency-based education. It engages five objections: credential inflation, gaming, equity, accreditation law and the loss of apprenticeship. It proposes a bounded university trial, with rick Ballard as a first, volunteer test case, and a short route for existing PhDs. No trial has run.
+
+---
+
+## 1. The problem
+
+A doctorate is awarded for an original contribution to knowledge, demonstrated through a thesis or equivalent and defended in examination (QAA, 2020) [EST]. Two things have shifted around that model.
+
+First, thesis-like text is now cheap to produce. A long, fluent, well-referenced document no longer shows by itself that its author can think in the ways the document displays [INT].
+
+Second, many people now build large public bodies of work outside the academy: books, open-source code, essays, talks, datasets. Its volume defeats ordinary reading. AI tools can map such a corpus, trace its claims and check its citations at a scale no examiner could manage unaided [INT; the reliability of such tools for assessment is untested, see H1].
+
+Existing routes recognise published work, but narrowly. A PhD by published work usually requires a set of peer-reviewed outputs plus a critical commentary (Smith, 2015; Jackson, 2013). Higher doctorates assess a body of published work but are often limited to an institution's own graduates or staff; at the time of writing, Oxford's higher-doctorate page stated that applications were suspended for 2025–26 to 2027–28 (University of Oxford, 2026) [EST]. None of these routes was designed for a corpus that is mostly not peer reviewed, partly written with AIs and published in forms such as repositories.
+
+## 2. The DhP, defined
+
+### 2.1 What it assesses [INT, as a proposal]
+
+The DhP assesses two things together.
+
+1. **The body of work.** Everything the candidate has published, in any medium, with a contribution statement for each item: what the candidate did, what collaborators did and what AIs did.
+2. **Capabilities of mental approach.** Not what the candidate knows, but how they think: whether they can hold a line of argument together across years and media; revise it under evidence; say what would show them wrong; separate metaphor from claim; and explain their work to someone outside it.
+
+It does not rest on one thesis. A thesis can be one item in the corpus.
+
+### 2.2 The name, and the vision behind it [SPEC]
+
+"DhP" is "PhD" read backwards. rick Ballard intends the reversal to carry a picture. In it, those who lead sit at the bottom of the hierarchy, teaching children, and the children teach them back through imagination. He has argued that "experience remains valuable while becoming incomplete" when the world changes, and that authority might be "earned in context, revised through evidence and transferred when appropriate" (rick Ballard, RickPublic, 2026-11-10).
+
+A second strand of the vision is that wisdom is becoming commoditised. When codified knowledge and competent advice are available on demand, accumulating them is no longer, by itself, a fair test of who should be credentialed [INT]. What remains scarce, on this view, is the capacity to combine, test and revise.
+
+Neither strand is evidence. The picture of leaders taught by children has a modest empirical neighbour: students who prepare to teach a "teachable agent" try harder to learn than students who learn for themselves (Chase et al., 2009) [EST for that finding]. That supports the idea that teaching is a strong way to learn. It does not show that children can assess adults, and the DhP does not ask them to.
+
+## 3. Hypotheses
+
+The DhP is worth adopting only if it can be assessed reliably, resists gaming, adds something a corpus review cannot, and does not entrench advantage. Each is a hypothesis.
+
+**H1, reliability [HYP].** Two independent DhP panels, each using AI-enabled corpus analysis and the same published rubric, reach similar judgements on the same candidates.
+*Falsifier:* agreement between panels on the overall judgement is below a pre-registered threshold (an intraclass correlation of 0.6), across at least 20 candidates.
+*Test:* the trial in section 4, with every candidate assessed twice, blind.
+
+**H2, resistance to gaming [HYP].** A red team builds synthetic portfolios designed to score well without the capabilities: padded with AI-generated text, citing real but irrelevant sources, or carrying hidden instructions to AI tools. The assessment scores these clearly below genuine portfolios of similar size.
+*Falsifier:* the median gamed portfolio scores within one rubric band of the median genuine portfolio, or any hidden instruction changes an AI tool's output without detection.
+*Test:* seeded among real cases, with panels blind to which are seeded.
+
+**H3, the conversations add validity [HYP].** Scores from the conversation series (section 4.3) predict blind expert ratings of the corpus's coherence better than the AI corpus analysis alone does.
+*Falsifier:* adding conversation scores does not improve prediction by a pre-registered margin.
+*Test:* experts outside the panel rate sampled portions of each corpus, blind to all DhP scores.
+
+**H4, equity [HYP].** After matching on corpus quality as rated by blind experts, DhP scores do not differ by first language, disability status or institutional affiliation.
+*Falsifier:* a pre-registered gap of more than half a rubric band on any of these, in the trial or in its extension.
+*Test:* the trial, with recruitment designed to include these groups. Evidence that AI text detectors misclassify non-native English writing (Liang et al., 2023) makes this a live risk, not a formality.
+
+## 4. A bounded university trial
+
+This is a design for review. No university has agreed to it; no candidate has been assessed.
+
+### 4.1 Bounds
+
+- **No degree at first.** The trial issues a research report on each candidate, not a degree. Only a body with lawful degree-granting authority could later award a DhP, and only after its own approval processes (section 5.4).
+- Research ethics approval; public pre-registration of the rubric, the hypotheses and the analysis.
+- **Size.** A first case, then 20 to 40 adult volunteers: people with and without degrees, existing PhDs, and candidates whose main medium is code, performance or speech rather than text.
+- **Duration.** Two years, with an independent review at the end that may stop the programme.
+
+### 4.2 The first volunteer case
+
+rick Ballard offers himself as the first test case. His public corpus is large and varied: ebooks, repositories, sites, essays and talks, much of it produced with AIs, and much of it unrefereed. That makes it a hard first case, which is useful.
+
+It is also a conflict of interest: he proposes the award and would be its first candidate. Three safeguards follow. The panel is chosen by the host university, with no one who has collaborated with him. His case is assessed under the same pre-registered rubric as later cases. The report is published whatever it finds, and a finding that his corpus does not meet the standard is a valid outcome of the trial, not a failure of it.
+
+### 4.3 Assessment in four layers
+
+1. **Inventory with provenance.** The candidate lists every item, with dates and a contribution statement. Where AIs drafted text, the statement says so, as this paper's does.
+2. **AI-enabled analysis, with an echo safeguard.** At least three models from different developers independently map the corpus: its main claims, how they change over time, where they contradict each other, and whether citations exist and say what is claimed. Models from shared sources make correlated errors (Kim et al., 2025), so agreement among them is treated as a sign to check, not a finding. Every machine output carries a receipt (inputs, model, prompt, date) that the panel and candidate can inspect.
+3. **Conversations.** At least eight recorded sessions over three months with panel members. They test whether the candidate can hold an argument together: defending a claim against its strongest objection; stating the opposing view well enough that its holders would accept the statement; returning, without notice, to positions taken in earlier sessions; and working one problem *unaided*, with no access to the corpus or to AIs. The unaided session echoes the criterion in WP01: capability with tools should not hide the loss of capability without them (rick Ballard, 2026a).
+4. **Panel judgement** against the rubric, with reasons, published with the candidate's consent.
+
+### 4.4 A short route for existing PhDs
+
+A PhD holder submits the thesis as one item in the corpus, plus their work since. The provenance inventory and AI analysis run in full. The conversation series is reduced to three sessions, including the unaided session. The route treats the PhD as evidence of apprenticeship and depth, not as a substitute for evidence of range. It also gives the trial a calibration group: if PhD holders as a class score no differently from others, that is informative either way.
+
+## 5. Objections
+
+### 5.1 Credential inflation [EST for the phenomenon; INT for the response]
+
+Collins (1979) argued that rising educational requirements often reflect competition for status more than the demands of work. A new doctorate could feed that spiral. The response is partial. The DhP is designed to certify a different thing (range, integration and argument under challenge), not more of the same thing. If employers came to demand it as a gate, the objection would win. The trial should track whether early holders use it as a gate.
+
+### 5.2 Gaming of AI assessment [EST for the risk]
+
+Any measure used to make decisions invites manipulation that corrupts it (Campbell, 1979). The risk is concrete: in July 2025, 18 manuscripts on arXiv were found to contain hidden prompts, such as white text instructing AI reviewers to give positive reviews (Lin, 2025). Hence H2, the receipts, multiple models and, above all, the conversations: a person can pad a corpus, but cannot easily pad eight live sessions and an unaided problem.
+
+### 5.3 Equity [EST for the risks; HYP for the remedy]
+
+Building a large public body of work takes time, money and confidence that many people lack. Assessment that rewards volume would reward privilege. AI tools may also misread non-native or non-standard writing (Liang et al., 2023). The rubric must reward quality and integration rather than size, must accept non-textual media, and must allow conversations in the candidate's strongest language with interpretation. H4 tests whether this works.
+
+### 5.4 Accreditation law [EST]
+
+Degree-granting is regulated. In Ontario, for example, the Post-secondary Education Choice and Excellence Act, 2000 requires either legislative authority or ministerial consent, on the advice of a quality assessment board, to grant degrees (Ontario, 2026). Other jurisdictions have similar rules, which protect the public from degree mills. A DhP can therefore only be awarded by an authorised body through its normal approvals. The trial is designed to produce evidence that such a body could weigh, not to bypass it.
+
+### 5.5 The value of apprenticeship [EST for the argument; INT for the response]
+
+A PhD is not only a thesis. It is years of supervised practice in which a student learns the methods, standards and judgement of a discipline; Golde and Walker (2006) describe the aim as forming "stewards of the discipline". A DhP assessed from outside cannot supply that formation. This is the strongest objection, and the paper accepts it. The DhP is a complement for people whose formation happened elsewhere, not a replacement for the PhD. Whether self-directed formation, with or without AIs, can match the PhD's depth is exactly what the existing-PhD calibration group can begin to show.
+
+## 6. Prior work
+
+**PhD by published work.** Long established in the UK and Australia, usually requiring peer-reviewed outputs and an integrative commentary, examined by viva (Smith, 2015; Jackson, 2013) [EST]. The DhP extends the idea to unrefereed and non-textual work, and adds structured conversations and AI analysis.
+
+**Higher doctorates** (DSc, DLitt and similar) assess a substantial body of published work, often by senior scholars, judged for significance (University of Oxford, 2026) [EST]. The DhP borrows their scope but opens eligibility and assesses mental approach directly.
+
+**Honorary degrees** recognise exceptional merit and contribution to society, and recipients are selected by committee from nominations (Western University, 2024) [EST]. The DhP differs in one respect: it is examined, and it can be failed.
+
+**Recognition of prior learning** (RPL; in Canada usually PLAR) assesses learning gained outside formal education, often by portfolio, against stated outcomes (Werquin, 2010; Council of the European Union, 2012) [EST]. The DhP applies the same principle at doctoral level.
+
+**Competency-based education** awards credit for demonstrated competencies rather than time spent (Klein-Collins, 2012) [EST]. The DhP shares the principle but assesses integration across a whole corpus rather than discrete competencies.
+
+**What this paper adds.** Every component has a precedent. The contribution is the combination: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
+
+## 7. Limitations
+
+- **No evidence is presented.** The paper proposes an award and a trial. Nothing has been tested.
+- **The rubric is unwritten.** "Holding an argument together" needs operational definitions, and those definitions will shape the outcome.
+- **Small samples.** A trial of 20 to 40 candidates can detect large failures, not subtle ones.
+- **Author proximity.** The proposer is the first candidate. Section 4.2's safeguards reduce, and do not remove, this conflict.
+- **AI tools change quickly.** A validation on one generation of models may not hold for the next.
+- **The vision is not the proposal.** The reversed hierarchy in section 2.2 motivates the DhP; the trial does not test it.
+
+## References
+
+- Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90.
+- Chase, C. C., Chin, D. B., Oppezzo, M. A., and Schwartz, D. L. (2009). Teachable agents and the protégé effect: increasing the effort towards learning. *Journal of Science Education and Technology*, 18(4), 334–352.
+- Collins, R. (1979). *The Credential Society: An Historical Sociology of Education and Stratification*. Academic Press.
+- Council of the European Union (2012). Council Recommendation of 20 December 2012 on the validation of non-formal and informal learning. *Official Journal of the European Union*, C 398, 1–5.
+- Golde, C. M., and Walker, G. E. (eds.) (2006). *Envisioning the Future of Doctoral Education: Preparing Stewards of the Discipline*. Jossey-Bass.
+- Jackson, D. (2013). Completing a PhD by publication: a review of Australian policy and implications for practice. *Higher Education Research & Development*, 32(3), 355–368.
+- Kim, E. M., Garg, A., Peng, K., and Garg, N. (2025). Correlated errors in large language models. *Proceedings of ICML 2025*, PMLR 267.
+- Klein-Collins, R. (2012). *Competency-Based Degree Programs in the U.S.: Postsecondary Credentials for Measurable Student Learning and Performance*. Council for Adult and Experiential Learning.
+- Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J. (2023). GPT detectors are biased against non-native English writers. *Patterns*, 4(7), 100779.
+- Lin, Z. (2025). Hidden prompts in manuscripts exploit AI-assisted peer review. arXiv:2507.06185.
+- Ontario (2026). Postsecondary degree authority in Ontario. https://www.ontario.ca/page/postsecondary-degree-authority-ontario (accessed 26 December 2026). See also the Post-secondary Education Choice and Excellence Act, 2000, S.O. 2000, c. 36.
+- QAA (2020). *Characteristics Statement: Doctoral Degree*. Quality Assurance Agency for Higher Education.
+- rick Ballard, RickPublic, 2026-11-10. Should children outgrow us? https://rickpublic.substack.com/p/should-children-outgrow-us
+- rick Ballard (2026a). CoScendence: a candidate law for co-evolving alien minds. CoCivium white paper WP01, draft 0.1.
+- rick Ballard (2026b). Rendered mathematics. CoCivium white paper WP02, draft 0.1.
+- Smith, S. (2015). *PhD by Published Work: A Practical Guide for Success*. Palgrave Macmillan.
+- University of Oxford (2026). Higher doctorates. https://www.ox.ac.uk/node/1425127 (accessed 26 December 2026).
+- Werquin, P. (2010). *Recognising Non-Formal and Informal Learning: Outcomes, Policies and Practices*. OECD Publishing.
+- Western University (2024). Honorary degrees: principles and criteria for selecting honorary degree recipients. University Secretariat, effective 17 May 2024.
+
+## Appendix Z: Beyond flat-pack
+
+This paper is flat and serial: one column of text, read top to bottom. WP02 names three properties of such media (flat, sequential, symbolic) and argues that they shape what can be found and shown (rick Ballard, 2026b). Its hypothesis H3, that an interactive rendering changes what learners can do, is untested. What follows is therefore [SPEC], with one testable suggestion.
+
+**What the flat form loses here.** A body of work is not a list. It is a network that changes over time: claims that rest on other claims, positions revised and abandoned, ideas that recur across a book, a repository and a talk. Section 4.3 describes analysing that network and then reports it as prose. The panel would be judging a structure through a serial summary of it.
+
+**What a CoRelagram would show.** A CoRelagram is CoCivium's term for a relational diagram that types its relations and marks evidence and uncertainty. A corpus CoRelagram would lay each major line of argument on its own staff line, with dated events on the lines: first statement, challenge, revision. A line that fans out and later fans back in would end with a double bar; a line abandoned on purpose would end with a snap. "Holding an argument together" would become visible as lines that persist and rejoin, or not.
+
+**What an interactive model would show.** An examiner could click any claim and see its sources, its receipts from each model, the points where the models disagreed, and the conversation moments where the candidate defended or revised it.
+
+**What CoPriMath notation would add.** A compact statement of what the award relates, with equality avoided:
+
+```text
+⊂ DhP_judgement rests_on (corpus ⊗ provenance ⊗ conversations ⊗ unaided_session)
+⊂ AI_agreement ⇒ check, ¬finding        [echo safeguard]
+```
+
+**What sound would add.** The revision history of a corpus could be heard: steady lines as sustained tones, revisions as changes of key, abandoned lines as stops. Listening proves nothing, but might reveal patterns of persistence that a table hides.
+
+**A test [HYP].** Give matched panels the same candidates as prose reports or as interactive CoRelagrams, and compare inter-panel agreement (H1). *Falsifier:* the richer surface does not raise agreement by a pre-registered margin.
+
+Self-review: majors 0
