@@ -127,3 +127,5 @@ This list was built from today's work. The older backlogs below hold more, and t
 101. **Ecological cost:** an honest section on AI's energy, water and e-waste in Collapsing Norms and the sites, with FU's local-small-model preference measured in those terms (gap found via the Vatican / Club of Rome / CoCivium triangle).
 102. **G_dSide long tail:** fold the G_dSide+ lens items (faith, myth, dying, perfection paradox, Newman development, interfaith CoPrompts) into one numbered strand (steward: 'an even vaster list').
 
+103. **CoHolistribution+ pilot:** a verifiable summary tree over the CoCivium docs (recursive summaries plus Merkle fingerprints plus receipts). Test: 25 of 30 held-out questions found within 4 steps, and exact staleness detection. docs/coterms/COHOLISTRIBUTION_CANDIDATE_R0.md.
+
