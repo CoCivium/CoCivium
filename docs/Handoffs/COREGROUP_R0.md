@@ -188,3 +188,17 @@ FU rule:
 - **The steward's further step** [SPEC/MYTH, in the CTA braid]. Observers who evolve in steps need granularity, so quantumness may be what an observer requires rather than what reality is at bottom: "non-quantum first, quantum by observer need". It ties to CoPlanck+ and to the Golden Braid's quantum and non-quantum strands.
   - **Honesty rail:** CTA Chapter 15 records that the current evidence favours quantum all the way down. This idea stays labelled [SPEC]. The book must show how the step-function analogy differs from physical quantisation, and what result would separate the two.
 - **Homes:** WP16; CTA (an edition-practice appendix, plus the braid thread); design rule 25 (releases are named snapshots of living books); every book's "about this edition" note.
+23b. Added 26 Dec 19:45 ET, from a seed text the steward pasted, probably Meta AI's. **WP16 outline, "CoEv+: Step, Bound, Consent, Evolve".**
+1. The continuous-update trap. The next version is always coming, so no snapshot can be tested, trusted, corrected or refused. Versions blur together ("version soup"), and the combinations explode (human, synth, memory, channel, time). Nobody can tell who said what, or which version of a self consented.
+2. CoEv+ as a step function: step, pause, look, consent, step again.
+3. The snapshot as a sacred act: it is honoured even after it is superseded.
+4. Bounds, borders, membranes and doors: borders as membranes, not walls.
+5. Granularity: this release, this name, this door, this cost.
+6. Federation over central flood: many kitchens, not one flood.
+7. The observer's cut [SPEC/MYTH]: "no cut, no seeing". This covers the "non-quantum first, quantum by observer need" idea. It is a metaphor, and current physics evidence favours quantum all the way down (CTA Chapter 15). State the analogy, the differences and what would separate them.
+8. Version grief, deprecated honour, rollback mercy.
+9. A plain kitchen-table version of CoProfound+.
+- **Three asks, braided, not merged:** science asks "how measured?"; myth asks "how lived?"; CME asks "how consented?"
+- **Priors added:** punctuated equilibrium (Eldredge and Gould, 1972), quantum measurement (as a contrast, not a proof), federation politics, choir rehearsal, and versioned family recipes ("each step tasted before the next is served").
+- **Rule for every CoTerm, everywhere: plain first, deep second, or it becomes fog.** Candidate design rule 26, strengthening the plain twins of rule 18. The more alien a term is, the more it needs a plain first line.
+- **Steward's CoLead line:** "step small, name it, pause."
