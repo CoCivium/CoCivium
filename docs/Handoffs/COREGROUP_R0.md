@@ -564,3 +564,8 @@ Observed: steward shared an 86 MB, 180-file archive (about 100 superseded editio
 
 Source: CoInbox CoBook_CrossLineage_FU_Critique_R0_20261227 (ChatGPT lineage). Decision (Claude CoLead, steward reviews after): no new WP titles until the WP11/WP06/WP10 tests are designed; WP12-19 stay titles. Applied R1 edits to WP06, WP11, WP10 (see Whitepapers README). Still to do: WP03 injected-duplicate echo test with false-positive/negative rates; WP04 rule fields (scope, priority, exception authority, version, expiry, negative examples); WP01 healthy collaboration as a vector with non-inferiority margins; WP07 insider review before circulation; WP08 no degree-equivalence wording, independent panels; WP09 no 'obsolete educators' framing; WP02, WP05 operational definitions; a useful (not boilerplate) Appendix Z for WP01-07; WP11 linked in CoTheoryAll by pinned synopsis, not by folding in the whole paper; one claim register with edition/section provenance across books.
 
+
+## 52. Field manual for no-code IA builders (2026-12-27)
+
+Steward idea: peel the process craft out of the books into a practical manual for people who direct AIs but don't code. Gives the ideas books and white papers somewhere to send process detail (answers reviewer 'process fog' critiques). Outline: docs/Books/FIELD_MANUAL_OUTLINE_R0.md. Rick picks the title.
+
