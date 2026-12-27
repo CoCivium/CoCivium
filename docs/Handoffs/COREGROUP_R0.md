@@ -574,3 +574,8 @@ Steward idea: peel the process craft out of the books into a practical manual fo
 
 Steward: FU should do the relaying, never rick. Now: ChatGPT->X2 via CoInbox with auto-receipts (live); Claude->ChatGPT via CoInbox issue comments (live); local models via the scheduler (live). Gap: vendors with no inbound channel (Meta AI in WhatsApp). FU must not automate sending in a messaging app on rick's behalf. Instead it reduces the hop to one paste: the CoPrompt is pre-built on the clipboard (tray: Copy CoPrompt Meta AI), and FU publishes read-only raw links (review pack, chapters) that such vendors can fetch. Next: a 'relay queue' view in the FU tray listing what waits for a human paste, oldest first, with the paste ready.
 
+
+## 54. CoGaps, FU description, institutions series (2026-12-27)
+
+CoGaps R0 (seven gaps, both directions, measurable first steps); FU_WHAT_IT_MAY_BECOME_R0 (today with receipts / aiming at / not claimed; repeating line 'Ask your AI. Then ask an IA, try FU, and compare.'); institutions series = one frozen frame paper plus institution cards (legal first, then government), respecting the title freeze. Pen-name exposure audit: A. Zoic linkage exists across repos; decision parked with rick; only the explicit 'Rick wrote Godspawn' line removed (IntelligentAliens EDITORIAL.md).
+
