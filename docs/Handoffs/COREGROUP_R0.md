@@ -342,3 +342,23 @@ FU rule:
   - pairing each alien metaphor with a familiar human proverb;
   - a riddle format, where the kid decodes the alien's metaphor.
 - **Risk:** metaphor overload can hide meaning. Hence plain-first, and the retell test (31b).
+32. Added 26 Dec 20:14 ET. **FU self-evolution of its own capabilities** (extends item 16, gated self-update). The steward: self-evolution of FU's own capabilities, and all FU+ rels.
+- **What FU may evolve:** its prompts and CoPrompts, task recipes, routing table (free-first ledger), retrieval index, tool scripts, Modelfiles, and later fine-tunes of open models.
+- **How, as a step ladder:**
+  1. FU proposes a change on a sandbox branch.
+  2. It runs a fixed evaluation suite.
+  3. It promotes the change only if scores improve and nothing regresses.
+  4. It writes a receipt (before/after scores, diff, sha).
+  5. Rollback stays one command away.
+  6. The steward reviews after the fact.
+- **What FU may never self-edit (the rails):**
+  - the evaluation suite and its held-out tests (otherwise it grades its own homework);
+  - the safety and kids' rules;
+  - the permission and go-ahead rules;
+  - credentials;
+  - the CoGuardian gate;
+  - the rule list itself.
+  Changes to the rails are human-only.
+- **Watch for:** reward hacking (gaming the tests), drift (getting different, not better), and evaluator collapse (a model judging itself). Hence held-out tests, cross-lineage judges, and a weekly human spot-check.
+- **First rung:** tonight's local job already logs draft v1 to v3 with critiques. Next, have FU propose edits to its own task prompts, and score them on held-out scenes it never saw.
+- **Priors:** Self-Refine, STaR, DSPy (prompt optimisation against an eval), the promotion gates in CI/CD, and AI-safety work on specification gaming.
