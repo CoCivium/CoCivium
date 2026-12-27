@@ -25,3 +25,14 @@
 - **FU's own evolution (CoAutoEvo+):** FU can aim at narrowing gaps 2, 6 and 7 first, because those can be measured now.
 - **White papers:** WP01 (gap 7, dependency), WP06 (gaps 2 and 6, receipts), WP03 (gap 2, echo).
 - **Books:** a one-page plain list in *Intelligent Aliens* and *CoTheoryAll*'s glossary, with a link here rather than copies.
+
+## Note: holding the whole (steward, 27 Dec, 15:28)
+
+The steward's observation: holding the whole picture in mind may be the federation's greatest sanity gap. Filed under gaps 2 (grounding) and 7 (together) rather than as a new term (CoTerms rationed).
+
+**Proposed cure: distributed holism, not one big mind.** No mind (human, AI or FU) holds everything. Each FU instance holds its slice in full detail, and all of them share one receipted, layered map. Each layer summarises the one below and links down to the detail (the CoStax+ idea: the same shape at every scale). Any mind can then navigate the whole without holding it.
+
+**Already in practice:** the master list (one list, many tails), manifests instead of payloads, the shared inbox with receipts.
+**First measure:** can a fresh mind, given only the map, find the right detail for a question within a few steps, and is it correct?
+**Warning:** the feeling of holding it all is also what self-certification feels like (CoLoop pattern 3). The map stays honest only if outside readers can check it.
+
