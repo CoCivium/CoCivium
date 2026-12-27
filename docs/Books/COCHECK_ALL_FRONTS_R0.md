@@ -95,3 +95,10 @@ Per-paper status: docs/Whitepapers/README.md and COREGROUP item 51. WP12-WP19 st
 - [ ] Receipt chain safe under concurrent writes
 - [ ] Real-model and Windows behaviour qualified on X2, not assumed
 - [ ] Relay: permission, a hash at both ends, arrival verified
+
+## How we point people to the books (steward rule, 27 Dec 2026)
+
+- **Lead with the store link** (the Books2Read universal link, and Amazon once listed). That's where readers already are, where reviews live, and what an outsider trusts.
+- **Then one quiet line:** "Also free in the CoCivium repositories on GitHub." Nobody has to pay, but we don't lead with the repo.
+- **Exceptions:** academics get the GitHub release as the *citation* (with checksum, later a DOI), after the store link. Machine readers (llms.txt, companion JSON) keep the repo links.
+- **Universal links:** OCN QZ2QJP · CC AgkVpq · CTA 1gky2v · Aliens WKjJr0 · SL1 ZwxJeE · SL2 yPoG16 · ReThink w8zpRZ · TWQ zpDXZz (books2read.com/u/<code>).
