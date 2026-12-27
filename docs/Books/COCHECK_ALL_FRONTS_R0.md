@@ -102,3 +102,7 @@ Per-paper status: docs/Whitepapers/README.md and COREGROUP item 51. WP12-WP19 st
 - **Then one quiet line:** "Also free in the CoCivium repositories on GitHub." Nobody has to pay, but we don't lead with the repo.
 - **Exceptions:** academics get the GitHub release as the *citation* (with checksum, later a DOI), after the store link. Machine readers (llms.txt, companion JSON) keep the repo links.
 - **Universal links:** OCN QZ2QJP · CC AgkVpq · CTA 1gky2v · Aliens WKjJr0 · SL1 ZwxJeE · SL2 yPoG16 · ReThink w8zpRZ · TWQ zpDXZz (books2read.com/u/<code>).
+## House spelling: G_d (steward, 27 Dec 2026)
+
+Write **G_d** everywhere, in every book, poem and paper. Capitals (G_D or GOD) are kept for the day there is evidence of an actual G_d. It's the evidence-first rule, applied to the name itself.
+
