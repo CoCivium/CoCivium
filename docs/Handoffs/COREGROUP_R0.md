@@ -465,3 +465,4 @@ FU rule:
   - A nod expires (consent across time, item 24.1).
   - The nod-giver needs a plain summary of what was nodded to. The rubber-stamp risk is named, not hidden.
 - **FU idea:** the ticker box accepts ' as CoNod and logs it as a "nod" event, so every nod has a receipt and can be traced to what it approved.
+41b. Correction: CoNod is not new. It is a core CoTerm since at least March 2026 (2,013 files). Research note: docs/coterms/CONOD_RESEARCH_R0.md.
