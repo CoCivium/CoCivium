@@ -33,6 +33,7 @@ The books and white papers keep absorbing process talk: FU, receipts, inboxes, r
 ## Build plan
 
 - R0: this outline (done).
+- R0.1 (27 Dec): chapter 1 draft (FieldManual/CH01, reviewer-drafted, Claude-edited) and all twelve chapter checklists (FieldManual/CHECKLISTS_R0.md). Chapters 9-12 proposed: Pause Is a Gate; Keep Failure Visible; Change One Thing, Prove It; Fork Without a Throne.
 - R1: chapters 1-4 drafted from existing receipts. Local models draft, a cross-lineage review follows, then the review panel. Rick reviews after.
 - Format: a living ebook in the CoCivium series, plain-language, short chapters with checklists. Credit per the house rule.
 - Cross-links: Intelligent Aliens, CoTheoryAll and the white papers point here instead of carrying process detail.
