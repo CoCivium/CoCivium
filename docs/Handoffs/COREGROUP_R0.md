@@ -418,3 +418,9 @@ FU rule:
 (c) **ChatGPT reports X2 "remote connection offline".** Expected: its Desktop Commander reaches X1 only. **It does not need direct X2 access.** CoInbox is the bridge, and Claude on X2 picks up from there.
 (d) **Meta AI MythOps Round Two** appended to the seed file (20 offices plus quick scenes).
 (e) **CoChat first use with the helper prompt:** it treated the instructions themselves as text to summarise and invented "KDE desktop" details. That's minor and expected on a first message, and the triage line was correct. Keep the helper prompt; paste real text next. Watch the invented-details tendency (CoFailureAtlas, minor).
+38. Added 26 Dec 21:58 ET.
+- **ChatGPT built a CoDrain+ component in FU on X1:** 23/23 tests (11 new, 12 continuity regressions); 205 turns preserved; stale and conflicting snapshots detected; hashed locally. It still needs to be pushed to CoInbox for X2 integration and a cross-lineage check.
+- **The flagged X1 permission** turned out to be an inherited execute/synchronize right, not an explicit read/write grant. Lower concern, still the steward's call.
+- **X1 NAS:** 7.28 TB available.
+- **The steward asked ChatGPT for bigger waves:** FU actually driving the models, books published without dropping priors, and no human relay.
+- Meta AI Round Three appended to the seed file.

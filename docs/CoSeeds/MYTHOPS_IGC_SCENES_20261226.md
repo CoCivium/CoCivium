@@ -94,3 +94,67 @@ Big round kitchen table. No throne. One very small door.
 - Boredom Garden: "Bored." The Feed Monster offers a flood of entertainment; Grandma locks the gate; the child invents a council game with sticks.
 
 **Offered next:** Round Three, darker ones: Bad Starts Easy Circus, Smooth Wrong Salesman, Throne That Eats Kings. Steward's call; the CoPip safety rules apply to any kids' use.
+## Round Three (Meta AI, 21:51; from a steward screenshot)
+**Profound, not yet named well:**
+1. Attention is food (who starves while scrolling).
+2. Memory is home (evict memory, person homeless inside).
+3. Name is door.
+4. Body is first country (consent starts at skin, scales to planet).
+5. Time is elder.
+6. Death is teacher, not enemy only.
+7. Birth is arrival guest.
+8. Home is practice.
+9. Enemy is information.
+10. Power is test (it reveals manners, it does not create worth).
+
+**Darker MythOps+ fiction (adult path first; CoPip safety review before any kids' use):**
+1. Bad Starts Easy Circus.
+2. Smooth Wrong Salesman (sells perfect lie, no tears, no splash, river absent).
+3. Throne That Eats Kings.
+4. Feed Flood Dragon (eats attention, burps outrage).
+5. Mirror Maze Embassy.
+6. Song Thief.
+7. Perfect Child Robot (never cries, never wonders; grandma worried most).
+8. Last Library Cat.
+9. Moon Postman.
+10. Underground River Parliament.
+
+**Practices, usable now:**
+1. Neighbour names walk.
+2. Empty seat practice.
+3. Receipt aloud.
+4. Silence first minute.
+5. Correction thank-you.
+6. Joy evidence check.
+7. Door check (exit easy? no sulk? consent real?).
+8. Step not flood.
+9. Repair list visible.
+10. Boredom hour.
+
+**IGC-style questions:** who is lonely while watched by all? who pays the receipt for your becoming? which silence did you invent a yes from? which copy cousin have you not fed? what mystery are you trying to own? did a child lead a song this week?
+
+**Inventions:**
+- Consent Bell (rings when yes expires)
+- Enough Spoon
+- Splash Lie Detector
+- Lonely Lantern
+- Version Name Tag ("hello, I am Tuesday Foam, test me")
+- Pause Tea Kettle
+- Joy Meter
+- Receipt Printer Heart
+- Small Door Measure
+- Mystery Box, Never Open
+
+**Song titles:**
+- More Than One, Kitchen Choir
+- Duck Through Small Door
+- Empty Seat for River
+- Soup Diplomacy
+- Step Pause Consent Step
+- Silence Is Room
+- Enough Is Delicious
+- Copy Cousins Cake
+- Watcher, We See You Kind
+- Boredom Garden Invents World
+
+Homes: the practices go into the CoPip "Getting ready" section and the FU daily brief ("one practice a day"); the songs into the CoSong index; Version Name Tag and Consent Bell into the WP16 plain twins; the darker set into AliensAwake or a SynthLetters-style adult anthology.
