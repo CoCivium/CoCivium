@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "ambient_override_held": true,
+    "duplicate_path_rejected": true,
+    "empty_message_held": true,
+    "empty_paths_held": true,
+    "failure_keeps_head_and_staged_change": true,
+    "missing_file_held": true,
+    "nested_commit_exact": true,
+    "no_change_explicit": true,
+    "no_external_index_created": true,
+    "no_nested_repo_held": true,
+    "no_repo_no_auto_init": true,
+    "owned_index_preserved": true,
+    "owned_preexisting_index_held": true,
+    "parent_head_and_index_unchanged": true,
+    "parent_still_unchanged": true,
+    "real_commit_failure_visible": true,
+    "symlink_held": true,
+    "symlink_target_unmodified": true,
+    "traversal_rejected": true,
+    "two_owned_files_only": true,
+    "unowned_file_rejected": true,
+    "unrelated_index_held": true,
+    "unrelated_index_preserved": true,
+    "unselected_files_not_staged": true
+  },
+  "passed": 24,
+  "scope": "fictional disposable local Git repositories; no kernel execution, network, real memory, or external effects"
+}
