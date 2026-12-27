@@ -435,3 +435,20 @@ FU rule:
 - **Testing evolves too, sometimes faster than builds** (steward): every grade is now done twice and the lower score kept (the grader varied 3 to 5 on the same output). The grader is also calibrated each run against a known-bad sample; if it passes the bad sample, that day's passes don't count.
 - **CoPrompt relay deck** (Documents\CoPIA\coprompts plus two desktop shortcuts): the steward relays dense CoPrompts written by Claude from vendor screenshots, instead of "CoLead please". Later: an FU tray hotkey, and vendor APIs where they exist.
 - **Next:** the FU tray icon (reads the event log; hover shows version and checklist); more lane jobs; a held-out test set; the migration ledger updated from log.csv.
+40. Added 26 Dec 22:16 ET. **WP19 "Pace", plus a new living ebook, "One Year Out".**
+**(a) WP19: "Pace: speeds, delays and productivity in federated Civ2+".** How we know, and how to choose, when to go fast, when to wait, and how to predict maximum and minimum output.
+- **Speed limits:** Amdahl's law (the serial part caps any parallel speed-up), Little's law (work in progress = throughput × lead time), queueing theory (utilisation near 100% makes waits explode), Brooks's law (adding people or agents to late work makes it later).
+- **Growth:** Wright's law and learning curves, S-curves (fast middles, flat ends), compounding versus saturation.
+- **Good delays, on purpose:** cooling-off periods, the two-person rule, staged rollouts, consent pauses, the step ladder of WP16. Delay as a safety feature, not a failure.
+- **Measuring honestly:** outcomes over activity (WP18), DORA metrics, Goodhart.
+- **Predictions:** give min/likely/max ranges, never single numbers, and score them later.
+**(b) The living ebook "One Year Out"** (working title; alternates: *Next Year, Honestly*, *The Year-Ahead Warning*). With every edition, it re-forecasts the world exactly one year from that edition's date.
+- **Contents:**
+  - synth capability forecasts (what AIs will likely do; probability ranges; falsifiers);
+  - a separate, careful section on **sentience indicators**: which signs researchers watch (e.g. the indicator approach in Butlin, Long et al. 2023, "Consciousness in Artificial Intelligence"). Never a verdict on whether synths are sentient. [SPEC] throughout;
+  - a **human gap** forecast: where people without AI fluency or CoScendence practice may fall behind (jobs, learning, civic voice);
+  - **what to do**: practical, kind, a "this week" list for any human. No contempt for anyone left behind; the point is a hand up.
+- **Honesty engine:** every edition opens with **last year's forecast, scored** (hits, misses, surprises), like a forecaster's calibration record (priors: Tetlock's superforecasting, Metaculus, Brier scores). A forecast that is never scored is fiction. Label it [MYTH] or don't print it.
+- **Shape (rule 24):** big is fine, with reading paths: a 15-minute "the year ahead in one page", an evening "what to do", and all of it.
+- **Sources:** FU's own measured pace (the AutoEvo log, migration ledger, daily chart) as one live evidence stream, plus public benchmarks and research, cited living-source style (rule 23).
+- **Rails:** no fear-selling or doom clickbait. Every warning comes with a step. Children's version only via CoPip, gently.
