@@ -1,6 +1,6 @@
 # Field manual R0 (outline): building with minds, for people who don't code
 
-Status: outline, steward idea 2026-12-27. Working title: *The Steward's Field Manual*, subtitle *Building With Minds You Do Not Own, No Code Required* (picked by a reviewer model; Rick may change it).
+Status: outline, steward idea 2026-12-27. Working title: *The CoSteward's Field Manual*, subtitle *Building With Minds You Do Not Own, No Code Required* (picked by a reviewer model; Rick may change it).
 
 ## Why peel it off
 
@@ -37,3 +37,19 @@ The books and white papers keep absorbing process talk: FU, receipts, inboxes, r
 - R1: chapters 1-4 drafted from existing receipts. Local models draft, a cross-lineage review follows, then the review panel. Rick reviews after.
 - Format: a living ebook in the CoCivium series, plain-language, short chapters with checklists. Credit per the house rule.
 - Cross-links: Intelligent Aliens, CoTheoryAll and the white papers point here instead of carrying process detail.
+
+## R0.1 addendum (rick, 27 Dec 16:41), integrated Thursday
+
+**Title:** *The CoSteward's Field Manual* (rename across chapters, plates and covers).
+
+**Look unlike any manual.** Build on priors, not new inventions:
+- **Glyphrails** in the margins (prior: docs/Architecture/COMIDDLE_COPRIMATH_GLYPHRAIL_R0_20261024.md); some run the full page length as serial rails.
+- **CoRelagrams** for relationships between ideas, drawn in code (SVG), so they stay editable by contributors.
+- **Image threading round:** when plates land, re-read each chapter against its image and evolve the text too (CoOmniVersa: substrates improve each other).
+
+**New chapters (candidates):**
+1. **Braids, explained once and well.** Golden Braid and CoBraid+ do many jobs (metaphor, illustration, thinking habit, a claim that may one day be testable). Separate the jobs and label each: [MYTH], [INT], [EST]. Priors: COWISDOM_GOLDEN_BRAID_COORB_R0_20261027.md, COOMNIFRONT_TIMEBRAID_R0_20261108.md, CORELATION_CLOUD_CLUSTER_ORG_BRAID_R0_20261026.md.
+2. **CoNull: where the fans cross.** A fan-out drawn as a sine; it fans back in where it crosses the null axis. A CoNull point is a passage between "above the line" and "below the line" directions (flat-pack view). CoNull+ rels connect those passages. Label [INT] until a use is shown.
+3. **Many ways to think.** Thinking styles (human, synth, imagined alien) used as frameworks to test each other: a superframework. A candidate "best default" claim must carry its test, never just the claim.
+
+**Living:** many contributors, every edit receipted, dissent kept. Aim: the most useful field and build guide for people working with minds they don't own.
