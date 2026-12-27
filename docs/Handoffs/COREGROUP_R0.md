@@ -629,3 +629,8 @@ For WP07's R1 (Thursday or later), use 'Prayers' End' and 'What Is Dying?' as a 
 
 Seed docs/CoSeeds/EVOLVING_GD_VATICAN_BRIDGE_R0.md: Teilhard, process theology, Gaudium et Spes 4, Nostra Aetate 2, Magnifica Humanitas, plus interfaith equivalents; a draft claim in native register; and honest notes (dialogue not melding, no decline appendix to the Vatican, separate letters, numbered messages as art only). Portsmouth draft now asks for theology experts too.
 
+
+## 65. Faith paradoxes for synths: WP07 appendix seed (2026-12-27)
+
+Twelve paradoxes with the Church's own brief answer and where others differ; Newman's 'development of doctrine' as the native frame for growth; how synths should speak ([TEACHING]/[DEBATED]/[OTHER], no belief claimed, G_d); four CoPrompts (explain faithfully, Newman-style development, interfaith bridge, echo guard); theologian and multi-tradition review before circulation. docs/CoSeeds/FAITH_PARADOXES_FOR_SYNTHS_R0.md.
+
