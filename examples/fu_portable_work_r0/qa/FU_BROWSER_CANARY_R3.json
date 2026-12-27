@@ -1,0 +1,40 @@
+{
+  "schema": "CoCivium.CoFU.HeadlessBrowserCanary.R3",
+  "observed_utc": "2026-12-10T16:53:42.156Z",
+  "mode": "TWO_TEMPORARY_HEADLESS_EDGE_PROFILES",
+  "checks": [
+    {
+      "context": "A",
+      "checks": {
+        "example_created": true,
+        "no_ack": true,
+        "export_schema": true,
+        "export_authorship": true,
+        "clear_local": true,
+        "no_remote_resources": true
+      }
+    },
+    {
+      "context": "B",
+      "checks": {
+        "import_success": true,
+        "id_preserved": true,
+        "goal_preserved": true,
+        "reject_ack": true,
+        "unclobbered": true,
+        "reject_unknown_field": true,
+        "reject_oversized": true,
+        "no_remote_resources": true
+      }
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "state": "PASS_SCOPED_OFFLINE_BROWSER_CONTINUITY",
+  "nonclaims": [
+    "HEADLESS_NE_HUMAN_UX_ACCEPTANCE",
+    "TWO_PROFILES_SAME_X2_NE_SECOND_FAILURE_DOMAIN",
+    "BROWSER_IMPORT_NE_EXECUTION",
+    "PUBLIC_BRANCH_NE_RELEASE"
+  ]
+}

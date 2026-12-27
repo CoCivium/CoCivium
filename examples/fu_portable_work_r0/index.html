@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>FU | Ficus Unbound | Portable Work R0</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color-scheme:dark;background:#0c1315;color:#e8f3ef;line-height:1.55}
+*{box-sizing:border-box}body{margin:0}a{color:#a7ecd1}
+header,main,footer{max-width:1000px;margin:auto;padding:1.25rem}
+header{padding-top:2.8rem}
+.eyebrow{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#7bccac}
+h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin:.15rem 0 .75rem}
+h1 span{color:#8bdfb1}p{max-width:75ch}.lead{font-size:1.15rem;color:#c3d6cf}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+section{background:#152122;border:1px solid #304343;border-radius:18px;padding:1.35rem;min-width:0}
+h2{font-size:1.24rem;margin:0 0 .55rem}
+label{display:block;font-weight:650;margin:.9rem 0 .3rem}
+input[type=text],textarea{width:100%;background:#0c1515;border:1px solid #486665;color:#eef8f2;border-radius:9px;padding:.73rem;font:inherit}
+textarea{min-height:78px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible,.file-button:focus-within{outline:3px solid #e5b270;outline-offset:3px}
+.controls{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.2rem;align-items:center}
+button,.file-button{appearance:none;font:inherit;font-weight:650;background:#24403a;color:#e8fff0;border:1px solid #547569;border-radius:9px;padding:.69rem .9rem;cursor:pointer}
+button.primary{background:#8bdfb1;color:#08261a;border-color:#8bdfb1}
+button.danger{background:#3e2528;color:#ffe7e6;border-color:#94646a}
+button:disabled{opacity:.5;cursor:not-allowed}
+.file-button{position:relative;display:inline-block}
+.file-button input{position:absolute;opacity:0;width:1px;height:1px;top:0;left:0}
+small,.muted{color:#b6cbc4}.status{padding:.65rem .8rem;border-left:4px solid #8bdfb1;background:#0b1918;border-radius:6px;margin-top:1rem}
+#output{white-space:pre-wrap;overflow-wrap:anywhere;background:#0b1818;border:1px solid #38554b;border-radius:10px;min-height:145px;padding:1rem;font-size:.95rem}
+.caution{border-left:3px solid #e2b67c;padding-left:.85rem;color:#e6cfaf}
+ul{padding-left:1.25rem}.quiet{font-size:.85rem}
+footer{color:#b6cbc4;padding-bottom:3rem}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding-top:1.1rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Open research prototype · R0</div>
+<h1><span>FU</span> / Ficus Unbound</h1>
+<p class="lead">Bring one thing. Keep the work. Leave whenever you choose.</p>
+<p>No account. No network. No trained IA behind this screen. This is a deliberately small test of portable work and honest exit, not autonomous execution.</p>
+</header>
+<main>
+<div class="grid">
+<section aria-labelledby="intake-title">
+<h2 id="intake-title">1. Your work, in your words</h2>
+<form id="workform" novalidate>
+<label for="name">What are you working on?</label>
+<input id="name" type="text" maxlength="160" placeholder="A research question, idea or stalled project" autocomplete="off" required>
+<label for="goal">What would count as useful progress?</label>
+<textarea id="goal" maxlength="1200" placeholder="Describe the outcome you want, not what a model thinks you should want." required></textarea>
+<label for="context">Optional constraints or concerns</label>
+<textarea id="context" maxlength="1200" placeholder="Time, accessibility, cost, privacy, or anything else that matters."></textarea>
+<label for="source">Optional source or evidence pointer</label>
+<textarea id="source" maxlength="360" placeholder="Public links or citations; nothing is fetched"></textarea>
+<label for="next">One next deed you choose</label>
+<textarea id="next" maxlength="600" placeholder="A small action, question or check, not an automatic command."></textarea>
+<div class="controls">
+<button class="primary" type="submit" id="prepare">Prepare portable work</button>
+<button type="button" id="example">Try an example</button>
+</div>
+</form>
+<p class="quiet">You supply the words. This page does not generate advice, look up sources, train models, or run a worker.</p>
+</section>
+<section aria-labelledby="exit-title">
+<h2 id="exit-title">2. Take it with you</h2>
+<p class="muted">This browser holds only an in-memory draft and, if imported, its original bytes. Unchanged imports export exactly. Changed drafts must fit the same input limits. Close or reload without exporting and this page loses its copy.</p>
+<div class="controls">
+<button id="export" type="button">Export readable JSON</button>
+<button id="original" type="button" disabled>Export original import</button>
+<label class="file-button" for="import">Import JSON <input id="import" type="file" accept=".json,application/json" aria-label="Import a portable work JSON file"></label>
+<button id="forget" class="danger" type="button">Clear this local view</button>
+</div>
+<p id="feedback" class="status" role="status" aria-live="polite">No work saved or sent. Authority: none. Receiver ACK: not established.</p>
+<div id="replace-review" hidden role="group" aria-labelledby="replace-title" aria-describedby="replace-detail" class="status">
+<h2 id="replace-title">Keep or replace this work?</h2>
+<p id="replace-detail"></p>
+<p class="quiet">Keep this work if you want to export or finish editing before replacing it. Press Escape to keep your current work. Nothing has been replaced yet.</p>
+<div class="controls"><button id="keep-work" type="button">Keep current work</button><button id="replace-work" type="button" class="danger">Replace work</button></div>
+</div>
+<h2>Current local projection</h2>
+<p id="projection-state" class="muted" aria-live="polite">No prepared work.</p>
+<div id="output" role="region" aria-label="Current work summary" tabindex="0">Your portable draft will appear here.</div>
+<p class="caution">Export is a copy, not a network backup. Clearing this view cannot erase downloads, other devices, browser traces, or files previously shared with anyone else.</p>
+</section>
+</div>
+<section style="margin-top:1rem" aria-labelledby="meaning-title">
+<h2 id="meaning-title">What this does not pretend</h2>
+<ul>
+<li>Creating a WorkID does not prove an independent receiver accepted, executed or verified anything.</li>
+<li>Importing someone else's file does not give it permission to act. Unknown fields and forged acknowledgment/authority are rejected.</li>
+<li>Ficus is a working product name. Focus, CoCivium, CoCivia and CoAll have distinct roles, not identical authority.</li>
+<li>This source-only prototype is not proof of privacy for a future hosted service or local storage outside the page.</li>
+</ul>
+<p class="quiet">Research thesis: a useful IA should make correct, permissioned progress easier, while making export, correction, forgetting, and independent replacement practical. <a href="../../docs/Product/FU_FICUS_UNBOUND_R0_20261210.md">Read the public product brief</a> (the relative link works in the repository; for downloaded standalone HTML, open the brief separately).</p>
+</section>
+</main>
+<footer>Ficus Unbound R0 · public review candidate · no coercion, no corruption, no crowns, no capture by default.</footer>
+<script>
+"use strict";
+(function(){
+  const SCHEMA="CoCivium.FU.PortableWork.R0";
+  const keys=["schema","work_id","name","goal","context","source","next_deed","created_utc","updated_utc","state","authority","consent","receiver_ack","execution"];
+  const max={name:160,goal:1200,context:1200,source:360,next_deed:600};
+  const fields={name:document.getElementById("name"),goal:document.getElementById("goal"),context:document.getElementById("context"),source:document.getElementById("source"),next_deed:document.getElementById("next")};
+  const output=document.getElementById("output");
+  const feedback=document.getElementById("feedback");
+  const importEl=document.getElementById("import");
+  const form=document.getElementById("workform");
+  let current=null;
+  let rendered=null;
+  let original=null;
+  let intentEpoch=0;
+  let pendingReplacement=null;
+  const review=document.getElementById("replace-review");
+  const detail=document.getElementById("replace-detail");
+  const keepButton=document.getElementById("keep-work");
+  const replaceButton=document.getElementById("replace-work");
+  const projectionState=document.getElementById("projection-state");
+  const LIMIT=16000;
+  const encoder=new TextEncoder();
+  const decoder=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true});
+  const originalButton=document.getElementById("original");
+  const same=(a,b)=>!!a&&!!b&&keys.every(k=>a[k]===b[k]);
+  const pythonSpace=/^[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$/g;
+  const strip=v=>v.replace(pythonSpace,"");
+  const required=v=>!!strip(strip(v).replace(/^\ufeff+|\ufeff+$/g,""));
+  function clearOriginal(){original=null;originalButton.disabled=true;}
+  function scalarText(v){
+    for(let i=0;i<v.length;i++){
+      const c=v.charCodeAt(i);
+      if(c>=0xd800&&c<=0xdbff){const next=v.charCodeAt(++i);if(!(next>=0xdc00&&next<=0xdfff))return false;}
+      else if(c>=0xdc00&&c<=0xdfff)return false;
+    }
+    return true;
+  }
+  function exportBytes(o){
+    validate(o);
+    if(original&&same(o,original.record))return original.bytes;
+    const bytes=encoder.encode(JSON.stringify(o)+"\n");
+    if(bytes.byteLength>LIMIT)throw Error("Encoded draft exceeds 16 KB. Reduce its size; the original import remains exportable when present.");
+    return bytes;
+  }
+  function download(bytes,name){
+    const blob=new Blob([bytes],{type:"application/json"}),url=URL.createObjectURL(blob),link=document.createElement("a");
+    link.href=url;link.download=name;document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),2500);
+  }
+  const readField=k=>current&&rendered&&fields[k].value===rendered[k]?current[k]:fields[k].value;
+  const say=(s,err)=>{feedback.textContent=s;feedback.style.borderLeftColor=err?"#e2b67c":"#8bdfb1";};
+  function hasWork(){return !!current||Object.values(fields).some(f=>f.value!=="");}
+  function dirty(){return current?Object.keys(fields).some(k=>readField(k)!==current[k]):hasWork();}
+  function markProjection(){
+    projectionState.textContent=current?(dirty()?"Last prepared draft shown below. Editor changes are not included yet.":"Prepared local draft. No execution authority."):(hasWork()?"Unprepared editor input. No current WorkID.":"No prepared work.");
+  }
+  function beginIntent(){
+    intentEpoch++;pendingReplacement=null;review.hidden=true;
+    return intentEpoch;
+  }
+  function askReplacement(epoch,message,label,apply,origin){
+    if(epoch!==intentEpoch)return;
+    if(!hasWork()){apply();return;}
+    pendingReplacement={epoch,apply,origin};
+    detail.textContent=message;replaceButton.textContent=label;review.hidden=false;
+    say("Review replacement before changing the current work.");keepButton.focus();
+  }
+  keepButton.addEventListener("click",()=>{
+    if(!pendingReplacement)return;
+    const origin=pendingReplacement.origin;
+    beginIntent();say("Current work kept. No replacement made.");origin.focus();
+  });
+  // Escape is a reversible Keep action when a replacement decision is open.
+  document.addEventListener("keydown",function(event){
+    if(event.key!=="Escape" || review.hidden || !pendingReplacement)return;
+    event.preventDefault();
+    keepButton.click();
+  });
+  replaceButton.addEventListener("click",()=>{
+    const p=pendingReplacement;
+    if(!p||p.epoch!==intentEpoch)return;
+    beginIntent();p.apply();fields.name.focus();
+  });
+  const object=(v)=>v!==null&&typeof v==="object"&&!Array.isArray(v);
+  function id(){
+    const b=new Uint8Array(12);
+    if(window.crypto&&window.crypto.getRandomValues){window.crypto.getRandomValues(b);}
+    else {for(let i=0;i<b.length;i++)b[i]=Math.floor(Math.random()*256);}
+    return "fu-local-"+Array.from(b,x=>x.toString(16).padStart(2,"0")).join("");
+  }
+  function collect(){
+    const name=readField("name"),goal=readField("goal");
+    if(!required(name)||!required(goal))throw Error("Please provide the work name and desired outcome.");
+    if(current&&Object.keys(fields).every(k=>readField(k)===current[k])){exportBytes(current);return current;}
+    const now=new Date().toISOString();
+    if(current&&now<=current.updated_utc)throw Error("Clock ordering is uncertain. The edited revision was not exported. Keep the original import or try again when the clock permits.");
+    let created=current&&current.created_utc?current.created_utc:now;
+    let work_id=current&&current.work_id?current.work_id:id();
+    let x={schema:SCHEMA,work_id,name,goal,context:readField("context"),
+      source:readField("source"),next_deed:readField("next_deed"),
+      created_utc:created,updated_utc:now,
+      state:"DRAFT",authority:"NONE",consent:false,receiver_ack:false,execution:"NOT_EXECUTED"};
+    exportBytes(x);
+    return x;
+  }
+  function parseFlatEnvelope(raw){
+    let i=0;
+    const out=Object.create(null);
+    const token=/"(?:[^"\\\u0000-\u001f]|\\(?:["\\/bfnrt]|u[0-9a-fA-F]{4}))*"/y;
+    const ws=()=>{while(i<raw.length&&" \t\r\n".includes(raw[i]))i++;};
+    const take=c=>{ws();if(raw[i]!==c)throw Error("Unsupported JSON structure.");i++;};
+    const str=()=>{ws();token.lastIndex=i;const m=token.exec(raw);if(!m)throw Error("Expected JSON string.");i=token.lastIndex;return JSON.parse(m[0]);};
+    take("{");ws();
+    if(raw[i]==="}"){i++;}
+    else{
+      for(;;){
+        const k=str();
+        if(Object.hasOwn(out,k))throw Error("Duplicate JSON property.");
+        take(":");ws();
+        if(raw[i]==='"')out[k]=str();
+        else if(raw.startsWith("true",i)){out[k]=true;i+=4;}
+        else if(raw.startsWith("false",i)){out[k]=false;i+=5;}
+        else throw Error("Unsupported JSON value in FU R0.");
+        ws();
+        if(raw[i]==="}"){i++;break;}
+        take(",");
+      }
+    }
+    ws();if(i!==raw.length)throw Error("Unexpected trailing JSON.");
+    return out;
+  }
+  function validate(o){
+    if(!object(o)||Object.keys(o).length!==keys.length||keys.some(k=>!Object.hasOwn(o,k)))throw Error("The file is not a supported FU R0 work envelope.");
+    if(o.schema!==SCHEMA||o.state!=="DRAFT"||o.authority!=="NONE"||o.consent!==false||o.receiver_ack!==false||o.execution!=="NOT_EXECUTED")throw Error("Authority, state or ACK was changed. No file imported.");
+    if(typeof o.work_id!=="string"||(o.work_id.length<8||o.work_id.length>90||/[^a-z0-9-]/.test(o.work_id))||!o.work_id.startsWith("fu-local-"))throw Error("WorkID is not a qualified local draft ID.");
+    for(const [k,limit] of Object.entries(max)){
+      if(typeof o[k]!=="string"||!scalarText(o[k])||o[k].length>limit||((k==="name"||k==="goal")&&!required(o[k])))throw Error("Missing or oversized "+k+".");
+    }
+    for(const k of ["created_utc","updated_utc"]){
+      if(typeof o[k]!=="string"||o[k].length>35||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(o[k])||Number.isNaN(Date.parse(o[k]))||o[k].startsWith("0000-")||new Date(o[k]).toISOString()!==o[k])throw Error("Unqualified timestamp: "+k);
+    }
+    if(Date.parse(o.updated_utc)<Date.parse(o.created_utc))throw Error("Update time precedes creation.");
+    return o;
+  }
+  function project(o){
+    current=o;
+    rendered=Object.fromEntries(Object.entries(fields).map(([k,v])=>[k,v.value]));
+    markProjection();
+    output.textContent="WORK: "+o.name+"\nGOAL: "+o.goal+"\nCONSTRAINTS: "+(o.context||"not supplied")+"\nSOURCE: "+(o.source||"not supplied")+"\nNEXT DEED: "+(o.next_deed||"not elected")+
+      "\n\nSTATE: DRAFT\nAUTHORITY: NONE\nCONSENT: FALSE\nRECEIVER ACK: FALSE\nEXECUTION: NOT EXECUTED\nWORK ID: "+o.work_id;
+  }
+  function fill(o){
+    for(const k of Object.keys(fields))fields[k].value=o[k]||"";
+    project(o);
+  }
+  form.addEventListener("input",()=>{
+    const reviewing=!!pendingReplacement;
+    beginIntent();markProjection();
+    if(reviewing)say("Replacement canceled because the editor changed. Select it again if wanted.");
+  });
+  form.addEventListener("submit",function(event){
+    event.preventDefault();beginIntent();
+    try{const o=collect();project(o);say("Local draft prepared. Export or clear it. No worker or receiver was called.");}
+    catch(e){say(e.message,true);}
+  });
+  const exampleButton=document.getElementById("example");
+  exampleButton.addEventListener("click",function(){
+    const epoch=beginIntent();
+    askReplacement(epoch,"The example would replace the current local draft and its retained import, if any.","Load example",()=>{
+    current=null;rendered=null;clearOriginal();fields.name.value="Can an IA reduce human follow-up?";
+    fields.goal.value="Compare how many human corrections are needed per verified result.";
+    fields.context.value="Offline first; no private data; include negative results.";
+    fields.source.value="Public research question, not evidence of an answer.";
+    fields.next_deed.value="Run a small, falsifiable comparison with a plain notes app.";
+    output.textContent="Your portable draft will appear here.";markProjection();
+    say("Synthetic example loaded. Prepare it to create an exportable draft.");
+    },exampleButton);
+  });
+  document.getElementById("export").addEventListener("click",function(){
+    beginIntent();
+    try{
+      const o=collect(),bytes=exportBytes(o);project(o);
+      download(bytes,"fu-portable-work-r0.json");
+      say("JSON export requested. Check your browser downloads. The page has not sent it anywhere.");
+    }catch(e){say(e.message,true);}
+  });
+  originalButton.addEventListener("click",function(){
+    beginIntent();
+    if(!original)return;
+    download(original.bytes,"fu-original-import-r0.json");
+    say("Original import export requested. Pending edits are not included. Check downloads.");
+  });
+  importEl.addEventListener("change",async function(){
+    const file=importEl.files&&importEl.files[0];if(!file)return;
+    const epoch=beginIntent();importEl.value="";
+    try{
+      if(file.size>LIMIT)throw Error("File over 16 KB limit; no data imported.");
+      const bytes=new Uint8Array(await file.arrayBuffer());
+      if(epoch!==intentEpoch)return;
+      if(!bytes.byteLength||bytes.byteLength>LIMIT)throw Error("Unsupported input byte length.");
+      const o=validate(parseFlatEnvelope(decoder.decode(bytes)));
+      if(current&&original&&!dirty()&&same(current,o)&&bytes.length===original.bytes.length&&bytes.every((b,i)=>b===original.bytes[i])){
+        say("Exact current import already present. No replacement needed.");return;
+      }
+      let message="The selected file would replace the current local work.";
+      if(current&&current.work_id===o.work_id){
+        if(current.created_utc!==o.created_utc)message="Same WorkID, conflicting creation timestamps. Review before replacing.";
+        else if(o.updated_utc<current.updated_utc)message="Same WorkID, apparently older timestamp. Review before replacing; timestamps are not proof of authority.";
+        else if(o.updated_utc===current.updated_utc&&!same(current,o))message="Same WorkID and timestamp, different contents. Review before replacing.";
+        else message="Same WorkID. Review the replacement; timestamps are not proof of authority.";
+      }
+      askReplacement(epoch,message,"Import selected draft",()=>{
+        original={record:o,bytes};originalButton.disabled=false;fill(o);
+        say("Portable draft imported locally. It has no execution authority or receiver ACK.");
+      },importEl);
+    }catch(e){if(epoch===intentEpoch)say("Import rejected: "+e.message,true);}
+  });
+  document.getElementById("forget").addEventListener("click",function(){
+    beginIntent();form.reset();importEl.value="";current=null;rendered=null;clearOriginal();output.textContent="Your portable draft will appear here.";markProjection();
+    say("The in-page work view was cleared. This does not delete exported or remote copies.");
+  });
+})();
+</script>
+</body>
+</html>

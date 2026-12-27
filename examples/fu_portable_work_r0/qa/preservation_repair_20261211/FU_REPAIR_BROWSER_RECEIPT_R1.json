@@ -1,0 +1,94 @@
+{
+  "schema": "CoCivium.CoFU.FirstUsePreservationRepair.PublicReviewReceipt.R1",
+  "observed_utc": "2026-12-11T20:17:00.565428Z",
+  "source_scope": "PUBLIC_CANDIDATE_BRANCH_NO_MERGE_NO_LIVE_RUNTIME",
+  "repo": "CoCivium/CoCivium",
+  "branch": "candidate/fu-ficus-unbound-portable-handoff-r0-20261210",
+  "pr": "https://github.com/CoCivium/CoCivium/pull/544",
+  "current_source": {
+    "path": "examples/fu_portable_work_r0/index.html",
+    "git_blob_sha1": "b7c41c132db55f2d045a63286fd6633ea13c2cbd",
+    "sha256": "ae43be4280f5417450289c73f5fef69e7102c79cafdde20faf8d6e6833780c3a",
+    "length_bytes": 19938,
+    "change_commit": "5f42be279967a4327fc273de5ec5b9fe83c6fc7d"
+  },
+  "repair_patch": {
+    "path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/repair.patch",
+    "git_blob_sha1": "eade8364646ca3db8d0fb807593917d2491ae646",
+    "sha256": "b1993dfc8204f44ea8cfe0a68cab90dacdf82adc4a48c5e94b9689419e6d7db3",
+    "source_preimage_git_blob_sha1": "fda2fdf4fed5d9773d3bb8b23f0d80ee85c38dc4",
+    "hunks": 7
+  },
+  "observations": [
+    {
+      "class": "WORK_PRESERVATION_AND_OWNERSHIP",
+      "passed": 30,
+      "total": 30,
+      "executed_script_sha256": "78c9c31c23bf32f6950133c72ce67bc52a4d100da3ef2e495930ce2434bb5b3c",
+      "public_reproducer_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/qa.py",
+      "public_reproducer_blob_sha1": "559b90c9f91e0291ae1f915d48a38ab1527d6e81",
+      "note": "Independent reproduction executed from container root; published script is adapted from existing PR issue comment and has in-repository source path. Public script is NOT claimed byte-identical to the executed adaptation. Original reviewer also reported 30/30 on the exact patch."
+    },
+    {
+      "class": "PREEXISTING_PORTABILITY_AND_HOSTILE_IMPORT_REGRESSION",
+      "passed": 55,
+      "total": 55,
+      "executed_script_sha256": "8ff113665da3abb652de099b45e16351c6e1f5263cfb43921fe8a6845a1d0c7d",
+      "public_reproducer_path": "examples/fu_portable_work_r0/qa/preservation_repair_20261211/qa_legacy_regression.py",
+      "public_reproducer_blob_sha1": "a2ce5ce33ad416abd95185fa4704fb59998eb8ed",
+      "note": "Public script exactly matches the relocation-corrected script executed in this wave. Test uses two browser contexts and auto-confirms replacement only when the expected review control appears."
+    }
+  ],
+  "combined": {
+    "passed": 85,
+    "total": 85,
+    "scope": "Two overlapping automated test families on a single cloud Linux environment, not 85 independent human validations"
+  },
+  "browser": "Chromium 144.0.7559.96",
+  "test_mode": "Exact source loaded through page.set_content(); no successful file:// navigation assertion",
+  "validated_behaviors": [
+    "Keep / Replace explicit review",
+    "Unsaved work retained on Keep",
+    "Old or same-time conflicting revision review",
+    "Original import bytes preserved",
+    "Keyboard keep interaction",
+    "Pending import canceled on new intent or clear",
+    "Single clock sample on first create",
+    "Unicode and whitespace exact roundtrip",
+    "Forged consent/ACK/authority rejected",
+    "Malformed JSON and UTF-8 rejected",
+    "Markup rendered as inert text",
+    "Stop/delete local view not remote wipe"
+  ],
+  "effects": {
+    "external_sends": 0,
+    "models_run": 0,
+    "new_receivers": 0,
+    "live_cobar_edits": 0,
+    "deployments": 0,
+    "auto_merges": 0
+  },
+  "lifecycle": "LANDED_PUBLIC_REVIEW_BRANCH_SOURCE_AND_QA_REFERENCES__NOT_PICKED_UP_BY_INDEPENDENT_RUNTIME",
+  "blocked": [
+    "SECOND_USER_CONTROLLED_PHYSICAL_DEVICE",
+    "REAL_HUMAN_FIRST_USE_OR_SCREEN_READER_ACCEPTANCE",
+    "VERIFIED_FULL_NETWORK_PACKET_AUDIT",
+    "RECEIVER_ORIGIN_WORKID_ACCEPTANCE",
+    "EXTERNAL_IA_RUNTIME",
+    "PUBLIC_RELEASE_OR_CANON"
+  ],
+  "nonclaims": [
+    "SOURCE_PATCH_PASS_NE_HUMAN_UX_ACCEPTANCE",
+    "GITHUB_REVIEW_COMMIT_NE_RELEASE",
+    "TWO_CONTEXTS_SAME_CLOUD_NE_USER_CONTROLLED_FAILOVER",
+    "CURRENT_BLOB_ONLY_UNTIL_NEXT_SOURCE_CHANGE",
+    "ORIGINAL_IMPORT_BYTES_NE_AUTHORITY",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY"
+  ],
+  "next_elected_deed": "Run genuine human keyboard/screen-reader review and independent user-controlled device import/exit test; obtain issue-specific receiver readproof before any effectful IA claims."
+}

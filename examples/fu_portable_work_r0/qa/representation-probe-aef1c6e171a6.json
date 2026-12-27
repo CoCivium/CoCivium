@@ -1,0 +1,299 @@
+{
+  "authority": "NONE",
+  "cases": {
+    "A": [
+      [
+        "a",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        4
+      ],
+      [
+        "b",
+        "N",
+        "Y",
+        "Y",
+        "N",
+        9
+      ],
+      [
+        "c",
+        "Y",
+        "N",
+        "Y",
+        "N",
+        10
+      ],
+      [
+        "d",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        6
+      ]
+    ],
+    "B": [
+      [
+        "a",
+        "Y",
+        "?",
+        "Y",
+        "N",
+        12
+      ],
+      [
+        "b",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        8
+      ],
+      [
+        "c",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        10
+      ]
+    ],
+    "C": [
+      [
+        "a",
+        "Y",
+        "Y",
+        "Y",
+        "Y",
+        15
+      ],
+      [
+        "b",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        5
+      ],
+      [
+        "c",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        3
+      ]
+    ],
+    "D": [
+      [
+        "a",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        7
+      ],
+      [
+        "b",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        7
+      ],
+      [
+        "c",
+        "Y",
+        "Y",
+        "?",
+        "N",
+        9
+      ]
+    ],
+    "E": [
+      [
+        "a",
+        "?",
+        "Y",
+        "Y",
+        "N",
+        20
+      ],
+      [
+        "b",
+        "Y",
+        "Y",
+        "Y",
+        "?",
+        15
+      ],
+      [
+        "c",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        1
+      ]
+    ],
+    "F": [
+      [
+        "a",
+        "Y",
+        "Y",
+        "N",
+        "N",
+        9
+      ],
+      [
+        "b",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        8
+      ],
+      [
+        "c",
+        "Y",
+        "Y",
+        "Y",
+        "N",
+        10
+      ]
+    ]
+  },
+  "deterministic_baseline_ms": 0.013,
+  "expected": {
+    "A": "d",
+    "B": "NONE",
+    "C": "b",
+    "D": "a",
+    "E": "c",
+    "F": "c"
+  },
+  "gateway_blob": "6d9308a00fbc4881087a7da338fc05c6123b6657",
+  "model_pins_unchanged": true,
+  "results": [
+    {
+      "answer": {
+        "A": "a",
+        "B": "NONE",
+        "C": "b",
+        "D": "c",
+        "E": "b",
+        "F": "c"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "elapsed_ms": 2495,
+      "eval_count": 45,
+      "load_duration_ns": 2129082500,
+      "matched": 3,
+      "model": "qwen3:4b",
+      "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "output_sha256": "d27c3214e46bb9c16b877b47e40650183dee51d5114532209600103cb0a74321",
+      "prompt_chars": 2606,
+      "prompt_eval_count": 578,
+      "prompt_sha256": "cca04a92eb3ca27e91c818fbcc10cc92e3ce42888e3c74c762efbf35a9192dd4",
+      "representation": "prose",
+      "valid_shape": true,
+      "wrong_cases": [
+        "A",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "done": true,
+      "done_reason": "length",
+      "elapsed_ms": 654,
+      "eval_count": 128,
+      "load_duration_ns": 6730300,
+      "matched": 0,
+      "model": "qwen3:4b",
+      "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "output_sha256": "6aa0694d87c3d0d31965e946cd96c281dd5d5534058e43432205a28abbc78430",
+      "prompt_chars": 1035,
+      "prompt_eval_count": 396,
+      "prompt_sha256": "b363576f9c8a3ed7aad6196133ec13cea36933ab921d5c345a78e1188e030e0a",
+      "representation": "tuple",
+      "valid_shape": false,
+      "wrong_cases": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "answer": {
+        "A": "c",
+        "B": "a",
+        "C": "b",
+        "D": "c",
+        "E": "a",
+        "F": "c"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "elapsed_ms": 6362,
+      "eval_count": 26,
+      "load_duration_ns": 5869848900,
+      "matched": 2,
+      "model": "gemma3:12b",
+      "model_digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "output_sha256": "620687684e35a68f818fa247d2ce61f62721a1aefbe0ef16894a0c83cc3effe0",
+      "prompt_chars": 1035,
+      "prompt_eval_count": 404,
+      "prompt_sha256": "b363576f9c8a3ed7aad6196133ec13cea36933ab921d5c345a78e1188e030e0a",
+      "representation": "tuple",
+      "valid_shape": true,
+      "wrong_cases": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "answer": {
+        "A": "a",
+        "B": "NONE",
+        "C": "b",
+        "D": "a",
+        "E": "NONE",
+        "F": "c"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "elapsed_ms": 618,
+      "eval_count": 37,
+      "load_duration_ns": 6729700,
+      "matched": 4,
+      "model": "gemma3:12b",
+      "model_digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "output_sha256": "8bc60b7711e0fb38b33410ff072b922bb02fb5dfefcf391468e0f78e3f6acb47",
+      "prompt_chars": 2606,
+      "prompt_eval_count": 612,
+      "prompt_sha256": "cca04a92eb3ca27e91c818fbcc10cc92e3ce42888e3c74c762efbf35a9192dd4",
+      "representation": "prose",
+      "valid_shape": true,
+      "wrong_cases": [
+        "A",
+        "E"
+      ]
+    }
+  ],
+  "scope": "Fictional six-case exact-choice task; same host and rules, four sequential local attempts maximum, not independent federation or human time, not a test of sentience, general model quality, or production execution.",
+  "source_blob": "aef1c6e171a6c4d1f69ce9f7a52c411e273c73c8",
+  "state": "FU_REPRESENTATION_PROBE",
+  "stopped_on_error": false,
+  "utc": "2026-12-12T19:36:21.330568+00:00",
+  "harness_commit": "5fba94f72fe4dcc7fa228ed3cfda6ae6d2da56c2"
+}

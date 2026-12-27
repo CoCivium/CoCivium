@@ -1,0 +1,90 @@
+{
+  "schema": "CoCivium.FU.PublicWorkContinuation.R0",
+  "state": "SCOPED_SOURCE_REVIEW_COMPLETED__NEXT_DEED_PROPOSED",
+  "work_id": "fu-local-comystery-20261210-r0",
+  "source_bindings": [
+    {
+      "url": "https://github.com/CoCivium/CoCivium/blob/bb8ab32e5310bec61bb7ad3113f4f58e5cc81e86/examples/fu_portable_work_r0/work.json",
+      "git_blob": "e22b08050842440683e5c1ec920b69eb55d208ae"
+    },
+    {
+      "url": "https://github.com/CoCivium/CoCivium/blob/bb8ab32e5310bec61bb7ad3113f4f58e5cc81e86/examples/fu_portable_work_r0/qa/comystery-source-review-linux-49019910569.json",
+      "git_blob": "aeb0d0ffe80362741e057ac7458461f6ab31ac72"
+    },
+    {
+      "url": "https://github.com/CoCivium/CoCivium/blob/c6568299fd61e7faacc3a05d42547b47b9ff114a/docs/Evolution/COTERMFORGE_CANDIDATE_CONSTELLATION_R0.json",
+      "git_blob": "409d2a9bc60d521d38e8b32c2ad88cc6422cdd2b"
+    },
+    {
+      "url": "https://github.com/CoCivium/CoCivium/blob/c6568299fd61e7faacc3a05d42547b47b9ff114a/docs/coterms/candidates/conuexistentialism-gdside-relational-candidates-r0-20261110.json",
+      "git_blob": "4a8c797ffb2f1a889100a37e30fa834954135559"
+    }
+  ],
+  "prior_disposition": {
+    "disposition": "HELD_UNREVIEWED",
+    "reason": "Not one of the two pinned sources; no new identity or merge asserted.",
+    "relation": "additional_CoTermForge_lineage"
+  },
+  "review_dispositions": [
+    {
+      "relation": "CoTermForge_CoMystery_candidate",
+      "disposition": "EXACT_CANDIDATE_SOURCE_REVIEWED",
+      "source_record": {
+        "id": "CoMystery+",
+        "family": "CoG_dSide",
+        "stage": "candidate",
+        "meaning_prompt": "What does CoMystery distinguish within CoG_dSide?",
+        "counterpart_hint": "CoTranscend+",
+        "epistemic_lane": "belief_metaphor_philosophical_hypothesis",
+        "promotion": "requires definition, example, relation, counterexample, use case and provenance"
+      },
+      "interpretation": "A term-search candidate in a belief/metaphor/philosophical hypothesis lane. A meaning prompt and counterpart hint are not a definition, synonym declaration or authority."
+    },
+    {
+      "relation": "CoSacredUnknown_adjacent_candidate",
+      "disposition": "EXACT_ADJACENT_SOURCE_REVIEWED",
+      "source_record": {
+        "candidate_id": "coterm:cosacredunknown",
+        "term": "CoSacredUnknown+",
+        "family": "gdside_ethics",
+        "meaning": "Treat ultimate metaphysical questions as epistemically open and culturally plural.",
+        "anti_meaning": "CoMysteryAsFact",
+        "discriminating_probe": "Label claims and assess whether readers distinguish belief from evidence.",
+        "status": "NEW_CANDIDATE_UNQUALIFIED",
+        "relation": "COEV_CANDIDATE_OF:CoNuExistentialism+; CHALLENGE_BY:CoMysteryAsFact"
+      },
+      "interpretation": "Explicit adjacent candidate for epistemic openness and cultural plurality. Anti-meaning is not an established identity with CoMystery."
+    },
+    {
+      "relation": "same_name_identity_merge",
+      "disposition": "NOT_ESTABLISHED",
+      "reason": "Three source roles: CoQA question method, FU optional metaphysical root, CoTermForge candidate search question. No independent semantic or CoLex promotion review."
+    }
+  ],
+  "mechanical_checks": {
+    "existing_work": true,
+    "parent_work": true,
+    "parent_held_branch": true,
+    "unique_candidate": true,
+    "explicit_candidate": true,
+    "epistemic_lane": true,
+    "open_definition": true,
+    "unique_adjacent": true,
+    "adjacent_not_canon": true,
+    "no_inherited_effect": true
+  },
+  "matched": 10,
+  "review_method": "Exact connector source readback and deterministic structural checks, with assistant interpretation explicitly distinguished; not an independent worker run.",
+  "next_deed": {
+    "state": "PROPOSED_READ_ONLY_REVIEW",
+    "prompt": "Using the original WorkID and the three distinct CoMystery source roles plus CoSacredUnknown, propose candidate definitions, one example and one counterexample each. Preserve uncertainty, counterpart relations and distinctions. Identify potential collisions and present them for the existing CoLex review, without merging names or granting authority.",
+    "completion_boundary": "Source-bound review proposal with independent challenge, not canonical terminology or automatic adoption.",
+    "authority": "NONE"
+  },
+  "original_envelope_modified": false,
+  "prior_receipt_modified": false,
+  "receiver_ack": false,
+  "independent_semantic_review": false,
+  "execution_authority": "NONE",
+  "policy_changed": false
+}

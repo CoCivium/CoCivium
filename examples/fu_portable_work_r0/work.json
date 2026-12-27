@@ -1,0 +1,16 @@
+{
+  "schema": "CoCivium.FU.PortableWork.R0",
+  "work_id": "fu-local-comystery-20261210-r0",
+  "name": "CoMystery: recover two meanings without overwriting either",
+  "goal": "Recover the meaning of CoMystery from two source-pinned records and preserve the distinction for the next reviewer. Result: earlier CoQA uses CoMystery for unresolved high-value questions with clues and tests; FU H0 uses CoMystery for an optional premise concerning an unknowable whole. Related names do not establish equivalent meanings.",
+  "context": "Correction: do not treat CoMystery as one recovered definition or as established metaphysics. The 2026-09-24 CoQA design preserves knowns, unknowns, competing hypotheses, clues, dead ends and discriminating tests. The 2026-12-10 FU register describes H0 as optional and permits naturalistic rivals. Neither claim confers authority. Preserve original source/version, stable hypothesis identity and competing meanings; no rename, merge or canon change. Historical CoTermForge is an additional unreviewed lineage pointer. This portable work object is an editable draft, not a signed receipt or receiver ACK.",
+  "source": "https://github.com/CoCivium/CoCivium/blob/2744b3b1709a80360bae568e4c4b18ac19d5bb46/docs/Architecture/COQA_QUESTION_COMMONS_R0.md\nhttps://github.com/CoCivium/CoCivium/blob/e8f2f2baa4e36ea5893166d2d1072749dcf02dfe/ai/research/cofu261210/hypothesis-register-r0.json",
+  "next_deed": "Cold-import in the existing FU prototype on an independently operated host. Reopen both pinned sources, verify the two meanings and correction, reject inherited authority, and record accepted/rejected/held relations plus receiver-origin readproof. No external action authorized.",
+  "created_utc": "2026-12-10T19:12:58.000Z",
+  "updated_utc": "2026-12-10T19:12:58.000Z",
+  "state": "DRAFT",
+  "authority": "NONE",
+  "consent": false,
+  "receiver_ack": false,
+  "execution": "NOT_EXECUTED"
+}
