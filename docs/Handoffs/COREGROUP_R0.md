@@ -260,3 +260,9 @@ FU rule:
 - **The principle becomes "No scale is innocent: every layer needs a check from another layer, and an exit."** Local errors can be appealed upward or sideways; global errors can be refused locally. Neither layer gets the final word alone.
 - This links to item 24's "smallness as strength" (when small becomes clique) and "correction from below", plus correction from above and from the side.
 - **Priors:** Ostrom's nested enterprises, federalism's checks between levels, Madison's Federalist No. 10 (faction at small scale), human-rights appeals, and Hirschman's exit, voice and loyalty.
+27. Added 26 Dec 19:58 ET. **Free-first routing, and full migration to free and open models: still in play.**
+- **Routing rule:** each task goes first to the cheapest capable model (local Ollama, then open models via FU, then free tiers). Paid frontier models are used only when a free model fails the task's own test. Spend paid quota on judgement-heavy work: cold review, hard drafting, synthesis.
+- **Migration ledger** (a plain file in the repo), one row per task type: the task; which model passes its test today; the evidence (receipt, sha, review result); and the date it moved. A task moves to free only after passing the same gate the paid model passed. Never assume it does. The CoChat "45/45 ALL DONE" fabrication and the shallow first Qwen review show why.
+- **Candidates to move first:** formatting, EPUB builds, link checks, the regex privacy gate, translation drafts with human review, summaries, tagging, phone sync, checksum checks, first-pass reviews grounded with RAG.
+- **FU as advisor:** FU suggests "this step can run locally for free", then does it, then shows the receipt. Advice FU cannot carry out is labelled as such.
+- **Honest note:** local models are still weaker at deep review and long reasoning (see the CoFailureAtlas). The goal is full migration, measured task by task, not declared.
