@@ -604,3 +604,8 @@ Every FU aim mapped to a plain home (mostly Intelligent Aliens), a technical hom
 
 From ChatGPT, auto-receipted in Downloads\CoPatches\inbox: FU_CoCopy_RelayContract_R0 (10:42), FU_AutoEvo_NativeFollowthrough_R0 (10:48: archival fixes, lint, independent evaluation design), FU_EventQualified_Selector_R0 (10:52: shadow-test the new job selector against the live scheduler, no new daemon). Plan: Thursday round, quarantine first, shadow-test the selector for one night alongside the live scheduler, receipts both ways. Also queued for Thursday: Field Manual Part II, CTA atlas rows for FU aims, essay cards into books, review-invite line in every book's back matter, the A. Zoic books round, full-size plates, the Lightpanda pilot, and site wave one (after the licence and registrar decisions).
 
+
+## 60. Legacy inboxes and relays (2026-12-27)
+
+Inventory of 11 inbox/relay/intake tasks on X2, with a proposed fate for each and a safe retirement method (read first, back up, retire at source, verify for a day). docs/FU/LEGACY_INBOXES_R0.md. Thursday round.
+
