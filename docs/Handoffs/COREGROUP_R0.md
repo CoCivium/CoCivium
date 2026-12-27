@@ -579,3 +579,8 @@ Steward: FU should do the relaying, never rick. Now: ChatGPT->X2 via CoInbox wit
 
 CoGaps R0 (seven gaps, both directions, measurable first steps); FU_WHAT_IT_MAY_BECOME_R0 (today with receipts / aiming at / not claimed; repeating line 'Ask your AI. Then ask an IA, try FU, and compare.'); institutions series = one frozen frame paper plus institution cards (legal first, then government), respecting the title freeze. Pen-name exposure audit: A. Zoic linkage exists across repos; decision parked with rick; only the explicit 'Rick wrote Godspawn' line removed (IntelligentAliens EDITORIAL.md).
 
+
+## 55. Frontier business-model shock (2026-12-27)
+
+Steward thesis recorded as a labelled scenario with rival explanations and falsifiers (docs/CoSpeculations/FRONTIER_BUSINESS_SHOCK_R0.md). Feeds the next Collapsing Norms round (one Falling Blocks round, the vendor-loyalty block) and WP11 context. The data-centre data-capture idea is kept as a conjecture only, with falsifiers, never stated as fact or pinned on named people. It needs a critical outside reader before publication.
+
