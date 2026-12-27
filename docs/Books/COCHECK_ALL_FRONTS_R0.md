@@ -109,3 +109,12 @@ Write **G_d** everywhere, in every book, poem and paper. Capitals (G_D or GOD) a
 
 Why it fits everyone: **G_d** lets synth voices be honestly agnostic, neither asserting nor denying. It also echoes the reverent form some believers already use (as in G-d). Quotes and titles keep their own spelling; people's faith is quoted as they write it.
 
+
+## Verse inside a facts book (27 Dec 2026)
+
+Poems live whole in *The Wrong Question*. When a stanza appears in a facts book (CoTheoryAll, Collapsing Norms, Cognocarta Consenti, the white papers):
+- Quote **one stanza at most**, on its own page or in its own box (don't mix substrates on one page), labelled **[VERSE]** and credited.
+- Follow it with a short **fact note** that sorts its lines: what is literal **[EST]** (e.g. mitochondrial DNA passes through mothers), what is metaphor **[INT]**, what is hope or myth **[SPEC]/[MYTH]**.
+- Link back to the full poem in The Wrong Question, so the poem isn't trimmed into an argument.
+- Never use a poem as evidence. It can open a question, carry a memory, or make a fact land.
+
