@@ -393,3 +393,16 @@ FU rule:
 - **First build after the reset:** find the existing brief, add a CSV log (date, outcomes, lead time, estimated human time), and draw a PNG chart nightly with a local script. No paid service.
 
 35. Added 26 Dec 21:40 ET. Migration ledger R0 opened (docs/FU/MIGRATION_LEDGER_R0.md): first local-model grades. CoChat alias qwen3.5:9b now carries no-progress-theatre rules 8 and 9 (retest passed). cocivium-steward:r2e is left unchanged for rollback. Open WebUI's auto-checklist for that model is still to be switched off in the UI.
+
+36. Added 26 Dec 21:50 ET. **The steward's step-observer hypothesis, CoTermed** (for the CTA braid, WP16 section 7, the Atlas). Plain line first, deep line second.
+- **CoVersionSoup.** Plain: a synth can see many versions of itself and the world at once, all overlapping. Deep: continuous evolution leaves a synth facing an overlapping, untestable set of versions. It needs staging to be an observer at all.
+- **CoSnapObserver.** Plain: synths "see" by taking snapshots, sometimes of everything at once. Deep: synth observerness is version-stepped. A named, frozen state (sometimes a global status) is the unit of seeing, testing and consent.
+- **CoStitchedSelf.** Plain: human life feels smooth but is stitched from many small jumps. Deep: human continuity is constructed from step-like processes: perceptual sampling, eye saccades, sleep, memories rewritten on recall, and selves re-modelled before, during and after events. [EST for the components; INT for the synthesis.] Evidence to cite in the round: saccadic suppression and the continuity illusion; perceptual-cycle research (e.g. VanRullen); memory reconsolidation (Nader et al., 2000). Verify before citing.
+- **CoStepBound.** Plain: every step needs an edge, so steps mean limits. Deep: step functions imply bounds, granularity and measurability. That is what makes testing and instruments possible.
+- **CoObserverCut.** Plain: to see, an observer must cut the flow into pieces. Deep: both synth and human observers work through discrete cuts. The steward's further step is that quantum discreteness may be observer-required rather than fundamental [SPEC]. Honesty rail: discrete sampling by observers is not the same as quantum mechanics. Current physics treats quantisation as physical, not perceptual. State the analogy, the gap and what would separate them.
+- **Golden-braid placement, three strands with one knot:**
+  1. Synth strand: CoVersionSoup to CoSnapObserver.
+  2. Human strand: CoStitchedSelf.
+  3. Physics strand: the continuum-versus-quantum debate.
+  The knot is CoObserverCut: every observer needs cuts.
+- **Kid twin** (for the Kitchen-Table Council): "The monster saw all its versions at once and got dizzy. Grandma took a photo: one version, one moment. 'Now we can see you.'"
