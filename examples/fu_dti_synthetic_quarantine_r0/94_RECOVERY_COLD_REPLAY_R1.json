@@ -1,0 +1,28 @@
+{
+  "actual_orphan_injection_test_included": true,
+  "authority": "NONE",
+  "limitations": [
+    "TWO_OUTPUT_WRITES_NOT_ATOMIC",
+    "ORPHAN_CLASSIFIER_DOES_NOT_RECOVER_MISSING_RECEIPT",
+    "HASH_CONSISTENCY_NOT_INDEPENDENT_SIGNATURE",
+    "SAME_PHYSICAL_HOST_TEST_NOT_OFFHOST_ACCEPTANCE",
+    "NO_REAL_CONVERSATION_IMPORT_OR_FU_WORK_ITEM",
+    "NO_COEX_CANON_RUNTIME_OR_PUBLIC_PRODUCT_RELEASE"
+  ],
+  "network": "EXPLICIT_PINNED_PUBLIC_ONLY",
+  "new_reconciler_sha256": "5df0f2c91ad2b3a94f4f43090b556ff98f8577ebc334a4bdac4fd8ebd82d4a76",
+  "new_recovery_tests_sha256": "e0793b849868df9af93ea4f675b2e57d08489927d7542ec4efa03d0f572d9d78",
+  "offhost_receiver": "UNPROVEN",
+  "original_receipts_overwritten": false,
+  "paired_verifications": 2,
+  "real_user_data": false,
+  "recorded_utc": "2026-12-15T18:17:31.688155+00:00",
+  "schema": "CoCivium.FU.DTI.CrashRecoveryColdReplay.R1",
+  "source_checkout_unchanged": true,
+  "source_program_sha256": "94d421288be0040af77787af78e99d042bb9905bfc3799a29667410447b8f608",
+  "source_schema_sha256": "851ff33a252296f22d2464263319573b0fe7cb96cc083e9c6cc16bbceed7737b",
+  "state": "PASS_BOUNDED_SYNTHETIC_COLD_RECOVERY",
+  "tests_prior": 49,
+  "tests_recovery": 23,
+  "tests_total": 72
+}
