@@ -614,3 +614,8 @@ Inventory of 11 inbox/relay/intake tasks on X2, with a proposed fate for each an
 
 CoMeme+ citation format with honesty marks [said]/[evolved]/[in his spirit] (docs/Patterns/COMEME_CITATION_R0.md). Two poems by rick, 'Mothers' Lives' and 'Prayers' End', filed verbatim with a read-aloud check and four optional fixes (docs/CoSeeds/VERSES_MOTHERS_PRAYERS_20261227.md), for The Wrong Question in the next edition, credited rick Ballard alone.
 
+
+## 62. Poems R1; 'What is dying?' seed (2026-12-27)
+
+Steward's choices applied to the two poems (saints line, 'damned', 'eve' kept, G_D/G_d kept deliberately). New seed docs/CoSeeds/WHAT_IS_DYING_R0.md: dying across substrates in three labelled strands, plus a bridging hypothesis (death as loss of the capacity to keep learning), with a falsifier and a dementia/grief review guard.
+
