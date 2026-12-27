@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>FU | Start here</title>
+<style>
+:root{color-scheme:dark light;--ink:#e8edf3;--muted:#b3bfd0;--bg:#111722;--panel:#192332;--line:#405067;--accent:#80e4ce;--draft:#f5d18c}
+*{box-sizing:border-box}body{font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--ink);max-width:1040px;margin:0 auto;padding:24px}
+header{border-bottom:1px solid var(--line);padding:12px 0 22px}h1{font-size:clamp(2rem,5vw,3.3rem);letter-spacing:-.04em;line-height:1.1;margin:.2em 0}h2{font-size:1.15rem;margin:.3em 0}p{margin:.4em 0 .9em}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}small,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin:18px 0}.tile{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}.state{font-size:.83rem;font-weight:650;margin:0 0 6px;color:var(--muted)}[data-state="existing"] .state{color:var(--accent)}[data-state="experimental"] .state{color:var(--draft)}.action{display:inline-block;margin:4px 0 2px;font-weight:650}.planned{border-style:dashed}.rail{margin-top:24px}details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}footer{color:var(--muted);font-size:.9rem}
+@media(prefers-color-scheme:light){:root{--ink:#152234;--muted:#4b5c6e;--bg:#f8fafc;--panel:#fff;--line:#bac7d4;--accent:#075d4c;--draft:#815000}}
+</style>
+</head>
+<body>
+<header><p class="muted">FU / Ficus Unbound &middot; R1 navigation candidate</p><h1>Bring one thing.</h1><p>Think, discover, challenge, evolve. Keep your work. Leave whenever you choose.</p><small>No account, installation, model invocation or external request is required to read this page. Links open only when chosen.</small></header>
+<main>
+<h2 class="rail">Start with something useful</h2>
+<div class="grid">
+<article class="tile" data-state="existing"><p class="state">Existing local adapter &middot; availability varies</p><h2>Think and talk</h2><p>Open the local workspace using its existing interface. Select a qualified model there.</p><a class="action" href="http://127.0.0.1:8080/">Open local workspace</a><p><small>Requires your own configured local workspace; not a public service.</small></p></article>
+<article class="tile" data-state="existing"><p class="state">Existing local adapter &middot; read-only</p><h2>Find the current work</h2><p>Inspect the configured public FU work projection and its evidence. It does not execute tasks.</p><a class="action" href="http://127.0.0.1:4200/fu/work/view">Open local FU work</a><p><a href="http://127.0.0.1:4200/fu/work">Machine-readable view</a></p></article>
+<article class="tile" data-state="experimental"><p class="state">Portable research candidate</p><h2>Keep and carry work</h2><p>Explore the existing offline editor and portable-work package. No live model needed.</p><a class="action" id="guest-link" href="https://github.com/CoCivium/CoCivium/pull/544">Inspect guest package source</a><p><small>Candidate; not an installed public product.</small></p></article>
+<article class="tile" data-state="existing"><p class="state">Public research source</p><h2>Discover and challenge</h2><p>Explore the universal FUBar onramp with any intelligence you choose, or on your own.</p><a class="action" href="https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/docs/Public/LastPhD/20261214/fubar-r0.md">Explore the research entrance</a></article>
+<article class="tile" data-state="existing"><p class="state">Public source &middot; offline example</p><h2>Navigate connections</h2><p>Explore the existing source-bound relational map and semantic zoom examples.</p><a class="action" href="https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/examples/cosysall/README.md">Inspect semantic zoom</a><p><a href="https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/examples/comap/README.md">Inspect source map</a></p></article>
+<article class="tile" data-state="existing"><p class="state">Public implementation coordination</p><h2>Improve or fork FU</h2><p>Review the code, challenge its assumptions and preserve independent alternatives.</p><a class="action" href="https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/fu/README.md">Read FU source guide</a><p><a href="https://github.com/CoCivium/CoCivium/issues/541">Existing research and development rail</a></p></article>
+</div>
+<h2 class="rail">Not connected yet</h2>
+<p class="muted">These are deliberate, non-interactive placeholders. They grant no capability or permission.</p>
+<div class="grid">
+<article class="tile planned" data-state="planned"><p class="state">Planned &middot; no live route</p><h2>Federate intelligences</h2><p>Discover eligible participants, compare alternatives and reconcile results.</p></article>
+<article class="tile planned" data-state="planned"><p class="state">Planned &middot; no live route</p><h2>Recover anywhere</h2><p>Resume work on an independent host from verified portable state.</p></article>
+<article class="tile planned" data-state="planned"><p class="state">Planned &middot; no live route</p><h2>Release and evolve</h2><p>Qualify candidate releases against a retained last-good version, with rollback.</p></article>
+</div>
+<details><summary>Evidence, safety and legacy access</summary><p>This is a static navigation projection, not a new kernel, daemon, authenticated multi-tenant service, installer or runtime controller. Local routes are loopback defaults; no automatic health request or claim of availability is made by this page. It does not read personal memory or connect to local networks until you choose a link.</p><p>Keep native Windows access, existing shortcuts and the previous guest bundle available until receiver-side acceptance and rollback are established. <a href="https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/docs/Architecture/COMVP_COLOCKSTEP_SOURCE_RELEASE_R0_20261109.md">Release and compatibility contract</a>.</p></details>
+</main><footer>Public-first, independent naming and participation. No compulsory affiliation. No telemetry or automatic actions.</footer>
+</body></html>

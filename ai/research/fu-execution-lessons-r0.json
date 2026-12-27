@@ -1,0 +1,26 @@
+{
+  "schema": "FU.execution-lessons.r0",
+  "lessons": [
+    {
+      "trigger": "same unresolved blocker on successive continuations",
+      "action": "attempt independent alternative or park with explicit wake condition"
+    },
+    {
+      "trigger": "authorization already sufficient",
+      "action": "do not request repeated approval"
+    },
+    {
+      "trigger": "live replacement cannot be safely qualified",
+      "action": "qualify isolated successor with separate state and port before routing changes"
+    },
+    {
+      "trigger": "one workstream blocked",
+      "action": "advance independent eligible workstreams"
+    }
+  ],
+  "state": "candidate_policy",
+  "nonclaims": [
+    "not enforced by runtime",
+    "not proof of autonomous execution"
+  ]
+}

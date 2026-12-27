@@ -1,0 +1,66 @@
+{
+  "schema": "CoCivium.FU.PublicActivityProof.R0",
+  "state": "ISOLATED_HTTP_AND_TEST_EXECUTION_VERIFIED",
+  "date": "2026-12-16",
+  "prior": {
+    "public_work_package_commit": "4f1f576150a6e222a7da54b84b5c4a745541c592",
+    "progress_events_commit": "e088abdf7d870005a43eb038b557cc50681066c7",
+    "displayed_receipt_commit": "6755dc556f75678833dc86f5baed4d0f48ff0c04"
+  },
+  "files_sha256": {
+    "fu/public_activity_r0.py": "d02aac7520776fd44e39ad3c112e26525466c17f2a31a928179c339ebc0eed9d",
+    "fu/tests/test_public_activity_r0.py": "807ac621b696463c50553a07a4594cac1db1ae45e85c68c7a820e95be574479b",
+    "fu/progress_events.py": "9ef386dc91f2de21515ef8427365263c055f68de7ab8681295e9101da637253e",
+    "fu/public_work_r0/bootstrap.py": "d5147c67e8a075385c6d1a3a064376246fed19c0ac54e0e073cd472bd3948f0e",
+    "fu/public_work_r0/work_view.py": "7a4942ec4a6fe18ab5c795803fea4cb84e0c4cdb9725664e4aaf6c6eca7921e7",
+    "fu/public_work_r0/work_frontdoor.py": "addb6725b41b6ee1a979e8f348ba201305da9c3d684d75fa1f63ebb6fd3d0e4b",
+    "fu/public_work_r0/cold_reader.py": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+    "fu/public_work_r0/work.json": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26",
+    "ai/research/coallaccess-adapter-proof-r0.json": "a60eedf96ba55bab8dcef83585a7db1f3cb725f65bc5a4f9bc454d6b760e9a18"
+  },
+  "execution": {
+    "repo_root_command": "python fu/tests/test_public_activity_r0.py",
+    "isolation": "Scratch repo-relative layout using exact branch bytes, no live kernel import or private state",
+    "exit_code": 0,
+    "tests": 14,
+    "failures": 0,
+    "errors": 0,
+    "environment": {
+      "python": "3.12.16",
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "uvicorn": "0.52.1"
+    },
+    "first_attempt": "Four test-harness errors from binding a Python function as a class method; corrected with staticmethod then reran. Not a service failure.",
+    "test_output_normalized": "loopback HTTP: activity=200, activity/view=200, work=200; receipt=a60eedf96ba55bab8dcef83585a7db1f3cb725f65bc5a4f9bc454d6b760e9a18\nfastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\ntest_activity_view_read_only_security_headers (__main__.ActivityProof.test_activity_view_read_only_security_headers) ... ok\ntest_changed_event_code_fails_before_registration (__main__.ActivityProof.test_changed_event_code_fails_before_registration) ... ok\ntest_duplicate_route_attachment_keeps_incumbent (__main__.ActivityProof.test_duplicate_route_attachment_keeps_incumbent) ... ok\ntest_exact_receipt_and_actual_execution_scope (__main__.ActivityProof.test_exact_receipt_and_actual_execution_scope) ... ok\ntest_existing_public_work_unchanged (__main__.ActivityProof.test_existing_public_work_unchanged) ... ok\ntest_fake_verified_event_rejected (__main__.ActivityProof.test_fake_verified_event_rejected) ... ok\ntest_malformed_events_rejected (__main__.ActivityProof.test_malformed_events_rejected) ... ok\ntest_missing_receipt_is_hold (__main__.ActivityProof.test_missing_receipt_is_hold) ... ok\ntest_no_request_controlled_files_or_event_submission (__main__.ActivityProof.test_no_request_controlled_files_or_event_submission) ... ok\ntest_real_loopback_http_server (__main__.ActivityProof.test_real_loopback_http_server) ... ok\ntest_receipt_validation_is_not_event_submission (__main__.ActivityProof.test_receipt_validation_is_not_event_submission) ... ok\ntest_requires_public_work_routes (__main__.ActivityProof.test_requires_public_work_routes) ... ok\ntest_self_asserted_receipt_does_not_admit_fake_verified_event (__main__.ActivityProof.test_self_asserted_receipt_does_not_admit_fake_verified_event) ... ok\ntest_tampered_receipt_is_hold_no_leak (__main__.ActivityProof.test_tampered_receipt_is_hold_no_leak) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.363s\n\nOK\n"
+  },
+  "http_proof": {
+    "binding": "temporary OS-selected IPv4 loopback port",
+    "routes": {
+      "/fu/activity": 200,
+      "/fu/activity/view": 200,
+      "/fu/work": 200
+    },
+    "existing_work_route_state": "SOURCE_MATCH",
+    "server_shutdown_verified": true
+  },
+  "attach_contract": "After the incumbent pinned public_work_r0 startup succeeds, load this candidate from an explicitly qualified/pinned source and call attach(app, fu_root); install adds only two GET routes. Existing kernel not changed.",
+  "scope": [
+    "Only the known exact public CoAllAccess proof receipt can yield a verified event at this revision",
+    "Activity timestamp is read/observation time, not test time",
+    "Missing or altered receipt yields HOLD with no events; unproved active/waiting/failed events rejected",
+    "Does not expose arbitrary event submission, path selection, raw receipt contents, private data or execution controls"
+  ],
+  "limitations": [
+    "No live X2 change, deployment, worker or automatic scheduler",
+    "No cryptographic authorship authentication, independently rerun displayed tests or runtime-currentness guarantee",
+    "Read-only historical receipt projection; not an actual live activity stream or generalized ingestion",
+    "TestClient dependency emitted an httpx compatibility deprecation warning; actual loopback uvicorn request also passed"
+  ],
+  "new_verified_event_workflow": [
+    "An authorized existing worker executes bounded work and records its actual test/outcome and content hashes; no event is inferred from a proposed task or a fabricated receipt reference.",
+    "Qualify a rights-cleared public-safe receipt with an explicit source version, reviewed source bytes and SHA-256; preserve protected originals separately.",
+    "Add a distinct fixed work/action descriptor, receipt pin and schema-specific outcome validator to a successor version; validate claimed state against the receipt, project approved fields only, and rerun positive and negative tests. Until supported, reject or HOLD.",
+    "Qualify pinned startup attachment and rollback through existing FU owner. No read API grants work acceptance, mutation, or scheduling authority."
+  ]
+}

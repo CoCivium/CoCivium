@@ -1,0 +1,312 @@
+{
+  "candidate": {
+    "host_contract": {
+      "checks": {
+        "cloud_not_attestation": true,
+        "default_unspecified": true,
+        "explicit_cloud": true,
+        "explicit_local": true,
+        "explicit_unspecified": true,
+        "freshness_not_fabricated": true,
+        "health_keeps_alias_private": true,
+        "host_url_not_alias": true,
+        "invalid_alias": true,
+        "invalid_mode": true,
+        "local_identity_optional": true,
+        "local_remains_nonattested": true,
+        "long_alias": true,
+        "no_hardcoded_host_claim": true,
+        "no_legacy_memory_rewrite": true,
+        "old_persona_preserved_but_not_current_host": true,
+        "old_report_timestamp_preserved": true,
+        "orphan_alias": true,
+        "prior_nonclaims_preserved": true,
+        "world_saved_not_observation": true
+      },
+      "kernel_sha256": "48e9ce86c3a8b3263158d33688b5a51a18ffd345feac598729a821f5b9e17af0",
+      "passed": 20,
+      "schema": "FU.execution-context.r0",
+      "scope": "synthetic, in-process prompt and health; model compliance not inferred"
+    },
+    "http_restart": {
+      "checks": {
+        "cloud_prompt_declaration_only": true,
+        "exact_model_calls": true,
+        "first_cloud_declaration_not_attestation": true,
+        "first_http_model_double_reply": true,
+        "first_http_view": true,
+        "first_http_work": true,
+        "first_process_exited": true,
+        "limited_request_did_not_emit_false_reply": true,
+        "local_prompt_alias_rebound": true,
+        "malformed_no_false_receipt": true,
+        "malformed_protocol_502": true,
+        "memory_edit_recovered": true,
+        "new_process": true,
+        "owner_edit_present": true,
+        "receipt_hashes": true,
+        "receipt_link": true,
+        "receipts_preserved_before_second_reply": true,
+        "second_http_model_double_reply": true,
+        "second_local_declaration_not_attestation": true,
+        "second_process_exited": true,
+        "source_copy_verified": true,
+        "structured_429_retry_after": true,
+        "synthetic_limit_observed": true,
+        "work_recovered": true,
+        "work_view_available_during_limit": true
+      },
+      "dependencies": {
+        "fastapi": "0.141.1",
+        "httpx": "0.28.1",
+        "numpy": "2.3.5",
+        "starlette": "1.6.0",
+        "uvicorn": "0.52.1"
+      },
+      "diagnostic": "Inspect response; predecessor behavior changed.",
+      "limit_content_type": "application/json",
+      "limit_response": 429,
+      "limit_retry_after": "30",
+      "model_route": "loopback synthetic HTTP double, not inference",
+      "nonclaims": [
+        "no independent cloud deployment",
+        "no independent host/provider inference",
+        "no scheduler or heartbeat",
+        "no personal state",
+        "no uninterrupted service",
+        "no claim of idempotent user submission",
+        "no deliberate mid-write crash test"
+      ],
+      "passed": 25,
+      "platform": "Linux",
+      "python": "3.12.16",
+      "schema": "FU.portable-http-restart.r0",
+      "source_sha256": {
+        "fu_kernel.py": "48e9ce86c3a8b3263158d33688b5a51a18ffd345feac598729a821f5b9e17af0",
+        "model_output_guard.py": "420182ba8387c13635f83c8c35ba97f831536dea40ecb34b1f846ff9d39f4ec5",
+        "public_work_r0/bootstrap.py": "d5147c67e8a075385c6d1a3a064376246fed19c0ac54e0e073cd472bd3948f0e",
+        "public_work_r0/cold_reader.py": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+        "public_work_r0/work.json": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26",
+        "public_work_r0/work_frontdoor.py": "addb6725b41b6ee1a979e8f348ba201305da9c3d684d75fa1f63ebb6fd3d0e4b",
+        "public_work_r0/work_view.py": "7a4942ec4a6fe18ab5c795803fea4cb84e0c4cdb9725664e4aaf6c6eca7921e7"
+      }
+    },
+    "kernel_sha256": "48e9ce86c3a8b3263158d33688b5a51a18ffd345feac598729a821f5b9e17af0",
+    "output_guard": "13/13",
+    "patch_apply_check": "PASS against exact combined R19",
+    "patch_path": "fu/candidates/fu-execution-context-r0.patch",
+    "patch_sha256": "5c60550be5df2d884b80a80c21ae6890a0eac928de8f4e8fa8496aa7dfe58093",
+    "prior_checks": {
+      "cold_reader": "24/24",
+      "learn_fence": "4/4",
+      "progress_event_smoke": "exit 0",
+      "public_hook": "6/6",
+      "reply_format": "8/8"
+    },
+    "provider_contract": {
+      "checks": {
+        "chat_429_even_for_stream": true,
+        "date": true,
+        "embedding_429_prevents_chat": true,
+        "invalid": true,
+        "large": true,
+        "missing": true,
+        "negative": true,
+        "no_false_reply_or_turn": true,
+        "other_status_not_relabelled": true,
+        "seconds": true,
+        "zero": true
+      },
+      "kernel_sha256": "48e9ce86c3a8b3263158d33688b5a51a18ffd345feac598729a821f5b9e17af0",
+      "passed": 11,
+      "scope": "synthetic, in-process fixture"
+    },
+    "scope": "Linux executor; synthetic model; real loopback HTTP across two sequential processes; cloud to local declarations changed across restart; old persona and report intact; no personal data",
+    "test_sha256": {
+      "test_execution_context.py": "806602286f1bbe439584bd3032409d9521e2aaa0986428f9f5c0a5d85b08d008",
+      "test_portable_http_restart.py": "0c75fe7b81a0d621e23b19287c6b164b9e8e04c2ab57c0204370157fe6cdebc8",
+      "test_provider_limit.py": "4dfac221e6c06f0a48b44a8d87d9ff9739039b41a1cf2b9c5c2f6ba9b7c73d3d"
+    }
+  },
+  "config": {
+    "FU_DEPLOYMENT_MODE": "unspecified (default), local or cloud; declarations, not attestation",
+    "FU_HOST_ALIAS": "optional, explicit mode required, restricted 32-character label; not in health output",
+    "no_effect": "No routing, authority, credential, model, worker, capture, service or public deployment effect from mode declaration"
+  },
+  "date": "2026-12-16",
+  "deployment_blockers": [
+    "No authorized persistent standalone cloud host or verified independent Ollama endpoint discovered in inspected sources/connectors",
+    "Cloud execution context not attestation; this test only verifies prompt assembly and HTTP response contracts, not model compliance",
+    "Kernel remains local loopback API; no public auth/tenant isolation, cloud storage/retention and private transfer qualification missing",
+    "Workflow CI compute is bounded and provider-dependent, not persistent FUBE service; reuse elected carrier for scoped proof work, no duplicate scheduler",
+    "Heartbeat on Linux not qualified; Windows-specific CI watch creationflags remains present; no claim of active heartbeat or real-model cloud access",
+    "No container/runtime permission or dependency lockfile validated"
+  ],
+  "existing_hosted_carrier": {
+    "actual_proof_log": {
+      "external_effect_verified": false,
+      "independent_receiver_ack": false,
+      "local_result_sha256": "d476135cdcae4afa7a45fa71000a4f80274d459ef8527f77468eaafa096e66f3",
+      "source_sha256": "c698f74e758a7bfb89fc46349301d18c7b1210724759f18dc6fa433e86fd04fe",
+      "state": "CI_LOCAL_SOURCE_WORKID_REPLAY_VERIFIED",
+      "work_id": "CoPre:source-integrity:R0"
+    },
+    "actual_receiver_log": {
+      "provider_failure_domain": "SAME_GITHUB_ACTIONS",
+      "real_worker_effect": "NOT_TESTED",
+      "seed_survives_24h": "NOT_TESTED",
+      "source_receipt_sha256": "58d5bb8f889d269dbc9e870ff855f6831c10f1fef1ea9b2ce2c8d8c6ee8b244c",
+      "state": "GITHUB_JOB_BOUNDARY_ARTIFACT_HASH_READBACK",
+      "verified_log_count": 10,
+      "x2_receiver": "NOT_TESTED"
+    },
+    "artifact_metadata": [
+      {
+        "digest": "sha256:a363243fa4a45d51b1bd096f7409744a0855ae6b75346e985aac9e9e64f5cccd",
+        "expired_at_observation": false,
+        "id": 16998472964,
+        "name": "cogoall-proof-49795652095-1"
+      },
+      {
+        "digest": "sha256:a036d5d1a364db4c751f4d86db1508048445d032d973602d7fd73976f3045893",
+        "expired_at_observation": false,
+        "id": 16998202295,
+        "name": "cogoall-pulse-readback-49795652095-1"
+      },
+      {
+        "digest": "sha256:f1cd9e884edcd87a9e42116e5ce15bdca07ad93f081a62ceb62f91b86d53e07a",
+        "expired_at_observation": false,
+        "id": 16998850460,
+        "name": "copre-seed24h-recheck-49795652095-a1"
+      }
+    ],
+    "created_utc": "2026-12-16T12:23:04Z",
+    "event": "schedule",
+    "evidence_scope": "Current GitHub run/job metadata and exact bounded log outputs directly read; artifact digests are reported metadata, not separate download verification; existing read-only scheduled proof carrier, not continuous FU inference or GitHub-independent worker. Schedule frequency not an availability guarantee. No new workflow/schedule triggered.",
+    "job_ids": {
+      "proof": 153414275731,
+      "pulse_receiver": 153414421187,
+      "seed24h_qualification": 153414276291
+    },
+    "job_results": "all complete success",
+    "run": "https://github.com/CoCivium/CoCivium/actions/runs/49795652095",
+    "run_conclusion": "success",
+    "run_id": 49795652095,
+    "source_commit": "3226f9d04d7b546871a9597a36192ecee475c77e",
+    "state_observed": "active",
+    "workflow": "https://github.com/CoCivium/CoCivium/blob/3226f9d04d7b546871a9597a36192ecee475c77e/.github/workflows/cogoall-unattended-proof-pulse.yml",
+    "workflow_id": 411511087
+  },
+  "nonclaims": [
+    "no deployment or public route",
+    "no X2 touched",
+    "no private data moved",
+    "no new schedule or unattended FUBE inference",
+    "no model compliance proof",
+    "no GitHub-independent failure-domain proof"
+  ],
+  "predecessor": {
+    "baseline_rerun": {
+      "guard_checks": "13/13",
+      "http_restart": {
+        "checks": {
+          "exact_model_calls": true,
+          "first_http_model_double_reply": true,
+          "first_http_view": true,
+          "first_http_work": true,
+          "first_process_exited": true,
+          "limited_request_did_not_emit_false_reply": true,
+          "malformed_no_false_receipt": true,
+          "malformed_protocol_502": true,
+          "memory_edit_recovered": true,
+          "new_process": true,
+          "owner_edit_present": true,
+          "receipt_hashes": true,
+          "receipt_link": true,
+          "receipts_preserved_before_second_reply": true,
+          "second_http_model_double_reply": true,
+          "second_process_exited": true,
+          "source_copy_verified": true,
+          "structured_429_retry_after": true,
+          "synthetic_limit_observed": true,
+          "work_recovered": true,
+          "work_view_available_during_limit": true
+        },
+        "dependencies": {
+          "fastapi": "0.141.1",
+          "httpx": "0.28.1",
+          "numpy": "2.3.5",
+          "starlette": "1.6.0",
+          "uvicorn": "0.52.1"
+        },
+        "diagnostic": "Inspect response; predecessor behavior changed.",
+        "limit_content_type": "application/json",
+        "limit_response": 429,
+        "limit_retry_after": "30",
+        "model_route": "loopback synthetic HTTP double, not inference",
+        "nonclaims": [
+          "no independent cloud deployment",
+          "no independent host/provider inference",
+          "no scheduler or heartbeat",
+          "no personal state",
+          "no uninterrupted service",
+          "no claim of idempotent user submission",
+          "no deliberate mid-write crash test"
+        ],
+        "passed": 21,
+        "platform": "Linux",
+        "python": "3.12.16",
+        "schema": "FU.portable-http-restart.r0",
+        "source_sha256": {
+          "fu_kernel.py": "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a",
+          "model_output_guard.py": "420182ba8387c13635f83c8c35ba97f831536dea40ecb34b1f846ff9d39f4ec5",
+          "public_work_r0/bootstrap.py": "d5147c67e8a075385c6d1a3a064376246fed19c0ac54e0e073cd472bd3948f0e",
+          "public_work_r0/cold_reader.py": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+          "public_work_r0/work.json": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26",
+          "public_work_r0/work_frontdoor.py": "addb6725b41b6ee1a979e8f348ba201305da9c3d684d75fa1f63ebb6fd3d0e4b",
+          "public_work_r0/work_view.py": "7a4942ec4a6fe18ab5c795803fea4cb84e0c4cdb9725664e4aaf6c6eca7921e7"
+        }
+      },
+      "provider_contract": {
+        "checks": {
+          "chat_429_even_for_stream": true,
+          "date": true,
+          "embedding_429_prevents_chat": true,
+          "invalid": true,
+          "large": true,
+          "missing": true,
+          "negative": true,
+          "no_false_reply_or_turn": true,
+          "other_status_not_relabelled": true,
+          "seconds": true,
+          "zero": true
+        },
+        "kernel_sha256": "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a",
+        "passed": 11,
+        "scope": "synthetic, in-process fixture"
+      }
+    },
+    "combined_patch_blob": "c6932ee4f28fd4bc88a762bb8767b2be62173be8",
+    "combined_patch_commit": "779589322cb61441b8a13cbb5701c7aa1a445ce5",
+    "combined_patch_sha256": "34bc89bbf83f8e3dd530b1bf661741c1be1116149fe03a58060284e2afe352c6",
+    "guard_blob": "9055922b1bd5f321ce0115a4ab920aab38b35b36",
+    "guard_sha256": "420182ba8387c13635f83c8c35ba97f831536dea40ecb34b1f846ff9d39f4ec5",
+    "kernel_sha256": "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a"
+  },
+  "related_workflows": [
+    {
+      "id": 366268052,
+      "path": ".github/workflows/fu-projection-r0b.yml",
+      "scope": "portable projection tests, PR/manual, not inference server",
+      "state": "active"
+    },
+    {
+      "id": 411395847,
+      "path": ".github/workflows/comodelfabric-ollama.yml",
+      "scope": "loopback gateway tests, push/PR/manual, no new schedule",
+      "state": "active"
+    }
+  ],
+  "schema": "FU.execution-context-successor.r0",
+  "state": "PASS_ISOLATED_R19_SUCCESSOR__NOT_PROMOTED"
+}

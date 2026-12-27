@@ -1,0 +1,167 @@
+{
+  "schema": "FU.rolling-work-graph.r0",
+  "state": "PLANNING_CANDIDATE",
+  "prior": "50f874393afa8bc9e92e38cd9e4dff672895e4ad",
+  "workstreams": [
+    {
+      "id": "01",
+      "title": "independent cloud recovery",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "02",
+      "title": "historical corpus preservation",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "03",
+      "title": "federated storage",
+      "priority": "P0",
+      "promotion_dependencies": [
+        "01"
+      ],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "04",
+      "title": "visible FU conversation",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "05",
+      "title": "continuous execution",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "06",
+      "title": "CoAllAccess",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "07",
+      "title": "relational navigation",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "08",
+      "title": "portable FUBE and distributed local/cloud workers",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "09",
+      "title": "productivity instrumentation",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "10",
+      "title": "authorized communications",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "11",
+      "title": "public entrances",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "12",
+      "title": "semantic reconciliation",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "13",
+      "title": "book development",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "14",
+      "title": "research synthesis",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "15",
+      "title": "academic engagement",
+      "priority": "P1",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "16",
+      "title": "stimulus experiments",
+      "priority": "P2",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "17",
+      "title": "FU onboarding",
+      "priority": "P1",
+      "promotion_dependencies": [
+        "04"
+      ],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "18",
+      "title": "mainstream entrances",
+      "priority": "P2",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "19",
+      "title": "successor continuity",
+      "priority": "P0",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    },
+    {
+      "id": "20",
+      "title": "independent criticism and safety",
+      "priority": "cross-cutting",
+      "promotion_dependencies": [],
+      "state": "QUALIFY_INCUMBENT_OWNER_AND_CURRENTNESS"
+    }
+  ],
+  "rules": [
+    "Dependencies gate promotion, not independent preparatory research.",
+    "Parallelize read-only discovery and isolated tests; serialize shared effects with elected actuator.",
+    "Manual continuation remains valid until verified successor automation.",
+    "Bind incumbent work IDs before execution; no competing scheduler.",
+    "No material delta: park with wake condition.",
+    "Preserve exact receipts and unresolved gates.",
+    "Cloud execution and local FU qualification proceed independently; routing changes require qualified endpoints, authorization and rollback.",
+    "No single frontend, host or provider is the continuity authority.",
+    "At each checkpoint assess evolutionary coverage across all eligible workstreams; prefer useful visible and systemic improvements, not compulsory mutations. Record stable, blocked or deferred dimensions with reasons; do not fabricate progress. Checkpoints do not gate continuous independent execution."
+  ],
+  "nonclaims": [
+    "NO_LIVE_QUEUE",
+    "NO_AUTONOMOUS_EXECUTION",
+    "NO_ALL_STREAMS_ACTIVE"
+  ]
+}

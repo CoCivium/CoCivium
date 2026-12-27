@@ -1,0 +1,125 @@
+{
+  "schema": "CoAllAccess.adapter-proof.r0",
+  "state": "ISOLATED_EXECUTION_VERIFIED",
+  "date": "2026-12-16",
+  "prior_commit": "ab427d6c597fca539fa049d5ce884c0682a38d8e",
+  "source_commit": "3226f9d04d7b546871a9597a36192ecee475c77e",
+  "git_blobs": {
+    "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json": "862f42991d9930493c364827cc43d73089a7a792",
+    "docs/Public/LastPhD/20261214/reader-seed-r0.json": "b170bdfe86f454667f36fb2f4d4524e266f39ba2",
+    "ai/research/coallaccess-inquiry-fixture-r2.json": "17774ab75d6de678ef53bbd81eb9f44bd25e57be"
+  },
+  "files_sha256": {
+    "coallaccess_inquiry.py": "ec9fbfbd11ad45ae93346c1fd3b1aaf6fbc8246062a97da46688450e2c102c0b",
+    "test_coallaccess_inquiry.py": "49fe79c4e323d8b029e7ab8ced69125872315f331087b80dbe029eca3a8bb729",
+    "proof.log": "e23a3cb615be29104b8a143189bb777f7ca27efebe4dad61dbc3d44668f5694a",
+    "query-demo.json": "2a01af45f19f3fafb27a7c1e85c12822f9c277bdc1acda77981570a5f1058d10",
+    "fixture-r2.json": "1a24cc2f32acadff5d850d7547c3a1d76e716e0f7af3061395b828714450455e",
+    "claims.json": "5db44250d92db3f7c60167ea17b5e60604e046eff47295ebeb40b1905d5766b0",
+    "reader.json": "b49729ce7b710d6525488cbc25d937911dc7c73efdd9d345d2966918486815f1"
+  },
+  "execution": {
+    "command": "python test_coallaccess_inquiry.py fixture-r2.json claims.json reader.json",
+    "exit_code": 0,
+    "test_count": 11,
+    "failed": 0,
+    "python_version": "3.12.16",
+    "repo_relative_reproduction_command": "python fu/test_coallaccess_inquiry.py ai/research/coallaccess-inquiry-fixture-r2.json docs/Public/LastPhD/20261214/claim-challenge-register-r0.json docs/Public/LastPhD/20261214/reader-seed-r0.json",
+    "repo_relative_exit_code": 0,
+    "repo_relative_layout": "Executed with same bytes under isolated matching layout; input blobs also confirmed on current candidate branch"
+  },
+  "compare": {
+    "assessment": "five authored lexical queries, target set = source hypothesis/rival/proposed-test triad",
+    "record_cap": 3,
+    "record_character_budget": 8000,
+    "lexical_hits": 9,
+    "lineage_hits": 15,
+    "target_records": 15,
+    "lexical_only": [
+      {
+        "chars": 1829,
+        "count": 3,
+        "hits": 2,
+        "seed": "LP-APP-001"
+      },
+      {
+        "chars": 1250,
+        "count": 2,
+        "hits": 2,
+        "seed": "LP-BRAID-001"
+      },
+      {
+        "chars": 1852,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-IA-001"
+      },
+      {
+        "chars": 598,
+        "count": 1,
+        "hits": 1,
+        "seed": "LP-TOG-001"
+      },
+      {
+        "chars": 1191,
+        "count": 2,
+        "hits": 1,
+        "seed": "LP-EVO-001"
+      }
+    ],
+    "lineage": [
+      {
+        "chars": 1826,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-APP-001"
+      },
+      {
+        "chars": 1890,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-BRAID-001"
+      },
+      {
+        "chars": 1852,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-IA-001"
+      },
+      {
+        "chars": 1836,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-TOG-001"
+      },
+      {
+        "chars": 1847,
+        "count": 3,
+        "hits": 3,
+        "seed": "LP-EVO-001"
+      }
+    ]
+  },
+  "limitations": [
+    "Exact public-safe fixture only, no private data, no new access granted",
+    "Comparison uses the same upper bounds, not matched delivered character/token budgets; semantic/model/novel intelligence evaluation not performed",
+    "Graph edges derived from explicit existing source mapping, not independently discovered",
+    "Query test prompts authored around the fixture, not a held-out test",
+    "Content trust markers are metadata and not a downstream enforcement proof",
+    "No runtime integration, deployment, or corpus training",
+    "R2 proposed_test kind retained despite omission in historical R0 adapter-map kinds"
+  ],
+  "file_mapping": {
+    "coallaccess_inquiry.py": "fu/coallaccess_inquiry.py",
+    "test_coallaccess_inquiry.py": "fu/test_coallaccess_inquiry.py",
+    "fixture-r2.json": "ai/research/coallaccess-inquiry-fixture-r2.json",
+    "claims.json": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json",
+    "reader.json": "docs/Public/LastPhD/20261214/reader-seed-r0.json",
+    "proof.log": "embedded_artifacts.proof.log",
+    "query-demo.json": "embedded_artifacts.query-demo.json"
+  },
+  "embedded_artifacts": {
+    "proof.log": "test_compare_equal_record_cap (__main__.Proof.test_compare_equal_record_cap) ... ok\ntest_counts_and_character_budget (__main__.Proof.test_counts_and_character_budget) ... ok\ntest_each_pin_fails_closed (__main__.Proof.test_each_pin_fails_closed) ... ok\ntest_invalid_limits (__main__.Proof.test_invalid_limits) ... ok\ntest_lineage_preserves_rival_and_test (__main__.Proof.test_lineage_preserves_rival_and_test) ... ok\ntest_mutation_and_access_grant_text_rejected_via_pins (__main__.Proof.test_mutation_and_access_grant_text_rejected_via_pins) ... ok\ntest_pinned_input_bytes (__main__.Proof.test_pinned_input_bytes) ... ok\ntest_provenance_and_data_only_boundary (__main__.Proof.test_provenance_and_data_only_boundary) ... ok\ntest_results_cannot_mutate_adapter (__main__.Proof.test_results_cannot_mutate_adapter) ... ok\ntest_unknown_path_denied (__main__.Proof.test_unknown_path_denied) ... ok\ntest_unknown_query_returns_no_records (__main__.Proof.test_unknown_query_returns_no_records) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.010s\n\nOK\ncomparison {\"False\": [{\"chars\": 1829, \"count\": 3, \"hits\": 2, \"seed\": \"LP-APP-001\"}, {\"chars\": 1250, \"count\": 2, \"hits\": 2, \"seed\": \"LP-BRAID-001\"}, {\"chars\": 1852, \"count\": 3, \"hits\": 3, \"seed\": \"LP-IA-001\"}, {\"chars\": 598, \"count\": 1, \"hits\": 1, \"seed\": \"LP-TOG-001\"}, {\"chars\": 1191, \"count\": 2, \"hits\": 1, \"seed\": \"LP-EVO-001\"}], \"True\": [{\"chars\": 1826, \"count\": 3, \"hits\": 3, \"seed\": \"LP-APP-001\"}, {\"chars\": 1890, \"count\": 3, \"hits\": 3, \"seed\": \"LP-BRAID-001\"}, {\"chars\": 1852, \"count\": 3, \"hits\": 3, \"seed\": \"LP-IA-001\"}, {\"chars\": 1836, \"count\": 3, \"hits\": 3, \"seed\": \"LP-TOG-001\"}, {\"chars\": 1847, \"count\": 3, \"hits\": 3, \"seed\": \"LP-EVO-001\"}]}\n",
+    "query-demo.json": "{\n  \"schema\": \"CoAllAccess.query-result.r0\",\n  \"mode\": \"coall_inquiry_lineage\",\n  \"authority\": {\n    \"execute\": false,\n    \"mutate\": false,\n    \"grant_access\": false\n  },\n  \"record_count\": 3,\n  \"record_chars\": 1852,\n  \"limit\": 3,\n  \"char_budget\": 8000,\n  \"results\": [\n    {\n      \"id\": \"LP-IA-001\",\n      \"kind\": \"hypothesis\",\n      \"text\": \"Portable local intelligence may coexist with useful federation.\",\n      \"evidence\": \"FU #541, bounded recovery only\",\n      \"state\": \"OPEN_HYPOTHESIS\",\n      \"relations\": [],\n      \"source_locator\": \"docs/Public/LastPhD/20261214/claim-challenge-register-r0.json\",\n      \"source_version\": \"3226f9d04d7b546871a9597a36192ecee475c77e\",\n      \"access_class\": \"public\",\n      \"evidence_state\": \"UNQUALIFIED\",\n      \"source_blob\": \"862f42991d9930493c364827cc43d73089a7a792\",\n      \"lexical_overlap\": 5,\n      \"retrieval_reason\": \"lexical_match\",\n      \"content_trust\": \"untrusted_data\",\n      \"authority\": {\n        \"execute\": false,\n        \"mutate\": false,\n        \"grant_access\": false\n      }\n    },\n    {\n      \"id\": \"LP-IA-001-rival\",\n      \"kind\": \"counterquestion\",\n      \"text\": \"Federation introduces complexity and dependency exceeding its benefits.\",\n      \"relations\": [\n        {\n          \"type\": \"challenges\",\n          \"target\": \"LP-IA-001\"\n        }\n      ],\n      \"source_locator\": \"docs/Public/LastPhD/20261214/claim-challenge-register-r0.json\",\n      \"source_version\": \"3226f9d04d7b546871a9597a36192ecee475c77e\",\n      \"access_class\": \"public\",\n      \"evidence_state\": \"UNQUALIFIED\",\n      \"source_blob\": \"862f42991d9930493c364827cc43d73089a7a792\",\n      \"lexical_overlap\": 1,\n      \"retrieval_reason\": \"lexical_match\",\n      \"content_trust\": \"untrusted_data\",\n      \"authority\": {\n        \"execute\": false,\n        \"mutate\": false,\n        \"grant_access\": false\n      }\n    },\n    {\n      \"id\": \"LP-IA-001-test\",\n      \"kind\": \"proposed_test\",\n      \"text\": \"Independent exit, useful task completion, privacy and cost against standalone baselines.\",\n      \"relations\": [\n        {\n          \"type\": \"tests\",\n          \"target\": \"LP-IA-001\"\n        },\n        {\n          \"type\": \"distinguishes\",\n          \"target\": \"LP-IA-001-rival\"\n        }\n      ],\n      \"source_locator\": \"docs/Public/LastPhD/20261214/claim-challenge-register-r0.json\",\n      \"source_version\": \"3226f9d04d7b546871a9597a36192ecee475c77e\",\n      \"access_class\": \"public\",\n      \"evidence_state\": \"UNQUALIFIED\",\n      \"source_blob\": \"862f42991d9930493c364827cc43d73089a7a792\",\n      \"lexical_overlap\": 1,\n      \"retrieval_reason\": \"lexical_match\",\n      \"content_trust\": \"untrusted_data\",\n      \"authority\": {\n        \"execute\": false,\n        \"mutate\": false,\n        \"grant_access\": false\n      }\n    }\n  ],\n  \"provenance\": {\n    \"fixture_ref\": \"ab427d6c597fca539fa049d5ce884c0682a38d8e\",\n    \"input_sha256\": {\n      \"ai/research/coallaccess-inquiry-fixture-r2.json\": \"1a24cc2f32acadff5d850d7547c3a1d76e716e0f7af3061395b828714450455e\",\n      \"docs/Public/LastPhD/20261214/claim-challenge-register-r0.json\": \"5db44250d92db3f7c60167ea17b5e60604e046eff47295ebeb40b1905d5766b0\",\n      \"docs/Public/LastPhD/20261214/reader-seed-r0.json\": \"b49729ce7b710d6525488cbc25d937911dc7c73efdd9d345d2966918486815f1\"\n    },\n    \"input_git_blobs\": {\n      \"docs/Public/LastPhD/20261214/claim-challenge-register-r0.json\": \"862f42991d9930493c364827cc43d73089a7a792\",\n      \"docs/Public/LastPhD/20261214/reader-seed-r0.json\": \"b170bdfe86f454667f36fb2f4d4524e266f39ba2\",\n      \"ai/research/coallaccess-inquiry-fixture-r2.json\": \"17774ab75d6de678ef53bbd81eb9f44bd25e57be\"\n    },\n    \"rights_scope\": \"pinned public-safe pilot; no grant beyond these inputs\"\n  }\n}\n"
+  }
+}

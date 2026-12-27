@@ -1,0 +1,107 @@
+{
+  "schema": "FU.continuation.checkpoint.r0",
+  "date": "2026-12-16",
+  "state": "VERIFIED_ISOLATED_SUCCESSOR_NOT_PROMOTED",
+  "prior": {
+    "work_graph": "ai/research/fu-rolling-work-graph-r0.json",
+    "prior_source_sha256": "87578dac467bd9a7a98324e308aae86e412afb97806b0b405b2a8136e1c90f34"
+  },
+  "incumbent": {
+    "health_http": 200,
+    "work_http": 200,
+    "work_view_http": 200,
+    "work_state": "SOURCE_MATCH",
+    "visible_work_count": 1,
+    "receiver_ack": false,
+    "automatic_adoption": false,
+    "source_sha256": "23f67f525f391b904f20a36a3409e434053d2b9b3211b8fb30314cb8dab1cb16",
+    "mutation": "NONE"
+  },
+  "lanes": {
+    "resource_limit": {
+      "receipt_commit": "6b62dd13aadb6ed714720845c9f83292619cb097",
+      "deterministic_checks": "16/16",
+      "runtime_routing": "NOT_INTEGRATED",
+      "progress_event_selftest": "PASS_EMBEDDED_ONLY"
+    },
+    "portable_fube": {
+      "predecessor_restart": "18/18",
+      "predecessor_defect": "429 returned as 500; no Retry-After",
+      "test_commit": "fe8716a68b598629e00008891de94980fca7b699",
+      "receipt_commit": "f3e2f536c043725f2fb3bff338448f1c700a4c08",
+      "limit_successor_patch_commit": "7227918a6194dad8e33b25d39e129c357b5c0be3",
+      "limit_successor_receipt_commit": "33268c22c3e99bdb9f7f47407a88f19bd72c4a06",
+      "scope": "Linux, real isolated HTTP process restart, synthetic loopback model double. Not independent cloud inference."
+    },
+    "coallaccess": {
+      "receipt_commit": "6755dc556f75678833dc86f5baed4d0f48ff0c04",
+      "test": "11/11",
+      "comparison": {
+        "lexical": 9,
+        "relation_expanded": 15,
+        "target": 15
+      },
+      "scope": "Authored fixture, same upper cap but different delivered lengths; no independent evaluation or production corpus access."
+    },
+    "local_fu": {
+      "r17": {
+        "result": "HOLD_6_OF_7",
+        "receipt_sha256": "c68e22912585c36ed2493108e97f3bd760bee895f594d64257525198a4d96cd8",
+        "defect": "Model returned malformed orphan closing reasoning delimiter; preceding unwrapped text reached the response and was logged. No raw text in this public receipt."
+      },
+      "r18": {
+        "result": "PASS_8_OF_8",
+        "receipt_sha256": "414c92da7685d3bfce42580217392e4d60a3b8f8878a8a6f713d8284c8f0cb7f",
+        "replay": "Prior failure and new actual Qwen3:4b local loopback reply exact; stored reply exact; no live change.",
+        "guard_test": "13/13",
+        "guard_commit": "dc263fb18a1546c961f56e7753d1ef5db456d92c",
+        "guard_patch_commit": "5be2a6cf8fe4c71ba03e588026851dff19d9da2b",
+        "guard_limit": "Model envelope markers reserved; ambiguous forms result in protocol rejection; known Qwen3 multiline prefix with sole orphan close is separated, may reject literal marker requests."
+      },
+      "r19": {
+        "result": "PASS_7_OF_7",
+        "actual_model": "Qwen3:4b local HTTP, single new synthetic arithmetic prompt exact",
+        "receipt_sha256": "711de958d5f423a7ae0b17ef6805702a5b8fd05da5f7c0c7973da8f14fa95d66",
+        "stage_sha256": "30bfedef5ef71df5c38924d256c25d73dc6f40fbd95828959d3a16c9be4f0b55",
+        "source_sha256": "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a",
+        "rollback_sha256": "23f67f525f391b904f20a36a3409e434053d2b9b3211b8fb30314cb8dab1cb16",
+        "stage_state": "VERIFIED_SOURCE_AND_ROLLBACK_NOT_ACTIVE",
+        "combined_patch_commit": "779589322cb61441b8a13cbb5701c7aa1a445ce5",
+        "combined_patch_sha256": "34bc89bbf83f8e3dd530b1bf661741c1be1116149fe03a58060284e2afe352c6",
+        "combined_linux": {
+          "prior_regressions": 42,
+          "provider_contract": 11,
+          "output_guard": 13,
+          "http_restart": 21,
+          "all_passed": true,
+          "scope": "Synthetic model double for HTTP tests, not new cloud inference.",
+          "reproduction": "Apply combined patch to R13 in disposable clone of candidate branch with fu/model_output_guard.py. cd fu; PYTHONPATH=$PWD python tests/test_portable_http_restart.py; PYTHONPATH=$PWD python tests/test_provider_limit.py; python -m unittest -v test_model_output_guard; run tests/test_learn_fence.py, test_public_hook.py, test_reply_format.py and public_work_r0/cold_reader.py --self-test with PYTHONPATH=$PWD."
+        }
+      }
+    }
+  },
+  "scheduler": {
+    "state": "EXISTING_PROVIDER_DEPENDENT_CONTINUITY_TASK_PAUSED",
+    "prior_completed_runs_observed": true,
+    "independent_worker_verified": false,
+    "decision": "Do not silently reactivate an existing paused provider task or create duplicate high-frequency tasks. Qualify actual independent worker."
+  },
+  "successor": {
+    "next": [
+      "Qualify incumbent launcher ownership, quiescence, actual rollback and controlled routing before promotion; use combined candidate, not R17.",
+      "Remove host-specific X2 assertions before FUBE deployment; test host truthfulness and environment disclosure.",
+      "Connect routing decisions and actual lifecycle events into the existing work view or successor compatible surface; preserve resource evidence boundaries.",
+      "Qualify independent cloud residence and scheduling; no duplicate elected actuators.",
+      "Evaluate CoAllAccess retrieval on independent cases, equal delivered budgets and authorized sources."
+    ],
+    "nonclaims": [
+      "No main merge",
+      "No production restart or route switch",
+      "No independent cloud deployment",
+      "No unattended independent worker",
+      "No corpus-wide retrieval",
+      "No first-use human acceptance",
+      "No workaround for provider restrictions"
+    ]
+  }
+}

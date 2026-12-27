@@ -1,0 +1,101 @@
+{
+  "schema": "FU.productivity-measurement-canary.r0",
+  "prior": "ea000a4bd5c28d861987a64347c436509a274e60",
+  "cases": [
+    {
+      "name": "duplicate effect",
+      "rows": [
+        {
+          "id": "a",
+          "accepted": true,
+          "proof": "synthetic-a"
+        },
+        {
+          "id": "a",
+          "accepted": true,
+          "proof": "synthetic-a"
+        }
+      ],
+      "hours": 0.5,
+      "expected": {
+        "closures": 1,
+        "human_hours": 0.5,
+        "cohut": 2
+      },
+      "actual": {
+        "closures": 1,
+        "human_hours": 0.5,
+        "cohut": 2
+      },
+      "pass": true
+    },
+    {
+      "name": "missing receiver proof",
+      "rows": [
+        {
+          "id": "b",
+          "accepted": true
+        }
+      ],
+      "hours": 1,
+      "expected": {
+        "closures": 0,
+        "human_hours": 1,
+        "cohut": 0
+      },
+      "actual": {
+        "closures": 0,
+        "human_hours": 1,
+        "cohut": 0
+      },
+      "pass": true
+    },
+    {
+      "name": "unknown attention",
+      "rows": [
+        {
+          "id": "c",
+          "accepted": true,
+          "proof": "synthetic-c"
+        }
+      ],
+      "hours": null,
+      "expected": {
+        "closures": 1,
+        "human_hours": null,
+        "cohut": null
+      },
+      "actual": {
+        "closures": 1,
+        "human_hours": null,
+        "cohut": null
+      },
+      "pass": true
+    },
+    {
+      "name": "unattended",
+      "rows": [
+        {
+          "id": "d",
+          "accepted": true,
+          "proof": "synthetic-d"
+        }
+      ],
+      "hours": 0,
+      "expected": {
+        "closures": 1,
+        "human_hours": 0,
+        "cohut": null
+      },
+      "actual": {
+        "closures": 1,
+        "human_hours": 0,
+        "cohut": null
+      },
+      "pass": true
+    }
+  ],
+  "passed": 4,
+  "scope": "Synthetic in-memory arithmetic and deduplication only. Proof fields are placeholders, not authenticated receipts. No live instrumentation.",
+  "next": "Bind verified receiver receipts and measured attention intervals to existing CoSpeedo scorecard."
+}

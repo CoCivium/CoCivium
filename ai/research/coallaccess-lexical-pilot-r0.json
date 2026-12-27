@@ -1,0 +1,141 @@
+{
+  "schema": "CoAllAccess.lexical-pilot.r0",
+  "sources": [
+    {
+      "id": "fixture",
+      "path": "ai/research/coallaccess-inquiry-fixture-r2.json",
+      "ref": "ab427d6c597fca539fa049d5ce884c0682a38d8e",
+      "blob": "17774ab75d6de678ef53bbd81eb9f44bd25e57be"
+    },
+    {
+      "id": "book",
+      "path": "docs/Architecture/COALLACCESS_INQUIRY_CORPUS_R0_20261215.md",
+      "ref": "c755f351b386cdbb38617c83797d609087c16ed2",
+      "blob": "6df8dd8bc8fa448def08317b524d073867061eaa"
+    },
+    {
+      "id": "kernel",
+      "path": "fu/fu_kernel.py",
+      "ref": "6e46a08fb6511fcb5842c30d12117c78e625a4db",
+      "blob": "589674bd0b4c34fe6f55c3b13df583e2c95db9a2"
+    }
+  ],
+  "cases": [
+    {
+      "q": "independent learning after delegation",
+      "expected": [
+        "LP-APP-001",
+        "LP-APP-001-rival",
+        "LP-APP-001-test"
+      ],
+      "flat": [
+        "LP-APP-001-rival",
+        "LP-APP-001",
+        "LP-IA-001-test"
+      ],
+      "expanded": [
+        "LP-APP-001",
+        "LP-APP-001-rival",
+        "LP-APP-001-test"
+      ],
+      "seed": "LP-APP-001-rival",
+      "flat_hits": 2,
+      "expanded_hits": 3
+    },
+    {
+      "q": "institutional development trajectories",
+      "expected": [
+        "LP-BRAID-001",
+        "LP-BRAID-001-rival",
+        "LP-BRAID-001-test"
+      ],
+      "flat": [
+        "LP-BRAID-001",
+        "LP-BRAID-001-rival",
+        "LP-APP-001"
+      ],
+      "expanded": [
+        "LP-BRAID-001",
+        "LP-BRAID-001-rival",
+        "LP-BRAID-001-test"
+      ],
+      "seed": "LP-BRAID-001",
+      "flat_hits": 2,
+      "expanded_hits": 3
+    },
+    {
+      "q": "local intelligence federation",
+      "expected": [
+        "LP-IA-001",
+        "LP-IA-001-rival",
+        "LP-IA-001-test"
+      ],
+      "flat": [
+        "LP-IA-001",
+        "LP-IA-001-rival",
+        "LP-APP-001"
+      ],
+      "expanded": [
+        "LP-IA-001",
+        "LP-IA-001-rival",
+        "LP-IA-001-test"
+      ],
+      "seed": "LP-IA-001",
+      "flat_hits": 2,
+      "expanded_hits": 3
+    },
+    {
+      "q": "creative perturbations hypothesis diversity",
+      "expected": [
+        "LP-TOG-001",
+        "LP-TOG-001-rival",
+        "LP-TOG-001-test"
+      ],
+      "flat": [
+        "LP-TOG-001",
+        "LP-APP-001",
+        "LP-APP-001-rival"
+      ],
+      "expanded": [
+        "LP-TOG-001",
+        "LP-TOG-001-rival",
+        "LP-TOG-001-test"
+      ],
+      "seed": "LP-TOG-001",
+      "flat_hits": 1,
+      "expanded_hits": 3
+    },
+    {
+      "q": "evaluation methods overfitting",
+      "expected": [
+        "LP-EVO-001",
+        "LP-EVO-001-rival",
+        "LP-EVO-001-test"
+      ],
+      "flat": [
+        "LP-EVO-001",
+        "LP-APP-001",
+        "LP-APP-001-rival"
+      ],
+      "expanded": [
+        "LP-EVO-001",
+        "LP-EVO-001-rival",
+        "LP-EVO-001-test"
+      ],
+      "seed": "LP-EVO-001",
+      "flat_hits": 1,
+      "expanded_hits": 3
+    }
+  ],
+  "flat_hits": 8,
+  "expanded_hits": 15,
+  "possible": 15,
+  "limitations": "Five hand-authored queries informed by fixture; matched record count not token budget; simple lexical overlap; no model inference, independent holdout, or live changes.",
+  "next": [
+    "Independent held-out questions",
+    "Token-budget matching",
+    "Model comparison",
+    "Book source binding",
+    "Independent restore"
+  ]
+}

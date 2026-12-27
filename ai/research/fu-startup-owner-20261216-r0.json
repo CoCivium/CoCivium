@@ -1,0 +1,31 @@
+{
+  "schema": "FU.startup-owner-observation.r0",
+  "date": "2026-12-16",
+  "parent_commit": "cb29dc78ef139185862495605146fb0095716c6d",
+  "state": "EXISTING_USER_LOGON_LAUNCHER_READ_VERIFIED",
+  "launcher": {
+    "basename": "FU-Kernel.vbs",
+    "sha256": "56195309d593add631bdf99bfad0cc69d08fd0cd5f32024b2cc59f50dd94272f",
+    "kind": "Windows user Startup directory script",
+    "command_semantics": "Hidden detached launch of installed FU virtual-environment Python with installed fu_kernel.py; no explicit FU environment override in script.",
+    "matches_observed_prior_command": true,
+    "points_to_current_r19": true
+  },
+  "discovery": {
+    "direct_scheduled_task_matches": 0,
+    "direct_registry_run_matches": 0,
+    "scope": "Direct source-path command matches and startup name discovery, not proof of absence of all indirect launchers."
+  },
+  "runtime": {
+    "live_cutover_receipt_sha256": "58098f09c1fb37696167f87ebc013c3804db6c6bde0270d5c4f5b259d3399ad1",
+    "post_cutover_readback_sha256": "ceb239f944fa5bdcb5779dd8a7bbadc45f5cafad92e9276a14e3235aeb07dfb1",
+    "post_cutover_heartbeat_write": true
+  },
+  "decision": "Reuse existing user-logon startup; do not duplicate scheduler. Startup script not edited. Qualify idempotent single-owner startup and restart at next safe lifecycle event; do not reboot just to manufacture a receipt.",
+  "nonclaims": [
+    "No reboot/logon execution proof for new source",
+    "No watchdog restart guarantee",
+    "No independent remote model worker",
+    "No source or scheduler mutation in discovery"
+  ]
+}

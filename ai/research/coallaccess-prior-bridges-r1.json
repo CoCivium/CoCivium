@@ -1,0 +1,40 @@
+{
+  "schema": "CoAllAccess.prior-bridges.r1",
+  "prior_fixture": "2d225ebb1521580f9138bc2074c440f7af518862",
+  "sources": [
+    {
+      "commit": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "path": "docs/Public/LastPhD/20261214/README.md",
+      "blob": "60d6d7fc85ee30769d16b66e4c96a4f3a32d941a",
+      "kind": "public research entrance",
+      "relations": [
+        "portable inquiry",
+        "voluntary participation",
+        "independent criticism"
+      ],
+      "next_source": "docs/Public/LastPhD/20261214/claim-challenge-register-r0.json"
+    },
+    {
+      "commit": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "path": "docs/Journal/2026-11-15-ocean-and-minds-that-study.md",
+      "blob": "898fbeb9a8ef78e5ebc18a81520c44ec47698fe5",
+      "kind": "editorial research candidate, not raw transcript",
+      "relations": [
+        "CoUSD",
+        "CoDream",
+        "CoGood",
+        "CoVersus",
+        "CoOmniVersa",
+        "CoAthene"
+      ],
+      "challenge": "Conceptual expansion may outrun demonstration, independent review and user-facing value."
+    }
+  ],
+  "decision": "Reuse existing claim/challenge and portable inquiry records before expanding fixture; preserve editorial versus original dialogue provenance.",
+  "nonclaims": [
+    "NO_RAW_DIALOGUE_RECOVERY",
+    "NO_RUNTIME",
+    "NO_BOOK_INTEGRATION",
+    "NO_TRAINING"
+  ]
+}

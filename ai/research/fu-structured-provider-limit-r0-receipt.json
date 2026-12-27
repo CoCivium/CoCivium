@@ -1,0 +1,106 @@
+{
+  "change": [
+    "Raise HTTP status errors for embedding calls instead of indexing error body",
+    "Return structured 429 for observed model or embedding limit, forward only valid normalized Retry-After, no provider body or exception echoed",
+    "No fake reply, no conversation/receipt update on limited request, no autonomous retry or failover"
+  ],
+  "date": "2026-12-16",
+  "deterministic_provider_limit": {
+    "checks": {
+      "chat_429_even_for_stream": true,
+      "date": true,
+      "embedding_429_prevents_chat": true,
+      "invalid": true,
+      "large": true,
+      "missing": true,
+      "negative": true,
+      "no_false_reply_or_turn": true,
+      "other_status_not_relabelled": true,
+      "seconds": true,
+      "zero": true
+    },
+    "kernel_sha256": "c699f93c8553028b4c0c296685079cfef5dd6aebd94b8e207cdbf7d45bd2bb5d",
+    "passed": 11,
+    "scope": "synthetic, in-process fixture"
+  },
+  "existing_checks": {
+    "cold_reader": "24/24",
+    "learn_fence": "4/4",
+    "progress_events": "embedded smoke exit 0",
+    "public_hook": "6/6",
+    "reply_format": "8/8"
+  },
+  "nonclaims": [
+    "no deployed successor",
+    "no inference",
+    "no persistent worker",
+    "does not prove availability of a provider, account usage limits, or recovery from provider-specific backend interruption",
+    "does not implement an independent cloud service",
+    "does not resolve hardcoded X2 identity in system prompt"
+  ],
+  "patch_apply_check_against_predecessor": "PASS",
+  "predecessor_kernel_sha256": "87578dac467bd9a7a98324e308aae86e412afb97806b0b405b2a8136e1c90f34",
+  "real_loopback_http_restart": {
+    "checks": {
+      "exact_model_calls": true,
+      "first_http_model_double_reply": true,
+      "first_http_view": true,
+      "first_http_work": true,
+      "first_process_exited": true,
+      "limited_request_did_not_emit_false_reply": true,
+      "memory_edit_recovered": true,
+      "new_process": true,
+      "owner_edit_present": true,
+      "receipt_hashes": true,
+      "receipt_link": true,
+      "receipts_preserved_before_second_reply": true,
+      "second_http_model_double_reply": true,
+      "second_process_exited": true,
+      "source_copy_verified": true,
+      "structured_429_retry_after": true,
+      "synthetic_limit_observed": true,
+      "work_recovered": true,
+      "work_view_available_during_limit": true
+    },
+    "dependencies": {
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "numpy": "2.3.5",
+      "starlette": "1.6.0",
+      "uvicorn": "0.52.1"
+    },
+    "diagnostic": "Inspect response; predecessor behavior changed.",
+    "limit_content_type": "application/json",
+    "limit_response": 429,
+    "limit_retry_after": "30",
+    "model_route": "loopback synthetic HTTP double, not inference",
+    "nonclaims": [
+      "no independent cloud deployment",
+      "no independent host/provider inference",
+      "no scheduler or heartbeat",
+      "no personal state",
+      "no uninterrupted service",
+      "no claim of idempotent user submission",
+      "no deliberate mid-write crash test"
+    ],
+    "passed": 19,
+    "platform": "Linux",
+    "python": "3.12.16",
+    "schema": "FU.portable-http-restart.r0",
+    "source_sha256": {
+      "fu_kernel.py": "c699f93c8553028b4c0c296685079cfef5dd6aebd94b8e207cdbf7d45bd2bb5d",
+      "public_work_r0/bootstrap.py": "d5147c67e8a075385c6d1a3a064376246fed19c0ac54e0e073cd472bd3948f0e",
+      "public_work_r0/cold_reader.py": "e3b8ae770e9524b96ba1a9ee10437d82c91d82a8225b98cc197e41d08a502c82",
+      "public_work_r0/work.json": "ef399982fc0a6cedbfb38a51e8399f6eabd3733fd9cc0b49d77f1d08ac93cd26",
+      "public_work_r0/work_frontdoor.py": "addb6725b41b6ee1a979e8f348ba201305da9c3d684d75fa1f63ebb6fd3d0e4b",
+      "public_work_r0/work_view.py": "7a4942ec4a6fe18ab5c795803fea4cb84e0c4cdb9725664e4aaf6c6eca7921e7"
+    }
+  },
+  "schema": "FU.structured-provider-limit-successor.r0",
+  "source_sha256": {
+    "fu-structured-provider-limit-r0.patch": "d1e09897c3faacdb61deb137c05c868efe92b28d91e49a5ecbcd3895ef480a2d",
+    "fu/fu_kernel.py": "c699f93c8553028b4c0c296685079cfef5dd6aebd94b8e207cdbf7d45bd2bb5d",
+    "fu/tests/test_portable_http_restart.py": "6009b8758349b133b6154affeffa8dc3daa63109935d9f3706054395ce459e5a",
+    "fu/tests/test_provider_limit.py": "b992f101cdc653f3aa662efdaa1f4889bafa8f02d06d658512d030596d4d88cc"
+  }
+}

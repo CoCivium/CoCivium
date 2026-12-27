@@ -1,0 +1,212 @@
+--- a/fu/fu_kernel.py
++++ b/fu/fu_kernel.py
+@@ -12,6 +12,7 @@
+ import httpx, numpy as np
+ from fastapi import FastAPI, Request
+ from fastapi.responses import JSONResponse, StreamingResponse
++from model_output_guard import normalize_model_content, ModelResponseProtocolError
+ 
+ ROOT = Path(__file__).parent
+ MEM = ROOT / "memory"
+@@ -43,6 +44,7 @@
+ 
+ def embed(text):
+     r = httpx.post(f"{OLLAMA}/api/embed", json={"model": EMBED_MODEL, "input": text[:4000]}, timeout=120)
++    r.raise_for_status()
+     v = np.array(r.json()["embeddings"][0], dtype=np.float32)
+     return v / (np.linalg.norm(v) + 1e-9)
+ 
+@@ -91,7 +93,29 @@
+         payload["format"] = fmt
+     r = httpx.post(f"{OLLAMA}/api/chat", json=payload, timeout=600)
+     r.raise_for_status()
+-    return re.sub(r"<think>.*?</think>", "", r.json()["message"]["content"], flags=re.S).strip()
++    return normalize_model_content(r.json()["message"]["content"], model)
++
++def _provider_limit_response(exc):
++    """Report observed 429 without leaking provider response bodies or guessing a reset time."""
++    from datetime import timezone
++    from email.utils import parsedate_to_datetime, format_datetime
++    if exc.response.status_code != 429:
++        return None
++    retry = exc.response.headers.get("Retry-After", "").strip()
++    if re.fullmatch(r"[0-9]{1,10}", retry):
++        retry = str(int(retry))
++    elif len(retry) <= 80 and retry.isascii() and retry.isprintable():
++        try:
++            value = parsedate_to_datetime(retry)
++            retry = format_datetime(value.astimezone(timezone.utc), usegmt=True) if value.tzinfo else None
++        except (ValueError, TypeError, OverflowError):
++            retry = None
++    else:
++        retry = None
++    return JSONResponse({"error": {"type": "rate_limit_error", "code": "provider_rate_limit",
++                                  "message": "The configured model provider reported a rate limit. No reply was generated.",
++                                  "retry_after": retry}}, status_code=429,
++                        headers={"Retry-After": retry} if retry is not None else None)
+ 
+ # R12 candidate: retain evidence honesty without burdening exact-format tasks.
+ REPLY_FORMAT_RULE = "\nFor a self-contained calculation, transformation, or other task whose answer follows solely from the supplied input, do not append a Not claimed line just because you have not performed similar tasks before. Honor explicit output format instructions for these tasks. For empirical claims about the world, person, or your actual observations, retain the existing uncertainty and nonclaims requirement. Do not invent evidence. If a requested exact format conflicts with necessary truthfulness, preserve truthfulness."
+@@ -307,6 +331,10 @@
+ 
+ app = FastAPI(title="FU r1")
+ 
++@app.exception_handler(ModelResponseProtocolError)
++async def model_protocol_error(req, exc):
++    return JSONResponse({"error": {"type": "model_protocol_error", "code": "unusable_model_response", "message": "The model did not return a safely usable answer."}}, status_code=502)
++
+ @app.get("/health")
+ def health():
+     return {"ok": True, "model": CHAT_MODEL, "memories": len(archival_load())}
+@@ -356,9 +384,15 @@
+     user_text = next((m["content"] for m in reversed(msgs) if m["role"] == "user"), "")
+     if isinstance(user_text, list):
+         user_text = " ".join(p.get("text", "") for p in user_text if isinstance(p, dict))
+-    convo = [{"role": "system", "content": system_prompt(user_text)}] + [
+-        {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
+-    reply = ollama_chat(CHAT_MODEL, convo)
++    try:
++        convo = [{"role": "system", "content": system_prompt(user_text)}] + [
++            {"role": m["role"], "content": m["content"] if isinstance(m["content"], str) else user_text} for m in msgs[-12:]]
++        reply = ollama_chat(CHAT_MODEL, convo)
++    except httpx.HTTPStatusError as exc:
++        limited = _provider_limit_response(exc)
++        if limited is None:
++            raise
++        return limited
+     log_turn("user", user_text); log_turn("assistant", reply)
+     import hashlib
+     write_receipt("reply", model=CHAT_MODEL, q_sha=hashlib.sha256(user_text.encode()).hexdigest()[:16],
+--- a/fu/tests/test_portable_http_restart.py
++++ b/fu/tests/test_portable_http_restart.py
+@@ -22,7 +22,7 @@
+ import httpx
+ 
+ ROOT = Path(__file__).resolve().parents[1]
+-KERNEL_PIN = "87578dac467bd9a7a98324e308aae86e412afb97806b0b405b2a8136e1c90f34"
++KERNEL_PIN = "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a"
+ PUBLIC_WORK_ID = "fu-local-comystery-20261210-r0"
+ FIXTURE_REPLY = "Synthetic reply: 5"
+ FIXTURE_QUESTION = "What is 2 plus 3?"
+@@ -33,7 +33,7 @@
+ 
+ 
+ def write_manifest(root):
+-    sources = ["fu_kernel.py", "public_work_r0/bootstrap.py", "public_work_r0/cold_reader.py",
++    sources = ["fu_kernel.py", "model_output_guard.py", "public_work_r0/bootstrap.py", "public_work_r0/cold_reader.py",
+                "public_work_r0/work.json", "public_work_r0/work_frontdoor.py", "public_work_r0/work_view.py"]
+     out = {}
+     for source in sources:
+@@ -53,8 +53,10 @@
+             self.server.calls.append(self.server.mode)
+             if self.server.mode == "limited":
+                 status, body = 429, {"error": "synthetic usage limit"}
++            elif self.server.mode == "malformed":
++                status, body = 200, {"message": {"content": "<think>PRIVATE_MODEL_TEXT_SENTINEL"}}
+             else:
+-                status, body = 200, {"message": {"content": FIXTURE_REPLY}}
++                status, body = 200, {"message": {"content": "<think>synthetic prefix</think>" + FIXTURE_REPLY}}
+         except Exception:
+             status, body = 400, {"error": "invalid fixture request"}
+         raw = json.dumps(body).encode()
+@@ -115,7 +117,7 @@
+             human.write_text("Synthetic editable memory", encoding="utf-8")
+             env = dict(os.environ)
+             for name in list(env):
+-                if name.lower().endswith("_proxy"):
++                if name.lower().endswith("_proxy") or name == "PYTHONPATH":
+                     env.pop(name)
+             env.update(FU_OLLAMA=f"http://127.0.0.1:{model.server_port}", FU_MODEL="fixture-model",
+                        FU_COTOOLS="http://127.0.0.1:1", NO_PROXY="127.0.0.1,localhost")
+@@ -170,9 +172,14 @@
+                     model.mode = "limited"
+                     limited = request(base)
+                     check("synthetic_limit_observed", model.calls == ["available", "limited"] and limited.status_code != 200)
++                    check("structured_429_retry_after", limited.status_code == 429 and limited.headers.get("Retry-After") == "30" and limited.json()["error"]["code"] == "provider_rate_limit" and limited.json()["error"]["retry_after"] == "30")
+                     check("limited_request_did_not_emit_false_reply", receipts.read_bytes() == before_limit and
+                           (mem / "conversation.jsonl").read_bytes() == turns)
+                     check("work_view_available_during_limit", client.get(base + "/fu/work").status_code == 200)
++                    model.mode = "malformed"
++                    bad = request(base)
++                    check("malformed_protocol_502", bad.status_code == 502 and bad.json()["error"]["code"] == "unusable_model_response" and "PRIVATE_MODEL_TEXT_SENTINEL" not in bad.text)
++                    check("malformed_no_false_receipt", receipts.read_bytes() == before_limit and (mem / "conversation.jsonl").read_bytes() == turns)
+                     check("owner_edit_present", human.read_text(encoding="utf-8") == "Synthetic editable memory")
+                 finally:
+                     # Kill this disposable process only, after its completed HTTP responses.
+@@ -196,7 +203,7 @@
+                           records[1]["prev"] == sha(raw[0].encode())[:16])
+                     check("receipt_hashes", all(r["kind"] == "reply" and r["q_sha"] == sha(FIXTURE_QUESTION.encode())[:16]
+                                            and r["a_sha"] == sha(FIXTURE_REPLY.encode())[:16] for r in records))
+-                    check("exact_model_calls", model.calls == ["available", "limited", "available"])
++                    check("exact_model_calls", model.calls == ["available", "limited", "malformed", "available"])
+                 finally:
+                     stop(p)
+                 check("second_process_exited", p.poll() is not None)
+--- /dev/null
++++ b/fu/tests/test_provider_limit.py
+@@ -0,0 +1,65 @@
++"""Deterministic provider-limit response contract, no real model or network."""
++import asyncio
++import hashlib
++import importlib.util
++import json
++from pathlib import Path
++import tempfile
++
++import httpx
++
++KERNEL = Path(__file__).resolve().parents[1] / "fu_kernel.py"
++PIN = "692a58de85b99fc5474dccabe0bdb20db3dfde0fb24cf2f83fabafe4ddf1b64a"
++assert hashlib.sha256(KERNEL.read_bytes()).hexdigest() == PIN, "HOLD_KERNEL_PIN"
++spec = importlib.util.spec_from_file_location("fu_provider_limit", KERNEL)
++k = importlib.util.module_from_spec(spec)
++spec.loader.exec_module(k)
++
++
++def error(status, header):
++    response = httpx.Response(status, headers={"Retry-After":header} if header is not None else {},
++                              request=httpx.Request("POST", "http://fixture.invalid/model"),
++                              json={"error":"PRIVATE_FIXTURE_BODY"})
++    return httpx.HTTPStatusError("PRIVATE_FIXTURE_MESSAGE", request=response.request, response=response)
++
++
++async def main():
++    checks = {}
++    def check(label, ok):
++        checks[label] = bool(ok)
++    for label, header, expected in [("seconds", "0030", "30"), ("date", "Wed, 16 Dec 2026 14:10:00 GMT", "Wed, 16 Dec 2026 14:10:00 GMT"),
++                                     ("zero", "0", "0"), ("missing", None, None), ("invalid", "dont-guess", None),
++                                     ("negative", "-1", None), ("large", "9"*90, None)]:
++        r = k._provider_limit_response(error(429,header))
++        body = json.loads(r.body)
++        check(label, r.status_code == 429 and r.headers.get("Retry-After") == expected and
++              body["error"]["retry_after"] == expected and body["error"]["code"] == "provider_rate_limit" and
++              b"PRIVATE_FIXTURE" not in r.body)
++    check("other_status_not_relabelled", k._provider_limit_response(error(503,"30")) is None)
++    with tempfile.TemporaryDirectory(prefix="fu-rate-limit-") as td:
++        k.MEM = Path(td)
++        orig = k.httpx.post
++        calls = []
++        def limited(url,*a,**kw):
++            calls.append(url.rsplit("/",1)[-1])
++            return error(429,"30").response
++        try:
++            k.httpx.post = limited
++            async with httpx.AsyncClient(transport=httpx.ASGITransport(app=k.app),base_url="http://fixture.local",trust_env=False) as c:
++                q = {"model":"fu","messages":[{"role":"user","content":"Synthetic question?"}],"stream":True}
++                reply = await c.post("/v1/chat/completions",json=q)
++                check("chat_429_even_for_stream", reply.status_code==429 and reply.headers.get("Retry-After")=="30" and
++                      reply.json()["error"]["code"]=="provider_rate_limit" and calls==["chat"])
++                # A preexisting synthetic archival entry exercises the embedding limit before model chat.
++                (k.MEM/"archival.jsonl").write_text(json.dumps({"text":"Synthetic archival row","vec":[1.0]})+"\n",encoding="utf-8")
++                reply = await c.post("/v1/chat/completions",json=q)
++                check("embedding_429_prevents_chat", reply.status_code==429 and calls==["chat","embed"])
++                check("no_false_reply_or_turn", not (k.MEM/"receipts.jsonl").exists() and not (k.MEM/"conversation.jsonl").exists())
++        finally:
++            k.httpx.post = orig
++    print(json.dumps({"checks":checks,"passed":sum(checks.values()),"kernel_sha256":PIN,"scope":"synthetic, in-process fixture"},sort_keys=True,indent=2))
++    return 0 if all(checks.values()) else 1
++
++
++if __name__ == "__main__":
++    raise SystemExit(asyncio.run(main()))

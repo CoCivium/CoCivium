@@ -1,0 +1,74 @@
+{
+  "schema": "CoAllAccess.relation-retrieval-canary.r0",
+  "source": {
+    "ref": "ab427d6c597fca539fa049d5ce884c0682a38d8e",
+    "path": "ai/research/coallaccess-inquiry-fixture-r2.json",
+    "blob": "17774ab75d6de678ef53bbd81eb9f44bd25e57be"
+  },
+  "cases": [
+    {
+      "id": "LP-APP-001",
+      "expected": [
+        "LP-APP-001-rival",
+        "LP-APP-001-test"
+      ],
+      "actual": [
+        "LP-APP-001-rival",
+        "LP-APP-001-test"
+      ],
+      "pass": true
+    },
+    {
+      "id": "LP-BRAID-001",
+      "expected": [
+        "LP-BRAID-001-rival",
+        "LP-BRAID-001-test"
+      ],
+      "actual": [
+        "LP-BRAID-001-rival",
+        "LP-BRAID-001-test"
+      ],
+      "pass": true
+    },
+    {
+      "id": "LP-IA-001",
+      "expected": [
+        "LP-IA-001-rival",
+        "LP-IA-001-test"
+      ],
+      "actual": [
+        "LP-IA-001-rival",
+        "LP-IA-001-test"
+      ],
+      "pass": true
+    },
+    {
+      "id": "LP-TOG-001",
+      "expected": [
+        "LP-TOG-001-rival",
+        "LP-TOG-001-test"
+      ],
+      "actual": [
+        "LP-TOG-001-rival",
+        "LP-TOG-001-test"
+      ],
+      "pass": true
+    },
+    {
+      "id": "LP-EVO-001",
+      "expected": [
+        "LP-EVO-001-rival",
+        "LP-EVO-001-test"
+      ],
+      "actual": [
+        "LP-EVO-001-rival",
+        "LP-EVO-001-test"
+      ],
+      "pass": true
+    }
+  ],
+  "passed": 5,
+  "total": 5,
+  "scope": "In-memory exact-ID reverse edge lookup, fixture-derived expected IDs; not semantic retrieval, held-out evaluation or model inference.",
+  "next": "Compare natural-language query retrieval at matched budgets on independent held-out cases."
+}

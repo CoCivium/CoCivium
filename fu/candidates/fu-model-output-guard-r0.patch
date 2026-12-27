@@ -1,0 +1,30 @@
+--- a/fu/fu_kernel.py
++++ b/fu/fu_kernel.py
+@@ -12,6 +12,7 @@
+ import httpx, numpy as np
+ from fastapi import FastAPI, Request
+ from fastapi.responses import JSONResponse, StreamingResponse
++from model_output_guard import normalize_model_content, ModelResponseProtocolError
+ 
+ ROOT = Path(__file__).parent
+ MEM = ROOT / "memory"
+@@ -91,7 +92,7 @@
+         payload["format"] = fmt
+     r = httpx.post(f"{OLLAMA}/api/chat", json=payload, timeout=600)
+     r.raise_for_status()
+-    return re.sub(r"<think>.*?</think>", "", r.json()["message"]["content"], flags=re.S).strip()
++    return normalize_model_content(r.json()["message"]["content"], model)
+ 
+ # R12 candidate: retain evidence honesty without burdening exact-format tasks.
+ REPLY_FORMAT_RULE = "\nFor a self-contained calculation, transformation, or other task whose answer follows solely from the supplied input, do not append a Not claimed line just because you have not performed similar tasks before. Honor explicit output format instructions for these tasks. For empirical claims about the world, person, or your actual observations, retain the existing uncertainty and nonclaims requirement. Do not invent evidence. If a requested exact format conflicts with necessary truthfulness, preserve truthfulness."
+@@ -307,6 +308,10 @@
+ 
+ app = FastAPI(title="FU r1")
+ 
++@app.exception_handler(ModelResponseProtocolError)
++async def model_protocol_error(req, exc):
++    return JSONResponse({"error": {"type": "model_protocol_error", "code": "unusable_model_response", "message": "The model did not return a safely usable answer."}}, status_code=502)
++
+ @app.get("/health")
+ def health():
+     return {"ok": True, "model": CHAT_MODEL, "memories": len(archival_load())}

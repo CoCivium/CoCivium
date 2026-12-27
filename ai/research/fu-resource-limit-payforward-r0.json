@@ -1,0 +1,38 @@
+{
+  "schema": "FU.resource-limit-payforward.r0",
+  "state": "TESTED_CANDIDATE_NOT_INTEGRATED",
+  "date": "2026-12-16",
+  "prior": "ai/research/fu-execution-lessons-r0.json",
+  "observation": {
+    "kind": "user_report",
+    "summary": "A usage-limit notice blocked a provider execution surface until an indicated reset time. Exact scope and cause not independently verified; not evidence of device failure."
+  },
+  "lesson": "A resource limit is an external availability condition. Track actual shared resource domains rather than interface count. Distinguish observed execution constraints from intelligence and intent. Do not bypass provider limits; honor access, consent, data boundaries and cost policies. A reset estimate is a fresh-probe hint, not proof of recovery.",
+  "book_hypothesis": "Externally constrained agency may be mistaken for deficient intelligence; fluent conversation may coexist with loss of execution capacity.",
+  "test": {
+    "command": "cd fu && python -m unittest -v test_capability_routes",
+    "count": 16,
+    "result": "PASS",
+    "python": "3.12.16",
+    "source_sha256": "1452138a5af37f755826446650a02cff7f8e0ee5619588abc9d693693719223a",
+    "test_sha256": "bea573d0ce21a0b25be16a884c85cdbb348e1ef60538f1d178abacddcd7c6c5c"
+  },
+  "related_smoke": {
+    "path": "fu/progress_events.py",
+    "blob": "dd3a4fa1562fc1449202c672ebcab43a27953a04",
+    "result": "PASS",
+    "scope": "embedded self-test only"
+  },
+  "remaining": [
+    "Bind route IDs, fresh evidence and shared-domain observations to real execution adapters.",
+    "Expose limited/waiting states and receipt-backed transitions to FU UI.",
+    "Verify scheduler resumption and policy-compatible independent routes."
+  ],
+  "nonclaims": [
+    "No live quota routing",
+    "No actual reset verification",
+    "No bypass",
+    "No unattended worker",
+    "No product release"
+  ]
+}

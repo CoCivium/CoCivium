@@ -1,0 +1,135 @@
+{
+  "schema": "CoAll.CoSurviveAll.PublicArchiveCoverage.R2-candidate",
+  "observed_date": "2026-12-15",
+  "state": "PUBLIC_REVISION_COVERAGE_OBSERVATION__GAPS_HELD",
+  "predecessor": "https://github.com/CoCivium/CoCivium/blob/d4d249f6a4bf3b3eb333755a81056b4573c35965/ai/resilience/cosurviveall-public-archive-readback-20261215-r1.json",
+  "scope": "16 public repositories returned by authenticated search; latest commit search result, not independently resolved default-branch ref; Software Heritage revision metadata via authorized X2 HTTP read route",
+  "revision_matches": [
+    {
+      "repo": "CoCivium/CoCivium",
+      "sha": "3226f9d04d7b546871a9597a36192ecee475c77e",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/3226f9d04d7b546871a9597a36192ecee475c77e/"
+    },
+    {
+      "repo": "CoCivium/InSeed",
+      "sha": "f397a0f7d979e5191197370962edcb85ba0bd164",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/f397a0f7d979e5191197370962edcb85ba0bd164/"
+    },
+    {
+      "repo": "CoCivium/RickPublic",
+      "sha": "3d10181986119d6afb1b15cda9dd683bf4da250d",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/3d10181986119d6afb1b15cda9dd683bf4da250d/"
+    },
+    {
+      "repo": "CoCivium/CoRails",
+      "sha": "8d21b912f8e6f4d9368b6d7ea891f03c89cce551",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/8d21b912f8e6f4d9368b6d7ea891f03c89cce551/"
+    },
+    {
+      "repo": "CoCivium/CoStacks",
+      "sha": "630501eff8d1ac7d0f4c837728ae3f158041045a",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/630501eff8d1ac7d0f4c837728ae3f158041045a/"
+    },
+    {
+      "repo": "CoCivium/CoAura",
+      "sha": "630ba5f66d5f34267f5b52ee252e77f054f1259a",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/630ba5f66d5f34267f5b52ee252e77f054f1259a/"
+    },
+    {
+      "repo": "CoCivium/EntMent",
+      "sha": "22514b733b64769746c46c4df1a6e8c3e14c362d",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/22514b733b64769746c46c4df1a6e8c3e14c362d/"
+    },
+    {
+      "repo": "CoCivium/CoPolitic-site",
+      "sha": "346154d2b55a5b39a766d12204b62816291b3efa",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/346154d2b55a5b39a766d12204b62816291b3efa/"
+    },
+    {
+      "repo": "CoCivium/CoSources",
+      "sha": "ed47fa3b99892f8847433a688ba07fccc11f6fd5",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/ed47fa3b99892f8847433a688ba07fccc11f6fd5/"
+    },
+    {
+      "repo": "CoCivium/CoBusMirror",
+      "sha": "5addb2bdd9f4eb2d9777ea8ac72007681e08436e",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/5addb2bdd9f4eb2d9777ea8ac72007681e08436e/"
+    },
+    {
+      "repo": "CoCivium/TEMP",
+      "sha": "647aaef500a070d35af809ca3360bf7d6a8f5ea0",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/647aaef500a070d35af809ca3360bf7d6a8f5ea0/"
+    }
+  ],
+  "revision_http_404": [
+    {
+      "repo": "CoCivium/CoAcademy",
+      "sha": "78249d7af0f4928498f59522aac6f39f84e66f64",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/78249d7af0f4928498f59522aac6f39f84e66f64/"
+    },
+    {
+      "repo": "CoCivium/Godspawn",
+      "sha": "eb8d91f6a8e9f473e80e820756d43e8362e33187",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/eb8d91f6a8e9f473e80e820756d43e8362e33187/"
+    },
+    {
+      "repo": "CoCivium/IntelligentAliens",
+      "sha": "6a5e100b7f689441f63d4f9aa74f523b4f5796d3",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/6a5e100b7f689441f63d4f9aa74f523b4f5796d3/"
+    },
+    {
+      "repo": "CoCivium/GluKeyCivH0",
+      "sha": "1b16f821071152366210dc3e69af7de2f7954426",
+      "archive_url": "https://archive.softwareheritage.org/api/1/revision/1b16f821071152366210dc3e69af7de2f7954426/"
+    }
+  ],
+  "no_commit_search_result": [
+    "CoCivium/CoSpanky"
+  ],
+  "coacademy_earlier_snapshot": {
+    "id": "71f0bf77a6249815f718c927fd91c441303fbd0d",
+    "visit": 7,
+    "status": "full",
+    "date": "2026-12-15T18:30:37.916000+00:00"
+  },
+  "origin_latest_snapshot_http_404": [
+    "Godspawn",
+    "IntelligentAliens",
+    "GluKeyCivH0",
+    "CoSpanky"
+  ],
+  "additional_candidate_revision_http_404": "d4d249f6a4bf3b3eb333755a81056b4573c35965",
+  "coverage": {
+    "repositories_examined": 16,
+    "revision_metadata_matches": 11,
+    "revision_http_404": 4,
+    "no_commit_result": 1,
+    "additional_candidate_404": 1,
+    "full_repository_restores": 0
+  },
+  "evidence_summary": {
+    "sha256": "b4f53c4ed09428ab5d933f1ebea95c7c543fd73633c0db937a828deb5bd69c60",
+    "scope": "Hash of separately generated container-local observation summary, not this published JSON, original archive bytes or independent receiver proof. Custody reconciliation read one substantive text file, no duplicates, no warnings, no graph input, zero semantic-ingestion reviews."
+  },
+  "next": [
+    "Resolve exact default-branch refs and all eligible historical refs; reconcile origin URL aliases and current archive visit state.",
+    "Reuse existing archival webhook owner and official Save Code Now route for rights/privacy-reviewed public origins; require exact revision readback after requests.",
+    "Prioritize Godspawn and IntelligentAliens source preservation; review potentially sensitive history before requesting permanent archival; no raw private history.",
+    "Reconstruct one usable public package from a non-LAN independent host while primary GitHub unavailable."
+  ],
+  "nonclaims": [
+    "LOCAL_IS_NOT_LANDED",
+    "VALIDATION_IS_NOT_ACCEPTANCE",
+    "NO_RECEIVER_PICKUP_WITHOUT_EXACT_READPROOF",
+    "NO_INTEGRATION_COEX_CANON_RUNTIME_OR_PUBLIC_INFERENCE",
+    "HASHING_IS_NOT_SEMANTIC_INGESTION",
+    "DISCOVERED_SET_IS_NOT_COMPLETE_HISTORY",
+    "REVISION_METADATA_NE_FULL_RESTORE",
+    "404_NE_PROVEN_LOSS",
+    "SEARCH_RESULT_NE_EXACT_DEFAULT_REF",
+    "NO_OFF_LAN_RESTORE",
+    "NO_ARCHIVE_COMPLETENESS",
+    "NO_ARCHIVAL_REQUEST_SUBMITTED",
+    "NO_PRIVATE_DISCLOSURE"
+  ]
+}

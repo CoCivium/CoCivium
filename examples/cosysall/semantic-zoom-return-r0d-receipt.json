@@ -1,0 +1,88 @@
+{
+  "base_commit": "ad8dfd177d010f666408de6ebddc502686f95072",
+  "base_html_blob": "3589033e6e901e6f857ebc3749c7849dfbe64c98",
+  "base_path": "examples/cosysall/semantic-zoom-r0.html",
+  "graph_nodes": 56,
+  "graph_edges": 61,
+  "embedded_graph_unchanged": true,
+  "execution": "Pure resume codec run in isolated V8; browser integration and original full reader regressions not run.",
+  "tests": {
+    "pass": 18,
+    "fail": 0,
+    "checks": [
+      {
+        "id": "roundtrip exact view",
+        "pass": true
+      },
+      {
+        "id": "no search or candidate text",
+        "pass": true
+      },
+      {
+        "id": "capture does not mutate source",
+        "pass": true
+      },
+      {
+        "id": "trail copy independent",
+        "pass": true
+      },
+      {
+        "id": "reject stale edition",
+        "pass": true
+      },
+      {
+        "id": "reject unknown object",
+        "pass": true
+      },
+      {
+        "id": "reject inconsistent path",
+        "pass": true
+      },
+      {
+        "id": "reject path overflow",
+        "pass": true
+      },
+      {
+        "id": "reject invalid zoom",
+        "pass": true
+      },
+      {
+        "id": "reject invalid budget",
+        "pass": true
+      },
+      {
+        "id": "reject invalid surface",
+        "pass": true
+      },
+      {
+        "id": "reject invalid lens",
+        "pass": true
+      },
+      {
+        "id": "reject authority extension",
+        "pass": true
+      },
+      {
+        "id": "reject malformed JSON",
+        "pass": true
+      },
+      {
+        "id": "reject oversized payload",
+        "pass": true
+      },
+      {
+        "id": "reject prototype-shaped unknown field",
+        "pass": true
+      },
+      {
+        "id": "reject null",
+        "pass": true
+      },
+      {
+        "id": "explicit new capture reflects new view",
+        "pass": true
+      }
+    ]
+  },
+  "html_commit": "30f8dc608809a77ab24bc78828122e4e9eb4d305"
+}
