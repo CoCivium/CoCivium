@@ -171,3 +171,13 @@ FU rule:
 - If the human's text ends up echoing a CoPrompt, even unknowingly, that is fine. The overlap is recorded as shared commons, not as the AI taking over.
 - CoPrompts are drawn from CoCivium's own Atlas, regroup list and priors, and they are versioned and forkable.
 - Vendor-generated suggestions are never displayed as CoPrompts.
+22. Added 26 Dec 19:35 ET.
+(a) **The ChatGPT to CoInbox bridge works.** ChatGPT delivered its illustration plates archive in 28 parts. Claude reassembled it on X2 and the SHA-256 matched exactly (3135…4150, 10,918,375 bytes). Its other outputs were also copied to Downloads\CoPatches\inbox: the review plates, the CoContinuance editorial delta, the CoPrompt/CoEyes closed loop, the text-modality contract, the X1 first-use review and the storage-tray canary.
+(b) **FU session drain.** Before a user deletes any vendor chat history, FU drains it:
+   - export every session (official data export first, such as ChatGPT's "Export data" and Claude's export);
+   - convert to plain files, redact private data, and index;
+   - relabel each session as "drained" with a receipt (date, count, checksum);
+   - then the user may delete with confidence.
+   Afterwards, an optional **post-deletion probe**: ask the platform what it still "knows" or summarises about the user, and log the answers as evidence of residual retention. These are claims to compare with the vendor's stated policy, not proof.
+   Look global first: data-portability exports (GDPR Article 20), the platforms' published retention policies, and tools that convert chat exports.
+   Rails: drain only the user's own sessions; do not store third parties' private content; the user confirms each deletion personally.
