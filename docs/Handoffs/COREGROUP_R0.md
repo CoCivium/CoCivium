@@ -232,3 +232,13 @@ FU rule:
 - **Later, gated:** CSMR badges and civic karma tokens (civars) feeding CoStonk. No money or token mechanics before a review panel plus CoGuardian sign-off.
 - **Tray experiments** (CoVisa, CoGuardian, CoAll/Here bar) are folded into the one FU icon over time.
 - **Caution:** CoChat's local model produced a seven-task checklist naming tools it doesn't have (search_knowledge_bases, create_skill, …). Treat it as an idea list, not a plan: another CoFailureAtlas case.
+26. Added 26 Dec 19:52 ET. **Federated nodes need full addresses and honest capability manifests.**
+- **Names:** nicknames like "X1" and "X2" are fine for humans. Machines need full identifiers: a stable node ID (a key fingerprint), a hostname, the network route (LAN, tailnet or relay) and the owner.
+- **Capability manifest per node, published by the node and verified by probe, never assumed.** It covers:
+  - OS, CPU, GPU and VRAM, RAM, disk;
+  - which models fit; voice and video; screen size; online hours;
+  - which tools it has (git, gh, Ollama, Python, pwsh).
+- **Graceful degradation:** an under-equipped node (an old laptop, a phone, a school PC) gets a smaller role, such as a relay, a reader, a review voter or a cold-store. It never gets a failed install. Tasks route to the nodes that can do them.
+- **Surfaces show this:** the FU tray hover and the node list show "what this machine can do here", plain first.
+- **Privacy rail:** real addresses, IPs and owner names live only in the private registry (CoInbox or local). The public repo holds the schema and anonymised examples only.
+- **Priors to fork first:** Tailscale and Headscale (MagicDNS), Syncthing device IDs, the Kubernetes node labels and taints pattern, BOINC host capability matching, and ActivityPub actor addresses.
