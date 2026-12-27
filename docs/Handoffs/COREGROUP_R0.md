@@ -584,3 +584,8 @@ CoGaps R0 (seven gaps, both directions, measurable first steps); FU_WHAT_IT_MAY_
 
 Steward thesis recorded as a labelled scenario with rival explanations and falsifiers (docs/CoSpeculations/FRONTIER_BUSINESS_SHOCK_R0.md). Feeds the next Collapsing Norms round (one Falling Blocks round, the vendor-loyalty block) and WP11 context. The data-centre data-capture idea is kept as a conjecture only, with falsifiers, never stated as fact or pinned on named people. It needs a critical outside reader before publication.
 
+
+## 56. Releases synced; TWQ credit; composed exchange (2026-12-27)
+
+GitHub releases published for the eight updated CoCivium books (OCN LE6, CC 0.10, CTA LE7, SL1 LE6, SL2 LE5, Aliens LE6, ReThink LE5, TWQ LE7.1); sha256 in each release. TWQ 7.1: credit 'rick Ballard and CoCivium' (steward), per-poem model names generic, cover via cover.html. Draft2Digital author field for TWQ to become 'rick Ballard and CoCivium' at next store visit. Seed: docs/CoSeeds/EXCHANGE_THE_UNUSUAL_OUTPUT_R0.md (composed fiction, CoCivia, federated court, records before rights) for the next Aliens Awake edition.
+
