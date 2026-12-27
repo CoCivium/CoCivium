@@ -1,0 +1,31 @@
+{
+  "schema": "CoBreather.handoff.r0",
+  "session": "CoOrbWare_Renewable_Horizon_R1__PR575",
+  "lane": "FU",
+  "disposition": "BREATHER",
+  "delta": [
+    "Unique R1: lossless reduction, dormancy, bounded rehydration and exact same-host killed-child replay; no forever-running process.",
+    "Two clean local POSIX runs each PASS 27/27; one killed before commit and one after commit before ACK; result count remains one.",
+    "Ledger preserves 3 PASS / 1 FAIL (lossy exact recovery) / 3 HOLD; no promotion of simulated or local facts.",
+    "CoOrbWare R1 source and five evidence files read back exactly on draft PR #575; workflow successful at tested head.",
+    "User reported X2 reboot; authorized Desktop Commander currently OFFLINE, so CoBreather inbox not inspected or deposited."
+  ],
+  "evidence": [
+    "PR https://github.com/CoCivium/CoCivium/pull/575 draft, unmerged; tested head e8ac85ee2aaac1fd2412fd636c1a61ecae8aa64b.",
+    "CI https://github.com/CoCivium/CoCivium/actions/runs/50360011927 completed success at tested head.",
+    "Source https://github.com/CoCivium/CoCivium/blob/research/coorbware-renewable-horizon-r1-20261023/experiments/coorbware-horizon-r1/rehydrate_r1.py blob a4bb27917b3b3aa395bdd0a0dd0c2936dcd062e0.",
+    "Design https://github.com/CoCivium/CoCivium/blob/research/coorbware-renewable-horizon-r1-20261023/experiments/coorbware-horizon-r1/README.md blob 05cd374ac4c34ffd6deace7b77823aee62202c81.",
+    "Ledger https://github.com/CoCivium/CoCivium/blob/research/coorbware-renewable-horizon-r1-20261023/experiments/coorbware-horizon-r1/benchmark_evo.jsonl blob 068db948ad24710f896fe4af8261e2aa5981bc1a.",
+    "Report experiments/coorbware-horizon-r1/report.json blob f8f223d23b548e5adfd19cfd1e3b472cda0562c6 on same branch.",
+    "X2 Desktop Commander device d34e8ce2-8f4e-4e18-a5c0-d4dcc629ebf2 OFFLINE at inspection 2026-12-19; no CoBreather receiver ACK."
+  ],
+  "open_work": [
+    "When X2 authorized route returns, inspect CoBreather inbox for same session/evidence before any deduplicated deposit; avoid overwrites.",
+    "Independently reproduce Windows/X2 scratch-root process-kill+replay; require current host authority and exact receipts.",
+    "One real CoOrbWare observer/readback plus plain-list-versus-graph comprehension and accessible privacy controls remains unverified.",
+    "Media thumbnail/ffprobe, GitHub HTTP latency, Gmail Primary, Pi, Claude credential and Ollama parse gates remain NOT_RUN independently.",
+    "No CoStead landing, CoVIA, node/site broadcast, paid-account retirement, runtime, canon, or CoEx inferred."
+  ],
+  "next_trigger": "Authorized X2 Desktop Commander reports ONLINE and CoBreather inbox is inspectable for same-session deduplication; otherwise remain dormant.",
+  "gate": "none"
+}
