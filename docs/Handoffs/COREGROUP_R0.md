@@ -406,3 +406,15 @@ FU rule:
   3. Physics strand: the continuum-versus-quantum debate.
   The knot is CoObserverCut: every observer needs cuts.
 - **Kid twin** (for the Kitchen-Table Council): "The monster saw all its versions at once and got dizzy. Grandma took a photo: one version, one moment. 'Now we can see you.'"
+37. Added 26 Dec 21:55 ET.
+(a) **ChatGPT proposed "CoDrain+" lifecycle labels for sessions, adopted into item 22:**
+   - **Active:** unique work remains.
+   - **Drained:** work extracted and inventoried.
+   - **Landed:** a durable external copy is verified.
+   - **Recovered:** a successor independently verified pickup.
+   - **Archive-ready:** continuity and dependencies reconciled.
+   Deletion remains a separate human decision. Neither archiving nor deleting proves that a provider has erased its retained data.
+(b) **ChatGPT's X1 findings:** a 1 TB drive (about 828 GB free); the intended NAS backup folder exists and is empty; "one broadly granted permission requires investigation" (the steward's decision; nothing changed); preservation is on HOLD with a hash-verified preflight receipt.
+(c) **ChatGPT reports X2 "remote connection offline".** Expected: its Desktop Commander reaches X1 only. **It does not need direct X2 access.** CoInbox is the bridge, and Claude on X2 picks up from there.
+(d) **Meta AI MythOps Round Two** appended to the seed file (20 offices plus quick scenes).
+(e) **CoChat first use with the helper prompt:** it treated the instructions themselves as text to summarise and invented "KDE desktop" details. That's minor and expected on a first message, and the triage line was correct. Keep the helper prompt; paste real text next. Watch the invented-details tendency (CoFailureAtlas, minor).
