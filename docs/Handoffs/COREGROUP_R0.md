@@ -217,3 +217,18 @@ FU rule:
 12. **Joy as evidence** (laughter as a health test; "if no joy, the system may be correct and still wrong") → candidate WP17 "Joy as evidence", CoBreather humour.
 - Plain first, deep second (rule 26) applies to every one.
 - Candidate CoParadoxes entries: 2, 3 and 7.
+25. Added 26 Dec 19:50 ET. **FU internal release for X1, the "fresh user" test.** This is the steward's ask to ChatGPT, shared with Claude for context. Lead item of the next round.
+- **The test:** on X1, act as someone who has never used an AI chat. Download FU; it installs, then teaches CoChat.
+- **X2 to X1 remote login fails.** Route around it: a CoInbox or private GitHub release that X1 pulls by link, so no login between the machines is needed. Ingest ChatGPT's FU_X1_Internal_FirstUse_Review_R0 (in CoPatches\inbox) first.
+- **R0 scope, done means proven:**
+  - local only, in quarantine;
+  - a release through gates, with rollback;
+  - one tray icon whose hover shows the version number plus a short "near-term ambitions" checklist, with done items ticked. People believe progress they can see.
+- **Placeholders, honestly greyed out:**
+  - a CoOrb+ companion (CoAvNim+ pet-like follower, only with a parent's or guardian's agreement for kids);
+  - continuous, interruptible voice and video I/O;
+  - CoCrystalMorph+ menus beside a deliberately plain flat-pack legacy menu;
+  - predictive menus that suggest items not yet built.
+- **Later, gated:** CSMR badges and civic karma tokens (civars) feeding CoStonk. No money or token mechanics before a review panel plus CoGuardian sign-off.
+- **Tray experiments** (CoVisa, CoGuardian, CoAll/Here bar) are folded into the one FU icon over time.
+- **Caution:** CoChat's local model produced a seven-task checklist naming tools it doesn't have (search_knowledge_bases, create_skill, …). Treat it as an idea list, not a plan: another CoFailureAtlas case.
