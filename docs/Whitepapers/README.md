@@ -18,7 +18,14 @@ They are the prior works behind a proposed PhD-by-prior-publication route and a 
 | [WP10](WP10_coscience.md) | From Serial Science to CoScience |
 | [WP11](WP11_the-session-you-own.md) | The Session You Own |
 
-**More in the queue** (docs/Handoffs/COREGROUP_R0.md):
+**Revision R1, 27 December 2026 (cross-lineage review applied).** An independent review by a model from another lineage recommended strengthening the existing papers before adding titles. Applied so far:
+- **WP06:** H2's scope is stated (what "forget" reaches and what it does not). H4's pass/fail line is unambiguous. The limitations now cover rollback and fork attacks, plus a dated failure from our own build.
+- **WP11:** the technical claim and the market forecast are separated. Restart detection is a diagnostic, not a falsifier. The model swap runs in both directions with controls. Harness states are listed, and real user data is never published.
+- **WP10:** a training-data contamination guard, matched budgets, a fixed fan-in rule, and a note that our own overnight lane is not yet independent evidence.
+
+**Flagship trilogy:** WP11, WP06 and WP10 are the near-term priority, with WP03 (echo detection), WP04 (expiry of rules) and WP01 (human-learning measures) supporting them. Next edits for these are listed in COREGROUP item 51.
+
+**More in the queue** (docs/Handoffs/COREGROUP_R0.md). These stay as titles only until the trilogy's tests are designed, so new titles don't outrun the evidence:
 - WP12 CME
 - WP13 CoFailureAtlas
 - WP14 "Nobody Wrote This Alone"

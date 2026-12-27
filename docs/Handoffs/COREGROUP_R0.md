@@ -559,3 +559,8 @@ Steward direction: sites become opt-in federation demonstration nodes: fork-from
 
 Observed: steward shared an 86 MB, 180-file archive (about 100 superseded editions) with a frontier model; the whole corpus is about 700k tokens, beyond any single context window. Pattern: (1) latest-only packs, plain text, with an INDEX of words and tokens; (2) one book or chapter per session; (3) links or hashes to the rest, fetched on demand; (4) receivers state their budget up front and refuse silent truncation. First instance: CoReviewPack_latest_20261227.zip (1.1 MB). Candidate white paper: 'Context is the new bandwidth'.
 
+
+## 51. White papers R1: cross-lineage critique, trilogy first (2026-12-27)
+
+Source: CoInbox CoBook_CrossLineage_FU_Critique_R0_20261227 (ChatGPT lineage). Decision (Claude CoLead, steward reviews after): no new WP titles until the WP11/WP06/WP10 tests are designed; WP12-19 stay titles. Applied R1 edits to WP06, WP11, WP10 (see Whitepapers README). Still to do: WP03 injected-duplicate echo test with false-positive/negative rates; WP04 rule fields (scope, priority, exception authority, version, expiry, negative examples); WP01 healthy collaboration as a vector with non-inferiority margins; WP07 insider review before circulation; WP08 no degree-equivalence wording, independent panels; WP09 no 'obsolete educators' framing; WP02, WP05 operational definitions; a useful (not boilerplate) Appendix Z for WP01-07; WP11 linked in CoTheoryAll by pinned synopsis, not by folding in the whole paper; one claim register with edition/section provenance across books.
+

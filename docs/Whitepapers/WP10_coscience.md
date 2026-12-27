@@ -94,6 +94,7 @@ The lesson is sharp. **Fan-out without a disciplined fan-in is a recipe for fals
 **H1, fan-out with fixed fan-in beats a single path on hard inference [HYP].** For published empirical claims whose replication outcomes are known, an AI-orchestrated fan-out (many analysis paths across models from at least three developers, combined by a pre-registered rule) predicts the replication outcome better than a single, competent analysis path.
 *Falsifier:* across at least 100 such claims, the fan-out's accuracy (measured by Brier score) is not better than the single path's by a pre-registered margin.
 *Test:* use claims from completed large replication projects; run both procedures blind to outcomes; publish all branches.
+*Contamination guard:* completed replication outcomes may already be in the models' training data, so blinding the prompt is not enough. The main test therefore uses (a) claims whose replications are prospectively registered and finish after the models' training cut-offs, and (b) synthetic control claims with known answers. Published outcomes are used only as a secondary arm, with an overlap audit. Both procedures get matched compute, cost and latency budgets, and model lineage is recorded. The fan-in rule (for example, lowest score, a calibrated vote, or vote-with-abstain) is fixed in advance and compared on paired uncertainty. Interaction strata are declared in advance, so a lucky subgroup is not reported as the finding.
 
 **H2, independence, not number, drives the gain [HYP].** A fan-out across model families gives more accurate fan-in than a fan-out of the same size within one family.
 *Falsifier:* no difference in accuracy, or the within-family fan-out does better.
@@ -134,7 +135,8 @@ Section 3 is the prior work, and it is strong. Design of experiments already set
 - **H0 is interpretive.** The media origin of serial practice cannot be tested well, and nothing else depends on it.
 - **Replication outcomes are noisy targets.** H1 uses them because they are the best available ground truth, not a perfect one.
 - **Cost.** Fan-outs use more compute and energy than single paths.
-- **Self-report.** Section 6 rests on one account; it motivates H4 only.
+- **Self-report.** Section 6 rests on one account. A single person's report identifies a question; it is not evidence of capacity. It motivates H4 only.
+- **Our own fan-out is not yet independent.** CoCivium's overnight lane (worker and grader from different model families, the lower of two grades kept, a known-bad calibration sample) is a small working instance of this design. Its grades are not evidence for H1 or H2 until they are checked against held-out tasks the worker has never seen, owned by someone other than the builder.
 - **Author proximity.** The proposer is a possible first participant in H4.
 
 ## References
