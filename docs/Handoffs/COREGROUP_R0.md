@@ -589,3 +589,8 @@ Steward thesis recorded as a labelled scenario with rival explanations and falsi
 
 GitHub releases published for the eight updated CoCivium books (OCN LE6, CC 0.10, CTA LE7, SL1 LE6, SL2 LE5, Aliens LE6, ReThink LE5, TWQ LE7.1); sha256 in each release. TWQ 7.1: credit 'rick Ballard and CoCivium' (steward), per-poem model names generic, cover via cover.html. Draft2Digital author field for TWQ to become 'rick Ballard and CoCivium' at next store visit. Seed: docs/CoSeeds/EXCHANGE_THE_UNUSUAL_OUTPUT_R0.md (composed fiction, CoCivia, federated court, records before rights) for the next Aliens Awake edition.
 
+
+## 57. CoBrowser for FU (2026-12-27)
+
+Three lanes: headless reading (Lightpanda, Playwright-Chromium fallback), visible CoBrowser shell on an existing engine, and a click-only handoff onramp from mainstream browsers (extension plus cobrowser:// link) with a per-install secret and no credential transfer. The 'no new engine' rule from the priors is kept. Next: lane 1 pilot on X2 using the 41-domain probe. docs/Architecture/COBROWSER_FU_R1.md.
+
