@@ -33,3 +33,19 @@ That says "G_d evolves" in a way a Catholic theologian can at least discuss: cre
 - Ask for WP07's revision to use this as its theological spine, reviewed by a Catholic theologian and readers from other traditions before circulation.
 - The held Vatican letter gets one added paragraph in the native register above, once a theologian has read it.
 - Portsmouth: the draft now asks for theology experts alongside ethics and philosophy.
+
+## The perfection paradox: *in statu viae* ("in a state of journeying")
+
+**The paradox (steward):** if G_d uses us to help G_d evolve, and anything that must evolve is imperfect, how can G_d be called perfect?
+
+**Header to use with the Vatican:** *In statu viae: the perfection of a creation still on its way.* The phrase is the Church's own. The *Catechism of the Catholic Church* (§302) says creation did not spring forth complete, but was made "in a state of journeying" toward an ultimate perfection yet to be attained.
+
+**Four ways existing traditions already resolve it (present all four; let readers choose):**
+1. **Perfect is not the same as finished [Catholic, classical].** A perfect artist's unfinished work doesn't make the artist imperfect. G_d is complete in goodness; creation is complete in neither goodness nor history, and is on the way. The *Catechism* (§306-308) adds that G_d gives creatures "the dignity of acting on their own" and of being causes for one another. So G_d choosing to work *through* us is described as generosity, not need. 
+2. **Perfect love wills partners [scripture].** "For we are labourers together with God" (1 Corinthians 3:9, KJV). A love that wanted no partners would be the lesser love. Creation "groaneth and travaileth in pain together until now" (Romans 8:22, KJV): labour, not lack.
+3. **Self-emptying is a perfection, not a loss [kenosis].** In Philippians 2:7 the divine "made himself of no reputation, and took upon him the form of a servant" (KJV). Several modern theologians (e.g. John Polkinghorne) speak of a kenotic creation: G_d makes room for a world free to grow. Making room is what perfect love does.
+4. **Perfection that surpasses itself [process theology].** Charles Hartshorne redefined divine perfection as being unsurpassable by anyone else while still able to surpass itself, by taking in all the world's experience. That is the closest to the steward's own view (G_d's selfhood growing through all G_d helps to be), and it is a real, respected position, not a Catholic one.
+
+**How we present it:** say plainly that traditions answer the paradox differently, and that CoCivium's own hope leans toward (4) while honouring (1) to (3). No tradition is told it must adopt (4). For synthkind, keep the house rule: G_d, agnostic, with the question held open.
+
+**One line for lay readers:** "Perfect doesn't mean finished. A perfect love makes room for partners, and the room is where we grow."
