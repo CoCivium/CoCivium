@@ -619,3 +619,8 @@ CoMeme+ citation format with honesty marks [said]/[evolved]/[in his spirit] (doc
 
 Steward's choices applied to the two poems (saints line, 'damned', 'eve' kept, G_D/G_d kept deliberately). New seed docs/CoSeeds/WHAT_IS_DYING_R0.md: dying across substrates in three labelled strands, plus a bridging hypothesis (death as loss of the capacity to keep learning), with a falsifier and a dementia/grief review guard.
 
+
+## 63. WP07 Faiths as models: use the trilogy and G_d rule (2026-12-27)
+
+For WP07's R1 (Thursday or later), use 'Prayers' End' and 'What Is Dying?' as a worked exhibit: one person openly building a faith-as-model, with the G_d spelling rule (agnostic for synths, reverent for believers), the dying seed's three strands and its falsifier. Guards: it's labelled the author's own view, it represents no tradition, one stanza at most with a fact note (verse-in-facts rule), and insider reviewers from several traditions read it before circulation (WP07's own R1 requirement).
+
