@@ -142,3 +142,4 @@ This list was built from today's work. The older backlogs below hold more, and t
 111. CoCorpus+ census built automatically (docs/Concepts/COCORPUS_MAP_R0.md).
 112. CoMuses families beyond sci-fi (docs/CoMuses/).
 113. Covers: integrate ChatGPT's CoBook_CoverArt_Brief and CoMedia_VisualCollective packages; Keeping Door first; CoSteward's Field Manual cover; TWQ author field on D2D (rick's click).
+114. CoTheoryAll limitation 10 rewrite (rick's wording, 27 Dec 17:25): papers written in one day after the steward's detailed instructions, edited by the steward in each version; an iterative CoCivium collective (many AIs assisted) whose authorship can't be fully attributed to any one human, synth or other being. Keep falsifiers line. Pair with a dated contribution trail (steward instructions + edits from git history) so academic readers can trace his part. Final wording: rick.
