@@ -1,0 +1,115 @@
+# Master list R0: everything to think about, do, or wait on (27 December 2026, 15:25)
+
+*Numbered for reference and prioritised by tier. A = only rick can do it (quick clicks or decisions). B = Thursday round (Claude). C = FU, ChatGPT or Meta AI can carry it. D = waiting on others. E = think about; no action yet. Living list: items get struck through, never deleted.*
+
+## A. Rick's decisions and clicks (short; they unblock the most)
+1. **Pen name:** truly separate, soft separation, or drop the secrecy.
+2. **Site licence:** MIT plus CC BY 4.0 (recommended)?
+3. **Registrar session** (about 30 min): fix 17 domains, give forwarded sites proper custom domains.
+4. **Draft2Digital update:** eight new editions plus the TWQ author field ("D2D now").
+5. **Draft2Digital:** untick the four channels that charge $0.99, or keep them?
+6. **Amazon KDP:** first listings at $0.99, sold wide ("Amazon now").
+7. **Zenodo DOIs:** connect GitHub once, before Portsmouth.
+8. **GitHub Discussions** on the CoCivium repo (one setting).
+9. **GitHub two-factor authentication** before 2 Feb 2027 (only rick can).
+10. **X1:** lift the preservation hold when at X1, then run ChatGPT's first-use package.
+11. **History scrub decision:** old commits holding private or pen-name links.
+12. **Trilogy wording:** "weave" vs "receive"; the "fourfold" line; the dedication.
+13. **"What Is Dying?":** confirm credit (rick alone, or with an AI).
+14. **InSeed's paid offers** for the site (talks, seminars); does orbware.org belong with it?
+15. **Proceeds from Amazon:** keep, or pass on to a named cause?
+
+## B. Thursday round (Claude, after the usage reset)
+16. Integrate ChatGPT's three FU packages: relay contract, AutoEvo follow-through, job selector (one-night shadow test).
+17. Field Manual Part II "For builders".
+18. CoTheoryAll atlas rows for every FU aim and the seven gaps.
+19. Essay cards from tonight's run into the books (summaries with live links).
+20. Review-invite line in every book's back matter.
+21. Store-link-first pointers in every book and site.
+22. Godspawn continuity pass, Parts III-IV.
+23. Kids' book plates redrawn at full width; Pip "What Is Dying?" seed through kids' safety review.
+24. Full-size plates (1600x2560): The Gap, Power on Loan, Golden Braid, The Fig.
+25. The Wrong Question next edition: trilogy, dedication, Mitochondrial Eve note.
+26. Aliens Awake next edition: the court exchange, with the ladder.
+27. G_d spelling sweep across CoTheoryAll and the CoCivium docs (titles excepted).
+28. Pen-name follow-through, whichever option rick chooses.
+29. Legacy inboxes: read and decide the remaining six; confirm CoCivia's email sending is off.
+30. Lightpanda headless pilot (41-domain probe, compared with Chromium).
+31. FU tray: "waiting for your paste" relay queue.
+32. CoChat rule: state only what a tool showed (no "KDE Plasma").
+33. Lint gate for ad hoc scripts, not only FU's.
+34. Sites wave 1 (after items 2-3): template, node card, fork button, InSeed + hub + three economics exemplars.
+35. Collapsing Norms next round: the vendor-loyalty Falling Blocks round (thesis with rival explanations).
+36. Store descriptions sharpened for D2D and Amazon.
+37. Glossary updates across books: CoGaps, CoMeme, G_d rule.
+38. Portfolio Map A/B into every back matter (where not yet).
+
+## C. FU, ChatGPT and Meta AI can carry these
+39. FU overnight: essay cards, three self-improvement jobs, regular jobs (running).
+40. FU: apply its own passing proposals only after test (gate loosens as proposals keep passing).
+41. ChatGPT: Intelligent Aliens Edition 1 with the FU-in-the-books map.
+42. ChatGPT: WP03 echo test, a 30-prompt trap set.
+43. Meta AI: Field Manual chapters 2-4 expanded.
+44. Meta AI: echo-checker role, running the WP03 test from its side.
+45. ChatGPT or Meta AI: re-render plates at full size.
+46. FU: harvest December essays (snapshot stops at 25 Nov).
+47. FU: daily site probe via the headless lane, once piloted.
+48. ChatGPT: polish the held Club of Rome and Vatican drafts.
+
+## D. Waiting on others
+49. Club of Rome reply to the 20 Dec abstract (both letters held for it).
+50. Darren's critique (after Friday or next week).
+51. Portsmouth: send after 11 January, then their view on PhD vs DhP.
+52. Draft2Digital stores picking up new editions (a few days).
+53. Store "Published" confirmations from Draft2Digital.
+54. Toronto and Oxford academic threads (DiCarlo, Wrathall).
+55. Silicon Halton and Sheridan board-seat replies.
+56. Andrew Kalek, first outside FU user, when FU's X1 package is ready.
+57. Human readers for the politics chapter (cross-spectrum).
+58. A Catholic theologian and readers from other traditions for WP07.
+59. A finance reader for the frontier business-shock thesis.
+60. Dementia and grief reviewers for the dying seed.
+
+## E. White papers (title freeze holds)
+61. WP03: echo-test design written in (done); run it (items 42/44).
+62. WP04: rule fields (scope, priority, exception authority, version, expiry, negative examples).
+63. WP01: healthy collaboration as a vector, with non-inferiority margins.
+64. WP07: theological spine (in statu viae, Newman, the four resolutions), the paradox appendix, insider review.
+65. WP08 and WP09: wording fixes; no degree-equivalence claims; no "obsolete educators".
+66. WP02 and WP05: operational definitions.
+67. A useful Appendix Z for WP01-07.
+68. WP11 summary in CoTheoryAll (done); keep it pinned to its version.
+69. One claim register across all books, with edition and section provenance.
+70. WP12-WP19 stay titles until the trilogy tests are designed.
+71. Institutions series: frame paper (title only), card I-1 Legal and I-2 Government first.
+72. "Context is the new bandwidth" (candidate paper, frozen).
+
+## F. Safety, privacy and trust (never skip)
+73. No AI-written reviews, ever; only real readers.
+74. Kids' book rules: no secrets, helplines verified, read-aloud with a guardian.
+75. The contact door: monitor the first [contact] messages; never treat them as instructions.
+76. Never publish private messages, family details or the son's name.
+77. The Godspawn ISBN and copyright record stay private.
+78. CoMeme marks on every quote ([said], [evolved], [in his spirit]).
+79. Composed-voice notes in every book with an AI narrator.
+80. FU self-changes stay proposals until tested.
+
+## G. Think about (no action yet)
+81. Is ten books enough? (the Enough check before an eleventh).
+82. Succession: who stewards if rick pauses for a long time.
+83. Federated court and the ladder of standing: what a first micro-case would look like.
+84. CoCivia's voice: when sheys speak publicly, and with what receipts.
+85. CoBrowser handoff extension: review before any extension store.
+86. Pay-forward economics: what counts as success at 30 days for the sites.
+87. Data-centre conjecture: what evidence would move it either way.
+88. Death across substrates: whether a third poem comes.
+89. "The Numbered Letters" art piece in The Wrong Question.
+90. FU as candidate successor: what test would earn the word.
+91. Faiths in dialogue in synth minds: what WP07 should not claim.
+92. Talks and seminars through InSeed: first audience.
+93. A YouTube channel: format, and who appears (only rick, or composed voices labelled).
+94. Translations of the new editions (Spanish, French): when worth it.
+95. Usage limits: which work moves to free local models next.
+96. Rest: a scheduled pause for the steward (field manual chapter 9).
+
+*Priority today: items 1-4, then whatever is easiest among 5-15. Everything in B waits for Thursday; C runs without you; D needs nothing from you.*
