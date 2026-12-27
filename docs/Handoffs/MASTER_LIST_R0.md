@@ -122,3 +122,8 @@ This list was built from today's work. The older backlogs below hold more, and t
 99. **The COREGROUP queue (items 1-66),** the frontier evidence index (docs/Evolution/FRONTIER_EVIDENCE_INDEX_R0.json) and the Substack seed queue (docs/publishing/series/rickpublic_substack_seed_v1/queue.json): fold their open items into this list, keeping one numbering.
 100. **One list, not many:** after reconciling, this file becomes the single living master list, and the others point here (retire at the source, applied to backlogs). Good first job for FU's overnight run: a proposed mapping of each prior item to a master-list number, graded by a second model.
 
+
+## Added later on 27 Dec
+101. **Ecological cost:** an honest section on AI's energy, water and e-waste in Collapsing Norms and the sites, with FU's local-small-model preference measured in those terms (gap found via the Vatican / Club of Rome / CoCivium triangle).
+102. **G_dSide long tail:** fold the G_dSide+ lens items (faith, myth, dying, perfection paradox, Newman development, interfaith CoPrompts) into one numbered strand (steward: 'an even vaster list').
+
