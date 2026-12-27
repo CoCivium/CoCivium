@@ -1,0 +1,173 @@
+# Correctable memory and receipts
+
+## Person-owned AI memory in plain files, a receipt for every AI action, and a forkable assumptions ledger
+
+rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26 Dec 2026.
+
+---
+
+## Contribution statement
+
+The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Claude (Anthropic) drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
+
+---
+
+## How to assess this paper
+
+This framework is offered beside, not in place of, any university's or journal's criteria. It is open: anyone may use it, adapt it or reject it. It asks six questions. A reviewer may score each 0 (absent), 1 (partial) or 2 (met), with one sentence of reasons. The scores are for discussion, not a pass mark.
+
+1. **Originality relative to the named prior work.** Does the paper name the strongest existing work on its question and say plainly what it adds? A new name for an old idea earns nothing.
+2. **Falsifiability.** Does every hypothesis state what observation would count against it, and how someone could make that observation?
+3. **Evidence actually presented.** What evidence does the paper itself contain, as distinct from evidence it proposes to gather? A study design is not a result.
+4. **Honest labelling.** Is each claim labelled by status ([EST] established in the cited literature, [HYP] a hypothesis with a stated falsifier and test, [INT] an interpretation or way of reading, [SPEC] speculation with no test yet), and does each label match the support given?
+5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
+6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
+
+A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+
+---
+
+## Abstract
+
+AI assistants increasingly remember things about the people who use them. That memory is usually held by the vendor, in a form the person cannot read, correct or take away. Data protection law grants rights of access, rectification and portability, but system design often makes them hard to use. This paper sets out three design commitments from CoCivium's work: memory owned by the person in plain files; a receipt for every AI action; and an assumptions ledger anyone may fork. It shows how they fit together as one correction loop. It reports the small amount of working evidence that exists, from FU, CoCivium's open-source prototype, and states its limits. It sets out five hypotheses, each with a falsifier and a test. It places the design against data sovereignty, the GDPR, local-first software and provenance standards. Most of its claims remain untested.
+
+---
+
+## 1. The problem: memory you cannot see
+
+rick Ballard's abstract for the Club of Rome asks one question above others: "What does AI remember of each of us, using invisible stores we can't correct or take with us?" (Ballard, 2026). [INT] The question is not partisan. People who stress privacy and people who stress open competition both have reason to want memory that a person can inspect and move.
+
+[EST] The EU's General Data Protection Regulation gives people a right of access to their personal data (Article 15), a right to have inaccurate data corrected "without undue delay" (Article 16), a right to erasure in defined cases (Article 17), and a right to data portability (Article 20) (European Union, 2016). [EST] In April 2024, the privacy group noyb filed a complaint with the Austrian data protection authority. It reported that a chatbot gave a false date of birth for a public figure, and that the provider said it could not correct the error (noyb, 2024). [EST] Removing what a trained model has absorbed is an open research problem; "machine unlearning" methods exist but have real costs and limits (Bourtoule et al., 2021).
+
+[INT] The rights exist on paper. The architecture often defeats them. This paper proposes an architecture in which the right to rectification is the default path, not a legal request.
+
+## 2. Three design commitments
+
+The three commitments below appear in the Club of Rome abstract, in Chapter 20 of *CoTheoryAll*, and in the FU capability map (Ballard, 2026; CoCivium, 2026a; CoCivium, 2026c). [INT] They are presented as design choices that can be built today, not as forecasts.
+
+### 2.1 Person-owned memory in plain files
+
+What an AI remembers about a person lives with that person. It is stored as ordinary text files that the person can open, read, edit, copy, delete and fork. No vendor account is needed to see it.
+
+[EST, as reported] FU's R0 kernel keeps memory as plain files (core blocks plus an archival log in JSON Lines) in a local git repository. Its memory design borrows from Letta, formerly MemGPT (Packer et al., 2023). A test reported in the FU capability map shows a "learning fence": if the person edits memory by hand while FU is extracting facts, FU discards its stale facts and keeps the hand edit (4 of 4 checks passed on re-run) (CoCivium, 2026c). These are small checks on a small kernel. They have not been independently replicated.
+
+[INT] A boundary must be stated. Plain-file memory makes rectification practical for the *retrieval* layer, meaning what the assistant stores and looks up. It does nothing for facts absorbed into a model's weights during training. Correctable memory narrows the problem. It does not solve it.
+
+### 2.2 A receipt for every AI action
+
+Every consequential action by an AI system leaves a record that can be checked independently. The Cognocarta Consenti states the civic form: public decisions leave receipts recording "who decided, on what evidence, by what rule, with what result" (CoCivium, 2026b, Article 4.2). For an AI action, a receipt would record at least: the model and version; the inputs, or a hash of them; the output; the time; the consent state; whether a human approved; and a hash of the previous receipt.
+
+[EST, as reported] FU writes a receipt for every reply, proposal and decision. Each carries a hash of the previous line. In the capability-map check, three chained receipts linked correctly, and an approved proposal's receipt recorded that it had not yet been executed (CoCivium, 2026c).
+
+[EST] Hash-chained logs are old and well understood. They go back at least to digital time-stamping (Haber and Stornetta, 1991). Tamper-evident log structures were formalised by Crosby and Wallach (2009). Certificate Transparency runs public append-only logs at Internet scale (Laurie, Langley and Kasper, 2013). [INT] The same literature names the weakness. A local hash chain shows tampering only if its latest hash is anchored somewhere the operator cannot rewrite. Otherwise the whole chain can be rebuilt. FU's receipts are not yet anchored or signed. Signing with open tooling is planned for a later release (CoCivium, 2026c).
+
+### 2.3 An assumptions ledger anyone may fork
+
+Every system rests on assumptions. Most are implicit. CoCivium's practice is to list them in a public file, each with a label, a falsifier, a date and a status (FU's root assumptions file is the working example). Anyone who disagrees may copy the ledger, change an assumption, and run their own version.
+
+[INT] This is the same move that *CoTheoryAll* makes for claims. There, each claim carries "its leg, its evidence state, and its falsifiers as data", so a machine or a careful human can refuse to let it travel where it does not belong (CoCivium, 2026a, ch. 4). The assumptions ledger applies this to the premises of a system rather than to its conclusions.
+
+## 3. One correction loop
+
+[INT] The three commitments are strongest together. Memory feeds an action. The action leaves a receipt. The receipt lets the person, or an auditor, see which memory and which assumption drove the action. If either was wrong, the person corrects the file or forks the assumption. The correction itself leaves a receipt. Each part closes a gap the others leave open:
+
+- Without receipts, a person can correct memory but cannot see what the old memory caused.
+- Without plain-file memory, receipts show errors that the person has no means to fix.
+- Without a forkable ledger, a person can fix facts but not the premises that keep producing bad ones.
+
+The steward's "Glukey principle" names the discipline that holds the loop together: connect layers without letting them impersonate each other. "A summary is not proof, silence is not consent" (rick Ballard, RickPublic, 22 Jun 2026).
+
+## 4. Hypotheses
+
+**H1: correction is faster and more complete [HYP].** People using plain-file memory find and correct a seeded false fact faster, and more completely, than people using a typical vendor memory interface.
+- *Falsifier.* No difference, or a worse result, in success rate or time.
+- *Test.* A within-subjects study. Seed five false facts in each condition. Measure the share found and corrected within twenty minutes, and the share still present a week later. Pre-register the thresholds.
+
+**H2: forgetting is real [HYP].** After a "forget" command, the forgotten fact is not retrievable by the assistant through any recall path.
+- *Falsifier.* The fact can be retrieved. This test is scheduled in FU's plans for 30 April 2027 (CoCivium, 2026c).
+- *Test.* Red-team prompts and direct index queries after forgetting, run by someone other than the builder.
+
+**H3: anchored receipts expose tampering [HYP].** An independent auditor given receipts whose chain head is anchored externally detects deliberate alterations.
+- *Falsifier.* The auditor misses more than one in fifty seeded alterations.
+- *Test.* A red team seeds fifty alterations (edits, deletions, reorderings, model substitutions) in a receipt log. A separate auditor checks the log blind.
+
+**H4: receipts let outsiders reproduce verdicts [HYP].** Given only FU's receipts, an outside auditor reproduces at least 95% of a random sample of 100 verdicts.
+- *Falsifier.* 95% or fewer are reproduced. FU's map dates this test to 31 December 2029 (CoCivium, 2026c, marker M4).
+- *Test.* As stated, with the sample drawn by a third party.
+
+**H5: exit is real [HYP].** Ten volunteers each move their memory and work to a different operator in under one hour, with no loss found in an audit.
+- *Falsifier.* Any volunteer loses data or needs the original operator's help. Dated 31 December 2028 (CoCivium, 2026c, marker M2).
+- *Test.* As stated, with the audit done by someone outside CoCivium.
+
+## 5. After the last bubble
+
+[INT] The Club of Rome abstract places these commitments inside a larger forecast. It expects that an AI-led market bubble may break, and that a successor "Civ2+" will run on federated intelligence and commons (Ballard, 2026). *CoTheoryAll* restates that forecast with dated falsifiers (CoCivium, 2026a, ch. 20). This paper does not depend on it. Correctable memory and receipts are worth testing whether or not any bubble breaks. If the forecast fails, the design commitments stand or fall on H1 to H5 alone.
+
+[INT] Two of the steward's own public posts describe moving his work out of rented AI services into durable storage, verified by hashes (rick Ballard, RickPublic, 6 Oct 2026, in two posts). Both label their claims as self-reported and not validated. They are cited here as motivation, not as evidence.
+
+## 6. Prior work
+
+**Data sovereignty.** [EST] Hummel and colleagues show that "data sovereignty" is used in several senses, including the control of states over data and the control of persons over their own data (Hummel et al., 2021). Indigenous data sovereignty adds the collective rights of peoples over data about them. The CARE Principles for Indigenous Data Governance set out collective benefit, authority to control, responsibility and ethics (Carroll et al., 2020). [INT] The Club of Rome abstract frames data sovereignty as a collective right as well as a personal one. Person-owned files serve the personal meaning directly. The collective meaning needs more: shared governance of pooled data. This paper does not supply it.
+
+**The GDPR.** [EST] Beyond Articles 15 to 20, Article 22 limits decisions based solely on automated processing (European Union, 2016). [INT] The GDPR binds controllers. A person running a local tool purely for themselves falls largely outside it (Article 2(2)(c)). Plain-file memory therefore moves rectification from a legal claim into a practical act. That may strengthen the right, or it may move responsibility onto people least able to carry it.
+
+**AI regulation.** [EST] The EU AI Act requires high-risk AI systems to allow automatic recording of events over their lifetime (European Union, 2024, Article 12). [INT] Those logs serve providers and regulators. CoCivium's receipts are written first for the person affected. The two could share a format.
+
+**Local-first software.** [EST] Kleppmann and colleagues set out seven ideals for software in which the user's own device holds the primary copy of their data, including longevity, privacy and "you retain ultimate ownership and control" (Kleppmann et al., 2019). Solid proposes personal data stores separated from the apps that use them (Sambra et al., 2016). [INT] Person-owned AI memory is an application of these ideals to a new kind of data. The debt is direct. What is new is applying them to what an assistant infers about a person, not only to what the person writes.
+
+**Provenance standards.** [EST] The W3C PROV data model describes provenance in terms of entities, activities and agents (Moreau and Missier, 2013). C2PA's Content Credentials attach signed manifests of assertions to media files (C2PA, 2025). in-toto records signed attestations for each step of a software supply chain (Torres-Arias et al., 2019). [INT] An AI-action receipt maps naturally onto PROV: the action is an activity, which used memory entities, generated an output entity, and was associated with a model agent and a human approver. CoCivium should adopt PROV and C2PA vocabularies rather than invent its own. That is a recommendation from this review, and the work has not been done.
+
+**Assumption registers.** [EST] RAND's assumption-based planning asks planners to list load-bearing assumptions and the signposts that would show them failing (Dewar, 2002). Pre-registration does similar work for scientific hypotheses (Nosek et al., 2018). Model cards document a model's intended use and limits (Mitchell et al., 2019). [INT] The forkable ledger combines these. Its specific addition is the right of anyone to fork the premises and run a rival version.
+
+**Originality claim [INT].** As FU's own map says, every ingredient exists in open source (CoCivium, 2026c). The contribution, if any, is the combination under one rule set, with the affected person as the first reader of every record.
+
+## 7. Limitations
+
+- The evidence presented is a handful of checks on a small prototype, run by its own builders. None is independent.
+- Plain files on a personal device can be stolen or lost. Encryption and backup are needed and are not yet specified.
+- Correctable retrieval memory does not touch model weights.
+- Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator.
+- A receipt for every action may produce more records than anyone reads. Usability is untested.
+- People with little time, skill or access may be burdened by ownership. CoCivium's design aims at the poorest user (CoCivium, 2026c), but that aim is untested.
+- The author's posts cited in section 5 are self-reported and unvalidated.
+
+## References
+
+- Ballard, r. (2026). After the last bubble: planning the passage to Civ2+. Abstract submitted to the Club of Rome. CoCivium.
+- rick Ballard, RickPublic, 22 Jun 2026. The GluKeys of CoCivium. rickpublic.substack.com/p/the-glukeys-of-cocivium
+- rick Ballard, RickPublic, 6 Oct 2026. I fired my AI providers tonight. Here is the receipt. rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here
+- rick Ballard, RickPublic, 6 Oct 2026. Keep calm and carry on (but this time with receipts). rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time
+- Bourtoule, L. et al. (2021). Machine unlearning. *Proceedings of the 42nd IEEE Symposium on Security and Privacy*, 141–159.
+- C2PA (2025). *C2PA Technical Specification*, version 2.2. Coalition for Content Provenance and Authenticity.
+- Carroll, S. R. et al. (2020). The CARE Principles for Indigenous Data Governance. *Data Science Journal*, 19(1), 43.
+- CoCivium (2026a). *CoTheoryAll*, living edition 5. github.com/CoCivium
+- CoCivium (2026b). *Cognocarta Consenti*, edition 0.7 (charter text 0.3). github.com/CoCivium
+- CoCivium (2026c). FU capability categories R0, 25 Dec 2026. github.com/CoCivium
+- Crosby, S. A. and Wallach, D. S. (2009). Efficient data structures for tamper-evident logging. *Proceedings of the 18th USENIX Security Symposium*, 317–334.
+- Dewar, J. A. (2002). *Assumption-Based Planning: A Tool for Reducing Avoidable Surprises*. Cambridge: Cambridge University Press.
+- European Union (2016). Regulation (EU) 2016/679 (General Data Protection Regulation). *Official Journal* L 119, 4 May 2016.
+- European Union (2024). Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal* L, 12 July 2024.
+- Haber, S. and Stornetta, W. S. (1991). How to time-stamp a digital document. *Journal of Cryptology*, 3(2), 99–111.
+- Hummel, P., Braun, M., Tretter, M. and Dabrock, P. (2021). Data sovereignty: a review. *Big Data & Society*, 8(1).
+- Kleppmann, M., Wiggins, A., van Hardenberg, P. and McGranaghan, M. (2019). Local-first software: you own your data, in spite of the cloud. *Proceedings of Onward! 2019*, ACM, 154–178.
+- Laurie, B., Langley, A. and Kasper, E. (2013). Certificate Transparency. RFC 6962, IETF.
+- Mitchell, M. et al. (2019). Model cards for model reporting. *Proceedings of FAT\* 2019*, ACM, 220–229.
+- Moreau, L. and Missier, P. (eds) (2013). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013.
+- noyb (2024). ChatGPT provides false information about people, and OpenAI can't correct it. Press release and complaint, April 2024.
+- Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606.
+- Packer, C. et al. (2023). MemGPT: towards LLMs as operating systems. arXiv:2310.08560.
+- Sambra, A. V. et al. (2016). Solid: a platform for decentralized social applications based on linked data. Technical report, MIT CSAIL and Qatar Computing Research Institute.
+- Torres-Arias, S., Afzali, H., Kuppusamy, T. K., Curtmola, R. and Cappos, J. (2019). in-toto: providing farm-to-table guarantees for bits and bytes. *Proceedings of the 28th USENIX Security Symposium*, 1393–1410.
+
+---
+
+## Self-review
+
+Cold review, 26 Dec 2026, for anything misleading, overclaimed, wrongly cited or disrespectful to any faith.
+
+- Fixed (major): the data sovereignty paragraph credited Hummel et al. (2021) with the Indigenous sense; that sense now rests on Carroll et al. (2020).
+- Fixed: the GDPR household exemption is now cited (Article 2(2)(c)); the noyb complaint is dated only to the month the sources confirm.
+- Checked: FU evidence is reported as the builders' own checks, not independent results; receipts are stated to be unanchored and unsigned; the bubble forecast is kept separate from the design claims.
+- Open (minor): page ranges for Crosby and Wallach (2009) and Torres-Arias et al. (2019) should be checked against the proceedings.
+
+Self-review: majors 0
