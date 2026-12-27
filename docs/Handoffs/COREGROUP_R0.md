@@ -474,3 +474,6 @@ FU rule:
 - **Remedy, not despair:** read-back ("nodded to: X"), checked nods (R02), consent that expires, and asking small ("Ask small. Wait long.").
 - **Priors:** Grice's maxims and implicature; the "repair" sequences of conversation analysis; aviation read-back and hear-back; Clark's grounding theory.
 - **Homes:** CTA (CoLaws candidate), WP14/WP15, the CoNod research note, CME.
+
+43. Added 26 Dec 23:05 ET. D2D update pattern R0 recorded (docs/Books/D2D_UPDATE_PATTERN_R0.md). Ten books uploaded; the steward's approval and Apply Changes clicks complete the update. Overnight, FU's lane drafts and grades store descriptions for the eight own-name titles (the A. Zoic titles are excluded, for the steward). Next visit: apply the reviewed metadata, plus 3 new titles (Spanish CN, French and Spanish kids' book).
+
