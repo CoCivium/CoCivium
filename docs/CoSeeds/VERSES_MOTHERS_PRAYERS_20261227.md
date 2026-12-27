@@ -76,3 +76,10 @@ To float the G_d that all may be.
   4. **G_D and G_d** both appear. If the capitals are deliberate (G_D as addressed, G_d as described), keep them and add one line in the notes. If not, pick one.
 - **Rhythm.** "In every act of love's energy" and "In minds of generations to come" each run a beat long. They're fine spoken slowly; tighten only if you want them sung.
 - **The pair works as a pair.** "A child of mothers never done" in Prayers' End picks up the first poem's refrain, so print them together, in this order.
+
+## Science note for the book (steward, 27 Dec, 14:57)
+
+**Why mothers' lives are never done [EST].** Mitochondria, the power stations in every cell, carry their own small DNA. It passes down almost only through mothers, nearly unchanged, generation after generation. Tracing it back leads to one woman, often called *Mitochondrial Eve*, who lived in Africa roughly 150,000-200,000 years ago and from whom every living person's mitochondrial DNA descends. So the refrain is literal as well as true: a mother's line runs through everyone alive. The poems' *eve* gains a second root (*Eve*).
+
+For the book: one footnote after the trilogy, labelled [EST]. The poems stay art; the note just shows the refrain has a root in biology too.
+
