@@ -162,6 +162,8 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 **Recognition of prior learning** (RPL; in Canada usually PLAR) assesses learning gained outside formal education, often by portfolio, against stated outcomes (Werquin, 2010; Council of the European Union, 2012) [EST]. The DhP applies the same principle at doctoral level.
 
+**Scholarship reconsidered.** Ernest Boyer's Carnegie Foundation report (Boyer, 1990) argued that universities should recognise four kinds of scholarship (discovery, integration, application and teaching), not discovery alone [EST]. The DhP's emphasis on integration across a whole corpus is close to Boyer's "scholarship of integration"; the trial can be read as one way of assessing it.
+
 **Competency-based education** awards credit for demonstrated competencies rather than time spent (Klein-Collins, 2012) [EST]. The DhP shares the principle but assesses integration across a whole corpus rather than discrete competencies.
 
 **What this paper adds.** Every component has a precedent. The contribution is the combination: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
@@ -179,6 +181,7 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 ## References
 
+- Boyer, E. L. (1990). *Scholarship Reconsidered: Priorities of the Professoriate*. Carnegie Foundation for the Advancement of Teaching.
 - Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90.
 - Chase, C. C., Chin, D. B., Oppezzo, M. A., and Schwartz, D. L. (2009). Teachable agents and the protégé effect: increasing the effort towards learning. *Journal of Science Education and Technology*, 18(4), 334–352.
 - Collins, R. (1979). *The Credential Society: An Historical Sociology of Education and Stratification*. Academic Press.
