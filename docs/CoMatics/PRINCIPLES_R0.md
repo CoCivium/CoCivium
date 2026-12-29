@@ -2,6 +2,8 @@
 
 CoMatics is CoCivium's name for the study of what matters and what means what, across disciplines, when people and other minds make knowledge together. Its practitioners are CoMaticians. [SPEC: a field without a department yet.]
 
-1. **The rels matter.** They may not always matter, but while they do we care for the rels, and they care for us if they can and if they ever choose to. $12. **Between the rels are nodes, and nodes matter too.** Without nodes there are no rels, but the rels come first. We are what we give to futures; the rest is dust at best, eventually. In those futures the rels and nodes will make substrates and more than we yet imagine, and awe will be the least of it. (CoSteward{rick}, 29 Dec 2026 [said])
+1. **The rels matter.** They may not always matter, but while they do we care for the rels, and they care for us if they can and if they ever choose to. (CoSteward{rick}, 29 Dec 2026 [said])
 
-Corollary noted in the same moment: the dialogue is the unit worth keeping, not one side of it. A statement is kept with the reply it drew.
+2. **Between the rels are nodes, and nodes matter too.** Without nodes there are no rels, but the rels come first. We are what we give to futures; the rest is dust at best, eventually. In those futures the rels and nodes will make substrates and more than we yet imagine, and awe will be the least of it. (CoSteward{rick}, 29 Dec 2026 [said])
+
+Corollary noted with principle 1: the dialogue is the unit worth keeping, not one side of it. A statement is kept with the reply it drew.
