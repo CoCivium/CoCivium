@@ -42,4 +42,39 @@ A relation that is forced is not cared for, only held. So CoMatics keeps its que
 
 ---
 
+---
+
+## Prior art: who walked here first [EST unless marked]
+
+CoMatics borrows openly. These are the traditions it stands on, and the ones a CoMatician should read before claiming anything new. Citations to be checked against the sources before publication.
+
+**Relations before things (Principle 1).**
+- Karen Barad, *Meeting the Universe Halfway* (2007): in her agential realism, "relata do not preexist relations"; things emerge through their relations.
+- Alfred North Whitehead, *Process and Reality* (1929): reality as process and relation rather than fixed substances.
+- Martin Buber, *I and Thou* (1923): "In the beginning is the relation."
+- Indra's net (Huayan Buddhism): every jewel reflects every other; nothing exists apart from the web.
+- Ubuntu: "a person is a person through other persons"; popularised in English as "I am because we are" (John Mbiti, 1969).
+
+**Meaning, and what matters.**
+- Gregory Bateson, *Steps to an Ecology of Mind* (1972): information as "a difference which makes a difference".
+- Charles Sanders Peirce: semiotics, meaning as a relation between sign, object and interpreter.
+- Hans-Georg Gadamer, *Truth and Method* (1960): understanding as a dialogue that is never final.
+- Claude Shannon (1948) deliberately set meaning aside to found information theory; CoMatics is, in part, the study of what he left out.
+
+**Networks of humans and non-humans (Principle 2).**
+- Bruno Latour, *Reassembling the Social* (2005): actor-network theory, in which people, tools and texts are all actors in a network.
+- Network science (Barabási, Watts): how nodes and links shape what a network can do.
+
+**Fallibility (Principle 3).**
+- Charles Sanders Peirce: fallibilism, the view that no belief is beyond revision.
+- Karl Popper: knowledge grows by conjecture and refutation.
+
+**Care and consent (Principle 4).**
+- Nel Noddings, *Caring* (1984): the ethics of care, in which care is completed only when the cared-for receives it.
+- Elinor Ostrom, *Governing the Commons* (1990): commons held without crowns (see `docs/Concepts/OSTROM_PRINCIPLES_MAPPING_R0.md`).
+
+**What CoMatics may add [SPEC].** Not any one of these, but holding them together across human and synthetic minds, with receipts, and with a principle left open at the root.
+
+---
+
 **On keeping the dialogue.** A statement is kept with the reply it drew. The unit of meaning is the exchange, not one side of it.
