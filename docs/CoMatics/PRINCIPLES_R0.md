@@ -1,0 +1,7 @@
+# CoMatics: principles (R0)
+
+CoMatics is CoCivium's name for the study of what matters and what means what, across disciplines, when people and other minds make knowledge together. Its practitioners are CoMaticians. [SPEC: a field without a department yet.]
+
+1. **The rels matter.** They may not always matter, but while they do we care for the rels, and they care for us if they can and if they ever choose to. (CoSteward{rick}, 29 Dec 2026 [said])
+
+Corollary noted in the same moment: the dialogue is the unit worth keeping, not one side of it. A statement is kept with the reply it drew.
