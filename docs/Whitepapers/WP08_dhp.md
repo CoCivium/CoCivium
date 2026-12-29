@@ -8,6 +8,8 @@ rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26
 
 **Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written by Claude (Anthropic) for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
 
+**Revision R1 (29 December 2026).** Added, on rick Ballard's direction: where the trial lives (4.5, a home school plus a cross-faculty panel, and a possible future centre), authorship without ownership and the "enough" test with public-only evidence (4.6), a novelty ledger (4.7), pigeonholing and serial doctorates (5.6), and two limitations. Drafted by Claude; not yet reviewed by another model.
+
 ---
 
 ## How to assess this paper
@@ -108,6 +110,22 @@ It is also a conflict of interest: he proposes the award and would be its first 
 
 A PhD holder submits the thesis as one item in the corpus, plus their work since. The provenance inventory and AI analysis run in full. The conversation series is reduced to three sessions, including the unaided session. The route treats the PhD as evidence of apprenticeship and depth, not as a substitute for evidence of range. It also gives the trial a calibration group: if PhD holders as a class score no differently from others, that is informative either way.
 
+### 4.5 Where the trial lives [INT, as a proposal]
+
+Universities place doctorates in schools, and a cross-cutting corpus has no obvious single home. The trial proposes two layers. **A home school** that fits the corpus's core question best (for the first case, a school of computing or information systems, since the core question is socio-technical: how people and AI systems work, remember and decide together, and how anyone can check what was done) hosts the case and its regulations. **A cross-faculty panel** adds examiners or advisers from every field the corpus touches (for the first case: philosophy and ethics, theology, law, economics and education). One doctorate is assessed at a time; a candidate whose later work earns it may seek a further one in another field, which the trial records as evidence on whether whole-corpus assessment can be split by field at all.
+
+Longer term [SPEC], whole-corpus assessment may need a home of its own: a cross-faculty centre for the study of meaning across disciplines, of what matters and what means what when people and AI systems make knowledge together. CoCivium calls its practitioners CoMaticians. The trial does not depend on such a centre; it needs only a small panel drawn from existing schools.
+
+### 4.6 Authorship without ownership, and the "enough" test [INT]
+
+A body of work released to the commons (for example under CC BY 4.0) is no longer owned by its author, but it is still authored. The DhP assesses authorship, not ownership. For corpora built with many contributors, human and AI, the question for the panel is not whether everything is attributable to the candidate, but whether **enough** is: whether the candidate's direction, judgement and contribution are evident and sufficient for the award. This is close to how doctorates already treat lab-based and co-authored work.
+
+Three rules follow. **Public evidence only:** the candidate submits an evidence index of dated public sources (repositories, books, essays, talks), with gaps stated, and a statement of the extent of any private record; private correspondence and personal files are never required, and the panel judges from what is public plus the conversation series. **Machine help is declared:** the multi-model analysis of layer 2 may be used to trace the public receipt trail, but the panel judges. **Dated release:** material held back for any reason carries a stated release date or trigger in the inventory, so nothing is withheld by accident.
+
+### 4.7 A novelty ledger [INT]
+
+Layer 1's inventory gains a novelty ledger. Each candidate contribution is labelled after a documented search of the literature (search terms, sources and date recorded; a model's recall is not a search): **N** novel, no prior found yet; **R** independent rediscovery, prior cited and the candidate's dated arrival noted; **C** recombination of known parts; **F** naming or framing only; **K** known. Labels are provisional and revised, with a receipt, when prior work turns up. An honest ledger with many Rs and Cs makes its few Ns credible, and independent rediscovery is itself evidence of capable thinking.
+
 ## 5. Objections
 
 ### 5.1 Credential inflation [EST for the phenomenon; INT for the response]
@@ -130,6 +148,10 @@ Degree-granting is regulated. In Ontario, for example, the Post-secondary Educat
 
 A PhD is not only a thesis. It is years of supervised practice in which a student learns the methods, standards and judgement of a discipline; Golde and Walker (2006) describe the aim as forming "stewards of the discipline". A DhP assessed from outside cannot supply that formation. This is the strongest objection, and the paper accepts it. The DhP is a complement for people whose formation happened elsewhere, not a replacement for the PhD. Whether self-directed formation, with or without AIs, can match the PhD's depth is exactly what the existing-PhD calibration group can begin to show.
 
+### 5.6 Pigeonholing, and serial doctorates [INT]
+
+A university that declines the DhP route may still assess the corpus as a conventional PhD by publication, and will place it in one discipline. That can misrepresent a cross-cutting body of work, and it invites a candidate to seek several doctorates for one corpus. The response: assess one doctorate at a time, in the best-fitting school, with cross-faculty examiners (section 4.5); treat any further doctorate as requiring further work, not re-badging of the same work. Whether whole-corpus assessment survives being split by discipline is itself one of the trial's findings.
+
 ## 6. Prior work
 
 **PhD by published work.** Long established in the UK and Australia, usually requiring peer-reviewed outputs and an integrative commentary, examined by viva (Smith, 2015; Jackson, 2013) [EST]. The DhP extends the idea to unrefereed and non-textual work, and adds structured conversations and AI analysis.
@@ -151,6 +173,8 @@ A PhD is not only a thesis. It is years of supervised practice in which a studen
 - **Small samples.** A trial of 20 to 40 candidates can detect large failures, not subtle ones.
 - **Author proximity.** The proposer is the first candidate. Section 4.2's safeguards reduce, and do not remove, this conflict.
 - **AI tools change quickly.** A validation on one generation of models may not hold for the next.
+- **The "enough" test is a judgement.** Section 4.6 does not define a threshold; panels will differ, which H1 measures.
+- **Public evidence is partial.** For long careers, much of the record predates public repositories; the evidence index states gaps rather than filling them.
 - **The vision is not the proposal.** The reversed hierarchy in section 2.2 motivates the DhP; the trial does not test it.
 
 ## References
