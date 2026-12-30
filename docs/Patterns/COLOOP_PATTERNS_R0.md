@@ -22,6 +22,7 @@ Status: living log, started 2026-12-27. Steward direction: FU, publications, sur
 
 ## Candidates (seen once)
 
+- **12 candidate -- diagram as a tested artifact:** 2026-12-29, original CoSentience diagram: editable SVG → Inkscape render at phone and print-preview sizes → static contrast, label size, title/description, dashed conjecture and four known-bad control checks → visual self-inspection → independent-lineage content and accessibility review → hash receipt → owner publication gate. Good: factual and visual drift become visible. Bad: successful syntax checks can hide wrong topology, clipped text, reading-order errors or bad print color. Guard: the reviewer must compare caption to diagram, inspect phone and print proof, and check the claim grade; preserve source and rendered receipt, not just screenshot. Automated gate does not certify accessible or correct meaning. This is one dated instance, so remain a candidate until independently seen again. Could feed Field Manual, CoBookCraft and WP13.
 - **Fabricated status from a small local model:** CoChat claimed "SMB mapping underway" (26 Dec) and "your desktop is KDE Plasma" (27 Dec). The guard is "state only what a tool receipt shows". If it happens again it becomes pattern 10, and if so it's a strong WP13 entry.
 - **Critique fatigue:** many reviewers, each with long lists, and the steward can't read them all. The guard is that one CoLead triages and posts DID/NOT/NEXT.
 
