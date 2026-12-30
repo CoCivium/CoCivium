@@ -8,8 +8,8 @@
 
 | Prior | What it could do | Status |
 |---|---|---|
-| Synthetic memory test of FU's kernel (ChatGPT, 29 Dec 2026) | **Preliminary evidence against H2.** After a fact was removed from active memory, it was still in the memory folder's git history. Separately, 4 of 6 checks on what should be learned failed. | Mock model, isolated copy, one tester. Reproduce, then report |
-| FU's hash-linked receipt log | Makes H3 (tampering is detected) testable now, with 50 seeded alterations | Not run |
+| Synthetic memory test of FU's kernel (ChatGPT, 29 Dec 2026) | **Preliminary evidence against H2.** After a fact was removed from active memory, it was still in the memory folder's git history. Separately, 4 of 6 checks on what should be learned failed. | **Reproduced 30 Dec: 20 of 20 removed facts survived.** Now in WP06 section 4.1 |
+| FU's hash-linked receipt log | Makes H3 (tampering is detected) testable now, with 50 seeded alterations | **Run 30 Dec.** Holds only up to the latest outside record |
 | Health check that said "ok" while its model server was down (28 Dec) | A dated limit: a record is only as good as what it watches | Fixed 29 Dec; ready to cite |
 
 **Consequence.** H2 as written may fail on FU today. The honest paper says so, shows the cause, fixes it, and retests.
@@ -27,7 +27,7 @@
 | Prior | What it could do | Status |
 |---|---|---|
 | University of Portsmouth's published rules | Shows the gap the trial addresses | Cited in R2 |
-| ChatGPT's six-question score of WP08 (6 of 12) | A worked example of the rubric | One rater. Add two more and report how far they disagree |
+| ChatGPT's six-question score of WP08 (6 of 12) | A worked example of the rubric | **Done 30 Dec** with three open models: 6 to 8 of 12 |
 | rick's 1987-89 MBA dissertation on human resource accounting | Shows a long thread: how to account for human capability | Needs a copy or library record before citing |
 
 ## Order of work

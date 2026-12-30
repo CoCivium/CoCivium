@@ -23,13 +23,13 @@ This framework is offered beside, not in place of, any university's or journal's
 5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
 6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
 
-A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+This paper sets out a research programme and reports two small pilot tests (section 4.1).
 
 ---
 
 ## Abstract
 
-AI assistants increasingly remember things about the people who use them. That memory is usually held by the vendor, in a form the person cannot read, correct or take away. Data protection law grants rights of access, rectification and portability, but system design often makes them hard to use. This paper sets out three design commitments from CoCivium's work: memory owned by the person in plain files; a receipt for every AI action; and an assumptions ledger anyone may fork. It shows how they fit together as one correction loop. It reports the small amount of working evidence that exists, from FU, CoCivium's open-source prototype, and states its limits. It sets out five hypotheses, each with a falsifier and a test. It places the design against data sovereignty, the GDPR, local-first software and provenance standards. Most of its claims remain untested.
+AI assistants increasingly remember things about the people who use them. That memory is usually held by the vendor, in a form the person cannot read, correct or take away. Data protection law grants rights of access, rectification and portability, but system design often makes them hard to use. This paper sets out three design commitments from CoCivium's work: memory owned by the person in plain files; a receipt for every AI action; and an assumptions ledger anyone may fork. It shows how they fit together as one correction loop. It reports the small amount of working evidence that exists, from FU, CoCivium's open-source prototype, and states its limits. It sets out five hypotheses, each with a falsifier and a test, and reports two small pilot tests. In one, forgetting failed: removed facts survived in the version history. In the other, tampering was caught only as far as the log had been recorded outside. It places the design against data sovereignty, the GDPR, local-first software and provenance standards. Most of its claims remain untested, and no test is independent.
 
 ---
 
@@ -87,7 +87,7 @@ The steward's "Glukey principle" names the discipline that holds the loop togeth
 - *Falsifier.* The fact can be retrieved through any in-scope path. This test is scheduled in FU's plans for 30 April 2027 (CoCivium, 2026c).
 - *Test.* Red-team prompts and direct queries against each in-scope path after forgetting, run by someone other than the builder. The report lists every path checked. It distinguishes a tombstone (the fact is marked forgotten but kept) from deletion (the bytes are gone), and it checks whether a restore from backup brings the fact back.
 
-**H3: anchored receipts expose tampering [HYP].** An independent auditor given receipts whose chain head is anchored externally detects deliberate alterations.
+**H3: anchored receipts expose tampering [HYP].** An independent auditor given receipts whose chain head is anchored externally detects deliberate alterations made before the latest anchor.
 - *Falsifier.* The auditor misses more than one in fifty seeded alterations.
 - *Test.* A red team seeds fifty alterations (edits, deletions, reorderings, model substitutions) in a receipt log. A separate auditor checks the log blind.
 
@@ -98,6 +98,16 @@ The steward's "Glukey principle" names the discipline that holds the loop togeth
 **H5: exit is real [HYP].** Ten volunteers each move their memory and work to a different operator in under one hour, with no loss found in an audit.
 - *Falsifier.* Any volunteer loses data or needs the original operator's help. Dated 31 December 2028 (CoCivium, 2026c, marker M2).
 - *Test.* As stated, with the audit done by someone outside CoCivium.
+
+### 4.1 Two pilot tests, 30 December 2026
+
+The protocol and code were published before the run. Both tests used the public FU kernel, invented facts and stand-in models. The same AI session wrote and ran them, so they are not independent (full tables, code and limits: [evidence/wp06](evidence/wp06/RESULTS.md)).
+
+**H2 failed for this version of FU.** Twenty facts were learned, then removed from the memory files. They no longer appeared in the memory files, in search results or in the prompt. All twenty were still in the chat log and in the version history, and restoring that history brought them back. Plain, versioned files make memory easy to correct and hard to forget: the feature that lets a person see what changed also keeps what they removed. A prototype that cleans the chat log and replaces the history left nothing to find, but it erases all history, not one fact.
+
+**H3 held, with a condition.** An auditor caught 100 of 100 altered logs, with no false alarms in 50, when the end of the log was recorded outside. With links alone, it caught none of 50 alterations by an attacker who also rewrote the later links. When the newest 25 of 200 receipts had not yet been recorded outside, it missed 8 of 50. Receipts are protected only up to the last outside record. FU does not yet make one.
+
+The tests also found a fault: two threads writing at once could break an honest chain, which would then look tampered with. It is fixed, with a test.
 
 ## 5. After the last bubble
 
@@ -169,6 +179,6 @@ Cold review, 26 Dec 2026, for anything misleading, overclaimed, wrongly cited or
 - Fixed (major): the data sovereignty paragraph credited Hummel et al. (2021) with the Indigenous sense; that sense now rests on Carroll et al. (2020).
 - Fixed: the GDPR household exemption is now cited (Article 2(2)(c)); the noyb complaint is dated only to the month the sources confirm.
 - Checked: FU evidence is reported as the builders' own checks, not independent results; receipts are stated to be unanchored and unsigned; the bubble forecast is kept separate from the design claims.
-- Open (minor): page ranges for Crosby and Wallach (2009) and Torres-Arias et al. (2019) should be checked against the proceedings.
+- 30 Dec 2026: outside references checked ([record](evidence/REFERENCE_CHECK_20261230.md)). Torres-Arias pages confirmed; Crosby and Wallach page range still open. H3 was narrowed after the pilot to alterations made before the latest anchor; the wording tested was the original.
 
 Self-review: majors 0

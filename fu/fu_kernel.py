@@ -7,6 +7,7 @@ carry it away, or fork it. No cloud, no account, no telemetry.
 Serves an OpenAI-compatible API on 127.0.0.1:4200 (model id "fu"), so Open WebUI / CoChat can talk to it.
 """
 import json, os, re, subprocess, threading, time, uuid
+from contextlib import contextmanager
 from pathlib import Path
 
 import httpx, numpy as np
@@ -21,6 +22,7 @@ FAST_MODEL = os.environ.get("FU_FAST_MODEL", "qwen3:4b")
 EMBED_MODEL = os.environ.get("FU_EMBED", "qwen3-embedding:0.6b")
 CORE_LIMIT = 4000          # chars per core block
 LOCK = threading.Lock()
+RECEIPT_LOCK = threading.Lock()
 
 DEFAULT_PERSONA = """I am FU, an open, local-first IA (intelligent agent) from the CoCivium project.
 I run on open-source models on the person's own machine. My memory is plain files they can read,
@@ -68,15 +70,49 @@ def archival_search(query, k=4, min_score=0.35):
                     key=lambda t: t[0], reverse=True)
     return [(s, i["text"]) for s, i in scored[:k] if s >= min_score]
 
+@contextmanager
+def _locked_receipt_file():
+    """Threads and cooperating processes take turns: one OS lock on the ledger itself, 5 s limit."""
+    with RECEIPT_LOCK, (MEM / "receipts.jsonl").open("a+b") as fp:
+        deadline = time.monotonic() + 5
+        while True:
+            fp.seek(0)
+            try:
+                if os.name == "nt":
+                    import msvcrt
+                    msvcrt.locking(fp.fileno(), msvcrt.LK_NBLCK, 1)
+                else:
+                    import fcntl
+                    fcntl.flock(fp.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except OSError:
+                if time.monotonic() >= deadline:
+                    raise TimeoutError("RECEIPT_LOCK_TIMEOUT")
+                time.sleep(0.025)
+        try:
+            yield fp
+        finally:
+            fp.seek(0)
+            if os.name == "nt":
+                msvcrt.locking(fp.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                fcntl.flock(fp.fileno(), fcntl.LOCK_UN)
+
 def write_receipt(kind, **fields):
     """R01 receipts over assertions: every reply and beat leaves a checkable, hash-linked receipt."""
     import hashlib
-    rp = MEM / "receipts.jsonl"
-    prev = rp.read_text(encoding="utf-8").splitlines()[-1] if rp.exists() and rp.stat().st_size else ""
-    rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "kind": kind, **fields,
-           "prev": hashlib.sha256(prev.encode()).hexdigest()[:16]}
-    with rp.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    with _locked_receipt_file() as fp:
+        fp.seek(0)
+        raw = fp.read()
+        if raw and not raw.endswith(b"\n"):   # a half-written line is ambiguous: never build on it
+            raise ValueError("RECEIPT_TAIL_INCOMPLETE")
+        prev = raw.decode("utf-8").splitlines()[-1] if raw else ""
+        rec = {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "kind": kind, **fields,
+               "prev": hashlib.sha256(prev.encode()).hexdigest()[:16]}
+        fp.seek(0, os.SEEK_END)
+        fp.write((json.dumps(rec, ensure_ascii=True) + "\n").encode("utf-8"))
+        fp.flush()
+        os.fsync(fp.fileno())
     return rec
 
 def log_turn(role, content):

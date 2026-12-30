@@ -23,7 +23,7 @@ This framework is offered beside, not in place of, any university's or journal's
 5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
 6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
 
-A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+This paper sets out a research programme. It does not report results.
 
 ---
 

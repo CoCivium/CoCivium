@@ -21,7 +21,7 @@ This framework is offered beside, not in place of, any university's or journal's
 5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
 6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
 
-A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+This paper sets out a research programme. It does not report results.
 
 ---
 
@@ -158,7 +158,7 @@ A design for review; nothing has been run.
 - CoCivium (2026a). FU capability categories R0, with category 16 added 26 Dec 2026. github.com/CoCivium/CoCivium, docs/FU/FU_CAPABILITY_CATEGORIES_R0.md (commit 464fa74).
 - CoCivium (2026b). *The Order of Collapsing Norms*, living edition 5, draft of 26 Dec 2026; card CS-32 in Appendix D. github.com/CoCivium/CollapsingNorms
 - DiBella, S. (2019). Book review: *The Age of Surveillance Capitalism*. LSE Review of Books, 4 November 2019.
-- Doctorow, C. (2019). Adversarial interoperability. EFF Deeplinks, 3 October 2019.
+- Doctorow, C. (2019). Adversarial interoperability. EFF Deeplinks, 2 October 2019.
 - Doctorow, C. (2020). *How to Destroy Surveillance Capitalism*. OneZero (Medium), August 2020.
 - Doctorow, C. (2025). *Enshittification: Why Everything Suddenly Got Worse and What to Do About It*. MCD / Farrar, Straus and Giroux.
 - Epoch AI (2026a). Data insight on the capability gap between open-weight and closed models (Epoch Capabilities Index), 29 May 2026. epoch.ai/data-insights/open-closed-eci-gap
@@ -201,5 +201,7 @@ This paper is flat and serial: one column of text, read top to bottom. WP02 name
 **What sound would add.** Model families as timbres, swaps as changes of instrument, restarts as rests: a listener might hear whether the task's melody carries across a rest.
 
 **A test [HYP].** Give matched readers this paper as prose or as an interactive session CoRelagram, and ask them to predict where H1 restarts would lose quality. *Falsifier:* the richer surface does not improve prediction accuracy by a pre-registered margin.
+
+30 Dec 2026: outside references checked, one date corrected ([record](evidence/REFERENCE_CHECK_20261230.md)).
 
 Self-review: majors 0

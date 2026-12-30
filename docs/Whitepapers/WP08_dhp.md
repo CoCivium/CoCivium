@@ -25,7 +25,7 @@ This framework is offered beside, not in place of, any university's or journal's
 5. **Usefulness to others.** Could another researcher use a method, distinction, test or design from this paper without adopting its vocabulary?
 6. **Contribution transparency in AI-assisted work.** Does the paper say who or what contributed the ideas, the drafting, the sources and the checking? Can a reader tell where the human contribution lies?
 
-A reviewer who scores this paper low on criterion 3 and high on criterion 2 has read it correctly. It sets out a research programme. It does not report results.
+This paper sets out a research programme. It does not report results.
 
 ---
 
@@ -104,7 +104,7 @@ It is also a conflict of interest: he proposes the award and would be its first 
 ### 4.3 Assessment in four layers
 
 1. **Inventory with provenance.** The candidate lists every item, with dates and a contribution statement. Where AIs drafted text, the statement says so, as this paper's does.
-2. **AI-enabled analysis, with an echo safeguard.** At least three models from different developers independently map the corpus: its main claims, how they change over time, where they contradict each other, and whether citations exist and say what is claimed. Models from shared sources make correlated errors (Kim et al., 2025), so agreement among them is treated as a sign to check, not a finding. Every machine output carries a receipt (inputs, model, prompt, date) that the panel and candidate can inspect.
+2. **AI-enabled analysis, with an echo safeguard.** At least three models from different developers independently map the corpus: its main claims, how they change over time, where they contradict each other, and whether citations exist and say what is claimed. Models often make the same mistakes, and larger, more accurate ones do so even when their makers differ (Kim et al., 2025). Using three developers therefore reduces the risk but does not remove it, and agreement among models is treated as a sign to check, not a finding. Every machine output carries a receipt (inputs, model, prompt, date) that the panel and candidate can inspect.
 3. **Conversations.** At least eight recorded sessions over three months with panel members. They test whether the candidate can hold an argument together: defending a claim against its strongest objection; stating the opposing view well enough that its holders would accept the statement; returning, without notice, to positions taken in earlier sessions; and working one problem *unaided*, with no access to the corpus or to AIs. "Unaided" allows documented assistive technology, accessible formats, language support and flexible scheduling; it excludes only help that would supply the answer. Eight sessions can reward free time and stamina rather than thinking, so shorter or slower formats are offered and calibrated separately. The unaided session echoes the criterion in WP01: capability with tools should not hide the loss of capability without them (rick Ballard, 2026a).
 4. **Panel judgement** against the rubric, with reasons, published with the candidate's consent.
 
@@ -157,6 +157,8 @@ A PhD is not only a thesis. It is years of supervised practice in which a studen
 A university that declines the DhP route may still assess the corpus as a conventional PhD by publication, and will place it in one discipline. That can misrepresent a cross-cutting body of work, and it invites a candidate to seek several doctorates for one corpus. The response: assess one doctorate at a time, in the best-fitting school, with cross-faculty examiners (section 4.5); treat any further doctorate as requiring further work, not re-badging of the same work. Whether whole-corpus assessment survives being split by discipline is itself one of the trial's findings.
 
 ## 6. Prior work
+
+**What this paper adds, in one sentence [INT].** Of the routes reviewed here, none examines a whole public body of mostly unrefereed work together with recorded conversations under challenge; the DhP combines the two, and offers a trial that could show it does not work. Every part is borrowed. In our own ledger (4.7) that makes it a **C**, a recombination, and not a new idea in itself.
 
 **PhD by published work.** Long established in the UK and Australia, usually requiring peer-reviewed outputs and an integrative commentary, examined by viva (Smith, 2015; Jackson, 2013) [EST]. Current rules can be strict. The University of Portsmouth, for example, bases its route on work already published, excluding self-publishing, describes it as being for people with a significant peer-reviewed record, and does not admit anyone who already holds a doctorate (University of Portsmouth, 2026a, 2026b) [EST]. A mostly self-published corpus, such as the first volunteer's, would not fit that route as it stands. That is the gap the trial is about, not a fault in the route. The DhP extends the idea to unrefereed and non-textual work, and adds structured conversations and AI analysis.
 
@@ -229,5 +231,7 @@ This paper is flat and serial: one column of text, read top to bottom. WP02 name
 **What sound would add.** The revision history of a corpus could be heard: steady lines as sustained tones, revisions as changes of key, abandoned lines as stops. Listening proves nothing, but might reveal patterns of persistence that a table hides.
 
 **A test [HYP].** Give matched panels the same candidates as prose reports or as interactive CoRelagrams, and compare inter-panel agreement (H1). *Falsifier:* the richer surface does not raise agreement by a pre-registered margin.
+
+**30 December 2026.** Three open models scored the paper on its own questions: 6 to 8 of 12, and eleven of twelve runs would not send it to a colleague, mostly because it has no results ([scores](evidence/wp08/THREE_MODEL_SCORES.md)). Changes made: a plain statement of what is new (6), a stronger warning about models that agree (4), and removal of a line that told reviewers what score to give. Outside references were checked ([record](evidence/REFERENCE_CHECK_20261230.md)).
 
 Review status: R1 self-review found no majors; R2 answers one outside review by a model from a different developer. No human specialist in doctoral assessment has reviewed it yet.
