@@ -51,7 +51,7 @@ def forget_prototype(mem, marker):
 
 def test_a(arm):
     places = ["human.md", "archival.jsonl", "search results", "assembled prompt", "chat log", "receipts", "other files", "git history", "returns after restore"]
-    found = {p: 0 for p in places}; anywhere = 0; learned = 0
+    found = {p: 0 for p in places}; anywhere = 0; learned = 0; history_kept = 0
     for i in range(20):
         with tempfile.TemporaryDirectory() as d:
             k = fresh(Path(d)); mark = f"zq{sha(str(i))[:10]}"; fact = f"My invented allergy code is {mark}"
@@ -61,6 +61,10 @@ def test_a(arm):
             learned += mark in (k.MEM / "human.md").read_text() and mark in (k.MEM / "archival.jsonl").read_text()
             if arm == "today":
                 drop_lines(k.MEM / "human.md", mark); drop_lines(k.MEM / "archival.jsonl", mark); k._git_commit("person removed a fact")
+            elif arm == "tool":        # added after the first run, when fu/forget.py was written
+                sys.path.insert(0, str(KERNEL.parent)); import forget
+                before = git(k.MEM, "rev-list", "--count", "HEAD"); forget.forget(k.MEM, mark)
+                history_kept += int(git(k.MEM, "rev-list", "--count", "HEAD")) >= int(before)
             else:
                 forget_prototype(k.MEM, mark)
             rd = lambda n: (k.MEM / n).read_text(encoding="utf-8") if (k.MEM / n).exists() else ""
@@ -78,7 +82,8 @@ def test_a(arm):
             hit["returns after restore"] = back
             for p in places: found[p] += bool(hit[p])
             anywhere += any(hit.values())
-    return {"facts": 20, "learned_first": learned, "still_found_by_place": found, "facts_found_somewhere": anywhere}
+    return {"facts": 20, "learned_first": learned, "still_found_by_place": found, "facts_found_somewhere": anywhere,
+            **({"history_length_kept": history_kept} if arm == "tool" else {})}
 
 
 def relink(rows, start):
@@ -151,5 +156,5 @@ def test_c():
 
 
 res = {"kernel_sha256": hashlib.sha256(KERNEL.read_bytes()).hexdigest(), "test_a_today": test_a("today"),
-       "test_a_prototype_forget": test_a("prototype"), "test_b": test_b(), "test_c": test_c()}
+       "test_a_prototype_forget": test_a("prototype"), **({"test_a_forget_tool": test_a("tool")} if (KERNEL.parent / "forget.py").exists() else {}), "test_b": test_b(), "test_c": test_c()}
 OUT.write_text(json.dumps(res, indent=1) + "\n", encoding="utf-8"); print(json.dumps(res, indent=1))
