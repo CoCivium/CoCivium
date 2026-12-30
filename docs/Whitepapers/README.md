@@ -25,21 +25,23 @@ They are the prior works behind a proposed PhD-by-prior-publication route and a 
 
 **Flagship trilogy:** WP11, WP06 and WP10 are the near-term priority, with WP03 (echo detection), WP04 (expiry of rules) and WP01 (human-learning measures) supporting them. Next edits for these are listed in COREGROUP item 51.
 
+**How ready is each paper?** See [MATURITY_BAR_R0.md](MATURITY_BAR_R0.md). None has yet passed it in full.
+
 **Placeholders, 30 December 2026.** Every numbered paper now has at least a page: a claim, what would count against it, a first test and open questions. They are clearly marked as drafts, not papers. The flagship trilogy still comes first; a placeholder grows only when its test is designed.
 
 | Placeholder | Title |
 |---|---|
-| [WP12](WP12_cme.md) | The Room With Doors: Communal mindshare environments, and the right to leave one |
-| [WP13](WP13_cofailureatlas.md) | CoFailureAtlas: One atlas for the ways people, AIs and mixed teams go wrong |
-| [WP14](WP14_nobody-wrote-this-alone.md) | Nobody Wrote This Alone: Limits of authorship assessment in AI-assisted work, and a receipts-based alternative |
-| [WP15](WP15_colead.md) | Who Leads When Everyone Leads?: CoLead: bounded, reversible shared leadership between people and AI agents |
-| [WP16](WP16_step-bound-consent-evolve.md) | Step, Bound, Consent, Evolve: Why living works still need releases |
-| [WP17](WP17_joy-as-evidence.md) | Joy as Evidence: Can laughter tell us something a benchmark cannot? |
-| [WP18](WP18_progress-without-busywork.md) | Progress You Can See Without Busywork: Counting outcomes that survive a check |
-| [WP19](WP19_pace.md) | Pace: Speeds, delays and productivity when people and AIs work together |
-| [WP20](WP20_working-with-cocivium.md) | Working With CoCivium: What research organisations could gain, give and refuse |
-| [WP21](WP21_every-institution-should-ask.md) | Every Institution Should Ask: Consulting AIs and IAs without handing them the crown |
-| [WP22](WP22_context-is-the-new-bandwidth.md) | Context Is the New Bandwidth: Sending minds an index, not a flood |
+| [WP12](placeholders/WP12_cme.md) | The Room With Doors: Communal mindshare environments, and the right to leave one |
+| [WP13](placeholders/WP13_cofailureatlas.md) | CoFailureAtlas: One atlas for the ways people, AIs and mixed teams go wrong |
+| [WP14](placeholders/WP14_nobody-wrote-this-alone.md) | Nobody Wrote This Alone: Limits of authorship assessment in AI-assisted work, and a receipts-based alternative |
+| [WP15](placeholders/WP15_colead.md) | Who Leads When Everyone Leads?: CoLead: bounded, reversible shared leadership between people and AI agents |
+| [WP16](placeholders/WP16_step-bound-consent-evolve.md) | Step, Bound, Consent, Evolve: Why living works still need releases |
+| [WP17](placeholders/WP17_joy-as-evidence.md) | Joy as Evidence: Can laughter tell us something a benchmark cannot? |
+| [WP18](placeholders/WP18_progress-without-busywork.md) | Progress You Can See Without Busywork: Counting outcomes that survive a check |
+| [WP19](placeholders/WP19_pace.md) | Pace: Speeds, delays and productivity when people and AIs work together |
+| [WP20](placeholders/WP20_working-with-cocivium.md) | Working With CoCivium: What research organisations could gain, give and refuse |
+| [WP21](placeholders/WP21_every-institution-should-ask.md) | Every Institution Should Ask: Consulting AIs and IAs without handing them the crown |
+| [WP22](placeholders/WP22_context-is-the-new-bandwidth.md) | Context Is the New Bandwidth: Sending minds an index, not a flood |
 
 *Numbering note:* WP12 had been given to two papers. It stays with "The Room With Doors" (CME, named first, 26 December); "Working With CoCivium" is now WP20. Older titles without a number remain in [WHITEPAPER_PIPELINE.md](WHITEPAPER_PIPELINE.md) as a backlog.
 
