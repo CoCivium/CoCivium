@@ -15,6 +15,7 @@ function Set-HelperBack([string]$File, [string]$Message, [datetime]$Now) {
   if ($Message -notmatch '^\s*([A-Za-z][\w ]{0,18}?)\s+(?:is\s+)?(?:back|out until)(?:\s+(?:at\s+)?(\d{1,2}(?::\d{2})?)\s*([ap]m)?)?\s*$') { return $false }
   $name = $Matches[1]; $clock = $Matches[2]; $ampm = $Matches[3]
   $h = Read-Helpers $File
+  foreach ($k in @($h.Keys)) { if ($k -eq $name) { $name = $k } }   # keep the spelling first used
   if (-not $clock) { $h.Remove($name) }
   else {
     $hr, $mn = $clock -split ':'; $hr = [int]$hr; $mn = [int]$mn
