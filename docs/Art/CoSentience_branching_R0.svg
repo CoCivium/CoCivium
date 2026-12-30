@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1800" viewBox="0 0 1080 1800" role="img" aria-labelledby="title desc">
+ <title id="title">Many branches, not a ladder</title>
+ <desc id="desc">A conceptual tree of biological lineages branches into many living forms, including humans, and extinct branches. Human cultural learning and engineered systems are connected by dashed lines to an open question about future collaboration. Dashed lines are conjectural, not a scientific phylogeny or proof of sentience.</desc>
+ <rect width="1080" height="1800" fill="#F8F5EE"/>
+ <g font-family="DejaVu Sans, sans-serif" fill="#182B34" font-size="48">
+  <text x="540" y="95" text-anchor="middle" font-size="64" font-weight="bold">Many branches,</text>
+  <text x="540" y="170" text-anchor="middle" font-size="64" font-weight="bold">not a ladder</text>
+  <text x="540" y="260" text-anchor="middle">Biological ancestry</text>
+  <g stroke="#375E59" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M540 290 V388 M540 388 C290 388 183 452 183 532 M540 388 C540 450 540 500 540 580 M540 388 C818 388 897 460 897 532"/>
+   <path d="M540 580 C405 610 376 653 376 724 M540 580 C698 605 715 650 715 724"/>
+   <circle cx="540" cy="388" r="14" fill="#375E59"/><circle cx="540" cy="580" r="14" fill="#375E59"/>
+  </g>
+  <g fill="#E4EEE8" stroke="#375E59" stroke-width="4">
+   <rect x="34" y="532" width="298" height="126" rx="20"/>
+   <rect x="748" y="532" width="298" height="126" rx="20"/>
+   <rect x="230" y="724" width="292" height="142" rx="20"/>
+   <rect x="547" y="724" width="336" height="142" rx="20"/>
+  </g>
+  <g text-anchor="middle">
+   <text x="183" y="585">Living</text><text x="183" y="638">lineages</text>
+   <text x="897" y="585">Extinct</text><text x="897" y="638">lineages</text>
+   <text x="376" y="783">Other</text><text x="376" y="836">animals</text>
+   <text x="715" y="783" font-weight="bold">Humans</text><text x="715" y="836">you are here</text>
+  </g>
+  <path d="M715 866 V952" stroke="#375E59" stroke-width="10" fill="none"/>
+  <rect x="503" y="952" width="424" height="116" rx="20" fill="#E4EEE8" stroke="#375E59" stroke-width="4"/>
+  <text x="715" y="1001" text-anchor="middle">Cultural</text><text x="715" y="1054" text-anchor="middle">learning</text>
+  <rect x="73" y="952" width="390" height="116" rx="20" fill="#F4E5CE" stroke="#8A542B" stroke-width="4"/>
+  <text x="268" y="1001" text-anchor="middle">Engineered</text><text x="268" y="1054" text-anchor="middle">systems</text>
+  <g stroke="#8A542B" stroke-width="10" fill="none" stroke-dasharray="18 18" stroke-linecap="round">
+   <path d="M268 1068 C268 1160 425 1132 540 1218 M715 1068 C715 1160 655 1132 540 1218"/>
+  </g>
+  <rect x="172" y="1218" width="736" height="160" rx="22" fill="#F4E5CE" stroke="#8A542B" stroke-width="6" stroke-dasharray="18 12"/>
+  <text x="540" y="1283" text-anchor="middle" font-weight="bold">Future collaboration?</text>
+  <text x="540" y="1345" text-anchor="middle">An open question</text>
+  <path d="M75 1468 H195" stroke="#375E59" stroke-width="10"/>
+  <text x="225" y="1483">Conceptual branches</text>
+  <path d="M75 1550 H195" stroke="#8A542B" stroke-width="10" stroke-dasharray="18 18"/>
+  <text x="225" y="1565">Proposed possibilities</text>
+  <text x="540" y="1670" text-anchor="middle" font-size="48">Not a phylogenetic tree.</text>
+  <text x="540" y="1735" text-anchor="middle" font-size="48">Not a sentience verdict.</text>
+ </g>
+</svg>
