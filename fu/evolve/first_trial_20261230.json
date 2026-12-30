@@ -1,0 +1,38 @@
+{
+ "when": "2026-12-30 14:31",
+ "models": [
+  "qwen3:14b",
+  "gemma3:12b",
+  "phi4:14b"
+ ],
+ "papers": 11,
+ "comparisons": 66,
+ "votes": {
+  "joined": 15,
+  "polished": 9,
+  "unsteady": 42
+ },
+ "by_judge": {
+  "qwen3:14b": {
+   "joined": 8,
+   "unsteady": 12,
+   "polished": 2
+  },
+  "gemma3:12b": {
+   "joined": 3,
+   "unsteady": 16,
+   "polished": 3
+  },
+  "phi4:14b": {
+   "joined": 4,
+   "unsteady": 14,
+   "polished": 4
+  }
+ },
+ "mean_words": {
+  "first": 89.8,
+  "joined": 90.1,
+  "polished": 88.3
+ },
+ "papers_at_commit": "fd7c9d2d3270b73dac8e4d2ac976ab6851130c2e"
+}
