@@ -184,3 +184,4 @@ This list was built from today's work. The older backlogs below hold more, and t
   B. Whitepapers: every planned paper exists at least as a clearly bannered DRAFT placeholder (title, abstract, contribution statement, how to assess, open questions); WP08 R1 critiqued by ChatGPT; citations verified.
   C. Ebooks: each matured one round (fresh-eyes reviews from ChatGPT and, where rick relays, Meta AI; fixes applied; released) and synced to stores via rick's D2D sign-off.
   D. Portsmouth draft rebuilt with clean links and the complete list, staged for rick on 10 Jan.
+152a. Godspawn layout (rick 29 Dec 23:30): verses are centre-justified (rick fixed the early ones in his reading copy); apply to all verses in the build CSS (verse class), keeping no paragraph indent on verse lines.
