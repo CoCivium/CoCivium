@@ -59,6 +59,10 @@ def test_edited_job_runs_again_and_keeps_both_files():
 def test_half_written_cache_line_survives():
     r, m, l = lane([V], lambda *a: A("yes")); (r / "cache.jsonl").write_text('{"k": "ha'); l = Lane(r, m); l.run(); assert led(r)[0]["status"] == "agreed" and len(Lane(r, m).cache) == 3
 
+def test_results_appear_batch_by_batch():
+    r, m, l = lane([{**V, "id": str(i), "source": str(i)} for i in range(5)], lambda *a: A("yes")); n = []
+    x = l.run(lambda: n.append(1) or len(n) > 7, batch=2); assert x["stopped"] and x["waiting"] == 3 and len(led(r)) == 2 and (r / "status.txt").read_text().split("|")[1:] == ["2", "3"]
+    assert l.run(batch=2)["finished"] == 3
 def test_status_line():
     r, m, l = lane([V], lambda *a: A("yes")); l.run(); assert (r / "status.txt").read_text().split("|")[1:] == ["1", "0"]
 
