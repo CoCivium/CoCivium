@@ -83,5 +83,15 @@ def test_at_once_survives_a_failing_model():
     def f(*a): raise OSError("down")
     r, m, l = lane([{**V, "id": str(i), "source": str(i)} for i in range(12)], f); x = Lane(r, m, 4).run(); assert x["stopped"] and "down" in x["why"] and not (r / "ledger.jsonl").exists()
 
+def test_share_steps_aside_only_when_the_person_needs_the_machine():
+    from fu_lane import Share
+    ps, scr = {"steward": "T1"}, [0]; s = Share(["a", "b"], lambda: dict(ps), lambda: scr[0])
+    assert s() == ""                              # a parked model is not a person asking
+    ps["a"] = "T9"; assert s() == ""              # our own model
+    ps["steward"] = "T5"; assert "steward" in s() # asked again: the person is talking to FU
+    ps["steward"] = "T1"; assert s() == ""
+    for n in (2, 5): scr[0] = n; assert s() == "" # a full-screen film or an ordinary desktop: carry on
+    for n in (3, 4): scr[0] = n; assert "full-screen" in s()
+
 if __name__ == "__main__":
     t = [v for k, v in list(globals().items()) if k.startswith("test_")]; [f() for f in t]; print(f"{len(t)} of {len(t)} passed")

@@ -192,10 +192,37 @@ def idle_seconds():
     return ((ctypes.windll.kernel32.GetTickCount() - l.t) & 0xFFFFFFFF) / 1000
 
 
+class Share:
+    """Work beside the person, and step aside only when they plainly need the machine. Calling it gives the reason, or "" to carry on.
+    1. A full-screen 3D program (a game) or a presentation is running.
+    2. The person has just asked another local model something, which means they are talking to FU. A model that was already parked in memory does not count."""
+    def __init__(self, ours, loaded=None, screen=None):
+        self.ours, self.loaded, self.screen = set(ours), loaded or loaded_models, screen or screen_state
+        self.before = self.loaded()
+    def __call__(self):
+        if self.screen() in (3, 4): return "full-screen 3D or presentation"
+        for name, until in self.loaded().items():
+            if name not in self.ours and until > self.before.get(name, ""): return f"the person is using {name}"
+        return ""
+
+
+def loaded_models():
+    try: return {m["name"]: m.get("expires_at", "") for m in json.loads(urllib.request.urlopen(OLLAMA + "/api/ps", timeout=5).read()).get("models", [])}
+    except Exception: return {}
+
+
+def screen_state():          # Windows: 3 = full-screen 3D, 4 = presentation mode
+    if os.name != "nt": return 0
+    import ctypes
+    s = ctypes.c_int(0)
+    return s.value if ctypes.windll.shell32.SHQueryUserNotificationState(ctypes.byref(s)) == 0 else 0
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     a = argparse.ArgumentParser(); a.add_argument("root"); a.add_argument("--minutes", type=float, default=110)
     a.add_argument("--idle", type=float, default=0, help="stop when the person has used the PC within this many seconds"); a.add_argument("--pause", default="")
+    a.add_argument("--share", default="", metavar="MODELS", help="work while the person is using the PC, stepping aside for games, presentations and their own questions to a model; give the lane's own models, comma-separated")
     a.add_argument("--at-once", type=int, default=1, help="questions out at the same time; only helps if the model server has that many slots (OLLAMA_NUM_PARALLEL)")
     o = a.parse_args(); end = time.time() + o.minutes * 60
     lock = open(Path(o.root) / "lane.lock", "a+")
@@ -203,5 +230,10 @@ if __name__ == "__main__":
         if os.name == "nt": import msvcrt; lock.seek(0); msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
         else: import fcntl; fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: print(json.dumps({"stopped": True, "why": "another lane is running"})); sys.exit(0)
-    stop = lambda: time.time() > end or (o.idle and idle_seconds() < o.idle) or bool(o.pause and Path(o.pause).exists())
-    print(json.dumps(Lane(o.root, Models(), o.at_once).run(stop)))
+    share = Share(o.share.split(",")) if o.share else (lambda: ""); why = [""]
+    def stop():
+        why[0] = "time is up" if time.time() > end else "paused" if o.pause and Path(o.pause).exists() else "the person is back" if o.idle and idle_seconds() < o.idle else share()
+        return bool(why[0])
+    out = Lane(o.root, Models(), o.at_once).run(stop)
+    if out["stopped"]: out.setdefault("why", why[0])
+    print(json.dumps(out))
