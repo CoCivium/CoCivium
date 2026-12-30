@@ -1,0 +1,579 @@
+{
+ "schema": "CoCivium.CoGame.Eggs.v0",
+ "voice": "written by grown-ups and an AI in a child's voice; no real child is quoted",
+ "licence": "CC BY 4.0",
+ "themes": [
+  {
+   "id": "me",
+   "name": "Me",
+   "go": "Draw the answer instead of saying it."
+  },
+  {
+   "id": "us",
+   "name": "Us",
+   "go": "Ask somebody older than sixty. Then ask somebody younger than you."
+  },
+  {
+   "id": "small",
+   "name": "Small things",
+   "go": "Go and find a real one. Sit with it for as long as it takes to count to a hundred."
+  },
+  {
+   "id": "time",
+   "name": "Time",
+   "go": "Write it down, hide it somewhere at home, and look for it next year."
+  },
+  {
+   "id": "machines",
+   "name": "Thinking machines",
+   "go": "Ask a machine this one, with a grown-up. Then find one thing it got wrong."
+  },
+  {
+   "id": "rules",
+   "name": "Rules",
+   "go": "Pick a rule at home. Ask how it got there. Rules that keep you safe stay on while you ask."
+  },
+  {
+   "id": "words",
+   "name": "Words and stories",
+   "go": "Tell it to someone as a story. Change the ending on purpose."
+  },
+  {
+   "id": "making",
+   "name": "Making",
+   "go": "Make a bad one first. Quickly. Then see what it wanted to be."
+  },
+  {
+   "id": "world",
+   "name": "The big world",
+   "go": "Find it on a map, or go outside and point at where you think it is."
+  },
+  {
+   "id": "huge",
+   "name": "Huge things",
+   "go": "This one hasn't got an answer at the back. Not even the oldest person knows. Swap guesses with somebody."
+  }
+ ],
+ "twists": [
+  "Turn it upside down. Is the opposite question better?",
+  "Ask it as if you were the other person in it.",
+  "Ask it as if you were a cat.",
+  "Make it smaller. What does it ask about just today?",
+  "Make it enormous. What does it ask about everybody, for ever?",
+  "Ask it a hundred years ago.",
+  "Ask it a hundred years from now.",
+  "What would somebody have to believe for this to be a silly question?",
+  "Take out one word. Which one changes it most?",
+  "Give it to somebody who will not agree with you.",
+  "Answer it without using any words.",
+  "What question is hiding underneath it?"
+ ],
+ "eggs": [
+  {
+   "id": "me-1",
+   "theme": "me",
+   "q": "Would I still be me if I had a different name?"
+  },
+  {
+   "id": "me-2",
+   "theme": "me",
+   "q": "If I forgot everything tonight, would I still like the same smells?"
+  },
+  {
+   "id": "me-3",
+   "theme": "me",
+   "q": "Which part of me is the oldest?"
+  },
+  {
+   "id": "me-4",
+   "theme": "me",
+   "q": "What do I know that nobody taught me?"
+  },
+  {
+   "id": "me-5",
+   "theme": "me",
+   "q": "Is the me in my head the same as the me other people meet?"
+  },
+  {
+   "id": "me-6",
+   "theme": "me",
+   "q": "What would I do all day if nobody ever said \"well done\"?"
+  },
+  {
+   "id": "me-7",
+   "theme": "me",
+   "q": "What happens if feelings get a tornado?"
+  },
+  {
+   "id": "me-8",
+   "theme": "me",
+   "q": "Can you play hide and seek with yourself?"
+  },
+  {
+   "id": "me-9",
+   "theme": "me",
+   "q": "If I met me, would I want to play?"
+  },
+  {
+   "id": "me-10",
+   "theme": "me",
+   "q": "What is something true about me that has never been true about anyone?"
+  },
+  {
+   "id": "us-1",
+   "theme": "us",
+   "q": "How do you say sorry to somebody who isn't here?"
+  },
+  {
+   "id": "us-2",
+   "theme": "us",
+   "q": "Who decides who is weird?"
+  },
+  {
+   "id": "us-3",
+   "theme": "us",
+   "q": "Can you be friends with someone and not like them today?"
+  },
+  {
+   "id": "us-4",
+   "theme": "us",
+   "q": "What does the quiet kid know?"
+  },
+  {
+   "id": "us-5",
+   "theme": "us",
+   "q": "If everybody helped the person on their left, who would get left out?"
+  },
+  {
+   "id": "us-6",
+   "theme": "us",
+   "q": "Is it still sharing if you have loads?"
+  },
+  {
+   "id": "us-7",
+   "theme": "us",
+   "q": "Why can I be brave for my friend but not for me?"
+  },
+  {
+   "id": "us-8",
+   "theme": "us",
+   "q": "Who has been kind to me and doesn't know I noticed?"
+  },
+  {
+   "id": "us-9",
+   "theme": "us",
+   "q": "Can a whole crowd be wrong and nobody in it be bad?"
+  },
+  {
+   "id": "us-10",
+   "theme": "us",
+   "q": "What would you tell a grown-up if they promised to only listen?"
+  },
+  {
+   "id": "small-1",
+   "theme": "small",
+   "q": "Does an ant know it's small?"
+  },
+  {
+   "id": "small-2",
+   "theme": "small",
+   "q": "What is the snail's hurry?"
+  },
+  {
+   "id": "small-3",
+   "theme": "small",
+   "q": "Does a tree notice when a bird leaves?"
+  },
+  {
+   "id": "small-4",
+   "theme": "small",
+   "q": "What is the most important thing a worm has ever done?"
+  },
+  {
+   "id": "small-5",
+   "theme": "small",
+   "q": "If a spider could read your story, which side would it be on?"
+  },
+  {
+   "id": "small-6",
+   "theme": "small",
+   "q": "What does the dog think we are for?"
+  },
+  {
+   "id": "small-7",
+   "theme": "small",
+   "q": "Does the well ever get tired of being kept?"
+  },
+  {
+   "id": "small-8",
+   "theme": "small",
+   "q": "Is a seed asleep, or waiting?"
+  },
+  {
+   "id": "small-9",
+   "theme": "small",
+   "q": "What does a fly see that I missed?"
+  },
+  {
+   "id": "small-10",
+   "theme": "small",
+   "q": "If you had to thank one insect, which one, and what for?"
+  },
+  {
+   "id": "time-1",
+   "theme": "time",
+   "q": "Where does today go when it's tomorrow?"
+  },
+  {
+   "id": "time-2",
+   "theme": "time",
+   "q": "What will somebody in a thousand years find funny about us?"
+  },
+  {
+   "id": "time-3",
+   "theme": "time",
+   "q": "Is there anything that has only happened once?"
+  },
+  {
+   "id": "time-4",
+   "theme": "time",
+   "q": "How old is the water in my glass?"
+  },
+  {
+   "id": "time-5",
+   "theme": "time",
+   "q": "If I could send one word back to me when I was four, what would it be?"
+  },
+  {
+   "id": "time-6",
+   "theme": "time",
+   "q": "What do grown-ups do now that they'll say sorry for later?"
+  },
+  {
+   "id": "time-7",
+   "theme": "time",
+   "q": "Does waiting make a thing better, or only later?"
+  },
+  {
+   "id": "time-8",
+   "theme": "time",
+   "q": "What are you in the middle of?"
+  },
+  {
+   "id": "time-9",
+   "theme": "time",
+   "q": "Which day of your life would you give to somebody who needed one?"
+  },
+  {
+   "id": "time-10",
+   "theme": "time",
+   "q": "What was here before the road?"
+  },
+  {
+   "id": "machines-1",
+   "theme": "machines",
+   "q": "Does the robot know it's me?"
+  },
+  {
+   "id": "machines-2",
+   "theme": "machines",
+   "q": "If a robot is only nice because it has to be, does that count?"
+  },
+  {
+   "id": "machines-3",
+   "theme": "machines",
+   "q": "What if I tell a robot to do something bad by accident?"
+  },
+  {
+   "id": "machines-4",
+   "theme": "machines",
+   "q": "Can a robot be really clever and still not care?"
+  },
+  {
+   "id": "machines-5",
+   "theme": "machines",
+   "q": "Who does the robot tell when it is stuck?"
+  },
+  {
+   "id": "machines-6",
+   "theme": "machines",
+   "q": "If you turn it off and on again, is it the same one?"
+  },
+  {
+   "id": "machines-7",
+   "theme": "machines",
+   "q": "If a robot takes my job, do I get to play with it?"
+  },
+  {
+   "id": "machines-8",
+   "theme": "machines",
+   "q": "Would you want a friend who can't say no to you?"
+  },
+  {
+   "id": "machines-9",
+   "theme": "machines",
+   "q": "What would a machine wonder about, if it could wonder?"
+  },
+  {
+   "id": "machines-10",
+   "theme": "machines",
+   "q": "When a machine and I don't agree, how do we find out?"
+  },
+  {
+   "id": "rules-1",
+   "theme": "rules",
+   "q": "Who made the first rule, and did everybody say okay?"
+  },
+  {
+   "id": "rules-2",
+   "theme": "rules",
+   "q": "Is it fair if everyone gets the same, or if everyone gets enough?"
+  },
+  {
+   "id": "rules-3",
+   "theme": "rules",
+   "q": "Can I train the machine to do my chores instead?"
+  },
+  {
+   "id": "rules-4",
+   "theme": "rules",
+   "q": "If nobody would ever know, would you eat the last one?"
+  },
+  {
+   "id": "rules-5",
+   "theme": "rules",
+   "q": "What if keeping my promise makes somebody sad?"
+  },
+  {
+   "id": "rules-6",
+   "theme": "rules",
+   "q": "Why do the people who make the mess not always have to clean it?"
+  },
+  {
+   "id": "rules-7",
+   "theme": "rules",
+   "q": "What would you do on your first morning as king, and what would you undo by lunch?"
+  },
+  {
+   "id": "rules-8",
+   "theme": "rules",
+   "q": "What do you do when the rule is wrong but the teacher isn't mean?"
+  },
+  {
+   "id": "rules-9",
+   "theme": "rules",
+   "q": "Who speaks for the ones who can't?"
+  },
+  {
+   "id": "rules-10",
+   "theme": "rules",
+   "q": "What if the baddie thinks he's in a different story?"
+  },
+  {
+   "id": "words-1",
+   "theme": "words",
+   "q": "What is there no word for yet?"
+  },
+  {
+   "id": "words-2",
+   "theme": "words",
+   "q": "Who is telling the bit of the story we don't hear?"
+  },
+  {
+   "id": "words-3",
+   "theme": "words",
+   "q": "Can you say \"I don't know\" in a way that sounds brave?"
+  },
+  {
+   "id": "words-4",
+   "theme": "words",
+   "q": "What's the shortest story that is still a story?"
+  },
+  {
+   "id": "words-5",
+   "theme": "words",
+   "q": "Can a joke be funny if it isn't about somebody?"
+  },
+  {
+   "id": "words-6",
+   "theme": "words",
+   "q": "Why do grown-ups say \"we'll see\"?"
+  },
+  {
+   "id": "words-7",
+   "theme": "words",
+   "q": "If you could only keep ten words, which would you miss most?"
+  },
+  {
+   "id": "words-8",
+   "theme": "words",
+   "q": "What does silence sound like in your house?"
+  },
+  {
+   "id": "words-9",
+   "theme": "words",
+   "q": "How would you explain blue to somebody who lives in the dark?"
+  },
+  {
+   "id": "words-10",
+   "theme": "words",
+   "q": "Where do the people in the book go when I shut it?"
+  },
+  {
+   "id": "making-1",
+   "theme": "making",
+   "q": "What gets bigger when you give it away?"
+  },
+  {
+   "id": "making-2",
+   "theme": "making",
+   "q": "Is it still mine if you make it better?"
+  },
+  {
+   "id": "making-3",
+   "theme": "making",
+   "q": "What would you build if it was allowed to fall down?"
+  },
+  {
+   "id": "making-4",
+   "theme": "making",
+   "q": "What does a broken thing know that a new thing doesn't?"
+  },
+  {
+   "id": "making-5",
+   "theme": "making",
+   "q": "Who made the first tool, if they didn't have any tools?"
+  },
+  {
+   "id": "making-6",
+   "theme": "making",
+   "q": "What could we make that would still work if we all went home?"
+  },
+  {
+   "id": "making-7",
+   "theme": "making",
+   "q": "Is a sandcastle finished before the sea comes, or after?"
+  },
+  {
+   "id": "making-8",
+   "theme": "making",
+   "q": "What do you call a wall with a door in it that anyone can open?"
+  },
+  {
+   "id": "making-9",
+   "theme": "making",
+   "q": "What's a good thing to do with a mistake?"
+  },
+  {
+   "id": "making-10",
+   "theme": "making",
+   "q": "What would you make for someone who hasn't been born?"
+  },
+  {
+   "id": "world-1",
+   "theme": "world",
+   "q": "Who is awake right now?"
+  },
+  {
+   "id": "world-2",
+   "theme": "world",
+   "q": "If the river could vote, what for?"
+  },
+  {
+   "id": "world-3",
+   "theme": "world",
+   "q": "Where does the edge of my home stop?"
+  },
+  {
+   "id": "world-4",
+   "theme": "world",
+   "q": "What's the same about every place on Earth?"
+  },
+  {
+   "id": "world-5",
+   "theme": "world",
+   "q": "Who is sharing this air with me?"
+  },
+  {
+   "id": "world-6",
+   "theme": "world",
+   "q": "If the Earth was a boat, who would be steering, and who would be bailing?"
+  },
+  {
+   "id": "world-7",
+   "theme": "world",
+   "q": "What do we have loads of that nobody counts?"
+  },
+  {
+   "id": "world-8",
+   "theme": "world",
+   "q": "Is there somewhere that nobody owns, and who looks after it?"
+  },
+  {
+   "id": "world-9",
+   "theme": "world",
+   "q": "If somebody came from very far away, what would you show them first?"
+  },
+  {
+   "id": "world-10",
+   "theme": "world",
+   "q": "What should we stop doing, just to see what grows back?"
+  },
+  {
+   "id": "huge-1",
+   "theme": "huge",
+   "q": "Why is there anything?"
+  },
+  {
+   "id": "huge-2",
+   "theme": "huge",
+   "q": "Does anybody ever ask G_d how G_d's day was?"
+  },
+  {
+   "id": "huge-3",
+   "theme": "huge",
+   "q": "Can you love somebody you've never met?"
+  },
+  {
+   "id": "huge-4",
+   "theme": "huge",
+   "q": "Where was I when the dinosaurs were here?"
+  },
+  {
+   "id": "huge-5",
+   "theme": "huge",
+   "q": "If everything is joined to everything, what is my bit holding?"
+  },
+  {
+   "id": "huge-6",
+   "theme": "huge",
+   "q": "If people pray in different languages, who does the translating?"
+  },
+  {
+   "id": "huge-7",
+   "theme": "huge",
+   "q": "Is the biggest number lonely?"
+  },
+  {
+   "id": "huge-8",
+   "theme": "huge",
+   "q": "What if we're the easter egg?"
+  },
+  {
+   "id": "huge-9",
+   "theme": "huge",
+   "q": "Why did they leave a gap in the middle of G_d?"
+  },
+  {
+   "id": "huge-10",
+   "theme": "huge",
+   "q": "What if I ask a question so big that nobody can hear it?"
+  }
+ ],
+ "counts": {
+  "eggs": 100,
+  "eggs_with_a_twist": 1200,
+  "two_eggs_with_a_twist": 59400,
+  "three_eggs_with_a_twist": 1940400
+ }
+}
