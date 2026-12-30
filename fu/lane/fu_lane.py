@@ -133,36 +133,48 @@ class Lane:
     def status(self, waiting):          # one line for the ticker, so it never has to read the whole ledger
         (self.root / "status.txt").write_text(f"{time.strftime('%Y-%m-%dT%H:%M:%S')}|{self.n[0]}|{waiting}", encoding="ascii")
 
-    def run(self, stop=lambda: False):
-        live, count = {}, {"finished": 0, "asked": 0, "errors": 0}
-        jobs = []
+    def run(self, stop=lambda: False, batch=120):
+        """Work in batches, so that finished results appear every few minutes and not only at the very end."""
+        jobs, total = [], {"finished": 0, "asked": 0, "errors": 0}
         for p in sorted((self.root / "queue").glob("*.json")):
             data = json.loads(p.read_text(encoding="utf-8")); jobs += data if isinstance(data, list) else [data]
+        todo = {}
         for job in sorted(jobs, key=lambda j: j.get("priority", 5)):
             key = sha(json.dumps(job, sort_keys=True, ensure_ascii=False))
-            if key in self.done or key in live: continue
+            if key not in self.done: todo.setdefault(key, job)
+        self.status(len(todo)); left = list(todo.items())
+        while left:
+            now, left = left[:batch], left[batch:]
+            c = self.run_batch(now, stop, len(left))
+            for k in total: total[k] += c[k]
+            if c["stopped"]: return {**total, **{k: v for k, v in c.items() if k not in total}}
+        self.status(0); return {**total, "waiting": 0, "stopped": False}
+
+    def run_batch(self, todo, stop, later):
+        live, count = {}, {"finished": 0, "asked": 0, "errors": 0}
+        for key, job in todo:
             try: g = {"draft": draft, "vote": vote}[job["kind"]](job, self.models); live[key] = [job, g, next(g)]
             except Exception as e: self.receipt(job, key, {"status": "invalid", "why": str(e)}, str(e)); count["errors"] += 1
-        fails = {}; self.status(len(live))
+        fails = {}
         while live:
             # Loading a model costs far more than asking it once, so finish everything waiting for one model before changing.
             need = [v[2][0] for v in live.values()]; model = max(set(need), key=need.count)
             for key in [k for k, v in live.items() if v[2][0] == model]:
                 job, g, req = live[key]; ck = sha(json.dumps(req, ensure_ascii=False))
                 if ck not in self.cache:
-                    if stop(): return {**count, "waiting": len(live), "stopped": True}
+                    if stop(): return {**count, "waiting": len(live) + later, "stopped": True}
                     try: ans = self.models.ask(*req); count["asked"] += 1
                     except Exception as e:
                         count["errors"] += 1; fails[model] = fails.get(model, 0) + 1
-                        if fails[model] >= 3: return {**count, "waiting": len(live), "stopped": True, "why": f"{model}: {e}"}
+                        if fails[model] >= 3: return {**count, "waiting": len(live) + later, "stopped": True, "why": f"{model}: {e}"}
                         continue
                     fails[model] = 0
                     if not ans.strip(): ans = "(no answer)"
                     self.cache[ck] = ans; self._append(self.cachef, {"k": ck, "v": ans})
                 try: live[key][2] = g.send(self.cache[ck])
-                except StopIteration as s: self.receipt(job, key, *s.value); count["finished"] += 1; del live[key]; self.status(len(live))
+                except StopIteration as s: self.receipt(job, key, *s.value); count["finished"] += 1; del live[key]; self.status(len(live) + later)
                 except Exception as e: self.receipt(job, key, {"status": "invalid", "why": str(e)}, str(e)); count["errors"] += 1; del live[key]
-        self.status(0); return {**count, "waiting": 0, "stopped": False}
+        return {**count, "waiting": later, "stopped": False}
 
 
 def idle_seconds():
