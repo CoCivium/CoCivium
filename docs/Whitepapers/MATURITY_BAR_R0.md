@@ -33,3 +33,5 @@ Steps 4, 5 and 7 cannot be written into existence. They have to happen.
 ## The quickest honest gain
 
 Run one small test for WP11 or WP06 and publish the result, even if it goes against us. "We tried this, and here is what failed" will do more with a serious reader than another round of rewriting.
+
+**Which priors help, and which hurt:** [PRIORS_TO_EVIDENCE_R0.md](PRIORS_TO_EVIDENCE_R0.md).
