@@ -185,3 +185,4 @@ This list was built from today's work. The older backlogs below hold more, and t
   C. Ebooks: each matured one round (fresh-eyes reviews from ChatGPT and, where rick relays, Meta AI; fixes applied; released) and synced to stores via rick's D2D sign-off.
   D. Portsmouth draft rebuilt with clean links and the complete list, staged for rick on 10 Jan.
 152a. Godspawn layout (rick 29 Dec 23:30): verses are centre-justified (rick fixed the early ones in his reading copy); apply to all verses in the build CSS (verse class), keeping no paragraph indent on verse lines.
+152b. Spelling (rick 29 Dec 23:30, leans UK): Godspawn uses British spelling throughout (colour, centre, realise, travelled), applied consistently in the rework; set book metadata lang to en-GB (currently en-CA). Other CoCivium books: decide per book, consistency within each.
