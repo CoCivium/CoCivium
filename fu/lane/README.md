@@ -15,3 +15,7 @@ R2 refuses a grader from the writer's own family, reads grades from strict JSON,
 **Known limits.** Three local models can share a blind spot. A pass means "worth a person's time", not "true".
 
 Run: `python -I fu_lane.py <folder> --minutes 110 --idle 60`. Tests: `python test_fu_lane.py`.
+
+**Several at once (30 Dec).** `--at-once 4` sends four questions together. It only helps if the model server has that many slots: `OLLAMA_NUM_PARALLEL=4`, and `FU_CTX=4096` so that they fit on the card. Measured: docs/FU/FU_BEYOND_ONE_PC_R0.md.
+
+**Several computers.** `federate.py` splits a queue into shares, checks what comes back, and merges it. Tests: `python -I test_federate.py`.

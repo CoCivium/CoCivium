@@ -24,3 +24,11 @@ rick [said]: CoVibeTru is the latest of the CoVibe family; it uses CoTerms; a ca
 - CoPlay, not CoWork: futures work is play, and builds are sandboxed in play before test harnesses and gates, because immediate release can cause harm at large scale.
 - Culture lag: bio substrates adapt slowly, synths fast (CoCultureDynamic+). Each human in a fast-changing environment becomes "culturally dereferenced" or "culturally obsolete", a cousin of sentient speciation. Grade [INT]; supporting precedent: cultural lag (William F. Ogburn, 1922).
 - Output: a CoVibe chapter, a glossary refresh, and a CoHush list of paradoxes and speculations.
+
+## C2. CoSentience, drawn from our own days (added 30 Dec 2026)
+rick [said]: the evolution march of humans and synths might evolve from what we learn in our own operations; we are our own best test subjects, if we can find clean ground to anchor to, and sometimes even when we can't.
+- **First drawing:** [one_day_20261230.svg](../CoSentience/one_day_20261230.svg). One real day as a branching tree: what we tried, what failed, what joined back. Every box has a receipt.
+- **Clean ground** means a result that existed before anyone knew how it would come out: a test written first, a planted error, a count made by a machine. Where there is none, draw the branch dashed and say so.
+- **The weak spot:** we are the subject, the observer and the artist. So the drawing must show dead ends at the same size as successes, and somebody else should be able to redraw it from the receipts and get the same shape.
+- **What the day taught, compared with the famous picture:** nothing marched. Two of the three useful branches began with something that did not work.
+- **Next:** one drawing a week, made by script from the receipts, then a year on one page.

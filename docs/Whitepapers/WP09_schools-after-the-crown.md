@@ -27,7 +27,7 @@ This paper sets out a research programme. It does not report results.
 
 ## Abstract
 
-Schools and universities have long held a crown: the recognised right to say who knows what. AI tutoring, unbundled provision and alternative credentials now press on that right. This paper argues that education systems are better placed to lead the transition than to resist it, and proposes four moves: redeploy staff rather than discard them, with particular care for administrators and grant-funded researchers; make experiments in what a school is routine, registered and reversible; treat children as co-teachers within firm safeguards; and shift accreditation, in part, toward assessed bodies of work. It engages randomised evidence that AI help can raise practice scores while harming unaided learning unless it is designed with guardrails, and evidence that a well-designed AI tutor can outperform a strong classroom lesson. It states three hypotheses with falsifiers and a pilot design. It is written with respect for educators, whose judgement made the best results in this literature possible. No data have been collected.
+Schools and universities have long held a crown: the recognised right to say who knows what. AI tutoring, unbundled provision and alternative credentials now press on that right. This paper argues that education systems are better placed to lead the transition than to resist it, and proposes four moves: redeploy staff rather than discard them, with particular care for administrators and grant-funded researchers; make experiments in what a school is routine, registered and reversible; treat children as co-teachers within firm safeguards; and shift accreditation, in part, toward assessed bodies of work. It engages randomised evidence that AI help can raise practice scores while harming unaided learning unless it is designed with guardrails, and evidence that a well-designed AI tutor can outperform a strong classroom lesson. It states three hypotheses with falsifiers and a pilot design. It is written with respect for educators, whose judgement made the best results in this literature possible. No data have been collected. In plain words, its teaching claim would be wrong if children who help to teach the AI learned no more than children who are simply given answers.
 
 ---
 
@@ -119,7 +119,7 @@ This is a design for review. No institution has agreed to it.
 
 **Institutional change.** DiMaggio and Powell (1983), Clark (1998) and Kezar (2018) explain why universities change slowly and how they change when they do. The redeployment commitment is designed with their findings in mind.
 
-**Participation and partnership.** Hart (1992) and Cook-Sather et al. (2014) supply the standards that co-teaching must meet.
+**Participation and partnership.** Hart (1992) and Cook-Sather et al. (2014) give the guidance that co-teaching would start from.
 
 **What this paper adds.** It joins four moves usually discussed apart, ties each to a falsifiable hypothesis or a stated risk, and treats staff redeployment as part of the design rather than an afterthought.
 
