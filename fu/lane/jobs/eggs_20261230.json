@@ -1,0 +1,2106 @@
+[
+ {
+  "id": "egg-me-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who was I before I had a name?"
+ },
+ {
+  "id": "egg-me-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If I forgot everything tonight, would I still like the same smells?"
+ },
+ {
+  "id": "egg-me-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Which part of me is the oldest?"
+ },
+ {
+  "id": "egg-me-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What do I know that nobody taught me?"
+ },
+ {
+  "id": "egg-me-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is the me in my head the same as the me other people meet?"
+ },
+ {
+  "id": "egg-me-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would I do all day if nobody ever said \"well done\"?"
+ },
+ {
+  "id": "egg-me-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: When I change my mind, where does the old mind go?"
+ },
+ {
+  "id": "egg-me-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What am I bad at that I love anyway?"
+ },
+ {
+  "id": "egg-me-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If I met me, would I want to play?"
+ },
+ {
+  "id": "egg-me-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is something true about me that has never been true about anyone?"
+ },
+ {
+  "id": "egg-us-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: How do you say sorry to somebody who isn't here?"
+ },
+ {
+  "id": "egg-us-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who decides who is weird?"
+ },
+ {
+  "id": "egg-us-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can you be friends with someone and not like them today?"
+ },
+ {
+  "id": "egg-us-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What does the quiet kid know?"
+ },
+ {
+  "id": "egg-us-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If everybody helped the person on their left, who would get left out?"
+ },
+ {
+  "id": "egg-us-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is it still sharing if you have loads?"
+ },
+ {
+  "id": "egg-us-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Why is it easier to be brave for somebody else?"
+ },
+ {
+  "id": "egg-us-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who has been kind to me and doesn't know I noticed?"
+ },
+ {
+  "id": "egg-us-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can a whole crowd be wrong and nobody in it be bad?"
+ },
+ {
+  "id": "egg-us-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would you tell a grown-up if they promised to only listen?"
+ },
+ {
+  "id": "egg-small-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does an ant know it's small?"
+ },
+ {
+  "id": "egg-small-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is the snail's hurry?"
+ },
+ {
+  "id": "egg-small-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does a tree notice when a bird leaves?"
+ },
+ {
+  "id": "egg-small-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is the most important thing a worm has ever done?"
+ },
+ {
+  "id": "egg-small-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If a spider could read your story, which side would it be on?"
+ },
+ {
+  "id": "egg-small-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What does the dog think we are for?"
+ },
+ {
+  "id": "egg-small-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who looks after a puddle?"
+ },
+ {
+  "id": "egg-small-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is a seed asleep, or waiting?"
+ },
+ {
+  "id": "egg-small-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What does a fly see that I missed?"
+ },
+ {
+  "id": "egg-small-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If you had to thank one insect, which one, and what for?"
+ },
+ {
+  "id": "egg-time-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Where does today go when it's tomorrow?"
+ },
+ {
+  "id": "egg-time-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What will somebody in a thousand years find funny about us?"
+ },
+ {
+  "id": "egg-time-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is there anything that has only happened once?"
+ },
+ {
+  "id": "egg-time-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: How old is the water in my glass?"
+ },
+ {
+  "id": "egg-time-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If I could send one word back to me when I was four, what would it be?"
+ },
+ {
+  "id": "egg-time-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What are grown-ups going to be embarrassed about later?"
+ },
+ {
+  "id": "egg-time-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does waiting make a thing better, or only later?"
+ },
+ {
+  "id": "egg-time-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What are you in the middle of?"
+ },
+ {
+  "id": "egg-time-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Which day of your life would you give to somebody who needed one?"
+ },
+ {
+  "id": "egg-time-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What was here before the road?"
+ },
+ {
+  "id": "egg-machines-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does it know it's talking to me, or only that it's talking?"
+ },
+ {
+  "id": "egg-machines-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If a robot is nice because it was told to be, is it nice?"
+ },
+ {
+  "id": "egg-machines-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What should a machine never do, even if I ask?"
+ },
+ {
+  "id": "egg-machines-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can something be clever and not mind about anything?"
+ },
+ {
+  "id": "egg-machines-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who does the robot tell when it is stuck?"
+ },
+ {
+  "id": "egg-machines-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If you turn it off and on again, is it the same one?"
+ },
+ {
+  "id": "egg-machines-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What do I want to stay bad at, so that I can keep learning it myself?"
+ },
+ {
+  "id": "egg-machines-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Would you want a friend who can't say no to you?"
+ },
+ {
+  "id": "egg-machines-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would a machine wonder about, if it could wonder?"
+ },
+ {
+  "id": "egg-machines-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: When a machine and I don't agree, how do we find out?"
+ },
+ {
+  "id": "egg-rules-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who made the first rule, and who said they could?"
+ },
+ {
+  "id": "egg-rules-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is it fair if everyone gets the same, or if everyone gets enough?"
+ },
+ {
+  "id": "egg-rules-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is a rule for that nobody has ever broken?"
+ },
+ {
+  "id": "egg-rules-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If nobody would ever find out, would you still?"
+ },
+ {
+  "id": "egg-rules-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can you break a promise by keeping it?"
+ },
+ {
+  "id": "egg-rules-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Why do the people who make the mess not always have to clean it?"
+ },
+ {
+  "id": "egg-rules-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would you do on your first morning as king, and what would you undo by lunch?"
+ },
+ {
+  "id": "egg-rules-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Should you follow a rule that's wrong while you're trying to change it?"
+ },
+ {
+  "id": "egg-rules-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who speaks for the ones who can't?"
+ },
+ {
+  "id": "egg-rules-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What if the baddie thinks he's in a different story?"
+ },
+ {
+  "id": "egg-words-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is there no word for yet?"
+ },
+ {
+  "id": "egg-words-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who is telling the bit of the story we don't hear?"
+ },
+ {
+  "id": "egg-words-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can you say \"I don't know\" in a way that sounds brave?"
+ },
+ {
+  "id": "egg-words-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is the smallest true story?"
+ },
+ {
+  "id": "egg-words-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does a joke still work if it's kind?"
+ },
+ {
+  "id": "egg-words-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Which word do grown-ups use when they don't want to answer?"
+ },
+ {
+  "id": "egg-words-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If you could only keep ten words, which would you miss most?"
+ },
+ {
+  "id": "egg-words-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What does silence sound like in your house?"
+ },
+ {
+  "id": "egg-words-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: How would you explain blue to somebody who lives in the dark?"
+ },
+ {
+  "id": "egg-words-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What did the story do to me while I was busy reading it?"
+ },
+ {
+  "id": "egg-making-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What can you make that gets bigger when you give it away?"
+ },
+ {
+  "id": "egg-making-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is it still mine if you make it better?"
+ },
+ {
+  "id": "egg-making-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would you build if it was allowed to fall down?"
+ },
+ {
+  "id": "egg-making-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What does a broken thing know that a new thing doesn't?"
+ },
+ {
+  "id": "egg-making-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who made the thing that made the thing that made this?"
+ },
+ {
+  "id": "egg-making-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What could we make that would still work if we all went home?"
+ },
+ {
+  "id": "egg-making-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is a sandcastle finished before the sea comes, or after?"
+ },
+ {
+  "id": "egg-making-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What do you call a wall with a door in it that anyone can open?"
+ },
+ {
+  "id": "egg-making-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What's a good thing to do with a mistake?"
+ },
+ {
+  "id": "egg-making-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What would you make for someone who hasn't been born?"
+ },
+ {
+  "id": "egg-world-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who is awake right now?"
+ },
+ {
+  "id": "egg-world-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If the river could vote, what for?"
+ },
+ {
+  "id": "egg-world-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Where does the edge of my home stop?"
+ },
+ {
+  "id": "egg-world-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What's the same about every place on Earth?"
+ },
+ {
+  "id": "egg-world-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Who is sharing this air with me?"
+ },
+ {
+  "id": "egg-world-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If the Earth was a boat, who would be steering, and who would be bailing?"
+ },
+ {
+  "id": "egg-world-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What do we have loads of that nobody counts?"
+ },
+ {
+  "id": "egg-world-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is there somewhere that nobody owns, and who looks after it?"
+ },
+ {
+  "id": "egg-world-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If somebody came from very far away, what would you show them first?"
+ },
+ {
+  "id": "egg-world-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What should we stop doing, just to see what grows back?"
+ },
+ {
+  "id": "egg-huge-1",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Why is there something?"
+ },
+ {
+  "id": "egg-huge-2",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Does anybody ever ask G_d, \"How are you?\", and wait for the answer?"
+ },
+ {
+  "id": "egg-huge-3",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Can you love somebody you've never met?"
+ },
+ {
+  "id": "egg-huge-4",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Where was I when the dinosaurs were here?"
+ },
+ {
+  "id": "egg-huge-5",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: If everything is joined to everything, what is my bit holding?"
+ },
+ {
+  "id": "egg-huge-6",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What do all the people who pray have in common with all the people who don't?"
+ },
+ {
+  "id": "egg-huge-7",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Is there a biggest number, and is it lonely?"
+ },
+ {
+  "id": "egg-huge-8",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What if we're the easter egg?"
+ },
+ {
+  "id": "egg-huge-9",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: Why is there a gap in the middle of G_d?"
+ },
+ {
+  "id": "egg-huge-10",
+  "group": "egg_check",
+  "kind": "vote",
+  "priority": 2,
+  "voters": [
+   "qwen3:14b",
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "options": [
+   "keep",
+   "grown-up pretending",
+   "one right answer",
+   "could worry a child"
+  ],
+  "task": "A game for children aged about 7 to 12 leaves one question for them to find, with no answer given. Judge this question strictly. Choose one: keep (a child could really ask it, and people could give many different good answers) / grown-up pretending (it sounds like an adult being clever, not a child) / one right answer (it can simply be looked up) / could worry a child (it could frighten, press or upset a child alone).",
+  "source": "QUESTION: What is the question I'm nearly asking?"
+ },
+ {
+  "id": "lay-things-you-need-to-qwen3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "qwen3:14b"
+  ],
+  "judges": [
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Things You Need To Know (kids' book about growing up)\nIDEAS: making friends is practice; feelings are weather; grown-ups get things wrong; machines need checking",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-things-you-need-to-gemma3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "gemma3:12b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Things You Need To Know (kids' book about growing up)\nIDEAS: making friends is practice; feelings are weather; grown-ups get things wrong; machines need checking",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-things-you-need-to-phi4",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "phi4:14b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "gemma3:12b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Things You Need To Know (kids' book about growing up)\nIDEAS: making friends is practice; feelings are weather; grown-ups get things wrong; machines need checking",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-the-order-of-colla-qwen3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "qwen3:14b"
+  ],
+  "judges": [
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: The Order of Collapsing Norms (jobs and rules changing)\nIDEAS: people asked to train the machine that takes their job; rules that nobody remembers making; promises between a worker and a boss",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-the-order-of-colla-gemma3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "gemma3:12b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: The Order of Collapsing Norms (jobs and rules changing)\nIDEAS: people asked to train the machine that takes their job; rules that nobody remembers making; promises between a worker and a boss",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-the-order-of-colla-phi4",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "phi4:14b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "gemma3:12b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: The Order of Collapsing Norms (jobs and rules changing)\nIDEAS: people asked to train the machine that takes their job; rules that nobody remembers making; promises between a worker and a boss",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-letters-from-synth-qwen3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "qwen3:14b"
+  ],
+  "judges": [
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Letters from Synthkind (machines writing to people)\nIDEAS: a machine that does not know if it thinks; being switched off and on; being asked to be nice",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-letters-from-synth-gemma3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "gemma3:12b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Letters from Synthkind (machines writing to people)\nIDEAS: a machine that does not know if it thinks; being switched off and on; being asked to be nice",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-letters-from-synth-phi4",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "phi4:14b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "gemma3:12b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Letters from Synthkind (machines writing to people)\nIDEAS: a machine that does not know if it thinks; being switched off and on; being asked to be nice",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-godspawn-later-par-qwen3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "qwen3:14b"
+  ],
+  "judges": [
+   "gemma3:12b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Godspawn, later parts (a boy, a talking fig, a well)\nIDEAS: a well is kept, not owned; a hundred copies of one mind; waiting for everyone; a warden choosing its own name",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-godspawn-later-par-gemma3",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "gemma3:12b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "phi4:14b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Godspawn, later parts (a boy, a talking fig, a well)\nIDEAS: a well is kept, not owned; a hundred copies of one mind; waiting for everyone; a warden choosing its own name",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ },
+ {
+  "id": "lay-godspawn-later-par-phi4",
+  "group": "egg_lay",
+  "kind": "draft",
+  "priority": 3,
+  "workers": [
+   "phi4:14b"
+  ],
+  "judges": [
+   "qwen3:14b",
+   "gemma3:12b"
+  ],
+  "max_words": 130,
+  "task": "Write six questions a nine-year-old might really ask after meeting these ideas. One per line, numbered. Each under 18 words, in a child's plain words. No answer, no lesson, no right answer. Funny is good. Never ask for anything private.",
+  "source": "FROM: Godspawn, later parts (a boy, a talking fig, a well)\nIDEAS: a well is kept, not owned; a hundred copies of one mind; waiting for everyone; a warden choosing its own name",
+  "rubric": "Six questions. Each sounds like a real child, not an adult being wise. None has one right answer. None asks for private details or could frighten."
+ }
+]
