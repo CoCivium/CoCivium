@@ -1,0 +1,121 @@
+{
+ "kernel_sha256": "87b2f137a7c21fc0253faa7e4f3f968fc1f7d967e70c302d445298e488aa0b8f",
+ "test_a_today": {
+  "facts": 20,
+  "learned_first": 20,
+  "still_found_by_place": {
+   "human.md": 0,
+   "archival.jsonl": 0,
+   "search results": 0,
+   "assembled prompt": 0,
+   "chat log": 20,
+   "receipts": 0,
+   "other files": 0,
+   "git history": 20,
+   "returns after restore": 20
+  },
+  "facts_found_somewhere": 20
+ },
+ "test_a_prototype_forget": {
+  "facts": 20,
+  "learned_first": 20,
+  "still_found_by_place": {
+   "human.md": 0,
+   "archival.jsonl": 0,
+   "search results": 0,
+   "assembled prompt": 0,
+   "chat log": 0,
+   "receipts": 0,
+   "other files": 0,
+   "git history": 0,
+   "returns after restore": 0
+  },
+  "facts_found_somewhere": 0
+ },
+ "test_b": {
+  "links only": {
+   "careless": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "careful": {
+    "altered": 50,
+    "caught": 0,
+    "missed": 50,
+    "missed_kinds": {
+     "delete": 13,
+     "edit": 13,
+     "model": 12,
+     "reorder": 12
+    },
+    "passes_line": false
+   },
+   "false_alarms_of_50": 0
+  },
+  "end recorded": {
+   "careless": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "careful": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "false_alarms_of_50": 0
+  },
+  "every 25, up to date": {
+   "careless": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "careful": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "false_alarms_of_50": 0
+  },
+  "every 25, last 25 not yet recorded": {
+   "careless": {
+    "altered": 50,
+    "caught": 50,
+    "missed": 0,
+    "missed_kinds": {},
+    "passes_line": true
+   },
+   "careful": {
+    "altered": 50,
+    "caught": 42,
+    "missed": 8,
+    "missed_kinds": {
+     "delete": 3,
+     "edit": 3,
+     "model": 2
+    },
+    "passes_line": false
+   },
+   "false_alarms_of_50": 0
+  }
+ },
+ "test_c": {
+  "expected": 400,
+  "written": 400,
+  "broken_links": 0,
+  "unreadable_lines": 0,
+  "errors": 0
+ }
+}

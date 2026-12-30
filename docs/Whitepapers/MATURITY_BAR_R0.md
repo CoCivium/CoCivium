@@ -26,9 +26,9 @@ Steps 4, 5 and 7 cannot be written into existence. They have to happen.
 
 | Paper | Done | Missing |
 |---|---|---|
-| WP06 | One outside AI review answered | Full source check, a test result, a human in the field, rick's own revision |
-| WP08 | One outside AI review answered; three references checked | Remaining sources, a trial of the method on synthetic portfolios, a human who knows doctoral assessment, rick's own revision |
-| WP11 | One outside AI review answered | Full source check, the restart test run once and reported, a human in the field, rick's own revision |
+| WP06 | One outside AI review answered; references checked; two pilot tests run (one failed, one held with a condition) | A working "forget" in FU, an outside record of the log, an independent rerun, a human in the field, rick's own revision |
+| WP08 | One outside AI review answered; scored by three open models; references checked | A trial of the method on synthetic portfolios, a human who knows doctoral assessment, rick's own revision |
+| WP11 | One outside AI review answered; references checked | The restart test run once and reported, a human in the field, rick's own revision |
 
 ## The quickest honest gain
 
