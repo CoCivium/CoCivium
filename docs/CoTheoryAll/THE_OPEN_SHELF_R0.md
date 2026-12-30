@@ -1,16 +1,18 @@
 # The Open Shelf (R0)
 
-*30 December 2026. From rick Ballard: CoAura, CoSong, CoEnerget, CoEther, CoEventHorizon, CoBeyond, CoNull, CoBraid, CoTele+ and CoESP all need a place in CoTheoryAll+, with their relations. Drafted by Claude. Candidate for an appendix in the next edition of* CoTheoryAll.
+*30 December 2026. From rick Ballard: CoAura, CoSong, CoEnerget, CoEther, CoEventHorizon, CoBeyond, CoNull, CoBraid, CoTele+, CoESP and CoInBetween+ all need a place in CoTheoryAll+, with their relations. Drafted by Claude. Candidate for an appendix in the next edition of* CoTheoryAll.
 
 ## Why a shelf
 
-These ten words do three different jobs. Trouble starts when one job borrows the authority of another: when a picture is taken for a finding, or a tool for a truth. **So each word is put where it belongs, and may move only when something earns the move.**
+These eleven words do three different jobs. Trouble starts when one job borrows the authority of another: when a picture is taken for a finding, or a tool for a truth. **So each word is put where it belongs, and may move only when something earns the move.**
 
 | Shelf | Its job | How it leaves |
 |---|---|---|
 | **Tools** | Help us work | We drop it when a plainer tool does as well |
 | **Questions** | Can be tested | A fair test answers it, either way |
 | **Pictures** | Help us imagine | Nobody finds it helpful any more. It can never be "proved" |
+
+**Is it all myth?** No, and the shelves say which part is. **Only the pictures are myth** (label [MYTH], the home of CoMythOps). The tools are plain working habits. The questions are neither myth nor fact yet: a myth cannot lose, and these can. Calling them myth would be kinder to them than they deserve, because it would excuse them from the test.
 
 ## Tools
 
@@ -19,6 +21,8 @@ These ten words do three different jobs. Trouble starts when one job borrows the
 **CoNull.** The meaningful nothing: the pause, the gap, the test that found no effect. *Drop it if* keeping null results changes nobody's mind.
 
 **CoEnerget.** What a piece of work costs, and what is left to spend: power, money, attention, patience. "Energy" here is a budget. It is not a force. *Drop it if* ordinary budgeting does the same job.
+
+**CoInBetween+.** Look at the space between two things, and not only at the things: the pause between notes, the gap between two departments, what passes between a person and a synth that belongs to neither. *Drop it if* looking there turns up nothing that looking at each side had missed. It is the neighbour of CoNull: **CoNull is a gap where something was looked for and not found. CoInBetween is a gap where something is going on.** Mixing them up is how people come to see things in empty air.
 
 **CoSong.** Work read as music: many voices, one time, and rests that count. *Drop it if* teams who use it cannot tell sooner than others that they are out of step.
 
@@ -40,7 +44,7 @@ These ten words do three different jobs. Trouble starts when one job borrows the
 - *Where that leaves it:* the best-designed test says no. The question is not forbidden. It is expensive, and the next claimant starts from there.
 - *Its real gift:* the row over Bem's paper helped push psychology to publish its plans in advance and to repeat its own work. **A wrong answer, taken seriously, improved the tools for everyone.**
 
-## Pictures
+## Pictures [MYTH]
 
 **CoEther.** The medium in which hope travels. It is borrowed from a real idea in physics: that light must ripple *through* something. In 1887 Michelson and Morley looked for that something with great care and did not find it. It was the most fruitful nothing in physics. *Use it for hope. Never use it as physics.*
 
@@ -54,6 +58,7 @@ These ten words do three different jobs. Trouble starts when one job borrows the
 CoNull    holds up everything here: without it, no question on this shelf can lose
 CoBraid   keeps the three shelves side by side, and unmixed
 CoEnerget says how much a question may cost before we stop asking
+CoInBetween says where to look next; CoNull says what to do if it is empty
 CoSong    is how the others are kept in time
 CoEther ┐
 CoEventHorizon ├ say why we care; they may never say that we are right
