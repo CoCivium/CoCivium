@@ -103,7 +103,7 @@ This could become an appendix to WP09 (*Schools After the Crown*) and extends WP
 
 ## Sources
 
-Checked in the publisher registry today; not yet read in full.
+The three books and papers were confirmed to exist today; their summaries come from general knowledge and must be checked against the text. The news article was read only in part.
 
 - Abbott, A. (2001). *Chaos of Disciplines*. University of Chicago Press.
 - Biglan, A. (1973). The characteristics of subject matter in different academic areas. *Journal of Applied Psychology*, 57(3), 195–203.
