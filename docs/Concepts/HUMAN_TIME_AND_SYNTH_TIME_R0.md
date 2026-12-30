@@ -83,7 +83,7 @@ If that holds, the serial spotlight is not a human defect that synths escaped. I
 
 ## Sources
 
-Checked in the publisher registry or on the source's own page today; read as abstracts, not in full.
+All ten were confirmed to exist today. The summaries of Buell and Norton, Campbell and Frankland come from their abstracts. Maister's comes from teaching summaries. **The other six are summarised from general knowledge and must be reread before WP18 or WP19 cites them.**
 
 - Bainbridge, L. (1983). Ironies of automation. *Automatica*, 19(6), 775–779.
 - Buell, R. W. and Norton, M. I. (2011). The labor illusion. *Management Science*, 57(9), 1564–1579.
