@@ -2,6 +2,8 @@
 python -I build_retry_jobs.py <old autoevo folder> <lane folder>"""
 import csv, json, re, sys
 from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")      # Windows logs choke on other alphabets otherwise
 old, lane = Path(sys.argv[1]), Path(sys.argv[2])
 rows = list(csv.DictReader((old / "log.csv").open(encoding="utf-8-sig"))); ok = {re.sub(r"-try\d$", "", r["job"]) for r in rows if r["pass"] == "True"}
 jobs = []
