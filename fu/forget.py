@@ -39,18 +39,28 @@ def has(line, want):
     return False
 
 
+def read_text(raw):
+    """Text and the way it was stored. Windows tools still write older formats, and a skipped file is a secret kept."""
+    if raw[:2] in (b"\xff\xfe", b"\xfe\xff"): return raw.decode("utf-16"), "utf-16"
+    try: return raw.decode("utf-8"), "utf-8"
+    except UnicodeDecodeError: pass
+    if b"\0" in raw: raise ValueError("not text")
+    return raw.decode("latin-1"), "latin-1"
+
+
 def scrub(name, raw, want):
-    """Returns (new bytes, removed lines). A file that is not text is left alone."""
+    """Returns (new bytes, removed lines). A file that is not text is left alone, and still_there() reports it."""
     if Path(name).name in KEEP: return raw, []
-    try: lines = raw.decode("utf-8").splitlines(True)
-    except UnicodeDecodeError: return raw, []
+    try: whole, code = read_text(raw)
+    except ValueError: return raw, []
+    lines = re.findall(r"[^\n]*\n|[^\n]+", whole)
     if name.endswith(".json"):                          # one record per file: a line cannot be cut out safely
         try:
-            if any(want in fold(t) for t in texts(json.loads(raw))): return b"{}\n", [f"(the whole of {name})"]
+            if any(want in fold(t) for t in texts(json.loads(whole))): return b"{}\n", [f"(the whole of {name})"]
         except ValueError: pass
         else: return raw, []
     gone = [l for l in lines if has(l, want)]
-    return (("".join(l for l in lines if l not in gone)).encode("utf-8"), gone) if gone else (raw, [])
+    return (("".join(l for l in lines if l not in gone)).encode(code), gone) if gone else (raw, [])
 
 
 def files(mem): return [p for p in sorted(mem.rglob("*")) if p.is_file() and ".git" not in p.relative_to(mem).parts]
@@ -107,13 +117,16 @@ def rewrite_history(mem, want):
 
 def still_there(mem, want):
     """Look again, in every file and in every object git still holds, reachable or not."""
-    left = list(preview(mem, want))
+    def inside(raw):
+        try: t = read_text(raw)[0]
+        except ValueError:                              # not text: look for the bytes themselves, in both common spellings
+            low = raw.lower(); return any(want.encode(c) in low for c in ("utf-8", "utf-16-le"))
+        return want in fold(t) or any(has(x, want) for x in t.split("\n") if "\\u" in x)
+    left = [p.relative_to(mem).as_posix() for p in files(mem) if p.name not in KEEP and inside(p.read_bytes())]
     if (mem / ".git").exists():
         for l in git(mem, "cat-file", "--batch-all-objects", "--batch-check").decode().splitlines():
             oid, kind, _ = l.split()
-            if kind in ("blob", "commit"):
-                t = git(mem, "cat-file", kind, oid).decode("utf-8", "replace")
-                if want in fold(t) or any(has(x, want) for x in t.splitlines() if "\\u" in x): left.append("git:" + oid[:10])
+            if kind in ("blob", "commit") and inside(git(mem, "cat-file", kind, oid)): left.append("git:" + oid[:10])
     return left
 
 

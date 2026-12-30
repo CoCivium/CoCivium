@@ -26,6 +26,12 @@ def test_unsaved_changes_are_cleaned_too():
     m = mem(); (m / "human.md").write_text("- likes tea\n- café code again\n", encoding="utf-8"); assert F.forget(m, "café code")["still_found"] == []
 def test_stash_and_loose_objects():
     m = mem(); (m / "human.md").write_text("- secret pear\n"); g(m, "stash"); subprocess.run(["git", "hash-object", "-w", "--stdin"], cwd=m, input=b"secret pear", capture_output=True); assert F.forget(m, "secret pear")["still_found"] == []
+def test_older_text_formats():
+    for code in ("utf-16", "latin-1"):
+        m = mem(); (m / "old.txt").write_bytes("keep é\r\nthe secret pear é\r\n".encode(code)); commit(m, "old"); r = F.forget(m, "secret pear é")
+        assert r["still_found"] == [] and F.read_text((m / "old.txt").read_bytes())[0] == "keep é\r\n", code
+def test_a_file_it_cannot_edit_is_reported_not_hidden():
+    m = mem(); (m / "x.db").write_bytes(b"\0\1secret pear\0"); assert "x.db" in F.forget(m, "secret pear")["still_found"]
 def test_short_words_refused():
     try: F.forget(mem(), "a ")
     except ValueError: return
