@@ -8,6 +8,8 @@ Abstracts come from arXiv, Semantic Scholar and Crossref, matched on title and y
 import difflib, html, json, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8")      # Windows logs choke on other alphabets otherwise
+
 PAPERS, LANE = Path(sys.argv[1]), Path(sys.argv[2])
 VOTERS = ["qwen3:14b", "gemma3:12b", "phi4:14b"]
 TASK = """A paper contains the SENTENCE below and cites the work whose ABSTRACT follows. Judge only the part of the sentence that rests on this work.

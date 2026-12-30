@@ -13,6 +13,8 @@ Godspawn is left out on purpose: it is rick's human work.
 import json, random, re, sys, urllib.request
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8")      # Windows logs choke on other alphabets otherwise
+
 LANE = Path(sys.argv[1]); LOCAL = Path(sys.argv[2]) if len(sys.argv) > 2 else None
 BOOKS = ["TheWrongQuestion", "SynthLetters", "SynthLetters2", "CollapsingNorms", "ReThinkThinking", "AliensAwake", "CoTheoryAll"]
 VOTERS = ["qwen3:14b", "gemma3:12b", "phi4:14b"]
