@@ -42,9 +42,9 @@ def has(line, want):
 def read_text(raw):
     """Text and the way it was stored. Windows tools still write older formats, and a skipped file is a secret kept."""
     if raw[:2] in (b"\xff\xfe", b"\xfe\xff"): return raw.decode("utf-16"), "utf-16"
+    if b"\0" in raw: raise ValueError("not text")        # a database, say: cutting lines out would break it
     try: return raw.decode("utf-8"), "utf-8"
     except UnicodeDecodeError: pass
-    if b"\0" in raw: raise ValueError("not text")
     return raw.decode("latin-1"), "latin-1"
 
 

@@ -22,12 +22,13 @@
 
 This was built and tested after the results above were known, so it is a repair, not a prediction.
 
-[`fu/forget.py`](../../../../fu/forget.py) removes one fact from the memory files, the chat log and every past version, and keeps everything else. On the same 20 facts, with the same checks: **0 of 20 found anywhere, and all 20 histories kept their full length** ([results_with_forget_tool.json](results_with_forget_tool.json)). Eight further tests are in `fu/tests/test_forget.py`.
+[`fu/forget.py`](../../../../fu/forget.py) removes one fact from the memory files, the chat log and every past version, and keeps everything else. On the same 20 facts, with the same checks: **0 of 20 found anywhere, and all 20 histories kept their full length** ([results_with_forget_tool.json](results_with_forget_tool.json)). Ten further tests are in `fu/tests/test_forget.py`.
 
 It shows what would go before it removes anything, and it will not run while FU is running. It cannot reach:
 
 - other copies: backups, sync folders, or a chat app's own database (Open WebUI keeps one);
 - the same fact in different words;
+- files that are not text, such as a database. It reports those instead of cutting them;
 - a guess. Receipts keep short fingerprints of messages. Someone who guesses the exact old message could confirm it.
 
 **So H2 holds only for FU's own memory folder and for the words given.** H2 as written also names backups FU made and exports. Those are not covered yet. Nobody else has tried to break it.
