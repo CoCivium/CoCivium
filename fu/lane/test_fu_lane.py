@@ -59,5 +59,8 @@ def test_edited_job_runs_again_and_keeps_both_files():
 def test_half_written_cache_line_survives():
     r, m, l = lane([V], lambda *a: A("yes")); (r / "cache.jsonl").write_text('{"k": "ha'); l = Lane(r, m); l.run(); assert led(r)[0]["status"] == "agreed" and len(Lane(r, m).cache) == 3
 
+def test_status_line():
+    r, m, l = lane([V], lambda *a: A("yes")); l.run(); assert (r / "status.txt").read_text().split("|")[1:] == ["1", "0"]
+
 if __name__ == "__main__":
     t = [v for k, v in list(globals().items()) if k.startswith("test_")]; [f() for f in t]; print(f"{len(t)} of {len(t)} passed")

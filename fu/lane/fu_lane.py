@@ -101,7 +101,8 @@ class Lane:
         for d in ("queue", "out"): (self.root / d).mkdir(parents=True, exist_ok=True)
         self.cachef, self.ledgerf = self.root / "cache.jsonl", self.root / "ledger.jsonl"
         self.cache = {r["k"]: r["v"] for r in self._read(self.cachef)}
-        self.done = {r["job"] for r in self._read(self.ledgerf)}
+        past = self._read(self.ledgerf); self.done = {r["job"] for r in past}
+        self.today = time.strftime("%Y-%m-%d"); self.n = [sum(r["ts"][:10] == self.today for r in past), 0]
 
     @staticmethod
     def _read(p):
@@ -127,7 +128,10 @@ class Lane:
         prev = self.ledgerf.read_text(encoding="utf-8").splitlines()[-1] if self.ledgerf.exists() and self.ledgerf.stat().st_size else ""
         self._append(self.ledgerf, {"ts": time.strftime("%Y-%m-%dT%H:%M:%S"), "job": key, "id": job["id"], "group": job.get("group", ""), "file": name,
                      "file_sha256": sha(body), **res, "prev": sha(prev)})
-        self.done.add(key)
+        self.done.add(key); self.n[0] += 1
+
+    def status(self, waiting):          # one line for the ticker, so it never has to read the whole ledger
+        (self.root / "status.txt").write_text(f"{time.strftime('%Y-%m-%dT%H:%M:%S')}|{self.n[0]}|{waiting}", encoding="ascii")
 
     def run(self, stop=lambda: False):
         live, count = {}, {"finished": 0, "asked": 0, "errors": 0}
@@ -139,7 +143,7 @@ class Lane:
             if key in self.done or key in live: continue
             try: g = {"draft": draft, "vote": vote}[job["kind"]](job, self.models); live[key] = [job, g, next(g)]
             except Exception as e: self.receipt(job, key, {"status": "invalid", "why": str(e)}, str(e)); count["errors"] += 1
-        fails = {}
+        fails = {}; self.status(len(live))
         while live:
             # Loading a model costs far more than asking it once, so finish everything waiting for one model before changing.
             need = [v[2][0] for v in live.values()]; model = max(set(need), key=need.count)
@@ -156,9 +160,9 @@ class Lane:
                     if not ans.strip(): ans = "(no answer)"
                     self.cache[ck] = ans; self._append(self.cachef, {"k": ck, "v": ans})
                 try: live[key][2] = g.send(self.cache[ck])
-                except StopIteration as s: self.receipt(job, key, *s.value); count["finished"] += 1; del live[key]
+                except StopIteration as s: self.receipt(job, key, *s.value); count["finished"] += 1; del live[key]; self.status(len(live))
                 except Exception as e: self.receipt(job, key, {"status": "invalid", "why": str(e)}, str(e)); count["errors"] += 1; del live[key]
-        return {**count, "waiting": 0, "stopped": False}
+        self.status(0); return {**count, "waiting": 0, "stopped": False}
 
 
 def idle_seconds():

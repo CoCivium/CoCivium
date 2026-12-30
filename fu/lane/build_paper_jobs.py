@@ -3,9 +3,9 @@
 1. support: does the abstract of the cited work back the sentence that cites it? Three model families vote, each alone.
    One in six is planted: a sentence paired with the abstract of an unrelated work. A panel that does not catch those is not worth believing.
 2. cold read: a model sees only the title and abstract, and says what the paper claims and what would prove it wrong.
-Abstracts come from arXiv, Crossref and OpenAlex, matched on title and year. No abstract, no job: listed as not checkable here.
+Abstracts come from arXiv, Semantic Scholar and Crossref, matched on title and year, and are kept in abstracts.json. No abstract, no job: listed as not checkable here.
 """
-import difflib, html, json, random, re, sys, time, urllib.parse, urllib.request
+import difflib, html, json, random, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 PAPERS, LANE = Path(sys.argv[1]), Path(sys.argv[2])
@@ -37,14 +37,18 @@ def abstract(title, year, ref):
         x = re.search(r'<blockquote class="abstract[^>]*>(.*?)</blockquote>', get("https://arxiv.org/abs/" + m[1]), re.S)
         if x: return clean(x[1]).removeprefix("Abstract:").strip(), "arXiv:" + m[1]
     q = urllib.parse.quote(title)
-    for it in json.loads(get(f"https://api.crossref.org/works?rows=5&query.bibliographic={q}"))["message"]["items"]:
+    for wait in (0, 5, 20):                              # shared free service: slow down when asked
+        time.sleep(wait)
+        try: d = json.loads(get(f"https://api.semanticscholar.org/graph/v1/paper/search/match?query={q}&fields=title,year,abstract"))["data"][0]
+        except urllib.error.HTTPError as e:
+            if e.code == 429: continue
+            if e.code == 404: break                      # no match
+            raise
+        if d.get("abstract") and same(title, d["title"]) and d.get("year") and abs(d["year"] - year) <= 2: return clean(d["abstract"]), "s2:" + d["paperId"]
+        break
+    for it in json.loads(get(f"https://api.crossref.org/works?rows=5&select=title,issued,abstract,DOI&query.bibliographic={q}"))["message"]["items"]:
         t = (it.get("title") or [""])[0]; y = it.get("issued", {}).get("date-parts", [[None]])[0][0]
         if it.get("abstract") and same(title, t) and y and abs(y - year) <= 2: return clean(it["abstract"]), "doi:" + it["DOI"]
-    for it in json.loads(get(f"https://api.openalex.org/works?per-page=5&search={q}")).get("results", []):
-        ix = it.get("abstract_inverted_index")
-        if ix and same(title, it.get("title") or "") and abs((it.get("publication_year") or 0) - year) <= 2:
-            words = sorted((p, w) for w, ps in ix.items() for p in ps)
-            return " ".join(w for _, w in words), it["id"]
     return None, None
 
 
@@ -56,7 +60,9 @@ def sentences(body):
         for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\[“\"])", para): yield s.replace("\0", ".")
 
 
-jobs, unchecked, real, cache = [], [], [], {}
+jobs, unchecked, real = [], [], []
+STORE = LANE / "abstracts.json"
+cache = {tuple(k): v for k, v in json.loads(STORE.read_text(encoding="utf-8"))} if STORE.exists() else {}
 for p in sorted(PAPERS.glob("WP*.md")):
     txt = p.read_text(encoding="utf-8"); wp = p.name[:4]; body, _, refs = txt.partition("\n## References")
     title = txt.splitlines()[0].lstrip("# "); a = re.search(r"\n## Abstract\s*\n(.*?)(?=\n---|\n## )", txt, re.S)
@@ -77,7 +83,9 @@ for p in sorted(PAPERS.glob("WP*.md")):
         if (t, year) not in cache:
             try: cache[(t, year)] = abstract(t, year, ref)
             except Exception as e: cache[(t, year)] = (None, "lookup failed: " + str(e)[:60])
-            time.sleep(1)
+            if not str(cache[(t, year)][1]).startswith("lookup failed"):
+                STORE.write_text(json.dumps([[list(k), v] for k, v in cache.items() if not str(v[1]).startswith("lookup failed")], ensure_ascii=False), encoding="utf-8")
+            print(len(cache), "found" if cache[(t, year)][0] else cache[(t, year)][1] or "none", t[:70], flush=True); time.sleep(1.2)
         ab, where = cache[(t, year)]
         if not ab or len(ab) < 200: unchecked.append([wp, ref[:110], where or "no abstract found"]); continue
         for s in cites[:3]: real.append({"wp": wp, "ref": ref, "head": f"{head} ({year})", "sentence": s[:900], "abstract": ab[:2200], "where": where})

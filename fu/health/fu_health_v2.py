@@ -221,7 +221,7 @@ def config():
             "ollama": os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434"),
             "cochat": os.environ.get("FU_COCHAT", "http://127.0.0.1:8080"),
             "pause": home / "fu_sched" / "PAUSE", "events": home / "fu_sched" / "events.jsonl",
-            "watchlog": home / "coinbox_watch" / "watch.log", "evolog": home / "autoevo" / "log.csv",
+            "watchlog": home / "coinbox_watch" / "watch.log", "evolog": home / "lane" / "status.txt",
             "coinbox": temp / "CoInbox", "disks": ["C:\\", "D:\\"] if os.name == "nt" else ["/"]}
 
 
