@@ -60,6 +60,6 @@ To be found, read and cited properly before drafting. This list comes from worki
 3. Run it, or say clearly that it has not been run.
 4. Get a review from a model of a different lineage and from a human who knows the field.
 
-**Source notes:** COREGROUP item 40(a).
+**Source notes:** [Human time is not synth time](../../Concepts/HUMAN_TIME_AND_SYNTH_TIME_R0.md) (30 Dec 2026: checked prior work, three measures, three tests); COREGROUP item 40(a).
 
 **Licence:** CC BY 4.0. Corrections welcome as issues at github.com/CoCivium/CoCivium.
