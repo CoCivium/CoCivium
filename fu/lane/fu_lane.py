@@ -11,7 +11,7 @@ Job kinds
          every voter answers alone; the result records agreement. "expect" marks a planted test item.
 Only the standard library is used.
 """
-import argparse, hashlib, json, os, re, sys, time, urllib.request
+import argparse, concurrent.futures, hashlib, json, os, re, sys, time, urllib.request
 from pathlib import Path
 
 OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
@@ -96,8 +96,8 @@ def vote(job, models):
 
 
 class Lane:
-    def __init__(self, root, models):
-        self.root, self.models = Path(root), models
+    def __init__(self, root, models, at_once=1):
+        self.root, self.models, self.at_once = Path(root), models, max(1, at_once)
         for d in ("queue", "out"): (self.root / d).mkdir(parents=True, exist_ok=True)
         self.cachef, self.ledgerf = self.root / "cache.jsonl", self.root / "ledger.jsonl"
         self.cache = {r["k"]: r["v"] for r in self._read(self.cachef)}
@@ -159,11 +159,16 @@ class Lane:
         while live:
             # Loading a model costs far more than asking it once, so finish everything waiting for one model before changing.
             need = [v[2][0] for v in live.values()]; model = max(set(need), key=need.count)
-            for key in [k for k, v in live.items() if v[2][0] == model]:
-                job, g, req = live[key]; ck = sha(json.dumps(req, ensure_ascii=False))
+            keys = [k for k, v in live.items() if v[2][0] == model]; asked = {k: sha(json.dumps(live[k][2], ensure_ascii=False)) for k in keys}
+            ahead = {}          # up to at_once questions are out at the same time; answers are saved one by one, in order, by this thread only
+            with concurrent.futures.ThreadPoolExecutor(self.at_once) as pool:
+              for i, key in enumerate(keys):
+                job, g, req = live[key]; ck = asked[key]
                 if ck not in self.cache:
                     if stop(): return {**count, "waiting": len(live) + later, "stopped": True}
-                    try: ans = self.models.ask(*req); count["asked"] += 1
+                    for k in keys[i:i + self.at_once]:
+                        if asked[k] not in self.cache and asked[k] not in ahead: ahead[asked[k]] = pool.submit(self.models.ask, *live[k][2])
+                    try: ans = ahead.pop(ck).result(); count["asked"] += 1
                     except Exception as e:
                         count["errors"] += 1; fails[model] = fails.get(model, 0) + 1
                         if fails[model] >= 3: return {**count, "waiting": len(live) + later, "stopped": True, "why": f"{model}: {e}"}
@@ -189,6 +194,7 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     a = argparse.ArgumentParser(); a.add_argument("root"); a.add_argument("--minutes", type=float, default=110)
     a.add_argument("--idle", type=float, default=0, help="stop when the person has used the PC within this many seconds"); a.add_argument("--pause", default="")
+    a.add_argument("--at-once", type=int, default=1, help="questions out at the same time; only helps if the model server has that many slots (OLLAMA_NUM_PARALLEL)")
     o = a.parse_args(); end = time.time() + o.minutes * 60
     lock = open(Path(o.root) / "lane.lock", "a+")
     try:
@@ -196,4 +202,4 @@ if __name__ == "__main__":
         else: import fcntl; fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: print(json.dumps({"stopped": True, "why": "another lane is running"})); sys.exit(0)
     stop = lambda: time.time() > end or (o.idle and idle_seconds() < o.idle) or bool(o.pause and Path(o.pause).exists())
-    print(json.dumps(Lane(o.root, Models()).run(stop)))
+    print(json.dumps(Lane(o.root, Models(), o.at_once).run(stop)))

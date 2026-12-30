@@ -66,5 +66,22 @@ def test_results_appear_batch_by_batch():
 def test_status_line():
     r, m, l = lane([V], lambda *a: A("yes")); l.run(); assert (r / "status.txt").read_text().split("|")[1:] == ["1", "0"]
 
+def test_at_once_is_faster_and_gives_the_same_record():
+    import threading, time
+    out = {}
+    for n in (1, 4):
+        now, most, lk = [0], [0], threading.Lock()
+        def f(m, s, u, sc):
+            with lk: now[0] += 1; most[0] = max(most[0], now[0])
+            time.sleep(.02)
+            with lk: now[0] -= 1
+            return A("yes" if int(u.split()[-1]) % 2 else "no")
+        r, m, l = lane([{**V, "id": str(i), "source": str(i)} for i in range(12)], f); l = Lane(r, m, n); l.run()
+        out[n] = [(x["id"], x["answer"], x["file_sha256"]) for x in led(r)]; assert most[0] == n and len(m.log) == 36
+    assert out[1] == out[4]
+def test_at_once_survives_a_failing_model():
+    def f(*a): raise OSError("down")
+    r, m, l = lane([{**V, "id": str(i), "source": str(i)} for i in range(12)], f); x = Lane(r, m, 4).run(); assert x["stopped"] and "down" in x["why"] and not (r / "ledger.jsonl").exists()
+
 if __name__ == "__main__":
     t = [v for k, v in list(globals().items()) if k.startswith("test_")]; [f() for f in t]; print(f"{len(t)} of {len(t)} passed")
