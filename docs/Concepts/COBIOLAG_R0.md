@@ -7,7 +7,7 @@ rick, 31 December, 16:05: things are dereverenced so fast now that there ought t
 
 **Try it first, two minutes:** [Snap, crackle and pop](https://cocivium.github.io/CoAcademy/steps/).
 
-*Labels: **[measured]**, **[known]** textbook, **[against]**, **[HYP]** ours.*
+Labels: **[measured]** somebody measured it. **[known]** it is in the textbooks. **[against]** it cuts the other way. And our own guesses say so.
 
 ## Older than we are
 
