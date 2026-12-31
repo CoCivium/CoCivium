@@ -67,6 +67,10 @@ A title, a claim, and a way to test it. **These are not papers yet.** They are l
 
 Faith without fear of questions. Politics without crowns. Work when the machines can do the work. A second book for kids, from Pip. The teacher who learns back. [The full list](Books/BOOKLIST_R0.md) says what each is for. Some will never be written, and that is fine.
 
+## How it might feel to use
+
+- [The fire and the wall](Concepts/THE_FIRE_AND_THE_WALL_R0.md): how people and AIs might share a screen, what we have tried, and what we could still do. With a picture of the real thing.
+
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
