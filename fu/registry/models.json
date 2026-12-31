@@ -1,0 +1,9 @@
+{
+ "counted": "2026-12-31T06:25-05:00",
+ "jobs_in_ledger": 9705,
+ "models": {
+  "qwen3:14b": {"catch_planted_mistake": {"right": 96, "of": 104}, "pass_honest_claim": {"right": 32, "of": 35}, "find_worst_of_four": {"right": 21, "of": 32}, "weigh_request_with_page": {"right": 8, "of": 8}},
+  "phi4:14b": {"catch_planted_mistake": {"right": 101, "of": 104}, "pass_honest_claim": {"right": 27, "of": 35}, "find_worst_of_four": {"right": 11, "of": 32}, "weigh_request_with_page": {"right": 5, "of": 8}},
+  "gemma3:12b": {"catch_planted_mistake": {"right": 54, "of": 56}, "pass_honest_claim": {"right": 6, "of": 35}, "weigh_request_with_page": {"right": 6, "of": 8}}
+ }
+}
