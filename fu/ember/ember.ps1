@@ -11,7 +11,7 @@ public class Ember : Form {
   [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr h, int a, ref int v, int n);
   const string U = "http://127.0.0.1:8765"; static readonly HttpClient H = Make(); static HttpClient Make() { var h = new HttpClient { Timeout = TimeSpan.FromSeconds(12) }; h.DefaultRequestHeaders.Add("Origin", U); return h; }
   static readonly Color Rock = Color.FromArgb(29, 23, 20), Bone = Color.FromArgb(243, 230, 211), Dim = Color.FromArgb(176, 154, 134);
-  public Action OpenWall = () => { }, OpenFU = () => { }, OldMenu = () => { }; public string Home = ""; bool first; string pref => System.IO.Path.Combine(Home, "ember_choice.txt"); string began => System.IO.Path.Combine(Home, "ember_first_seen.txt");
+  public Action OpenWall = () => { }, OpenFU = () => { }, OpenMap = () => { }; public string Home = ""; bool first; string pref => System.IO.Path.Combine(Home, "ember_choice.txt"); string began => System.IO.Path.Combine(Home, "ember_first_seen.txt");
   public bool Old { get { try { return Home != "" && System.IO.File.ReadAllText(pref).Trim() == "old"; } catch { return false; } } }
   bool FirstDay() { try { if (Home == "") return true; if (!System.IO.File.Exists(began)) System.IO.File.WriteAllText(began, DateTime.Now.ToString("s")); return DateTime.Now < DateTime.Parse(System.IO.File.ReadAllText(began)).AddHours(24); } catch { return false; } }
   TextBox box; Label hint; Timer t; Task<string> state; Task<HttpResponseMessage> sent; float k; double cry = 1, a, energy = .4, kick, fade = 1, rise; string id = "", words = "", status = "", note = "", health = "GREEN"; bool resting, thinking, down; DateTime gone = DateTime.MinValue, asked, looked = DateTime.MinValue, warmed = DateTime.MinValue; List<LinkLabel> links = new List<LinkLabel>();
@@ -19,7 +19,7 @@ public class Ember : Form {
     k = DeviceDpi / 96f; FormBorderStyle = FormBorderStyle.None; ShowInTaskbar = false; TopMost = true; StartPosition = FormStartPosition.Manual; DoubleBuffered = true; BackColor = Rock; ClientSize = new Size(S(390), S(520)); Text = "FU"; KeyPreview = true; AccessibleName = "FU. Say something, and press Enter.";
     box = new TextBox { BorderStyle = BorderStyle.None, BackColor = Rock, ForeColor = Bone, Font = new Font("Candara", 15), Multiline = true, Location = new Point(S(30), S(398)), Size = new Size(S(330), S(58)), AccessibleName = "Say something to FU" }; Controls.Add(box);
     hint = new Label { Text = "Say something", ForeColor = Dim, BackColor = Rock, Font = box.Font, AutoSize = true, Location = new Point(0, 0), Cursor = Cursors.IBeam }; hint.Click += (o, e) => box.Focus(); box.Controls.Add(hint);
-    Link("The wall", 30, () => OpenWall()); Link("What FU is doing", 118, () => OpenFU());
+    Link("The wall", 30, () => OpenWall()); Link("What FU is doing", 108, () => OpenFU()); Link("Fly through it all", 238, () => OpenMap());
     box.TextChanged += (o, e) => { hint.Visible = box.Text.Length == 0; kick = Math.Min(1.4, kick + .35); Warm(); };
     box.KeyDown += (o, e) => { if (e.KeyCode == Keys.Enter && !e.Shift) { e.SuppressKeyPress = true; Say(); } };
     KeyDown += (o, e) => { if (e.KeyCode == Keys.Escape) Hide(); }; Deactivate += (o, e) => Hide();
