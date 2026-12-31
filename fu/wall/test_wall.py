@@ -74,3 +74,9 @@ def test_slow_ones_stop_when_the_person_comes_back(tmp_path):
     asked = []
     def ask(m, *a): asked.append(m); W.seen_at = time.time() + 5; return {"kind": "back", "note": "eight or more words in this slow and thoughtful note"}
     W = w.Wall(tmp_path / "wall", ask=ask); W.write("a", "one two three four five six seven"); W.contest(W.d["strokes"][0], []); assert asked == [w.MODELS[0]] and not W.d["marks"]
+
+
+def test_the_score_is_only_what_happened(tmp_path):
+    import json, time, home
+    (tmp_path / "wall").mkdir(); t = time.time(); E = [{"t": t, "quick": "a", "after": 2.1}, {"t": t, "quick": "b", "after": 30}, {"t": t, "quick": "c", "after": 1.8}, {"t": t, "carry": "x", "go": True}, {"t": t, "carry": "y", "go": True}, {"t": t, "carry": "y", "go": False}, {"t": t, "came_home": ["n.md"]}, {"t": t, "wrote": "z", "text": "private"}]
+    (tmp_path / "wall/history.jsonl").write_text("\n".join(map(json.dumps, E)) + "\nhalf a li"); s = home.Home(tmp_path).score(); assert len(s) == 1 and (s[0]["n"], s[0]["mid"], s[0]["worst"], s[0]["sent"], s[0]["back"]) == (3, 2.1, 30, 1, 1)
