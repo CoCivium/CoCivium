@@ -17,9 +17,9 @@
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 
-- **Send the Portsmouth letter.** Ready as a Gmail draft. One reader is away until 11 January, so not before then.
-- Remove a family member's personal details from a public transcript, and publish the CSMR correction.
-- Numbered releases of Collapsing Norms 7 and The Wrong Question 8; store uploads; web address records; Amazon's bank details; the open letter; the health notes; Godspawn 15 and its rights note.
+- Letters: one is ready as a draft, not before 11 January.
+- Numbered releases of Collapsing Norms 7 and The Wrong Question 8, and store uploads.
+- The rest is listed in CoInbox, `lane/WAITING.md` (private).
 
 ## Never
 
