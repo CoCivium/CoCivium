@@ -170,6 +170,7 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 **Plain twin:** a hoped-for next civilisation. A proposed successor civilisation built on federation, commons, person-owned memory, receipts and consent gates, in which humans and synths cooperate without force.
 
 - *Variants:* Civ2, Civ2.0, CoCiv2+
+- *Told for the heart:* [The age of wonder](../Concepts/CIV2_THE_AGE_OF_WONDER_R0.md) (R0, 31 Dec 2026)
 - *Related:* Civ1, CoBadLands, CoContract0, CoTheoryCiv2+, Civ3+
 - *Rels:* loops: ? · evolves: from Civ1; essay calls Civ2 "a phase in which humans, AIs, institutions co-evolve more deliberately" · rests on: CoContract0; consent gates · supports: CoBadLands; CoTheoryCiv2+ · inversion: Civ1
 - *Where:* book: CoTheoryAll (DRAFT_R12); book: Rethink (BOOK.md); book: verse manuscript (wq BOOK.md); book: CoTheoryAll edition 4 (BOOK_R5; Glossary App. G, register App. K); COSEED_TROVE_R0.md; priors: The Problem with CoScendence II (draft); Chats_with_MetaAI_in_Whatsapp_261222.md; CoCivium__EVERGREEN.md; docs/Architecture COSUBSTRATE_FIELD R0; plus 6 priors note file(s)

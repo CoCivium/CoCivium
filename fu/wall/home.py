@@ -143,6 +143,7 @@ class Home:
                 "page": hashlib.sha256((Path(__file__).with_name("home.html")).read_bytes()).hexdigest()[:12], "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
                 "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
+                "dreams": [d for d in map(load_line, read(self.root / "dream" / "dreams.jsonl").splitlines()) if d][-14:][::-1], "dream_rest": (self.root / "dream" / "REST").exists(),
                 "tide": self.tide.look(w["waves"]),
                 "score": self.score(), "tune": {k: v for k, v in load(self.root / "tune" / "tune.json", {}).items() if k in ("tried", "found", "at_once", "trying")},
                 "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
