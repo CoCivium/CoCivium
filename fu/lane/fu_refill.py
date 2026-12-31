@@ -8,7 +8,11 @@ finished, and writes the next one. After the last stage it writes REPORT.md and 
                   never been human would find strange in it
   pick            which of four questions would most improve the book? -> a ranking for each book
   fix             for the passages that lost most often: the exact words, a repaired version, and why
+  open            is each book's best question already answered somewhere in that same book?  -> the truly open ones
+  mend2           the "fix" stage again, with the format checked by rule: on 30 Dec 2026 the model copied the passage back 100 times in 101
   report          the top of each list, on one page. Nothing is changed in any book: FU suggests, others decide.
+Clock: before each stage FU writes down how long it expects to take, and afterwards how long it took (TIMES.jsonl). A mind that is
+not running has no sense of the gap, so the gap has to be written down by something that is: the PC's clock.
 Plan file: plan/passages.json = [{"id", "book", "text"}]. Only the standard library is used."""
 import collections, hashlib, json, random, re, sys, time
 from pathlib import Path
@@ -24,6 +28,14 @@ PICK = ("Four questions, A, B, C and D, that readers were left with after the sa
 FIX = ("This passage was picked as one that may need mending. Find the single worst sentence: one that contradicts another, makes no sense, uses a term a new reader cannot follow, "
        "or states a doubtful claim as fact. Write exactly three lines.\nWORDS: the sentence, copied exactly\nBETTER: a repaired sentence, no longer, that adds no new facts\nWHY: under 15 words\n"
        "If the passage is sound, write only: SOUND")
+
+
+OPEN = ("A reader of this book asked the question below. Does THIS passage answer it? 'yes' means a reader would have their answer from this passage alone. "
+        "'partly' means it helps. 'no' means it does not. Most passages do not.")
+MEND = ("Find the ONE sentence in the source that most needs mending: it contradicts another, makes no sense, uses a term a new reader cannot follow, or states a doubtful claim as fact. "
+        "Do not copy the passage. Reply with exactly three lines and nothing else, starting with these words:\nWORDS: the sentence, copied exactly\nBETTER: a repaired sentence, no longer, adding no facts\nWHY: under 15 words")
+STAGES = ("ask", "pick", "fix", "open", "mend2")
+SECONDS = {"ask": 2.9, "pick": 1.7, "fix": 12.6, "open": 0.9, "mend2": 8.0}     # per job, measured on X2 on 30 Dec 2026, except the last two, which are guesses
 
 
 def rows(p):
@@ -75,30 +87,61 @@ def build(stage, lane, led, queue, plan):
             # the single grader turned down good questions, so any one clean question goes through, and the contest decides
             for r, i, f in fours([x for x in items if x[1].endswith("?") and "\n" not in x[1] and len(x[1].split()) <= 34], 4, 5):
                 J.append({"id": f"pick-{b}-r{r}-{i:03d}", "group": "pick", "kind": "vote", "priority": 4, "voters": [Q, P], "options": list("ABCD"), "task": PICK, "source": "\n\n".join(f"{l}. {x[1]}" for l, x in zip("ABCD", f)), "members": [x[0] for x in f]})
-    if stage == "fix":
+    if stage == "open":
+        for b, tops in best(led, queue, byid).items():
+            for m in tops:
+                q = answer(lane, next(r for r in reversed(led) if r["id"] == m)).splitlines()[0]
+                for p in plan:
+                    if p["book"] == b: J.append({"id": f"open-{m}-in-{p['id']}", "group": "open", "kind": "vote", "priority": 4, "voters": [Q], "options": ["yes", "partly", "no"], "task": OPEN + "\n\nQUESTION: " + q, "source": p["text"], "about": m, "where": p["id"]})
+    if stage in ("fix", "mend2"):
         books = collections.defaultdict(list)
         for m, s in tally(led, "mend", queue, EXTRA).items():
             if m in byid: books[byid[m]["book"]].append((s, m))
         for b, l in books.items():
             for s, m in sorted(l, reverse=True)[:max(6, len(l) // 6)]:
+                if stage == "mend2":
+                    J.append({"id": f"mend2-{m}", "group": "mend2", "kind": "draft", "priority": 4, "workers": [Q, G], "judges": [P], "max_words": 110, "must_contain": ["WORDS:", "BETTER:", "WHY:"], "task": MEND,
+                              "source": byid[m]["text"] + "\n\n[END OF PASSAGE. Now write the three lines: WORDS, BETTER, WHY.]", "rubric": "Three lines. WORDS is copied exactly from the passage. BETTER keeps the meaning, adds no facts and is clearer."}); continue
                 J.append({"id": f"fix-{m}", "group": "fix", "kind": "draft", "priority": 4, "workers": [Q], "judges": [P, G], "max_words": 120, "task": FIX, "source": byid[m]["text"],
                           "rubric": "Either the single word SOUND, or three lines. WORDS is copied exactly from the source. BETTER keeps the meaning, adds no facts and is clearer."})
     return J
+
+
+def best(led, queue, byid, n=6):
+    books = collections.defaultdict(list)
+    for m, s in tally(led, "pick", queue).items(): books[byid.get(m[4:], {}).get("book", "?")].append((s, m))
+    return {b: [m for s, m in sorted(l, reverse=True)[:n]] for b, l in books.items()}
+
+
+def clock(lane, stage, jobs, now=None):
+    """Close the stage that just ended, open the next. Times come from this PC's clock."""
+    f = lane / "TIMES.jsonl"; now = now or time.time(); T = rows(f)
+    if T and "took_s" not in T[-1]: T[-1].update(took_s=round(now - T[-1]["began"]), ended=time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(now)))
+    if stage:
+        past = [x["took_s"] / x["jobs"] for x in T if x["stage"] == stage and x["jobs"]]; rate = sorted(past)[len(past) // 2] if past else SECONDS.get(stage, 3)
+        T.append({"stage": stage, "jobs": jobs, "began": round(now), "began_at": time.strftime("%Y-%m-%dT%H:%M:%S", time.localtime(now)), "expect_s": round(jobs * rate), "expect_end": time.strftime("%Y-%m-%dT%H:%M", time.localtime(now + jobs * rate))})
+    f.write_text("".join(json.dumps(x) + "\n" for x in T), encoding="utf-8")
 
 
 def report(lane, led, queue, plan):
     byid = {p["id"]: p for p in plan}; last = {r["id"]: r for r in led}; L = [f"# What FU found\n\n*Written by a program from FU's own records, {time.strftime('%d %B %Y, %H:%M')}. Local models wrote and judged every line. Nobody has checked them. Nothing in any book was changed.*\n"]
     test = [r for r in led if r.get("group") == "mend_planted"]
     if test: L.append(f"**How far to trust the mending list:** on {len(test)} sets with one planted mistake, " + ", ".join(f"{m} found it {sum(r['votes'][m]['answer'] == r['expect'] for r in test)} times" for m in test[0]["votes"]) + f". Guessing would find {len(test) // 4}.\n")
+    T = rows(lane / "TIMES.jsonl")
+    if T: L.append("**What FU expected, and what happened** (this PC's clock)\n\n| Stage | Jobs | Began | Expected | Took |\n|---|---|---|---|---|\n" + "\n".join(f"| {x['stage']} | {x['jobs']} | {x['began_at'][5:16].replace('T', ' ')} | {x['expect_s'] // 60} min | " + (f"{x['took_s'] // 60} min |" if "took_s" in x else "running |") for x in T) + "\n")
+    where = collections.defaultdict(lambda: collections.defaultdict(list)); jobs = {j["id"]: j for j in queue if j.get("group") == "open"}
+    for r in led:
+        if r.get("group") == "open" and r["id"] in jobs: j = jobs[r["id"]]; where[j["about"]][r["answer"]].append(j["where"])
     pick, mend = tally(led, "pick", queue), tally(led, "mend", queue, EXTRA)
     for b in sorted({p["book"] for p in plan}):
         L.append(f"\n## {b}\n")
         top = sorted(((s, m) for m, s in pick.items() if byid.get(m[4:], {}).get("book") == b), reverse=True)[:6]
-        if top: L.append("**Questions worth answering**\n"); L += [f"- {answer(lane, last[m]).splitlines()[0]}  *({m})*" for s, m in top if m in last]
-        fx = [(mend.get(r["id"][4:], 0), r) for r in last.values() if r.get("group") == "fix" and byid.get(r["id"][4:], {}).get("book") == b and r["status"] == "pass"]
+        if top: L.append("**Questions worth answering**\n"); L += [f"- {answer(lane, last[m]).splitlines()[0]}  *({m}" + ("" if m not in where else f"; answered in {', '.join(where[m]['yes'][:3])}" if where[m]["yes"] else f"; partly in {', '.join(where[m]['partly'][:3])}" if where[m]["partly"] else "; **NOT ANSWERED in the book**") + ")*" for s, m in top if m in last]
+        cut = lambda r: r["id"].split("-", 1)[1]
+        fx = [(mend.get(cut(r), 0), r) for r in last.values() if r.get("group") in ("fix", "mend2") and byid.get(cut(r), {}).get("book") == b]
         fx = [(s, r, answer(lane, r)) for s, r in fx]; real = []
         for s, r, t in sorted(fx, key=lambda x: -x[0]):
-            w = re.search(r"WORDS:\s*(.+)", t); src = byid[r["id"][4:]]["text"]; sq = lambda x: re.sub(r"\W+", " ", x.lower()).strip()
+            w = re.search(r"WORDS:\s*(.+)", t); src = byid[cut(r)]["text"]; sq = lambda x: re.sub(r"\W+", " ", x.lower()).strip()
             if w and sq(w[1]) and sq(w[1]) in sq(src): real.append((r["id"], t))
         if fx: L.append(f"\n**Suggested mends** ({len(real)} kept of {len(fx)}; the rest were sound, or quoted words that are not in the book)\n"); L += [f"- `{i}`\n  > " + t.replace("\n", "\n  > ") for i, t in real[:8]]
     (lane / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -110,13 +153,13 @@ def main(lane):
     key = lambda j: hashlib.sha256(json.dumps(j, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if any(key(j) not in done for j in queue): return "work is waiting"
     tag = hashlib.sha256(json.dumps(plan, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
-    for stage in ("ask", "pick", "fix"):
+    for stage in STAGES:
         f = lane / "queue" / f"auto_{tag}_{stage}.json"
         if f.exists(): continue
-        J = build(stage, lane, led, queue, plan); tmp = f.with_suffix(".tmp"); tmp.write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); tmp.replace(f)
+        J = build(stage, lane, led, queue, plan); tmp = f.with_suffix(".tmp"); tmp.write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); tmp.replace(f); clock(lane, stage, len(J))
         return f"wrote {len(J)} jobs for stage {stage}"
-    mark = lane / "plan" / f"reported_{tag}"
-    if not mark.exists(): report(lane, led, queue, plan); mark.write_text(time.strftime("%Y-%m-%dT%H:%M:%S")); return "wrote REPORT.md; nothing left to do"
+    mark = lane / "plan" / f"reported_{tag}_{len(STAGES)}"
+    if not mark.exists(): clock(lane, None, 0); report(lane, led, queue, plan); mark.write_text(time.strftime("%Y-%m-%dT%H:%M:%S")); return "wrote REPORT.md; nothing left to do"
     return "nothing left to do"
 
 
