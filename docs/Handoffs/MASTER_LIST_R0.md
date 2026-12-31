@@ -275,3 +275,5 @@ This list was built from today's work. The older backlogs below hold more, and t
 242. rick, 31 Dec 09:32: "a baby learns faster than the proudest wizard". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to the kids' book and to WP09 (schools).
 243. rick, 31 Dec 09:34: "not all things have sides, but all sides have things". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to WP07 (faiths) and to CoPolitic.
 244. rick, 31 Dec 09:35: "giving is to pass on, sharing is to amplify". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to CoPay and to the free-books page.
+245. rick, 31 Dec 09:38 to 09:44: the monster who is afraid of the kid. **DONE:** CoPip seeds/THE_GREAT_BIG_GREEN_BOOGER_R0.md, for the next edition after the memeable panel. NEXT: check the claim about redrawing a fear.
+246. rick, 31 Dec 09:44: human and AI thinking converge; where does CoScendence lead? **DONE as R0:** docs/CoSeeds/WRITE_FIRST_THEN_OPEN_R0.md. NEXT: a tiny run: rick seals three endings before he sees ours.
