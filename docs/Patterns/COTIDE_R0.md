@@ -1,5 +1,8 @@
 # CoTide: people come back to look (R0)
 
+> **The tides of all minds keep the sanity gap small.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [evolved]*
+
 *31 December 2026. A pattern to copy, offered for testing, not obedience. From a remark by CoSteward{rick}: for the early years at least, people will need to retouch everything to reality, routinely and ritually, so that the gaps in sanity and sentience do not grow. The words CoTideReview and CoTideContract are older CoCivium terms that never had definitions. These are their first.*
 
 ## In one breath

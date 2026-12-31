@@ -1,5 +1,8 @@
 # CoPay (R0): what using CoCivium costs people, as they feel it
 
+> **If it costs them sleep, it was never free.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *From rick, 21 December 2026. Applies to FU, every CoCivium tool, book, service and federation design.*
 
 ## The rule

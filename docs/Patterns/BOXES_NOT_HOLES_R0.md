@@ -1,5 +1,8 @@
 # Boxes, not holes (R0)
 
+> **Leave a box, not a hole.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *31 December 2026. A way to tell the truth in public about somebody you love, without handing them over. From CoSteward{rick}, who suggested empty boxes for his son's details. The son appears in our records as NB, for* nota bene, *"note well".*
 
 ## The problem

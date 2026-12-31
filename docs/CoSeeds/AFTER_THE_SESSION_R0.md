@@ -1,5 +1,8 @@
 # After the session: work that nobody sees (R0)
 
+> **Never let the worker draw its own shadow.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *31 December 2026. A CoSeed: offered for testing, not obedience. Worked up from CoSteward{rick}: "i just dont like sessions"; and, if the work has no window at all, then the words and pictures it leaves "may be all they get to help them understand". It builds on [many sessions, few windows](../Architecture/COVIRTUAL_SESSION_MORPHOLOGY_R0.md).*
 
 ## In one breath

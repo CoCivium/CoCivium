@@ -1,5 +1,8 @@
 # CoIDOrb: a ball of names (R0)
 
+> **The more power you hold, the fewer curtains you get.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *31 December 2026. A CoSeed: offered for testing, not obedience. Worked up from five remarks by CoSteward{rick} in five minutes: a cloud of friendly names, carried in virtual space "like a football", and the same for companies, brands and badges. [Hold one here](https://cocivium.github.io/CoAcademy/name-ball/).*
 
 **CoIDOrb**, plain twin *a ball of names*: a CoID (an identity handle with context) that you can hold, turn and pass. Status: candidate [SPEC].
