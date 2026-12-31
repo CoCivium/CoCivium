@@ -203,8 +203,8 @@ def serve(wall, port=PORT):
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
-                wall.home_again(); mood = home.mood()
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood}, ensure_ascii=False).encode())
+                wall.home_again(); mood = home.mood(); nag = home.nudge()
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag}, ensure_ascii=False).encode())
             self.out(404)
         def do_POST(self):
             n = int(self.headers.get("Content-Length") or 0)
@@ -220,6 +220,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/carry": wall.carry(b["id"], b["go"])
                 elif self.path == "/more": home.more()
                 elif self.path == "/tide": home.tide.say(b)
+                elif self.path == "/nag": home.nag.answer(str(b["kind"]), str(b["word"]))
                 else: return self.out(404)
             except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)
             self.out(200, b"{}")
