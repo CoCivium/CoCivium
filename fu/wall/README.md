@@ -28,4 +28,12 @@ A chat box makes you ask, wait, and ask again. This is a surface. You write or t
 
 **Before growing it:** many people have built good shared editors, and some are free to use (Etherpad, Yjs). For several computers at once we should borrow one of those, and not write our own.
 
-Run: `python wall.py --open`. It needs Python, and Ollama for the marks. Without Ollama it is still a wall. Tests: `python -m pytest test_wall.py`.
+## FU's home page
+
+The same program serves a home page at `/`. Plain things on top: what FU is doing in one sentence, and lists that people and FU share, from "what FU needs to become" to the shopping. Everything else is one click deeper. The lists are also saved as `LISTS.md`, with ordinary tick boxes, so any notes program can open them.
+
+The shape at the top has no face on purpose. It breathes at FU's real pace, and lies still when FU rests. The small marks by the headings are grown from the words beside them. They are a pattern, not a language.
+
+From this page a person can pause FU, let it carry on, or allow ten more waves. Nothing else can be started here.
+
+Run: `python wall.py --open` (add `--wall` to go straight to the wall). It needs Python, and Ollama for the marks. Without Ollama it is still a wall. Tests: `python -m pytest test_wall.py`.
