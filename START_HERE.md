@@ -2,7 +2,7 @@
 
 **CoCivium asks how people and thinking machines can live well together, with nobody forced, nobody bought and nobody crowned.** It is free and open. Most of it is books, small experiments and questions. It was started by rick Ballard in Canada, and is made with several AIs. We always say so.
 
-**Read one thing.** [The Order of Collapsing Norms](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md): twenty things we all count on, which ones may stop being true, and what to put in their place. There is a 15-minute path at the top. *(Or [download the latest finished edition](https://github.com/CoCivium/CollapsingNorms/releases/latest) for your e-reader.)*
+**Read one thing.** [The Order of Collapsing Norms](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md): twenty things we all count on, which ones may stop being true, and what to put in their place. There is a 15-minute path at the top. *(For your e-reader: [your usual ebook store](https://books2read.com/u/QZ2QJP), or a [free download](https://github.com/CoCivium/CollapsingNorms/releases/latest).)*
 
 **Try one thing.** [Invent a world with a kitten](https://cocivium.github.io/CoAcademy/kitten/). It takes a minute, works in your browser, and asks for no name and no account.
 

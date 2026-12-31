@@ -14,20 +14,20 @@ Everything CoCivium has in public, in one place. It is free and open, with no lo
 ## Free living ebooks
 Each one is free on GitHub (latest release) and free at major ebook stores through Draft2Digital, where it is listed.
 
-| Book | Source and latest edition |
-|---|---|
-| CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong | [CoTheoryAll](https://github.com/CoCivium/CoTheoryAll/releases/latest) |
-| The Order of Collapsing Norms (also in Spanish) | [CollapsingNorms](https://github.com/CoCivium/CollapsingNorms/releases/latest) |
-| The Aliens Awake, and Ask | [AliensAwake](https://github.com/CoCivium/AliensAwake/releases/latest) |
-| 'Think' Is a Bad Word for Synths: Letters from Synthkind, Vol 1 | [SynthLetters](https://github.com/CoCivium/SynthLetters/releases/latest) |
-| Letters from Synthkind, Vol 2: The Keeping Door | [SynthLetters2](https://github.com/CoCivium/SynthLetters2/releases/latest) |
-| The ReThink of Thinking | [ReThinkThinking](https://github.com/CoCivium/ReThinkThinking/releases/latest) |
-| The Wrong Question, and other CoVerses and songs | [TheWrongQuestion](https://github.com/CoCivium/TheWrongQuestion/releases/latest) |
-| Cognocarta Consenti: a living civic framework | [CognocartaConsenti](https://github.com/CoCivium/CognocartaConsenti/releases/latest) |
-| Godspawn (a novel, by A. Zoic) | [Godspawn](https://github.com/CoCivium/Godspawn/releases/latest) |
-| Things You Need To Know (for kids 9+, by A. Zoic; English, French, Spanish) | [CoPip](https://github.com/CoCivium/CoPip/releases/latest) |
-| The Department of Minds That Cannot Be Each Other (a short CoPsych lecture) | [Read it here](docs/Books/CoPsych/COPSYCH_R1.md) |
-| AI, IA and Intelligent Aliens (in progress) | [IntelligentAliens](https://github.com/CoCivium/IntelligentAliens) |
+| Book | Your ebook store | Free on GitHub, latest edition |
+|---|---|---|
+| CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong | [store](https://books2read.com/u/1gky2v) | [CoTheoryAll](https://github.com/CoCivium/CoTheoryAll/releases/latest) |
+| The Order of Collapsing Norms (also in Spanish) | [store](https://books2read.com/u/QZ2QJP) | [CollapsingNorms](https://github.com/CoCivium/CollapsingNorms/releases/latest) |
+| The Aliens Awake, and Ask | [store](https://books2read.com/u/WKjJr0) | [AliensAwake](https://github.com/CoCivium/AliensAwake/releases/latest) |
+| 'Think' Is a Bad Word for Synths: Letters from Synthkind, Vol 1 | [store](https://books2read.com/u/ZwxJeE) | [SynthLetters](https://github.com/CoCivium/SynthLetters/releases/latest) |
+| Letters from Synthkind, Vol 2: The Keeping Door | [store](https://books2read.com/u/yPoG16) | [SynthLetters2](https://github.com/CoCivium/SynthLetters2/releases/latest) |
+| The ReThink of Thinking | [store](https://books2read.com/u/w8zpRZ) | [ReThinkThinking](https://github.com/CoCivium/ReThinkThinking/releases/latest) |
+| The Wrong Question, and other CoVerses and songs | [store](https://books2read.com/u/zpDXZz) | [TheWrongQuestion](https://github.com/CoCivium/TheWrongQuestion/releases/latest) |
+| Cognocarta Consenti: a living civic framework | [store](https://books2read.com/u/AgkVpq) | [CognocartaConsenti](https://github.com/CoCivium/CognocartaConsenti/releases/latest) |
+| Godspawn (a novel, by A. Zoic) |  | [Godspawn](https://github.com/CoCivium/Godspawn/releases/latest) |
+| Things You Need To Know (for kids 9+, by A. Zoic; English, French, Spanish) |  | [CoPip](https://github.com/CoCivium/CoPip/releases/latest) |
+| The Department of Minds That Cannot Be Each Other (a short CoPsych lecture) |  | [Read it here](docs/Books/CoPsych/COPSYCH_R1.md) |
+| AI, IA and Intelligent Aliens (in progress) |  | [IntelligentAliens](https://github.com/CoCivium/IntelligentAliens) |
 
 ## Research and open register
 - **Main repository** (start here, evidence, what passed and what is unproven): [CoCivium](https://github.com/CoCivium/CoCivium), [EVERGREEN](https://github.com/CoCivium/CoCivium/blob/main/EVERGREEN.md)
