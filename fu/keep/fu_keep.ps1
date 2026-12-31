@@ -1,0 +1,24 @@
+# FU's keeper. Windows starts it every 15 minutes. It starts what has stopped, lets FU read changed books, and opens the shelf on its day.
+# It changes nothing that is running well, and does nothing at all while FU is paused. To see what it would do:  fu_keep.ps1 -Look
+param([switch]$Look)
+$P = "$env:USERPROFILE\Documents\CoPIA"; $py = "$env:LOCALAPPDATA\Programs\Python\Python312"; $pwsh = 'C:\Program Files\PowerShell\7\pwsh.exe'
+function Say($d) { if ($Look) { "$d"; return }; ([ordered]@{ t = (Get-Date -f s); who = 'FU-keeper@X2'; kind = 'done'; detail = $d } | ConvertTo-Json -Compress) | Add-Content "$P\fu_sched\events.jsonl" }
+function Up($u) { try { (Invoke-WebRequest -UseBasicParsing $u -TimeoutSec 8).StatusCode -eq 200 } catch { $false } }
+if (Test-Path "$P\fu_sched\PAUSE") { if ($Look) { 'FU is paused: nothing to do' }; exit }
+$cmds = @(Get-CimInstance Win32_Process -Filter "name='pwsh.exe' or name='powershell.exe'" | ForEach-Object { "$($_.CommandLine)" })
+if (-not (Up 'http://127.0.0.1:11434/api/version')) { Say 'started the model server again'; if (-not $Look) { Start-Process "$env:LOCALAPPDATA\Programs\Ollama\ollama app.exe" -WindowStyle Hidden } }
+if (-not ($cmds -match 'fu_scheduler\.ps1')) { Say 'started the FU scheduler again'; if (-not $Look) { Start-Process conhost.exe -ArgumentList '--headless', "`"$pwsh`"", '-NoProfile', '-File', "`"$P\fu_sched\fu_scheduler.ps1`"" } }
+if (-not (Up 'http://127.0.0.1:8765/home')) { Say 'started the FU page again'; if (-not $Look) { Start-Process "$py\pythonw.exe" -ArgumentList "`"$P\wall_app\wall.py`"" -WorkingDirectory "$P\wall_app" } }
+if (-not $Look) { $r = & "$py\python.exe" -I "$P\lane\code\fu_reread.py" "$P\lane" 2>$null; if ($r -match 'wrote|could not|only') { Say "$r" } }
+# The shelf: a folder named after its day. It waits if the person has ticked "Hold the shelf" on FU's page, or put a file called HOLD in the folder.
+$lists = try { Get-Content "$P\wall\lists.json" -Raw -Encoding UTF8 | ConvertFrom-Json } catch { $null }
+if ($null -eq $lists) { Say 'cannot read the lists, so no shelf will open'; exit }
+$hold = @($lists | ForEach-Object { $_.items } | Where-Object { $_.done -and $_.text -like 'Hold the shelf*' }).Count -gt 0
+foreach ($s in Get-ChildItem "$P\shelf" -Directory -EA SilentlyContinue) {
+  $day = [datetime]::MinValue; if (-not [datetime]::TryParse($s.Name, [ref]$day)) { continue }
+  if ((Test-Path "$($s.FullName)\OPENED.txt") -or (Get-Date) -lt $day.AddHours(10)) { if ($Look) { "shelf $($s.Name): waiting for its day, or already open" }; continue }
+  if ($hold -or (Test-Path "$($s.FullName)\HOLD")) { if ($Look) { "shelf $($s.Name): held" }; continue }
+  if ($Look) { "shelf $($s.Name): would open now"; continue }
+  $o = powershell -NoProfile -ExecutionPolicy Bypass -File "$($s.FullName)\open_the_shelf.ps1" -Auto 2>&1 | Out-String
+  if ($o -match 'OUT|Already out' -and $o -notmatch 'FAILED|STOP') { $o | Set-Content "$($s.FullName)\OPENED.txt" -Encoding UTF8 }; Say "shelf $($s.Name): $(($o -replace '\s+', ' ').Trim())"
+}

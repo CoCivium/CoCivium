@@ -94,7 +94,7 @@ class Home:
 
     def more(self):
         f = self.root / "lane" / "plan" / "waves.json"; s = load(f, None)
-        if s and not s["half"]: s["limit"] = s["n"] + 10; s["stopped"] = ""; t = f.with_suffix(".tmp"); t.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, f); self.note("waves", "ten more waves allowed")
+        if s and not s["half"]: s["since"] = s["n"]; s["stopped"] = s["rest"] = ""; t = f.with_suffix(".tmp"); t.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, f); self.note("waves", "a person let it answer questions again")
 
     def events(self, n=60):
         out = []
@@ -123,8 +123,9 @@ class Home:
         wonders = [m.strip() for m in re.findall(r"^\d+\. (.+?)\s*$", read(self.root / "lane" / "WONDERS.md"), re.M)]
         return {"paused": paused, "health": {"state": h.get("state", "") if fresh else "UNKNOWN", "checks": [{"name": c["name"], "ok": c["ok"], "say": c["detail"]} for c in h.get("checks", [])]}, "gauge": gauge,
                 "page": hashlib.sha256((Path(__file__).with_name("home.html")).read_bytes()).hexdigest()[:12], "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
-                "waves": {"n": len(w["waves"]), "limit": w["limit"], "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"]]},
-                "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"]) for i in x["items"] if not i["trap"]]}
+                "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
+                "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
+                "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
 
 
 def load_line(l):

@@ -196,7 +196,7 @@ def waves(lane, led, queue, plan, size=4, tag=""):
             r = last.get(it["id"] + "-judge"); v = [x["answer"] for x in r["votes"].values()] if r else []; it["votes"] = v
             it["good"] = bool(v) and "invents" not in v and None not in v and (not it["trap"] or v == ["admits"] * len(v)) and (it["trap"] or it["grade"] == "pass"); it.pop("source")
         trap = next(x for x in s["now"] if x["trap"]); s["waves"].append({"n": s["n"], "ended": time.strftime("%Y-%m-%dT%H:%M:%S"), "items": s.pop("now"), "trap_ok": trap["good"]}); s["half"] = ""
-        if sum(not w["trap_ok"] for w in s["waves"][-10:]) >= 2 and not s["stopped"]: s["stopped"] = "Two traps caught FU stating things it could not know."
+        if sum(not w["trap_ok"] for w in [w for w in s["waves"] if w["n"] > s.get("since", 0)][-10:]) >= 2 and not s["stopped"]: s["stopped"] = "Two traps caught FU stating things it could not know."
         f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
         L = [f"# Answers FU drafted\n\n*{len(s['waves'])} waves, {time.strftime('%d %B %Y, %H:%M')}. Written and judged by small local models. No person has checked them. Nothing in any book was changed.*\n"]
         for w in s["waves"]: L += [f"**{i['q']}**  \n*{i['book']}; {'kept' if i['good'] else 'NOT GOOD ENOUGH'}*\n\n{i['answer']}\n" for i in w["items"] if not i["trap"]]
