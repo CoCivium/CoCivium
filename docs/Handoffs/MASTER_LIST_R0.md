@@ -348,3 +348,4 @@ This list was built from today's work. The older backlogs below hold more, and t
 315. **Corrects 314.** OpenAI's mail of May says that the ChatGPT Business plan is billed **monthly, for two seats**. WAITS ON RICK: look at the billing page.
 316. rick, 31 Dec 17:33: FU as the keeper of one memory for many minds. Idea and test: docs/FU/ONE_MEMORY_MANY_MINDS_R0.md. NEXT: the twenty questions; run the home half first.
 317. rick, 31 Dec 17:34: "Talk with FU" belongs on the wall, and **the wall is now CoWall**. The big button goes there; CoChat is the second one. FU's reminder about exporting ChatGPT is corrected.
+318. rick, 31 Dec 17:36: step the paid plans up and down by the month, and measure. Plan: docs/FU/LEAVING_A_PAID_AI_R0.md, "A month at a time". NEXT: choose the twelve jobs and the marking before 1 February. Changing any plan is rick's own click.
