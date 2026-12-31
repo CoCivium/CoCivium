@@ -139,7 +139,9 @@ So our finding that FU kept 20 of 20 "forgotten" facts in its logs and history i
 
 ## 7. Limitations
 
-- The evidence presented is a handful of checks on a small prototype, run by its own builders. None is independent.
+- The evidence presented is a handful of checks on a small prototype, run by its own builders.
+- **One outside re-run, 31 December 2026.** A model from a different developer ran the same published code on another machine and got the same results in every field. That shows the test can be repeated. It is not a blind, independent experiment.
+- **The same review then attacked the tools, and won.** (1) The auditor proves only that the record *up to the anchor* is unchanged. It accepts a false entry added after the anchor, an old anchor with a rolled-back log, and a swapped anchor. (2) The forget tool emptied a whole settings file to remove one entry, and could stop half-way if the history held a certain kind of tag. The forget tool was mended the same day, with tests for both. The auditor's limits stand.
 - Plain files on a personal device can be stolen or lost. Encryption and backup are needed and are not yet specified.
 - Correctable retrieval memory does not touch model weights.
 - Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator. Chaining alone does not stop a rollback, a fork of the chain, or an attacker who rewrites the whole chain. That needs external anchors, authenticated writers, a single elected writer (or transactional storage) and tested backup and restore.

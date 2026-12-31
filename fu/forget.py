@@ -48,17 +48,38 @@ def read_text(raw):
     return raw.decode("latin-1"), "latin-1"
 
 
+GONE = object()
+
+
+def prune(v, want, gone, at=""):
+    """Take out the smallest entry that holds the words, and keep its neighbours. Found by an independent review, 31 Dec 2026:
+    the first version emptied the whole file."""
+    if isinstance(v, str):
+        if want in fold(v): gone.append(at or "the whole file"); return GONE
+        return v
+    if isinstance(v, dict):
+        out = {}
+        for k, x in v.items():
+            if want in fold(str(k)): gone.append(f"{at}/(an entry)"); continue
+            y = prune(x, want, gone, f"{at}/{k}")
+            if y is not GONE: out[k] = y
+        return out
+    if isinstance(v, list): return [y for y in (prune(x, want, gone, f"{at}/{i}") for i, x in enumerate(v)) if y is not GONE]
+    return v
+
+
 def scrub(name, raw, want):
     """Returns (new bytes, removed lines). A file that is not text is left alone, and still_there() reports it."""
     if Path(name).name in KEEP: return raw, []
     try: whole, code = read_text(raw)
     except ValueError: return raw, []
     lines = re.findall(r"[^\n]*\n|[^\n]+", whole)
-    if name.endswith(".json"):                          # one record per file: a line cannot be cut out safely
-        try:
-            if any(want in fold(t) for t in texts(json.loads(whole))): return b"{}\n", [f"(the whole of {name})"]
+    if name.endswith(".json"):                          # one record per file: a line cannot be cut out safely, an entry can
+        try: d = json.loads(whole)
         except ValueError: pass
-        else: return raw, []
+        else:
+            gone = []; d = prune(d, want, gone)
+            return ((json.dumps({} if d is GONE else d, ensure_ascii=False, indent=1) + "\n").encode(code), [f"({name}: {g})" for g in gone]) if gone else (raw, [])
     gone = [l for l in lines if has(l, want)]
     return (("".join(l for l in lines if l not in gone)).encode(code), gone) if gone else (raw, [])
 
@@ -71,6 +92,15 @@ def preview(mem, words):
     for p in files(mem):
         n = p.relative_to(mem).as_posix(); g = scrub(n, p.read_bytes(), want)[1]
         if g: out[n] = [l.strip()[:160] for l in g]
+    return out
+
+
+def refusals(mem):
+    """Everything that would stop the job half-way. Checked first, while nothing has been changed."""
+    if not (mem / ".git").exists(): return []
+    out = [f"this history has a tag I do not handle: {l.split()[0]}" for l in git(mem, "for-each-ref", "--format=%(refname) %(objecttype)").decode().splitlines() if l.split()[1] != "commit"]
+    if (mem / ".git" / "index.lock").exists(): out.append("something else is using this memory folder (index.lock)")
+    if (mem / ".git" / "shallow").exists(): out.append("this history is incomplete (a shallow copy)")
     return out
 
 
@@ -133,6 +163,8 @@ def still_there(mem, want):
 def forget(mem, words):
     mem = Path(mem); want = fold(words)
     if len(want) < 4: raise ValueError("too short: that would remove far more than you mean")
+    no = refusals(mem)
+    if no: raise RuntimeError("nothing was changed: " + "; ".join(no))
     n = 0
     for p in files(mem):
         fresh, gone = scrub(p.relative_to(mem).as_posix(), p.read_bytes(), want)
@@ -161,7 +193,8 @@ if __name__ == "__main__":
         print(f"\nNothing has been changed.{old} To forget this for good, run it again with --yes."); sys.exit(0)
     try: urllib.request.urlopen(f"http://127.0.0.1:{o.port}/health", timeout=3); sys.exit("FU is running. Please stop it first, so nothing is written half-way through.")
     except OSError: pass
-    r = forget(o.memory, o.words)
+    try: r = forget(o.memory, o.words)
+    except RuntimeError as e: sys.exit(f"Stopped, {e}")
     print(f"Removed {r['lines_removed']} line(s) and cleaned {r['past_versions_rewritten']} past version(s).")
     print("Checked again: nothing left in this folder." if not r["still_found"] else f"WARNING, still found in: {r['still_found']}")
     print("Not reached: other copies such as backups, sync folders or a chat app's own history, and the same fact in other words.")

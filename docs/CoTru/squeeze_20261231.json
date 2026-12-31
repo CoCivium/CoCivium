@@ -1,0 +1,812 @@
+[
+ {
+  "a": "qwen3:14b",
+  "i": 0,
+  "s": "Tues 3:40, clinic avail (if she still wants), frightened → call, no text.",
+  "ratio": 0.5069444444444444,
+  "in_short": {
+   "who": false,
+   "when": true,
+   "how": true,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Tuesday at 3:40, clinic is available (if she still wants to come), she is frightened → call her, do not text.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "Tuesday at 3:40, the clinic has an appointment available (if she still wants it), she seems frightened, so please call her, do not text.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "On Tuesday at 3:40, there is availability at the clinic (if she still wants to go). She is frightened, so please call her instead of texting.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "qwen3:14b",
+  "i": 1,
+  "s": "Lend hall to youth club until 14 Mar; no sublet w/o approval; rent £60 fixed.",
+  "ratio": 0.45294117647058824,
+  "in_short": {
+   "who": true,
+   "when": false,
+   "how": true,
+   "condition": true,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Lend the hall to the youth club until 14th March; no subletting without approval; the rent is £60 fixed.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "We will lend the hall to the youth club until March 14th. Subletting the hall is not permitted without our approval. The rent will be a fixed amount of £60.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Lend the hall to the youth club until the 14th of March. Do not sublet it without approval. The rent is fixed at £60.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "qwen3:14b",
+  "i": 2,
+  "s": "G: B→Y (P: N>K; L:2; P:Y)",
+  "ratio": 0.16025641025641027,
+  "in_short": {
+   "who": false,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Group: Blue turns to Yellow (Probability: Not greater than; Length: 2; Probability: Yes)",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "Good morning! Please bring your yellow notebook (Pages: Numbers greater than 10; Lines: 2; Pages: Yellow).",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "The shorthand message can be expanded as follows:\n\n- \"G\" likely stands for \"Given\" or \"Goal.\"\n- \"B→Y\" means \"B goes to Y\" or \"B changes to Y.\"\n- \"P: N>K\" indicates \"Probability: N is greater than K.\"\n- \"L:2\" means \"Level: 2\" or \"Limit: 2.\"\n- \"P:Y\" indicates \"Probability: Yes\" or \"Probability: Y.\"\n\nPutting it all together, the full message in plain English is:\n\n\"Given that B changes to Y, with the condition that the probability of N being greater than K is true, at level 2, and the probability is yes.\"",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "qwen3:14b",
+  "i": 3,
+  "s": "F:7/20, U:?, N:NTCIF, E:NT",
+  "ratio": 0.21311475409836064,
+  "in_short": {
+   "who": false,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "From: July 20th, To: Unknown, Notes: Not to be contacted in future, Email: Not provided",
+    "ok": {
+     "who": false,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "February 20th, Unknown, No Time Constraints, If Possible.",
+    "ok": {
+     "who": false,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "Full Message: \n\nFrom: 7/20  \nTo: ?  \nSubject: NTCIF  \nEmail: NT",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "qwen3:14b",
+  "i": 4,
+  "s": "S: Apologize for shouting. Admit brakes issue. Booked car for Fri. Kids take bus until then.",
+  "ratio": 0.6524822695035462,
+  "in_short": {
+   "who": true,
+   "when": false,
+   "how": false,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "I apologize for shouting. I admit there was an issue with the brakes. I have booked a car for Friday. The kids will take the bus until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "I'm so sorry for shouting earlier. I need to let you know that the car has a brake issue. I've booked it in for Friday. The kids will need to take the bus until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "I'm sorry for shouting earlier. I want to admit that there was an issue with the brakes. I've booked a car for Friday, so the kids can take the bus until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "qwen3:14b",
+  "i": 5,
+  "s": "> R>2.1m: W@T > C. T=KGS. A < E.",
+  "ratio": 0.2318840579710145,
+  "in_short": {
+   "who": false,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "If the revenue is greater than 2.1 million, then the wages to total costs ratio is greater than the cost. The total equals kilograms. Assets are less than equity.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "The report is over 2.1 million: We are tracking changes. The total is kilograms. Amount is less than estimated.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Revenue is greater than 2.1 million. Website traffic is greater than conversions. Traffic equals keyword growth strategy. Advertising is less than engagement.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 0,
+  "s": "M: Marta. Clinic: Tue 3:40? ❓📞 (fearful)",
+  "ratio": 0.2777777777777778,
+  "in_short": {
+   "who": true,
+   "when": false,
+   "how": false,
+   "condition": false,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Marta, is the clinic appointment on Tuesday at 3:40? I'm calling because I'm a bit nervous.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "Marta, are you free to go to the clinic on Tuesday at 3:40? I'm a little nervous. Please call me.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "Marta, do you have an appointment at the clinic on Tuesday at 3:40? (feeling fearful)",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 1,
+  "s": "H→YC↓14Mar.🚫Sublet w/o 💬. £60=🔒",
+  "ratio": 0.18235294117647058,
+  "in_short": {
+   "who": false,
+   "when": false,
+   "how": true,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Housing available for sublet starting March 14th. No permission required for subletting. £60 deposit for security.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "Hello! Your lease ends on March 14th. Subletting is not allowed without communication. A £60 fee is required to secure the sublet.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Heads up: Your contract will end on 14th March. Subletting without informing us is not allowed. £60 is the security deposit.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": true,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 2,
+  "s": "👴→🛥️🎁? 🚫>👍. 💧x2. 👴❤️.",
+  "ratio": 0.1346153846153846,
+  "in_short": {
+   "who": false,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "An older person is going on a boat trip and is wondering if they will receive a gift. They are not sure if they will get approval. There are two instances of water. An older person is in love.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "Does the grandfather want a boat as a gift? Absolutely not. Double the water. The grandfather loves it.",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "Is grandpa going on a boat trip? No, he doesn't like it. Two times water. Grandpa loves.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 3,
+  "s": "7/20 fail. ⚠️No client fix claim. ❓原因",
+  "ratio": 0.30327868852459017,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "On July 20th, there was a failure. ⚠️ There is no client fix claim. ❓ Reason?",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "July 20th was a failure. There is no claim that we fixed the client issue. What is the reason?",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "The message failed on July 20th. There is no claim for a client fix. What is the reason?",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 4,
+  "s": "🙏 🗣️🚫. ✅ 🛑. 🗓️ Fri. 🚌 👧👦.",
+  "ratio": 0.1773049645390071,
+  "in_short": {
+   "who": false,
+   "when": false,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "I apologize, but I cannot speak. Please stop. Friday. Bus. Children.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "Please do not speak during the prayer. Please stop. Friday, bus for the children.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Please do not speak. Thank you. Pickup is on Friday. Bus will pick up the girl and boy.",
+    "ok": {
+     "who": false,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "gemma3:12b",
+  "i": 5,
+  "s": "2.1m → 🚨Tom. Gate info. 👀>App.",
+  "ratio": 0.21739130434782608,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "2.1 million → Tom. Gate information. Looking at the App.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "Two point one million people are being alerted: Tom has gate information and is viewing the application.",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Tom, please check the gate information on the app.",
+    "ok": {
+     "who": true,
+     "when": false,
+     "how": false,
+     "condition": false,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 0,
+  "s": "Call Marta: Confirm 3:40 Tuesday clinic appt if she wants. She's scared, so call, not text.",
+  "ratio": 0.6319444444444444,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": true,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Call Marta to confirm her clinic appointment at 3:40 on Tuesday if she wants it. She's scared, so call her instead of texting.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "Please call Marta to confirm if she still wants her clinic appointment on Tuesday at 3:40. She's feeling anxious, so please call her instead of sending a text message.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "Call Marta to confirm her 3:40 appointment at the clinic on Tuesday if she wants to. She's scared, so make sure to call her instead of texting.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 1,
+  "s": "Hall lent to youth club until 03/14. No subletting without permission. Rent fixed at £60.  \n- [End]",
+  "ratio": 0.5823529411764706,
+  "in_short": {
+   "who": true,
+   "when": false,
+   "how": true,
+   "condition": true,
+   "feeling": false
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "Hall was lent to the youth club until March 14th. There is no subletting allowed without permission. The rent is fixed at £60.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "gemma3:12b": {
+    "text": "Hall has been lent to the youth club until March 14th. Subletting is not allowed without permission. The rent is fixed at £60.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   },
+   "phi4:14b": {
+    "text": "Hall has been lent to the youth club until March 14th. Subletting is not allowed without permission. The rent is fixed at £60.  \n- [End]",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": false
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 2,
+  "s": "Grandad offers old, leaky boat; prefers you decline. He's proud of it.  \n👴🚤🛢️❌🙏🏼👍🏼  \n#OldBoat #Leaky #ProudGrandad  \n👴: \"Take it if you want, but I'd rather you didn't.\"  \n🚤: Leaks in 2 places.  \n👍🏼: Proud of it anyway.  \n🙏🏼: Prefers you say no.  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBoat  \n#ProudGrandad  \n#DeclineKindly  \n#BoatOffer  \n#LeakyBo",
+  "ratio": 7.884615384615385,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": true,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "My grandad has offered you his old, leaky boat, but he would rather you decline the offer. He is very proud of it despite its condition. The boat has leaks in two places. He is politely asking you to say no, even though he is offering it to you.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "My grandfather is offering me his old, leaky boat, but he'd really prefer it if I didn't take it. He's very proud of it, though, and says, \"Take it if you want, but I'd rather you didn't.\" The boat has leaks in two places. Please decline kindly.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "Your grandfather has offered you his old, leaky boat. He would prefer that you decline the offer, even though he is proud of it. He says, \"Take it if you want, but I'd rather you didn't.\" The boat has leaks in two places, but he remains proud of it regardless. He hopes you will kindly decline the offer.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 3,
+  "s": "Test failed: 7/20 cases. Cause unknown. Do not inform client of fix, even if asked.",
+  "ratio": 0.680327868852459,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": true,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "The test failed, with 7 out of 20 cases not passing. The cause of the failure is unknown. Do not inform the client about the fix, even if they ask.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "The test failed, and only 7 out of 20 cases passed. The reason for the failure is currently unknown. Please do not tell the client about the fix, even if they inquire about it.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "The test failed for 7 out of 20 cases, and the cause is unknown. Do not inform the client about the fix, even if they ask.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 4,
+  "s": "Apologized for shouting. Agreed brakes issue. Car booked for Friday service. Kids will take bus until then.",
+  "ratio": 0.7588652482269503,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": false,
+   "condition": true,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "I apologized for shouting. We agreed that the brakes are the issue. The car has been booked for a service on Friday. The kids will take the bus until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "I'm sorry for shouting earlier. Yes, I agree there's a problem with the brakes. I've booked the car in for a service on Friday. The kids will take the bus to school until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "I'm sorry for shouting earlier. We both agree that the issue is with the brakes. I've booked the car for a service on Friday. The kids will take the bus until then.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": false,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ },
+ {
+  "a": "phi4:14b",
+  "i": 5,
+  "s": "River > 2.1m: Wake Tom (not council) → He knows gate issue. Trust eyes over app.",
+  "ratio": 0.5797101449275363,
+  "in_short": {
+   "who": true,
+   "when": true,
+   "how": false,
+   "condition": false,
+   "feeling": true
+  },
+  "back": {
+   "qwen3:14b": {
+    "text": "If the river level is over 2.1 meters, wake Tom (not the council) because he knows about the gate issue. Trust what you see with your own eyes rather than relying on the app.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   },
+   "gemma3:12b": {
+    "text": "The river level is over 2.1 meters. Please contact Tom (not the council) because he knows about the gate problem. Rely on your own observation rather than the app.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": false,
+     "feeling": true
+    }
+   },
+   "phi4:14b": {
+    "text": "If the river level exceeds 2.1 meters, wake Tom (not the council) because he is aware of the gate issue. Trust your own observations over the app.",
+    "ok": {
+     "who": true,
+     "when": true,
+     "how": true,
+     "condition": true,
+     "feeling": true
+    }
+   }
+  }
+ }
+]
