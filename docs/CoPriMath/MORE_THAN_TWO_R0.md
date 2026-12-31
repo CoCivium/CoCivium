@@ -35,7 +35,7 @@ We gave twelve pairs of opposites (hot and cold, love and hate, war and peace), 
 | qwen3-embedding:4b | 0.80 | **0.76** | 0.63 |
 | qwen3-embedding:0.6b | 0.80 | **0.74** | 0.64 |
 
-In both models, **every one of the twelve opposites sat closer than its unrelated pair.** Of course: hot and cold turn up in the same sentences. **[EST]** This is a known weakness of word vectors.
+In both models, **every one of the twelve opposites sat closer than its unrelated pair.** Of course: hot and cold turn up in the same sentences. **[EST]** This is a known weakness of word vectors, reported since at least 2013.
 
 So a vector says *these two have something to do with each other*. It cannot say *what*. That takes a typed relation, and GRAILS+ (as tentatively spelled out) already has a letter for this one: **I, for Inversions.** The working rule: **vectors suggest, GRAILS names, a person or a second kind of mind confirms.**
 
@@ -51,6 +51,8 @@ rick asked for diminishing or accelerating returns "case by case, use by use". F
 **The majority of three gave exactly the same answers as phi4 alone, 56 times out of 56.** Two extra readers cost three times the work and changed nothing. And for passing good claims, one reader beat all three together.
 
 Adding a dimension helps only when it brings something the others lack, *and* the rule for combining them lets it speak. Here gemma3 cried "fault" at nearly everything, and majority rule let it outvote the reader who was right. A better rule for these three: **treat it as a fault only when all three agree.** On the same data that wrongly accuses 3 of 35 instead of 8, and catches 15 of 21 fakes instead of 21. Which is better depends on what a miss costs. That is the "case by case".
+
+**Others found this first, and at larger scale.** One 2026 study found nine AI judges were worth about two independent votes, and never clearly beat the best single one (arXiv 2605.29800). Ours is a small home example of a known effect.
 
 ## 4. Snap, crackle and pop
 
@@ -109,6 +111,10 @@ One exception, on purpose: **play.** Play looks useless and often is not, and no
 - **CoGlyphRail:** the three questions above are a good first ring.
 - **CoRelagram+:** draw opposites with their own kind of arrow. Nearness on the page cannot show it.
 - **CoLoop+ and CoEv+:** each loop, drop the reader or dimension that changed nothing.
+
+## Who had it first
+
+Most of the parts are other people's. See [What is new here](../Academic/WHAT_IS_NEW_HERE_R0.md).
 
 ## Where this could be wrong
 
