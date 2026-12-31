@@ -10,6 +10,7 @@
 - **Small minds, small jobs, all night long.** What a home AI is good for. [Where it lives](OPEN_MODEL_JOBS_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
 - **If it costs them sleep, it was never free.** Price is only one of the things people pay. [Where it lives](COPAY_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
 - **A guard that is easy to switch off is no guard. A guard that nobody can switch off is no friend.**  [Where it lives](../../fu/keep/README.md) *The first half: CoSteward{rick}, CoSHAT 2026-12-31 [evolved]. The second half: the reply*
+- **Two eyes make depth. Two mirrors make a corridor.** From rick's question, "Frames that overlap, multiply?" They can, if each has looked for itself. If they only look at each other, the corridor seems endless and there is nothing in it. Our own small test points the same way: a mixed panel of three models scored 73.0%, below the best model asked three times (82.6%). [The test](../Whitepapers/evidence/short/RESULTS_20261231.md) *A CoCivium line, CoSHAT 2026-12-31*
 
 ## How we sprinkle
 
