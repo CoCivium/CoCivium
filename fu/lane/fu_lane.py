@@ -230,7 +230,11 @@ if __name__ == "__main__":
     a.add_argument("--idle", type=float, default=0, help="stop when the person has used the PC within this many seconds"); a.add_argument("--pause", default="")
     a.add_argument("--share", default="", metavar="MODELS", help="work while the person is using the PC, stepping aside for games, presentations and their own questions to a model; give the lane's own models, comma-separated")
     a.add_argument("--at-once", type=int, default=1, help="questions out at the same time; only helps if the model server has that many slots (OLLAMA_NUM_PARALLEL)")
-    o = a.parse_args(); end = time.time() + o.minutes * 60
+    o = a.parse_args()
+    if o.at_once == 1:          # FU may have found that its model server can answer several at once: see fu/tune
+        try: o.at_once = max(1, min(4, int(json.loads((Path(o.root).parent / "tune" / "tune.json").read_text(encoding="utf-8"))["at_once"])))
+        except (OSError, ValueError, KeyError, TypeError): pass
+    end = time.time() + o.minutes * 60
     lock = open(Path(o.root) / "lane.lock", "a+")
     try:
         if os.name == "nt": import msvcrt; lock.seek(0); msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
