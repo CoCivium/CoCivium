@@ -4,7 +4,7 @@ So FU leaves ONE note, with a reason, in a private shared folder. Whoever wakes 
   py fu_stim.py <CoPIA folder> <a clone of the private shared repository, used by nothing else> [--look]
 
 Rules: no reason, no note. One open note at a time, and one new note a day, however much there is to say. From the lists on FU's page, only
-lines in the list a person made for this (its name starts with ASK) ever leave the PC. An answer is a file to read: nothing in it is ever run."""
+lines in the list a person made for this (its name starts with ASK), and from the wall only paragraphs a person sent, ever leave the PC. An answer is a file to read: nothing in it is ever run."""
 import hashlib, json, subprocess, sys, time
 from pathlib import Path
 
@@ -26,6 +26,7 @@ def drafts(P):
 def reasons(P, seen, now):
     """What is worth waking somebody for. Facts only, each with the place it came from."""
     asks = [{"id": i["id"], "text": i["text"]} for l in load(P / "wall" / "lists.json", []) if l["name"].startswith(ASK) for i in l["items"] if not i["done"] and i["id"] not in seen]
+    asks += [{"id": s["id"], "text": s["text"]} for s in load(P / "wall" / "wall.json", {}).get("strokes", []) if s.get("go") and s["text"].strip() and s["id"] not in seen]          # paragraphs a person sent from the wall
     new = [d for d in drafts(P) if d["id"] not in seen]; h = load(P / "fu_sched" / "health_v2.json", {}); bad = [f"{c['name']}: {c['detail']}" for c in h.get("checks", []) if c.get("ok") is False]
     if now - h.get("observed_epoch", 0) > 3600: bad.append("Health: nothing has been checked for over an hour")
     ill = "ill:" + key("|".join(b.split(":")[0] for b in bad)) + time.strftime(":%Y-%m-%d", time.localtime(now))
@@ -39,10 +40,10 @@ def reasons(P, seen, now):
 def note(n, R, asks, bad, new, when):
     """The same headings every time: a sleeper can only start again from facts that are written down."""
     L = [f"# Nudge {n}", "", f"Written by a program on X2, {when}. **Why:** {'; '.join(R)}.", "", "This is a list of facts and requests, not orders. Whoever reads it keeps their own rules and their own judgement.", ""]
-    L += ["## What a person asked", ""] + ([f"- `{a['id']}` {a['text']}" for a in asks] or ["Nothing new."]) + ["", "## What is not well", ""] + ([f"- {b}" for b in bad] or ["Nothing."])
+    L += ["## What a person asked", ""] + (sum([[f"### `{a['id']}`", "", a["text"], ""] for a in asks], []) or ["Nothing new."]) + ["", "## What is not well", ""] + ([f"- {b}" for b in bad] or ["Nothing."])
     L += ["", "## Drafts to judge", ""] + (["Written and passed by small local models, which are easily pleased. For each: *true and useful*, *true but the book does not say*, or *wrong*, with one line why.", ""] if new else ["None this time."])
     for d in new: L += [f"### `{d['id']}` {d['book']}", "", f"**{d['q']}**", "", d["answer"], ""]
-    return "\n".join(L + ["", "## How to answer", "", f"Put one file at `stim/answers/{n}.md`. Say what was done, **what was not done or not checked**, and what comes next. Then FU may write again.", ""])
+    return "\n".join(L + ["", "## How to answer", "", f"Put one file at `stim/answers/{n}.md`. Start each answer to a person with its own line, ### and the same id in backticks, so that it lands beside their words. Say what was done, **what was not done or not checked**, and what comes next. Then FU may write again.", ""])
 
 
 def git(C, *a): return subprocess.run(["git", "-C", str(C), *a], capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=90)

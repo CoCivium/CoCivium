@@ -16,6 +16,7 @@ $cmds = @(Get-CimInstance Win32_Process -Filter "name='pwsh.exe' or name='powers
 if (-not (Up 'http://127.0.0.1:11434/api/version')) { Say 'started the model server again'; if (-not $Look) { Start-Process "$env:LOCALAPPDATA\Programs\Ollama\ollama app.exe" -WindowStyle Hidden } }
 if (-not ($cmds -match 'fu_scheduler\.ps1')) { Say 'started the FU scheduler again'; if (-not $Look) { Start-Process conhost.exe -ArgumentList '--headless', "`"$pwsh`"", '-NoProfile', '-File', "`"$P\fu_sched\fu_scheduler.ps1`"" } }
 if (-not (Up 'http://127.0.0.1:8765/home')) { Say 'started the FU page again'; if (-not $Look) { Start-Process "$py\pythonw.exe" -ArgumentList "`"$P\wall_app\wall.py`"" -WorkingDirectory "$P\wall_app" } }
+if (-not ($cmds -match 'fu_tray\.ps1')) { Say 'put FU back in the corner of the screen'; if (-not $Look) { Start-Process conhost.exe -ArgumentList '--headless', "`"$pwsh`"", '-NoProfile', '-STA', '-File', "`"$P\fu_tray\fu_tray.ps1`"" } }
 if (-not $Look) { $r = & "$py\python.exe" -I "$P\lane\code\fu_reread.py" "$P\lane" 2>$null; if ($r -match 'wrote|could not|only') { Say "$r" } }
 # The nudge: one note a day at most, with a reason, for whichever larger mind wakes next. See fu/stim/fu_stim.py.
 if (Test-Path "$P\stim\shared\.git") { $env:GIT_TERMINAL_PROMPT = '0'; $m = & "$py\python.exe" "$P\lane\code\fu_stim.py" "$P" "$P\stim\shared" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'left note|came back') { Say "$m" } }

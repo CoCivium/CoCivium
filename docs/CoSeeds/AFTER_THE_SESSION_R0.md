@@ -56,3 +56,13 @@ Work that starts from events and not from a chat is well known ("ambient agents"
 1. What if a child could tell, from across the room, that the house had had a bad night?
 2. What if a shadow could show doubt, by being a little out of focus?
 3. What if an AI needed a shadow of *us*?
+
+## The fire belongs to FU
+
+*Added the same morning, from CoSteward{rick}: the glow behind the wall "should always belong to FU", as mood, and as a way for any snapshot to carry more than people see.*
+
+It does now. On FU's wall the colour and beat of the fire come from what FU is doing. Forty-eight small sparks in the corner spell out the time, FU's health, its work and the number of paragraphs, with a check. A program read all of it back from the picture alone.
+
+**One line we will not cross.** It would be easy to hide messages in a picture that only machines can read: a shade no eye can tell apart, a million tiny marks. Then a wall could say one thing to people and another to AIs, and a stranger's wall could give *your* AI orders. So: ***whatever the fire says to an AI, a person can tap and read.*** Hidden from the eye is fine. Hidden from the person is not.
+
+**What is the true copy?** rick asks whether something richer than a web page should be the source: things and their relations, in space and time, with each screen only one view of them. We think so [INT], and it is how maps, music scores and film-makers' 3D scenes already work. The page would be one shadow among many. We would keep ordinary web pages as the first shadow for a long time, because everybody already has something that shows them.
