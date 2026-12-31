@@ -144,7 +144,7 @@ class Home:
                 "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
                 "tide": self.tide.look(w["waves"]),
-                "score": self.score(),
+                "score": self.score(), "tune": {k: v for k, v in load(self.root / "tune" / "tune.json", {}).items() if k in ("tried", "found", "at_once", "trying")},
                 "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
                 "evolve": {k: v for k, v in load(self.root / "lane" / "plan" / "evolve.json", {}).items() if k in ("n", "half", "now", "rest", "rounds")},
                 "answers": [{**{k: i[k] for k in ("q", "book", "answer", "good")}, "silent": bool(i.get("silent", i.get("votes") and set(i["votes"]) == {"admits"}))} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
