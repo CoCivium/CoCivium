@@ -272,3 +272,4 @@ This list was built from today's work. The older backlogs below hold more, and t
 239. rick, 31 Dec 09:26, a three-line verse: kept in his words in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to CoSong and to the next edition of the Letters, if he likes.
 240. rick, 31 Dec 09:28: "the fish that catches itself can also release itself". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: the tide's brake must not be something FU can lift by itself.
 241. rick, 31 Dec 09:30: "disagree to smile, agree to shrug". Kept in docs/Patterns/MEMEABLES_R0.md, and now part of the CoTide contract.
+242. rick, 31 Dec 09:32: "a baby learns faster than the proudest wizard". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to the kids' book and to WP09 (schools).
