@@ -12,6 +12,13 @@
 - **A guard that is easy to switch off is no guard. A guard that nobody can switch off is no friend.**  [Where it lives](../../fu/keep/README.md) *The first half: CoSteward{rick}, CoSHAT 2026-12-31 [evolved]. The second half: the reply*
 - **Two eyes make depth. Two mirrors make a corridor.** From rick's question, "Frames that overlap, multiply?" They can, if each has looked for itself. If they only look at each other, the corridor seems endless and there is nothing in it. Our own small test points the same way: a mixed panel of three models scored 73.0%, below the best model asked three times (82.6%). [The test](../Whitepapers/evidence/short/RESULTS_20261231.md) *A CoCivium line, CoSHAT 2026-12-31*
 
+> **Frames that overlap, multiply.**  
+> **Chords that harmonize, find singers,**  
+> **find song.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]. Three messages inside a minute; the first had a question mark. The bold and the line breaks are ours.*
+
+Harmony is the better picture of the two. Singers who all hold the same note are only louder. A chord needs voices that differ, and that listen.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
