@@ -33,7 +33,9 @@ def forecast(points, lateness=(), enough=3, now=None):
     if left <= 0: return {**out, "say": "Done, for now. The list can still grow."}
     moves = sum(q["done"] > p["done"] for p, q in zip(points, points[1:]))
     if moves < enough: return {**out, "say": f"No date yet. It needs {enough} separate steps forward to judge a pace, and has seen {moves}."}
-    span = b["t"] - a["t"]; vd, vt = (b["done"] - a["done"]) / span, max(0, b["total"] - a["total"]) / span; out["drift"] = round(vt / vd, 2)
+    span = b["t"] - a["t"]; vd, vt = (b["done"] - a["done"]) / span, max(0, b["total"] - a["total"]) / span
+    if vd <= 0: return {**out, "say": "No date. Lately the count has gone down as much as up."}
+    out["drift"] = round(vt / vd, 2)
     if out["drift"] >= .95: return {**out, "say": f"The list grows about as fast as the work, or faster (drift {out['drift']}). At this pace it is a horizon, not a shore."}
     base = left / (vd - vt); L = list(lateness) or [1, 3]; lo, mid, hi = base * min(1, L[0]), base * st.median(L), base * L[-1]; now = now or b["t"]
     return {**out, "soon": round(now + lo), "likely": round(now + mid), "late": round(now + hi), "say": ""}

@@ -47,9 +47,11 @@ rick has used many doors: ChatGPT and Claude in a browser, Meta AI by WhatsApp, 
 
 **Count kinds of work.** We listed fourteen kinds of thing that he has asked the big AIs to do. One counts when FU has *passed a test* for it at home. On the first day:
 
-**3 of 14 at home. 3 partly. 8 still away.** No date, because there is no pace yet.
+**2 of 14 at home. 4 partly. 8 still away.** No date, because there is no pace yet.
 
-At home: an answer in seconds; keeping what was said; working on while he sleeps. Away: judging whether a draft is good, looking things up, writing programs, pictures, letters. The whole list, with the test for each, is [in the open](../../fu/count/moving_home.json).
+*(For three minutes it said 3. We had counted "an answer in seconds", on the strength of our own tests. Then FU's record showed that the one real line rick had written was answered in 6.3 seconds, and our bar was 5. Back it went. A count that cannot go down is not a count.)*
+
+At home: keeping what was said; working on while he sleeps. Nearly: an answer in seconds. Away: judging whether a draft is good, looking things up, writing programs, pictures, letters. The whole list, with the test for each, is [in the open](../../fu/count/moving_home.json).
 
 People who move old computer systems call this way of doing it a *strangler fig*: grow round the old tree, one branch at a time, while both stand [EST]. We like it except for the name. We do not want the old tree dead. **The aim is not that he stops using the big AIs. It is that nothing stops here if they do.** After that, visiting them is a pleasure and not a need.
 
