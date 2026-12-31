@@ -51,6 +51,20 @@ Either way, FU doesn't drive the paid AI, doesn't sign in to it, and isn't train
 
 Something at home is only as safe as its second copy. A company's data centre rarely burns down with your house.
 
+## A month at a time: what does the money buy?
+
+*CoSteward{rick}, 31 December: go up and down the grades, month by month, and learn what each one gets us.*
+
+- **Same twelve real jobs every month**, chosen now, with the marking agreed before anybody starts. Four of building, four of writing, four of checking.
+- **Three players each month:** FU at home, a free account, and one paid plan. **Change one thing at a time.** Down first, since we already know what up feels like.
+- **Blind marking,** by a reader who isn't told which is which. Count: good enough to use, minutes of rick's time, times it stopped on a limit, and money.
+- **Only Claude and ChatGPT.** They are the ones with a bill. No new accounts for the sake of a test.
+- **Order:** January, ChatGPT as it is, while its chats are copied out. February, ChatGPT free. March, Claude one grade up or down, whichever the first two months make more interesting.
+
+**What spoils it:** the models change under us in the middle of a month, and twelve jobs is few. So it can show a big difference, and not a small one. Write down the model's name every time.
+
+**The number that we want:** which jobs still need a rented mind. It should shrink.
+
 ## What would show us wrong
 
 If, in the two weeks, rick goes back to ChatGPT for the same kind of job three times, then we have found the next thing that FU must learn, and the seat stays until it has.
