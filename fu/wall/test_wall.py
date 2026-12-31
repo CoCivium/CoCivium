@@ -1,0 +1,32 @@
+import json, sys, tempfile, threading, time, urllib.request, urllib.error
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent)); import wall as W
+LONG = "I want a wall where all of us can write together"
+def fake(m, s, u, schema): return {"number": 1} if "number" in schema["properties"] else {"kind": "step", "note": f"You could try {m} for a day and see what you miss"}
+def make(ask=fake): return W.Wall(tempfile.mkdtemp(), ask)
+def test_waits_for_a_pause_then_marks_few():
+    w = make(); w.write("aaaa", LONG); now = time.time(); assert not w.turn(now, now); assert w.turn(now + 20, now) and len(w.d["marks"]) == W.KEEP and not w.turn(now + 30, now)
+def test_never_changes_the_persons_words():
+    w = make(); w.write("aaaa", LONG); w.turn(time.time() + 20, time.time()); assert w.d["strokes"][0]["text"] == LONG and LONG in (w.dir / "WALL.md").read_text(encoding="utf-8")
+def test_an_edit_during_the_contest_wins():
+    w = make(); w.ask = lambda *a: (w.write("aaaa", LONG + " and more"), fake(*a))[1]; w.write("aaaa", LONG); w.turn(time.time() + 20, time.time()); assert w.d["marks"] == []
+def test_rubbed_out_stays_out():
+    w = make(); w.write("aaaa", LONG); w.turn(time.time() + 20, time.time())
+    for m in list(w.d["marks"]): w.rub(m["id"])
+    assert w.d["marks"] == [] and not w.turn(time.time() + 40, time.time())
+def test_works_with_no_models_and_reloads():
+    def none(*a): raise OSError
+    w = make(none); w.write("aaaa", LONG); w.turn(time.time() + 20, time.time()); assert not w.turn(time.time() + 40, time.time()) and W.Wall(w.dir, none).d["strokes"][0]["text"] == LONG
+def test_other_pages_are_refused():
+    w = make(); s = W.serve(w, 8799); threading.Thread(target=s.serve_forever, daemon=True).start()
+    def go(path, data=None, **h):
+        try: return urllib.request.urlopen(urllib.request.Request("http://127.0.0.1:8799" + path, data, h)).status
+        except urllib.error.HTTPError as e: return e.code
+    b = json.dumps({"id": "bbbb", "text": LONG}).encode()
+    assert go("/state") == 200 and go("/state", Host="evil.example:8799") == 403 and go("/write", b, Origin="https://evil.example") == 403 and go("/write", b) == 403 and w.d["strokes"] == []
+    assert go("/write", b, Origin="http://127.0.0.1:8799") == 200 and len(w.d["strokes"]) == 1; s.shutdown(); s.server_close()
+def test_an_empty_echo_is_not_a_mark():
+    w = make(lambda m, s, u, sc: {"kind": "question", "note": "ask one real question"}); w.write("aaaa", LONG); w.turn(time.time() + 20, time.time()); assert w.d["marks"] == []
+def test_the_gauge_only_reports_what_was_measured():
+    w = make(); assert w.gauge(0) is None or "left" in w.gauge(0); w.dir = w.dir / "wall"; (w.dir.parent / "lane").mkdir(); f = w.dir.parent / "lane" / "status.txt"
+    f.write_text("x|100|900"); assert w.gauge(1000)["pace"] is None; f.write_text("x|400|600"); assert w.gauge(1300) == {"done": 400, "left": 600, "pace": 60}

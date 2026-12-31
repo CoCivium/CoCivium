@@ -1,12 +1,15 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:19 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:50 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it and is resting this week. **Do not ask him anything this week, even when something is unclear.** Choose the option that can be undone, write down what you chose, and carry on.
 
 ## Running without anyone
 
 - **FU**, on rick's PC (X2), checks which reader questions each book already answers, then retries its suggested mends, writes `REPORT.md`, and goes on to an endless list. Its page is `WONDERS.md`: never more than ten lines. Both are in `Documents/CoPIA/lane/` on X2, with `TIMES.jsonl` (what it expected, and what happened). To stop it: a file called `PAUSE` in `fu_sched`.
+
+- **The wall**, on X2 (desktop icon "FU Wall"): where rick writes and talks. Read `Documents/CoPIA/wall/WALL.md` first in any new session. It is private: quote nothing from it in public without asking.
+- **Standing word from rick:** carry on without being told. Named approvals still apply to publishing under his name to new places, sending, spending and deleting.
 
 ## Next, in order
 
