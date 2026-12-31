@@ -19,6 +19,7 @@ rick, 31 December 2026: exemplar techniques "should be almost a habit for us by 
 | Work has worked once | [Collectible](COLLECTIBLES_R0.md): somebody else can pick it up | What it is bad at |
 | Anybody may improve the text | [Reading or editing](READING_OR_EDITING_R0.md) | Three readers, one who disagrees |
 | A field, a book, a department | [What was it short of, and is it still?](../Concepts/EVERY_DEPARTMENT_ITS_TURN_R0.md) | People from inside it |
+| Something is to be retired, moved or tidied | [Letting go well](../Concepts/LETTING_GO_WELL_R0.md) | Looking for what already does it; using the copy once |
 | One pattern, many subjects | [The swap test](THE_SWAP_TEST_R0.md): say the common part once | Judging them side by side, not one at a time |
 | A machine made it | Look for forgeries: signatures, sources, voices | Looking at all |
 

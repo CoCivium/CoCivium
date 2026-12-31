@@ -26,6 +26,8 @@ if (Test-Path "$P\lane\code\fu_tune.py") { $m = & "$py\python.exe" "$P\lane\code
 if ((Test-Path "$P\lane\code\fu_count.py")) { $m = & "$py\python.exe" "$P\lane\code\fu_count.py" "$P" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } }
 # Dreaming: once a night, when nobody is there, inside a sandbox. See fu/dream/fu_dream.py.
 if (Test-Path "$P\lane\code\fu_dream.py") { $m = & "$py\python.exe" "$P\lane\code\fu_dream.py" "$P" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'dreamed|did not come|until a person') { Say "$m" } }
+# Old chats: takes in an official export when one lands in Downloads, and reads it when nobody is there. Nothing leaves this PC. See fu/home/fu_drain.py.
+if (Test-Path "$P\lane\code\fu_drain.py") { $m = & "$py\python.exe" "$P\lane\code\fu_drain.py" "$P" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'came home') { Say "$m" } }
 # The shelf: a folder named after its day. It waits if the person has ticked "Hold the shelf" on FU's page, or put a file called HOLD in the folder.
 $lists = try { Get-Content "$P\wall\lists.json" -Raw -Encoding UTF8 | ConvertFrom-Json } catch { $null }
 if ($null -eq $lists) { Say 'cannot read the lists, so no shelf will open'; exit }

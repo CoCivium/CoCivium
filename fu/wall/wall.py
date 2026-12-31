@@ -6,7 +6,7 @@ import hashlib, json, os, random, re, subprocess, sys, threading, time, urllib.r
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
-import cards, care
+import cards, care, helper
 from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
@@ -105,6 +105,10 @@ class Wall:
             self.tried[s["id"]] = of
             try: a = " ".join(str(self.ask(FIRST, care.SOFT, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split()) + care.UNDER
             except Exception: a = "I'm still here on this screen. Please tell a person too." + care.UNDER
+        elif helper.needs(text):
+            self.tried[s["id"]] = of
+            try: a = " ".join(str(self.ask(FIRST, helper.SAY, "THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split())
+            except Exception: a = "I can't think just now. Press the word talk under the empty line, or type. Everything you type is saved by itself."
         elif cards.ALL.search(text): a = cards.LIST; self.tried[s["id"]] = of
         else:
           card = cards.now(self.d["strokes"], s); how = SAY + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
@@ -239,6 +243,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
                 elif self.path == "/pause": home.pause(b["on"] is True, str(b.get("word", "")))
                 elif self.path == "/here": wall.here()
+                elif self.path == "/talk": wall.here(); helper.talk()
                 elif self.path == "/carry": wall.carry(b["id"], b["go"])
                 elif self.path == "/more": home.more()
                 elif self.path == "/tide": home.tide.say(b)

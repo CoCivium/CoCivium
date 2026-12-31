@@ -23,6 +23,7 @@ KINDS = [
     ("rest", lambda v: "FU has stopped dreaming until somebody looks. It could not tell the dream from the page." if v["dream_rest"] else ""),
     ("tide", lambda v: "The tide is in. Five short things to judge, about five minutes." if v["tide_in"] else ""),
     ("back", lambda v: "A bigger AI has answered something you sent. It is waiting on the wall." if v["back"] else ""),
+    ("chats", lambda v: v["chats"]),
     ("here", lambda v: "You can say it here. Begin a line with \"Claude\" and a bigger AI answers, about once a day. No chat window needed." if v["sent"] < 3 else ""),
     ("dream", lambda v: "FU had a dream. It is on FU's page, if you like that sort of thing." if v["dream_new"] else ""),
     ("ember", lambda v: "The small fire by the clock can be spoken to. Touch it once." if not v["ember"] else ""),
@@ -42,7 +43,13 @@ class Nag:
         except (OSError, ValueError, IndexError, KeyError): d = ""
         s = load(self.f, {}); home = max((m.get("t", 0) for m in W.get("marks", []) if m.get("who") == "bigger"), default=0)          # only what is really on the wall
         return {"dream_rest": (r / "dream" / "REST").exists(), "tide_in": bool(tide_in), "back": home > s.get("back", {}).get("done", 0), "sent": len({x["id"] for x in W["strokes"] if x.get("go") or x.get("sent")}),
-                "dream_new": bool(d) and time.mktime(time.strptime(d, "%Y-%m-%dT%H:%M")) > s.get("dream", {}).get("done", 0), "ember": (r / "fu_tray" / "ember_first_seen.txt").exists()}
+                "dream_new": bool(d) and time.mktime(time.strptime(d, "%Y-%m-%dT%H:%M")) > s.get("dream", {}).get("done", 0), "ember": (r / "fu_tray" / "ember_first_seen.txt").exists(), "chats": self.chats()}
+
+    def chats(self):
+        """Old conversations with other AIs. Asked for once; and told, when they are all read, that they may be put away."""
+        h = load(self.root / "home" / "home.json", {})
+        if not h.get("chats"): return "Your old chats with other AIs could live here too. In ChatGPT: Settings, Data controls, Export data. FU does the rest when the file lands in Downloads."
+        return f"FU has read all {h['chats']} of your old chats. You may archive them where they came from, if you like." if h.get("read") == h["chats"] else ""
 
     def now(self, tide_in=False, t=None):
         t = t or time.time(); s = load(self.f, {})
