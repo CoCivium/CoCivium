@@ -109,6 +109,7 @@ class Wall:
             self.tried[s["id"]] = of
             try: a = " ".join(str(self.ask(FIRST, helper.SAY, "THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split())
             except Exception: a = "I can't think just now. Press the word talk under the empty line, or type. Everything you type is saved by itself."
+        elif helper.wish(text): a = helper.WISHED if not s.get("go") else "That's a wish about this wall. It goes out with FU's next note, to a bigger AI that can change it."; self.tried[s["id"]] = of
         elif cards.ALL.search(text): a = cards.LIST; self.tried[s["id"]] = of
         else:
           card = cards.now(self.d["strokes"], s); how = SAY + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
@@ -145,7 +146,7 @@ class Wall:
     def due(self, now):
         """The newest paragraph that has settled and that nobody has answered as it now stands."""
         for s in sorted(self.d["strokes"], key=lambda s: -s["t"]):
-            if not s.get("care") and len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
+            if not s.get("care") and not helper.practical(s["text"]) and len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
 
     def contest(self, s, keep):
         """Every model proposes, every model votes without knowing who wrote what. A model's vote for its own mark does not count."""
@@ -182,7 +183,7 @@ class Wall:
             if not s: self.busy = ""; return False
             self.quick(s); self.busy = ""; return True
         if care.recent(self.d["strokes"], now): self.busy = ""; return False          # no second opinions, and no contests, for the rest of this night
-        s = self.due(now) or next((s for s in self.d["strokes"] if not s.get("care") and len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
+        s = self.due(now) or next((s for s in self.d["strokes"] if not s.get("care") and not helper.practical(s["text"]) and len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
         if s: self.tried["2" + s["id"]] = sha(s["text"]); self.contest(s, [])
         elif now - last > IDLE and [m for m in self.d["marks"] if m["who"] != BIG]:                              # the fire keeps moving: one old mark must defend its place
             m = random.choice([m for m in self.d["marks"] if m["who"] != BIG]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)

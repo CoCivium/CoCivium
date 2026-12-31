@@ -4,6 +4,8 @@ import os, re
 
 HERE = re.compile(r"\b(ctrl|control|alt|windows? key|win(dows)? ?\+|key(board)?|press(ed)?|click(ed)?|button|mic(rophone)?|transcri\w*|dictat\w*|type[ds]?|typing|wall|page|screen|fire|ember|ticker|sav(e|ed|ing)|undo|voice|hear it|rub out|bigger ai|font|text size|scroll)\b", re.I)
 TROUBLE = re.compile(r"\b(not sure (if|that|any\w*|it|what|how|this)|(does|did|do|is|are|was|has|have|would|will|can)(n'?t| not)|can(no|')?t|cant|nothing (happen|came|appear|show|arriv)\w*|no idea|broken|stuck|lost|gone|fail(ed|s)?|wrong|why (is|does|did|isn|won|can)|how (do|can|does) (i|you|we|it)|where (do|is|are|did|can)|what does .{1,30} do|too (small|big|slow|dark))\b", re.I)
+WISH = re.compile(r"\b(this|the) (wall|page|screen|background|cloud|fire|ember)\b.{0,160}\b(needs?( to)?|should|could|wants?|must|ought|make it|would be (nice|better|good))\b", re.I | re.S)
+WISHED = "That's a wish about this wall. I can't change the wall myself. Press \"Ask a bigger AI\" under it, and it goes out with FU's next note, to one that can."
 FACTS = """HOW THIS WALL WORKS
 - To talk instead of typing: press the word "talk" under the empty line, or hold the Windows key and press H (on this wall Ctrl+H does the same). Windows then listens and types into the line that has the cursor. Press again to stop.
 - The first time, Windows may ask to turn on "online speech recognition". It sends the sound to Microsoft to be turned into words. If nothing appears: check that a small microphone bar opened, that the cursor is in the line, and which microphone Windows is using (Settings, System, Sound).
@@ -17,6 +19,10 @@ SAY = ("Somebody is using a wall on their own computer and something about it is
 
 
 def needs(text): return len(text.split()) <= 90 and bool(HERE.search(text) and TROUBLE.search(text))
+
+
+def wish(text): return len(text.split()) >= 6 and not needs(text) and bool(WISH.search(text))
+def practical(text): return needs(text) or wish(text)          # these get one plain answer, and no second thoughts from the others
 
 
 def talk():

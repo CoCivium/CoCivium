@@ -17,8 +17,8 @@ They are one family. Each is a way for something to stop being needed without be
 | **Housekeeping, cleanup** | clutter | Is this the only copy of something? | [the legacy inboxes](../FU/LEGACY_INBOXES_R0.md): read first, back up, undo in one line |
 | **Dereference** | a pointer | Who still points here? | 205 unlinked pages found, and not yet dealt with |
 | **Supersede** | a version | Is it plain which one is current, and why it changed? | kept and marked, never erased |
-| **Obsolescence** | usefulness | Useless to whom? Somebody may still depend on it | WP09: no person is ever called obsolete |
-| **Dereverence** | awe | Do we keep this because it is true, or because of who said it? | rick's word, and the only one here that we have found nobody else using. *We have not searched properly* |
+| **Obsolescence** | usefulness | Useless to whom? Somebody may still depend on it | the AIs in this work have disliked the word, rick says, and WP09 already bars it for people. Try *no longer needed here* |
+| **Dereverence** | awe | Do we keep this because it is true, or because of who said it? | coined by one of the AIs, long ago, in work with rick. *We first wrote that it was his. He put it right within minutes* |
 
 ## Dereverence is the odd one, and the key
 
@@ -26,7 +26,17 @@ All the others move or remove a *thing*. **Dereverence removes only the kneeling
 
 It comes first, in truth. Nobody can roll up, drain or retire what they still hold sacred. That goes for old institutions. It also goes for **our own words, our master list, and rick,** who has asked not to be presented as superior.
 
-**And its inversion matters as much.** Some things deserve awe because they were questioned and stood. To lose reverence is not to sneer. *Dereverence without respect is only vandalism with a vocabulary.*
+## CoReverence, the other half
+
+rick, 15:40: *"CoReverence+ rels etc eh?"* The word had been on our list for weeks with no meaning beside it. Here is a first one, to be argued with:
+
+> **CoReverence: awe that is held together, and that has survived being questioned.**
+
+Dereverence asks: *do we kneel because it is true, or because we were told to?* CoReverence is what is left standing after an honest answer. It differs from the old kind in three ways. It is **shared**, so that nobody owns the altar. It is **revocable**, so that anybody may ask again. And it is **earned by the thing,** and not by its age, its rank or its speaker.
+
+rick had already described it, on FU's wall, in a line that he later showed us: people round a fire, painting on one surface, *"with reverence for each others contributions"*. *[said]*
+
+**The two need each other.** Dereverence alone is vandalism with a vocabulary. Reverence alone is a locked door. *What it does not claim:* that machines feel awe. Whether they do is unknown. They can still be built to behave as if other people's work mattered.
 
 ## One rule for all ten
 

@@ -17,3 +17,6 @@ def test_talk_route(tmp_path, monkeypatch):
     (tmp_path / "wall").mkdir(); s = wall.serve(wall.Wall(tmp_path / "wall", ask=lambda *a: {}), 8792); threading.Thread(target=s.serve_forever, daemon=True).start()
     r = urllib.request.Request("http://127.0.0.1:8792/talk", b"{}", {"Content-Type": "application/json", "Origin": "http://127.0.0.1:8792"}); assert urllib.request.urlopen(r).status == 200 and n == [1]
     s.shutdown(); s.server_close()
+def test_a_wish_is_told_where_to_go(tmp_path):
+    t = "This wall, i like how it looks alive, but the graduations in the pixels need to be smoother"; assert helper.wish(t) and not helper.wish("My garden wall needs a gate and some paint") and not helper.wish("I liken it to a fire that lit up a cave wall and all would paint")
+    w = wall.Wall(tmp_path, ask=lambda *a: {"worried": False, "answer": "no"}); w.write("abcd1", t); w.quick(w.d["strokes"][0]); assert "Ask a bigger AI" in w.d["marks"][0]["text"] and w.due(9e12) is None
