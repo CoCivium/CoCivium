@@ -4,6 +4,7 @@ sys.path.insert(0, str(Path(__file__).parent)); from nag import Nag, DAY
 T = 2_000_000_000
 def new(p, sent=0, ember=True):
     (p / "wall").mkdir(); (p / "fu_tray").mkdir(); (p / "wall/wall.json").write_text(json.dumps({"strokes": [{"id": str(i), "text": "x", "go": True} for i in range(sent)]}))
+    (p / "home").mkdir(); (p / "home/home.json").write_text('{"chats": 2, "read": 1}')
     if ember: (p / "fu_tray/ember_first_seen.txt").write_text("x")
     return Nag(p)
 def test_one_at_a_time_and_the_weightiest_first(tmp_path):
@@ -21,3 +22,5 @@ def test_an_answer_never_brings_the_next_one(tmp_path):
 def test_an_answer_is_waiting_only_if_it_is_on_the_wall(tmp_path):
     n = new(tmp_path, sent=3); (tmp_path / "wall/history.jsonl").write_text(json.dumps({"t": T, "came_home": ["a.md"]})); assert not n.now(t=T)
     w = json.loads((tmp_path / "wall/wall.json").read_text()); w["marks"] = [{"who": "bigger", "t": T}]; (tmp_path / "wall/wall.json").write_text(json.dumps(w)); assert n.now(t=T)["kind"] == "back"
+def test_old_chats_are_asked_for_once_and_released_when_read(tmp_path):
+    n = new(tmp_path, sent=3); assert not n.now(t=T); h = tmp_path / "home/home.json"; h.write_text('{"chats": 2, "read": 2}'); assert "archive" in n.now(t=T)["say"]; h.unlink(); assert "Export" in n.now(t=T)["say"]

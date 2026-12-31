@@ -1,0 +1,53 @@
+import json, os, sys, time, zipfile
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import fu_drain as D
+
+def gpt(i, msgs, upd=1.7e9, arch=False, title="Soup"):
+    m, prev = {"root": {"message": None, "parent": None}}, "root"
+    for n, (r, t) in enumerate(msgs): m[f"n{n}"] = {"parent": prev, "message": {"author": {"role": r}, "content": {"content_type": "text", "parts": [t]}}}; prev = f"n{n}"
+    m["stray"] = {"parent": "root", "message": {"author": {"role": "user"}, "content": {"parts": ["a branch they left"]}}}
+    return {"conversation_id": i, "title": title, "create_time": 1.69e9, "update_time": upd, "is_archived": arch, "mapping": m, "current_node": prev}
+CL = {"uuid": "c1", "name": "Boats", "created_at": "2026-05-01T10:00:00Z", "updated_at": "2026-05-02T10:00:00Z", "chat_messages": [{"sender": "human", "text": "", "content": [{"type": "text", "text": "We decided to sell the small boat before winter comes."}]}, {"sender": "assistant", "text": "Good.", "content": []}]}
+
+def pack(p, name, L, extra=()):
+    z = p / name
+    with zipfile.ZipFile(z, "w") as f:
+        f.writestr("conversations.json", json.dumps(L))
+        for n, t in extra: f.writestr(n, t)
+    os.utime(z, (time.time() - 300,) * 2); return z
+
+def ask(system, user):
+    q = "we decided to sell the small boat before winter" if "small boat" in user else "the soup is better on the second day"
+    return {"found": [{"kind": "decision", "say": "It is settled.", "quote": q, "who": "person"}, {"kind": "fact", "say": "Made up.", "quote": "words that nobody ever wrote in there", "who": "ai"}], "private": "doctor" in user, "others": True}
+
+def run(tmp, **k): return D.main(tmp / "co", places=[tmp / "dl"], ask=ask, away=lambda P: True, **k)
+
+def test_whole_way(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [gpt("g1", [("user", "The soup is better on the second day."), ("assistant", "So are arguments.")]), gpt("g2", [("user", "The doctor said the soup is better on the second day.")], arch=True)], [("../../evil.txt", "x")]); pack(d, "b.zip", [CL])
+    assert "3 came home" in run(tmp_path); H = tmp_path / "co" / "home"; h = json.loads((H / "home.json").read_text()); assert h["chats"] == h["read"] == 3 and h["not_archived_there"] == 2 and h["maybe_for_others"] == 2
+    assert not list(tmp_path.rglob("evil.txt")); t = "".join(f.read_text() for f in (H / "chats").rglob("*.md")); assert "small boat" in t and "a branch they left" not in t
+    n = [json.loads(f.read_text()) for f in (H / "notes").glob("*.json")]; assert all(len(x["found"]) == 1 and x["dropped"] == 1 for x in n)          # the invented quote is gone
+    assert run(tmp_path) == "chats: nothing new"
+
+def test_a_newer_export_only_rereads_what_changed(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); a = gpt("g1", [("user", "The soup is better on the second day.")]); pack(d, "a.zip", [a, CL]); run(tmp_path)
+    b = gpt("g1", [("user", "The soup is better on the second day."), ("user", "And on the third?")], upd=1.75e9); pack(d, "z.zip", [b, CL]); assert "0 came home, 1 had changed, 1 read" in run(tmp_path)
+    pack(d, "zz.zip", [a]); assert "0 came home, 0 had" in run(tmp_path) or "nothing new" in run(tmp_path)          # an old export cannot undo a new one
+    assert "third" in "".join(f.read_text() for f in (tmp_path / "co/home/chats").rglob("*.md"))
+
+def test_goes_on_where_it_stopped(tmp_path, monkeypatch):
+    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [gpt("g1", [("user", "The soup is better on the second day. " * 900)])]); run(tmp_path, minutes=0)
+    I = json.loads((tmp_path / "co/home/index.json").read_text()); assert [e["label"] for e in I.values()] == ["landed"]; run(tmp_path); I = json.loads((tmp_path / "co/home/index.json").read_text()); assert [e["label"] for e in I.values()] == ["archive-ready"]
+
+def test_secrets_never_reach_the_model(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); seen = []; pack(d, "a.zip", [gpt("g1", [("user", "my key is sk-" + "a1B2" * 8 + " ok, the soup is better on the second day")])])
+    D.main(tmp_path / "co", places=[d], ask=lambda s, u: seen.append(u) or ask(s, u), away=lambda P: True); assert "sk-a1" not in seen[0] and json.loads((tmp_path / "co/home/home.json").read_text())["with_secrets"] == 1
+
+def test_not_while_somebody_is_there(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [CL]); D.main(tmp_path / "co", places=[d], ask=None, away=lambda P: False); assert json.loads((tmp_path / "co/home/home.json").read_text()) ["read"] == 0
+
+def test_other_zips_and_broken_ones(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); (d / "bad.zip").write_bytes(b"nope"); z = d / "x.zip"
+    with zipfile.ZipFile(z, "w") as f: f.writestr("photo.txt", "x")
+    os.utime(z, (1, 1)) if os.name == "nt" else os.utime(z, (time.time() - 300,) * 2); assert run(tmp_path) == "chats: nothing new"
