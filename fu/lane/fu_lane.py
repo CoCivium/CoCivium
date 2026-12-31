@@ -237,8 +237,12 @@ if __name__ == "__main__":
         else: import fcntl; fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except OSError: print(json.dumps({"stopped": True, "why": "another lane is running"})); sys.exit(0)
     share = Share(o.share.split(",")) if o.share else (lambda: ""); why = [""]
+    here = Path(o.root).parent / "wall" / "HERE"
+    def at_wall():          # someone is writing on the wall: the machine is theirs for a minute or so
+        try: return time.time() - here.stat().st_mtime < 75
+        except OSError: return False
     def stop():
-        why[0] = "time is up" if time.time() > end else "paused" if o.pause and Path(o.pause).exists() else "the person is back" if o.idle and idle_seconds() < o.idle else share()
+        why[0] = "time is up" if time.time() > end else "paused" if o.pause and Path(o.pause).exists() else "somebody is at the wall" if at_wall() else "the person is back" if o.idle and idle_seconds() < o.idle else share()
         return bool(why[0])
     out = Lane(o.root, Models(), o.at_once).run(stop)
     if out["stopped"]: out.setdefault("why", why[0])
