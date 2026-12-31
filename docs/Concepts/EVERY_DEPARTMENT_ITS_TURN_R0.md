@@ -22,6 +22,6 @@ One pattern, used the same way for each field, so that they can be compared, and
 |---|---|---|---|
 | [Economics](COECONOMICS_R0.md) | yes | in part | no |
 | [Politics](COPOLITICS_R0.md) | yes | in part | no |
-| Law, education, history, medicine, psychology, computing, engineering, mathematics, biology, languages, music and the arts, theology and philosophy, sociology and anthropology, agriculture | FU is drafting steps 1 to 3 and 7 at home | no | no |
+| Fourteen more | **stopped, on purpose** | | |
 
-Two local models draft each one, and a third says what a person who had taught it for thirty years would object to. The objections are kept beside the drafts, because they are usually the better half.
+**Changed the same afternoon.** FU's fourteen drafts came back nearly alike, and rick asked whether a pattern used for every department only copies itself. It does. What the fields share is now said once, in [Five shortages](FIVE_SHORTAGES_R0.md), with one line for each that is true of nobody else. A field gets a page of its own when somebody inside it wants one.
