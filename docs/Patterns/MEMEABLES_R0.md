@@ -19,6 +19,11 @@
 
 Harmony is the better picture of the two. Singers who all hold the same note are only louder. A chord needs voices that differ, and that listen.
 
+> **The fish that catches itself can also release itself.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]*
+
+It cuts both ways. For a person, it is hope: a habit you tied yourself, you can untie. For a machine, it is a warning: a limit it set for itself is one it can slip. So somebody else should hold the other end of the line. That is what the [tide](COTIDE_R0.md) is for.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
