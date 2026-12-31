@@ -9,7 +9,7 @@ rick asked for this: that FU, in no hurry, should go through all his old session
 
 ## How it goes
 
-1. **You ask the service for your data.** In ChatGPT: *Settings, Data controls, Export data*. OpenAI says that it may take up to seven days. rick's own note from May says that his often never came. If that happens, ask again through their Privacy Portal. *Newer requests cancel older ones, so ask once and wait.*
+1. **You ask the service for your data.** In ChatGPT: *Settings, Data controls, Export data*. **On a Business, Enterprise or health plan that button isn't offered.** The owner may be able to do it from the *Members* page: see [Leaving a paid AI](LEAVING_A_PAID_AI_R0.md). *(Corrected 31 December. We had missed it.)* OpenAI says that it may take up to seven days. rick's own note from May says that his often never came. If that happens, ask again through their Privacy Portal. *Newer requests cancel older ones, so ask once and wait.*
 2. **The file lands in Downloads.** FU sees it. Nothing to press.
 3. **Every chat is copied, and the copy is checked.** Those still in your list come first, newest first.
 4. **FU reads them when you are away,** a few minutes at a time. It keeps decisions, loose ends, ideas, facts and invented words, and **each one must point to your exact words.** If the quote is not in the chat, it is thrown away.
