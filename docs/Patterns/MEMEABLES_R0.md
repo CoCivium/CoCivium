@@ -29,6 +29,11 @@ It cuts both ways. For a person, it is hope: a habit you tied yourself, you can 
 
 One way to read it: a shrug costs nothing, so an easy yes says little. Somebody who disagrees with a smile has looked, and is still your friend.
 
+> **A baby learns faster than the proudest wizard.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]*
+
+A baby falls over all day and is not embarrassed. The wizard has a hat to keep on. True as a proverb. As a measurement, it depends on what is being learned.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
