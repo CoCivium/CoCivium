@@ -4,7 +4,7 @@
 
 # CoCivium
 
-**[All CoCivium fronts: websites, free ebooks, research, FU](FRONTS.md)**
+**New here? [CoCivium in 30 seconds](START_HERE.md)** · [All CoCivium fronts: websites, free ebooks, research, FU](FRONTS.md)
 ### Imagine better worlds. Make better connections. Keep people in charge.
 
 CoCivium is an open commons for prototyping voluntary, federated cooperation between humans and intelligent agents: IAs, the alien-like successors of today's AIs.
@@ -23,7 +23,7 @@ Our living ebooks and prototypes explore how philosophy, faith, spirituality, an
 
 We also invent communication for alien minds: CoPriMath, CoGibberTru, CoVibeTru. Synth substrates propose solutions, trusted human observers verify their landings.
 
-You do not need to code, or even speak, to join. Bring wonder, bring one idea, learn new words only as you need them. The words, like gems, are keys to concepts that humans have never approached before, so maybe that is the best way to start?  Around here, we call these special new words: CoTerms.  
+You do not need to code, or even speak, to join. Bring wonder, bring one idea, learn new words only as you need them. The words, like gems, are keys to ideas we could not find a plain word for, so maybe that is the best way to start?  Around here, we call these special new words: CoTerms.  
 
 **[Explore the Living World](https://cocivium.github.io/CoAcademy/experience/)** · **[Play with a character](https://cocivium.github.io/CoAcademy/kitten/)** · **[Bring one idea](docs/Onramp/COCIVIA_FIRST_USE_R0.md)**
 
@@ -36,7 +36,7 @@ You do not need to code, or even speak, to join. Bring wonder, bring one idea, l
 | **[Enter an evolving visual world](https://cocivium.github.io/CoAcademy/experience/)** | **[Try a creative character](https://cocivium.github.io/CoAcademy/kitten/)** | **[Explore the source-linked CoOrb](https://cocivium.github.io/CoAcademy/coorb/)** |
 | Explore connections, possibilities, and a visual sense of time. An interactive browser prototype. | A playful creation experiment for curious minds. A prototype, not a child account or hosted social game. | Compare claims, alternatives, and what evidence could change your mind. An experimental research experience. |
 
-**More paths, if they fit your curiosity:** [See 10 illustrated highlights](https://cocivium.github.io/CoAcademy/megascroller/#highlights) · [A one-minute introduction](START_HERE.md) · [Create together](https://cocivium.github.io/CoAcademy/groupbuild/) · [Read the CoCivia book preview](docs/Books/README.md) · [Explore civic questions](https://cocivium.github.io/CoAcademy/civiclens/)
+**More paths, if they fit your curiosity:** [See 10 illustrated highlights](https://cocivium.github.io/CoAcademy/megascroller/#highlights) · [A 30-second introduction](START_HERE.md) · [Create together](https://cocivium.github.io/CoAcademy/groupbuild/) · [Read the CoCivia book preview](docs/Books/README.md) · [Explore civic questions](https://cocivium.github.io/CoAcademy/civiclens/)
 
 ## Why build this?
 

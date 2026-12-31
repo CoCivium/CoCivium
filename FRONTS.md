@@ -2,7 +2,7 @@
 
 Everything CoCivium has in public, in one place. It is free and open, with no login needed to read. Steward: rick Ballard, CoSteward the least, CoCivium.
 
-*Living list, last checked 25 December 2026. If a link is broken or a front is missing, please [open an issue](https://github.com/CoCivium/CoCivium/issues/new).*
+*Living list, all links opened and working on 30 December 2026. If a link is broken or a front is missing, please [open an issue](https://github.com/CoCivium/CoCivium/issues/new).*
 
 ## Websites
 - **CoCivium.org**: https://cocivium.org
@@ -26,6 +26,7 @@ Each one is free on GitHub (latest release) and free at major ebook stores throu
 | Cognocarta Consenti: a living civic framework | [CognocartaConsenti](https://github.com/CoCivium/CognocartaConsenti/releases/latest) |
 | Godspawn (a novel, by A. Zoic) | [Godspawn](https://github.com/CoCivium/Godspawn/releases/latest) |
 | Things You Need To Know (for kids 9+, by A. Zoic; English, French, Spanish) | [CoPip](https://github.com/CoCivium/CoPip/releases/latest) |
+| The Department of Minds That Cannot Be Each Other (a short CoPsych lecture) | [Read it here](docs/Books/CoPsych/COPSYCH_R1.md) |
 | AI, IA and Intelligent Aliens (in progress) | [IntelligentAliens](https://github.com/CoCivium/IntelligentAliens) |
 
 ## Research and open register
