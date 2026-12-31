@@ -34,6 +34,11 @@ One way to read it: a shrug costs nothing, so an easy yes says little. Somebody 
 
 A baby falls over all day and is not embarrassed. The wizard has a hat to keep on. True as a proverb. As a measurement, it depends on what is being learned.
 
+> **Not all things have sides, but all sides have things.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]*
+
+A question need not be a fight. But once people have taken sides, each side is carrying something: a fear, a fact, a child. Ask what it is before you ask who is right.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
