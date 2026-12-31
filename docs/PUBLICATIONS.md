@@ -80,4 +80,6 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 - [What can bend a braid](CoPriMath/BRAID_NULL_R0.md)
 - [More than two (R0)](CoPriMath/MORE_THAN_TWO_R0.md)
 
+**And [ten good questions our books do not answer](Books/QUESTIONS_WE_CANNOT_ANSWER_R0.md).** Perhaps you can.
+
 *Found a mistake, or an earlier source? [Tell us](https://github.com/CoCivium/CoCivium/issues/new). It is the most useful thing you can do.*
