@@ -196,6 +196,18 @@ This test feeds WP10 (H2, independence over number) and the field manual chapter
 - **One originator.** All numbered lenses come from one steward, so the method's own record so far is at risk of echo (section 6).
 - **Echo in drafting.** One synthetic model drafted this from one set of sources; its internal agreement is not independent support.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Run H2 first. It is the cheapest and the method leans on it: can we tell agreement from echo at all?
+2. Add the measured work on shared mistakes between language models (Kim et al., 2025, and a December 2026 study of AI peer review, arXiv:2612.05742). It gives numbers where this paper has a metaphor.
+3. Test two and four threads, not only three.
+
+*Smallest honest next result:* the small panel test reported in [WP21](short/WP21_three-minds-or-one.md), repeated by someone else on their own questions. In ours, unlike minds did make less similar mistakes, and it was still not enough to win.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Artin, E. (1925). Theorie der Zöpfe. *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg*, 4, 47–72.

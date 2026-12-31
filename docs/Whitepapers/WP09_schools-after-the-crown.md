@@ -132,6 +132,18 @@ This is a design for review. No institution has agreed to it.
 - **Children's safety comes first.** Any co-teaching programme must be stopped if safeguarding fails, whatever its learning results.
 - **Author proximity.** The proposer has a stake in body-of-work assessment through WP08. Evaluation should be independent.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Lead with staff and safeguards. They are what a school leader will ask about first.
+2. Drop or shrink H3, which the paper already calls weak.
+3. Find one school or college willing to criticise the pilot design before anybody is asked to run it.
+
+*Smallest honest next result:* five working teachers mark the proposal for what would go wrong in their first week.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Arora, P. (2010). Hope-in-the-Wall? A digital promise for free learning. *British Journal of Educational Technology*, 41(5), 689–702.

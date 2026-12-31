@@ -36,6 +36,6 @@ If a journal or university has its own rule about AI, use its rule.
 
 - It does not claim rick wrote every sentence. He didn't.
 - It does not claim he has read every page before it went out. Some he reads later.
-- It does not claim we can measure anybody's share. [We doubt that anyone can](../Whitepapers/placeholders/WP14_nobody-wrote-this-alone.md), and we would like to be tested on it.
+- It does not claim we can measure anybody's share. [We doubt that anyone can](../Whitepapers/short/WP14_nobody-wrote-this-alone.md), and we would like to be tested on it.
 
 *We owe it all to all: past, present and still to come.*

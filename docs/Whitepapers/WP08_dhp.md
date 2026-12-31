@@ -207,6 +207,18 @@ The ten-year rule matters for anyone with a long record: early work may have to 
 - **Public evidence is partial.** For long careers, much of the record predates public repositories; the evidence index states gaps rather than filling them.
 - **The vision is not the proposal.** The reversed hierarchy in section 2.2 motivates the DhP; the trial does not test it.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Try the method on three invented portfolios before any real person is assessed.
+2. Ask somebody who examines doctorates to mark the proposal as if it were a thesis.
+3. Compare it, point by point, with the public-works routes that a few UK universities already offer. It may be a variation and not a new thing.
+
+*Smallest honest next result:* two examiners who do not know each other assess the same invented portfolio, and we publish how far apart they were.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Storey, V. A. (2026). When AI writes the doctoral thesis: reclaiming the oral defence as a learning development intervention. *Journal of Learning Development in Higher Education*, 39, 1–8. doi:10.47408/jldhe.vi39.1809

@@ -164,6 +164,18 @@ A design for review; nothing has been run.
 - **Author proximity.** The section 4 test should be run and judged outside CoCivium.
 - **Burden shifts.** Ownership brings backup and security duties many people cannot carry unaided.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Run the restart test once, on one of the open memory formats that others published in 2026, and not on a new one of ours.
+2. Read the four closest 2026 projects in full, and cut whatever they already cover.
+3. Have a stranger move house: take their work to another machine with nobody helping.
+
+*Smallest honest next result:* one task, stopped and restarted five times, judged by one person who does not know which version is which.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Article 29 Working Party (2017). Guidelines on the right to data portability. WP 242 rev.01, revised 5 April 2017.

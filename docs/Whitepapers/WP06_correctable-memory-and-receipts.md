@@ -150,6 +150,18 @@ So our finding that FU kept 20 of 20 "forgotten" facts in its logs and history i
 - People with little time, skill or access may be burdened by ownership. CoCivium's design aims at the poorest user (CoCivium, 2026c), but that aim is untested.
 - The author's posts cited in section 5 are self-reported and unvalidated.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Build a 'forget' that works in FU, and rerun the test that failed.
+2. Have somebody outside the project keep a copy of the log's fingerprints, so that a rewrite can be caught.
+3. Read in full the 2026 work on portable agent memory, and cut whatever it already covers.
+
+*Smallest honest next result:* one stranger repeats both pilot tests from the published files.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Ballard, r. (2026). After the last bubble: planning the passage to Civ2+. Abstract submitted to the Club of Rome. CoCivium.

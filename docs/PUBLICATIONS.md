@@ -35,7 +35,7 @@ Part of the same body of work. **Something to do there now:** [BlabEx](https://b
 
 ## Working papers
 
-Drafts. Each says what would prove it wrong.
+Longer drafts. Each says what would prove it wrong, and ends with what remains to be done.
 
 - [WP01, CoScendence: A Candidate Law for Co-evolving Alien Minds](Whitepapers/WP01_coscendence.md)
 - [WP02, Rendered Mathematics](Whitepapers/WP02_rendered-mathematics.md)
@@ -49,21 +49,24 @@ Drafts. Each says what would prove it wrong.
 - [WP10, From Serial Science to CoScience](Whitepapers/WP10_coscience.md)
 - [WP11, The Session You Own](Whitepapers/WP11_the-session-you-own.md)
 
-## Placeholders
+## Short papers
 
-A title, a claim, and a way to test it. **These are not papers yet.** They are listed so that somebody can say "that has been done", or "I would help with that one".
+Two to four pages each. The label says whether there is a result. **A small result of our own is still a small result.**
 
-- [WP12, The Room With Doors](Whitepapers/placeholders/WP12_cme.md): communal mindshare environments, and the right to leave one
-- [WP13, CoFailureAtlas](Whitepapers/placeholders/WP13_cofailureatlas.md): one atlas for the ways people, AIs and mixed teams go wrong
-- [WP14, Nobody Wrote This Alone](Whitepapers/placeholders/WP14_nobody-wrote-this-alone.md): limits of authorship assessment in AI-assisted work, and a receipts-based alternative
-- [WP15, Who Leads When Everyone Leads?](Whitepapers/placeholders/WP15_colead.md): bounded, reversible shared leadership between people and AI agents
-- [WP16, Step, Bound, Consent, Evolve](Whitepapers/placeholders/WP16_step-bound-consent-evolve.md): why living works still need releases
-- [WP17, Joy as Evidence](Whitepapers/placeholders/WP17_joy-as-evidence.md): can laughter tell us something a benchmark cannot?
-- [WP18, Progress You Can See Without Busywork](Whitepapers/placeholders/WP18_progress-without-busywork.md): counting outcomes that survive a check
-- [WP19, Pace](Whitepapers/placeholders/WP19_pace.md): speeds, delays and productivity when people and AIs work together
-- [WP20, Working With CoCivium](Whitepapers/placeholders/WP20_working-with-cocivium.md): what research organisations could gain, give and refuse
-- [WP21, Every Institution Should Ask](Whitepapers/placeholders/WP21_every-institution-should-ask.md): consulting AIs and IAs without handing them the crown
-- [WP22, Context Is the New Bandwidth](Whitepapers/placeholders/WP22_context-is-the-new-bandwidth.md): sending minds an index, not a flood
+| Paper | The question | Result? |
+|---|---|---|
+| [WP14, Nobody Wrote This Alone](Whitepapers/short/WP14_nobody-wrote-this-alone.md) | Can anyone tell from a text how much of it a person wrote? | A small test |
+| [WP21, Three Minds, or One?](Whitepapers/short/WP21_three-minds-or-one.md) | Is asking three AIs better than asking one AI three times? | A small test |
+| [WP22, Context Is the New Bandwidth](Whitepapers/short/WP22_context-is-the-new-bandwidth.md) | Should a mind be sent everything, or an index first? | A small test |
+| [WP18, Nine Thousand Receipts](Whitepapers/short/WP18_nine-thousand-receipts.md) | What did 9,855 finished jobs change for a reader? | A count |
+| [WP19, Pace](Whitepapers/short/WP19_pace.md) | How many helpers can one person keep up with? | A worked model |
+| [WP13, CoFailureAtlas](Whitepapers/short/WP13_cofailureatlas.md) | When our own work went wrong, what noticed first? | Twelve cases |
+| [WP12, The Room With Doors](Whitepapers/short/WP12_the-room-with-doors.md) | What does a shared space for thinking owe the people in it? | Not yet |
+| [WP15, Who Leads When Everyone Leads?](Whitepapers/short/WP15_who-leads-when-everyone-leads.md) | Which decisions may be handed to an AI? | Not yet |
+| [WP16, Step, Pause, Look, Step](Whitepapers/short/WP16_step-pause-look-step.md) | Why does a living book still need editions? | Not yet |
+| [WP17, Joy as Evidence](Whitepapers/short/WP17_joy-as-evidence.md) | Can laughter tell us something a benchmark cannot? | Not yet |
+
+**For research groups:** [three ways to work with us, or against us](Academic/WORKING_WITH_COCIVIUM_R0.md).
 
 ## Ideas for books, not started
 
