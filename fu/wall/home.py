@@ -120,6 +120,16 @@ class Home:
             if len(x) > 5 and "calibration" not in x[1]: a = d.setdefault(x[0], [0, 0]); a[1] += 1; a[0] += x[5] == "True"
         return [{"day": k, "good": g, "all": n} for k, (g, n) in list(d.items())[-14:]]
 
+    def score(self, now=None):
+        """How the wall has done, day by day, from its own record: how many answers, how fast, and what a bigger AI was asked and answered. Slow ones count too."""
+        D = OrderedDict()
+        for e in filter(None, map(load_line, read(self.root / "wall" / "history.jsonl").splitlines())):
+            d = D.setdefault(time.strftime("%Y-%m-%d", time.localtime(e.get("t", 0))), {"times": [], "sent": set(), "back": 0})
+            if "quick" in e: d["times"].append(e.get("after", 0))
+            if "carry" in e: (d["sent"].add if e["go"] else d["sent"].discard)(e["carry"])
+            if e.get("came_home"): d["back"] += len(e["came_home"])
+        return [{"day": k, "n": len(v["times"]), "mid": sorted(v["times"])[len(v["times"]) // 2] if v["times"] else None, "worst": max(v["times"], default=None), "sent": len(v["sent"]), "back": v["back"]} for k, v in list(D.items())[-14:] if v["times"] or v["sent"] or v["back"]][::-1]
+
     def mood(self):
         """What the fire on the wall is made of: only things FU has measured."""
         h = load(self.root / "fu_sched" / "health_v2.json", {}); T = [x for x in map(load_line, read(self.root / "lane" / "TIMES.jsonl").splitlines()[-1:]) if x]
@@ -134,6 +144,7 @@ class Home:
                 "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
                 "tide": self.tide.look(w["waves"]),
+                "score": self.score(),
                 "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
                 "evolve": {k: v for k, v in load(self.root / "lane" / "plan" / "evolve.json", {}).items() if k in ("n", "half", "now", "rest", "rounds")},
                 "answers": [{**{k: i[k] for k in ("q", "book", "answer", "good")}, "silent": bool(i.get("silent", i.get("votes") and set(i["votes"]) == {"admits"}))} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
