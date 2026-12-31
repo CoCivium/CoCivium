@@ -89,8 +89,10 @@ class Home:
     def note(self, kind, words):
         with open(self.root / "fu_sched" / "events.jsonl", "a", encoding="utf-8") as f: f.write(json.dumps({"t": time.strftime("%Y-%m-%dT%H:%M:%S"), "who": "a person, from the home page", "kind": kind, "detail": words}) + "\n")
 
-    def pause(self, on):
-        p = self.root / "fu_sched" / "PAUSE"; p.touch() if on else p.unlink(missing_ok=True); self.note("pause" if on else "resume", "paused" if on else "carry on")
+    def pause(self, on, word=""):
+        """A rest lasts an hour: the keeper ends it. A full stop lasts until a person ends it, and needs the word STOP, typed."""
+        p = self.root / "fu_sched" / "PAUSE"; full = on and word == "STOP"
+        p.write_text("FULL" if full else "", encoding="ascii") if on else p.unlink(missing_ok=True); self.note("pause" if on else "resume", "stopped until a person starts it again" if full else "resting for an hour" if on else "carry on")
 
     def more(self):
         f = self.root / "lane" / "plan" / "waves.json"; s = load(f, None)
@@ -121,7 +123,7 @@ class Home:
         h = load(self.root / "fu_sched" / "health_v2.json", {}); w = load(self.root / "lane" / "plan" / "waves.json", {"n": 0, "limit": 10, "half": "", "stopped": "", "waves": []}); T = [load_line(l) for l in read(self.root / "lane" / "TIMES.jsonl").splitlines()]; T = [t for t in T if t]
         paused = (self.root / "fu_sched" / "PAUSE").exists(); fresh = time.time() - h.get("observed_epoch", 0) < 400
         wonders = [m.strip() for m in re.findall(r"^\d+\. (.+?)\s*$", read(self.root / "lane" / "WONDERS.md"), re.M)]
-        return {"paused": paused, "health": {"state": h.get("state", "") if fresh else "UNKNOWN", "checks": [{"name": c["name"], "ok": c["ok"], "say": c["detail"]} for c in h.get("checks", [])]}, "gauge": gauge,
+        return {"paused": paused, "full": paused and read(self.root / "fu_sched" / "PAUSE").strip() == "FULL", "health": {"state": h.get("state", "") if fresh else "UNKNOWN", "checks": [{"name": c["name"], "ok": c["ok"], "say": c["detail"]} for c in h.get("checks", [])]}, "gauge": gauge,
                 "page": hashlib.sha256((Path(__file__).with_name("home.html")).read_bytes()).hexdigest()[:12], "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
                 "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],

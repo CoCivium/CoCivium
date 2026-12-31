@@ -147,7 +147,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/rub": wall.rub(str(b["id"]))
                 elif self.path == "/list": home.change(b)
                 elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
-                elif self.path == "/pause": home.pause(b["on"] is True)
+                elif self.path == "/pause": home.pause(b["on"] is True, str(b.get("word", "")))
                 elif self.path == "/more": home.more()
                 else: return self.out(404)
             except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)

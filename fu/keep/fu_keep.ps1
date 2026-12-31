@@ -1,10 +1,17 @@
 # FU's keeper. Windows starts it every 15 minutes. It starts what has stopped, lets FU read changed books, and opens the shelf on its day.
-# It changes nothing that is running well, and does nothing at all while FU is paused. To see what it would do:  fu_keep.ps1 -Look
+# It changes nothing that is running well, and leaves FU alone while it rests. To see what it would do:  fu_keep.ps1 -Look
 param([switch]$Look)
 $P = "$env:USERPROFILE\Documents\CoPIA"; $py = "$env:LOCALAPPDATA\Programs\Python\Python312"; $pwsh = 'C:\Program Files\PowerShell\7\pwsh.exe'
 function Say($d) { if ($Look) { "$d"; return }; ([ordered]@{ t = (Get-Date -f s); who = 'FU-keeper@X2'; kind = 'done'; detail = $d } | ConvertTo-Json -Compress) | Add-Content "$P\fu_sched\events.jsonl" }
 function Up($u) { try { (Invoke-WebRequest -UseBasicParsing $u -TimeoutSec 8).StatusCode -eq 200 } catch { $false } }
-if (Test-Path "$P\fu_sched\PAUSE") { if ($Look) { 'FU is paused: nothing to do' }; exit }
+# A pause lasts an hour, whoever or whatever made it. Only a full stop, typed by a person on FU's page, lasts longer. So a stray click, or a program that wants the guard asleep, cannot keep it asleep quietly.
+$z = Get-Item "$P\fu_sched\PAUSE" -EA SilentlyContinue
+if ($z) {
+  $full = "$(Get-Content $z.FullName -Raw)".Trim() -eq 'FULL'
+  if (-not (Up 'http://127.0.0.1:8765/home')) { Say 'started the FU page again, so that somebody can end the pause'; if (-not $Look) { Start-Process "$py\pythonw.exe" -ArgumentList "`"$P\wall_app\wall.py`"" -WorkingDirectory "$P\wall_app" } }
+  if ($full -or ((Get-Date) - $z.LastWriteTime).TotalMinutes -lt 60) { if ($Look) { "FU is $(if ($full) { 'stopped by a person' } else { 'resting' }): nothing else to do" }; exit }
+  Say 'the hour of rest is over, so FU carries on'; if (-not $Look) { Remove-Item $z.FullName -Force }
+}
 $cmds = @(Get-CimInstance Win32_Process -Filter "name='pwsh.exe' or name='powershell.exe'" | ForEach-Object { "$($_.CommandLine)" })
 if (-not (Up 'http://127.0.0.1:11434/api/version')) { Say 'started the model server again'; if (-not $Look) { Start-Process "$env:LOCALAPPDATA\Programs\Ollama\ollama app.exe" -WindowStyle Hidden } }
 if (-not ($cmds -match 'fu_scheduler\.ps1')) { Say 'started the FU scheduler again'; if (-not $Look) { Start-Process conhost.exe -ArgumentList '--headless', "`"$pwsh`"", '-NoProfile', '-File', "`"$P\fu_sched\fu_scheduler.ps1`"" } }
