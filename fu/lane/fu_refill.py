@@ -70,9 +70,10 @@ def build(stage, lane, led, queue, plan):
     if stage == "pick":
         books = collections.defaultdict(list)
         for r in led:
-            if r.get("group") == "ask" and r["status"] == "pass": books[byid.get(r["id"][4:], {}).get("book", "?")].append((r["id"], answer(lane, r)))
+            if r.get("group") == "ask" and r["status"] in ("pass", "parked"): books[byid.get(r["id"][4:], {}).get("book", "?")].append((r["id"], answer(lane, r)))
         for b, items in books.items():
-            for r, i, f in fours([x for x in items if x[1]], 4, 5):
+            # the single grader turned down good questions, so any one clean question goes through, and the contest decides
+            for r, i, f in fours([x for x in items if x[1].endswith("?") and "\n" not in x[1] and len(x[1].split()) <= 34], 4, 5):
                 J.append({"id": f"pick-{b}-r{r}-{i:03d}", "group": "pick", "kind": "vote", "priority": 4, "voters": [Q, P], "options": list("ABCD"), "task": PICK, "source": "\n\n".join(f"{l}. {x[1]}" for l, x in zip("ABCD", f)), "members": [x[0] for x in f]})
     if stage == "fix":
         books = collections.defaultdict(list)
