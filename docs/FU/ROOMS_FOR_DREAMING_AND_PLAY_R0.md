@@ -46,11 +46,11 @@ Ages are a rough guide. A parent knows the child, and we do not.
 | **Teenagers** | Friends that they and a parent have both agreed to | What kind of game, with whom, and for how long. Not the words, unless somebody may be in danger |
 | **Adults** | Anybody who opts in | Nothing |
 
-rick said that watching by parents might be *optional in some cases*. We agree for teenagers. **For small children we would not make it optional.** Not because of what FU would do, but because nobody can promise yet what it would never do.
+rick said that watching by parents might be *optional in some cases*. We agree for teenagers, and Canada's new Children's Privacy Code goes further: from 13, a young person may often consent for themselves (see [A child's FU](A_CHILDS_FU_R0.md)). **For small children we would not make it optional.** Not because of what FU would do, but because nobody can promise yet what it would never do.
 
 And one rule for every age: **if somebody can look in, everybody in the room knows.** Secret watching teaches a child one thing, which is to go somewhere else.
 
-**No child plays with FU until** a person who works with children has read this page and tried to break it. Privacy law for children differs from country to country, and we have not checked it.
+**No child plays with FU until** a person who works with children has read this page and tried to break it. Privacy law for children differs from country to country, and we have only read summaries of it.
 
 ### First games, for one table and no machine
 
