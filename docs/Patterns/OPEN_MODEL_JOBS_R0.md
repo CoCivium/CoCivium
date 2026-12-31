@@ -1,5 +1,8 @@
 # Open-model jobs (R0): how FU and local open models can carry CoCivium work
 
+> **Small minds, small jobs, all night long.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *Why this exists: on 21 December 2026 Claude hit its weekly plan limit mid-work, and ChatGPT has usage caps too. Depending on paid services for core work is an existential risk for CoCivium. This note shows how local, open models (run through FU or Ollama on rick's own machines) can take on the jobs in docs/Books/HANDOFF_20261221.md, and where they need help.*
 
 ## Honest capability check

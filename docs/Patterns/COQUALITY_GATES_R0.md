@@ -1,5 +1,8 @@
 # CoQualityGates: how anything CoCivium makes is checked before it goes out (R0)
 
+> **The mind that made it cannot be the only mind that checks it.**  
+> *A CoCivium line, CoSHAT 2026-12-31*
+
 *For every surface and every maker: Claude, ChatGPT, FU and its rels, open models, local models, humans. Books, code, FU releases, websites, emails, reports, diagrams, data. Born from the lessons of 21 December 2026 (see* docs/Books/COBOOKCRAFT_R1.md*), and meant to be general.*
 
 ## The lesson

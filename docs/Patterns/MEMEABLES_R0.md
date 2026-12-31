@@ -1,0 +1,23 @@
+# Lines to carry (R0)
+
+*31 December 2026. CoSteward{rick} asked for memeables, liberally sprinkled where they might catch on. A line travels further than its page, so each has to be true when it arrives alone.*
+
+- **The tides of all minds keep the sanity gap small.** A hope with a test beside it, not a finding. rick typed it first as "the tide of all mind type reduce the sentience/sanity gap". [Where it lives](COTIDE_R0.md) *CoSteward{rick}, CoSHAT 2026-12-31 [evolved]*
+- **Leave a box, not a hole.** A hole hides that something was hidden. A box admits it. [Where it lives](BOXES_NOT_HOLES_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **The more power you hold, the fewer curtains you get.** A person's box is a curtain. A company's box is a question. [Where it lives](../CoSeeds/COID_A_BALL_OF_NAMES_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **Never let the worker draw its own shadow.** Pictures of hidden work must come from the record. [Where it lives](../CoSeeds/AFTER_THE_SESSION_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **The mind that made it cannot be the only mind that checks it.** This one was already in the page. It has been let out for air. [Where it lives](COQUALITY_GATES_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **Small minds, small jobs, all night long.** What a home AI is good for. [Where it lives](OPEN_MODEL_JOBS_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **If it costs them sleep, it was never free.** Price is only one of the things people pay. [Where it lives](COPAY_R0.md) *A CoCivium line, CoSHAT 2026-12-31*
+- **A guard that is easy to switch off is no guard. A guard that nobody can switch off is no friend.**  [Where it lives](../../fu/keep/README.md) *The first half: CoSteward{rick}, CoSHAT 2026-12-31 [evolved]. The second half: the reply*
+
+## How we sprinkle
+
+1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
+2. **It has to survive without us.** Somebody will see it on a mug, with no link. Would it still be true, and kind?
+3. **Plain words travel.** Most people will meet the line in their second language. If it needs a CoTerm, it stays at home.
+4. **It must not promise more than the page can.** A line that is only a hope has its test beside it.
+5. **Whose words?** Marked as in [CoMeme citations](COMEME_CITATION_R0.md): *said*, *evolved*, or plainly ours. Never put into anybody's mouth.
+6. **Nobody owns a good line.** Change it, translate it, drop our name. If it comes back better, we take the better one.
+
+*We have not searched for earlier uses of these lines. Short, true sentences are often said twice. If one is yours, tell us, and the credit moves.*

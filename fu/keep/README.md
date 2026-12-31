@@ -1,5 +1,8 @@
 # FU's keeper
 
+> **A guard that is easy to switch off is no guard. A guard that nobody can switch off is no friend.**  
+> *The first half: CoSteward{rick}, CoSHAT 2026-12-31 [evolved]. The second half: the reply*
+
 A person should be able to walk away. Windows starts `fu_keep.ps1` every 15 minutes, and it does three things, quietly:
 
 1. **Starts what has stopped:** the model server, FU's scheduler, FU's page.
