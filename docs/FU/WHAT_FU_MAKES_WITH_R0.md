@@ -46,6 +46,9 @@ Both worked, offline, with `fu/makers/fu_make.py`. Every file carries a receipt.
 - **Pictures.** Three kittens from one order, all far better than ours. It took one to three minutes each, because FU's thinking models were holding the card at the same time. That must be fixed: one of them has to step aside.
 - **It forged a signature.** We asked for no text, and one of the three came back with an artist's initials in the corner. No such artist exists. **Rule: look for signatures, and throw the picture away or say so.** Never leave one in.
 - **Voice.** Three voices, six seconds of speech in one to seven. Only their length and loudness were checked by machine. A person has to listen. **rick listened, and chose voice A for CoCivia** (Kokoro's `bf_emma`), 31 December, 15:23. The wall now has *hear it* beside each mark. It reads only what is already written there, and stays silent beside a paragraph that worried us.
+- **The first film's voice was stilted.** rick said so, 31 December, 17:55: it "still worked wellish". Two likely causes. The lines were written as short, chopped sentences, and the voice model is very small. The lines were rewritten to run on, as people talk, and a second version was made with the same voice. *Whether it is better is for a listener to say.*
+- **Write for the ear:** one thought a line, joined with *and*, *so* and *but*. No strings of one-word sentences. Read it aloud before a machine does.
+- **Next voice to try: Qwen3-TTS** (Apache 2.0). Several December lists call it the best all-rounder that runs at home. It can copy a real voice from three seconds, and **we won't use it for that** unless the person whose voice it is asks us to.
 - Not done yet: the blind test, seven of ten, and anything for CoCivia.
 
 ## The test for each tool
