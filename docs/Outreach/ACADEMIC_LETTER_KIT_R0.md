@@ -35,7 +35,7 @@ Keep both lines. Almost everything else can change with the reader.
 
 ## Facts to keep straight
 
-- Eleven white papers (WP01 to WP11) are working drafts and are **not peer-reviewed**. WP12 to WP22 are placeholders. Never count them as papers.
+- Eleven white papers (WP01 to WP11) are working drafts and are **not peer-reviewed**. Ten short papers join them (WP12 to WP19, WP21, WP22), six with a small result. Never call any of them a study.
 - B.Eng., Coventry. MBA, Southampton. Later **postgraduate study**, not degrees, at Sheridan College.
 - Say "conversations" only with someone who has actually replied.
 - Point to stores first, then the free downloads.

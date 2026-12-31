@@ -141,6 +141,18 @@ H4 below tests the rule. A model that fails is corrected or excluded.
 - The framing is Western and academic.
 - The method carries CoCivium's own values, so it cannot claim neutrality.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Nothing should circulate widely until people *of* each tradition have read how we describe it. Begin with two traditions, not eight.
+2. Pay reviewers from smaller communities, if they agree to take part at all.
+3. Test H4, that an AI leans toward no faith, on the models we actually use. It needs no volunteers.
+
+*Smallest honest next result:* one reader from one tradition marks every sentence they would change, and we publish it with their consent.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - *A Common Word Between Us and You* (2007). Open letter from Muslim religious leaders and scholars to Christian leaders, 13 October 2007.

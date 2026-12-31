@@ -152,6 +152,18 @@ If H2 fails and H3 succeeds, the medium shapes human discovery but machines find
 - **Definitions.** "Major advance" and "rendering-dependent" require judgement, so the tests depend on pre-registered coding rules and coder agreement.
 - **CoPriMath's status.** It is a notation today. Calling it a search programme is a proposal. Nothing here shows it can find what it seeks.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Have a historian of mathematics choose the list of advances for H1. The list must not be ours, or we will choose the ones that fit.
+2. Name the strongest rival plainly: the limit may be human memory and not the page. Say which observation would tell the two apart.
+3. Keep CoPriMath out of any headline until H2 has one example that an outside mathematician accepts.
+
+*Smallest honest next result:* two people independently sort fifty dated advances as needing a new medium or not, and we publish how far they agree.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Appel, K., and Haken, W. (1977). Every planar map is four colorable. Part I: Discharging. *Illinois Journal of Mathematics*, 21(3), 429–490.

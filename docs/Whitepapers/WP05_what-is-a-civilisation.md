@@ -130,6 +130,18 @@ CoDrake+ is a CoCivium graphic dated April 2026 and labelled "mythos, advisory, 
 - CoDrake+ and the IGC are speculative and mythic. They add motivation, not evidence.
 - The paper was drafted with AI help, from its author's own materials. Independent review has not yet happened.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Before touching the Seshat databank, have a historian who is not one of us fix the list of 'kinds', and publish it.
+2. Move CoDrake+ and the Council into an appendix, so that a sceptic can judge the definition without them.
+3. Look for polities that were inclusive and short-lived, and lead with them.
+
+*Smallest honest next result:* code ten polities twice, by two people, and publish the disagreements.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Acemoglu, D. and Robinson, J. A. (2012). *Why Nations Fail: The Origins of Power, Prosperity, and Poverty*. New York: Crown.

@@ -30,7 +30,7 @@ Each one is free on GitHub (latest release) and free at major ebook stores throu
 | AI, IA and Intelligent Aliens (in progress) |  | [IntelligentAliens](https://github.com/CoCivium/IntelligentAliens) |
 
 ## Research and open register
-- **[Everything, finished and unfinished](docs/PUBLICATIONS.md)**: books, papers, placeholders and experiments on one page
+- **[Everything, finished and unfinished](docs/PUBLICATIONS.md)**: books, papers, short papers and experiments on one page
 - **[Who made this](docs/Credits/WHO_MADE_THIS_R0.md)**: nobody types alone any more
 - **Main repository** (start here, evidence, what passed and what is unproven): [CoCivium](https://github.com/CoCivium/CoCivium), [EVERGREEN](https://github.com/CoCivium/CoCivium/blob/main/EVERGREEN.md)
 - **CoTerm Atlas** (every CoTerm, with plain twins and relations): [docs/coterms](https://github.com/CoCivium/CoCivium/tree/main/docs/coterms)

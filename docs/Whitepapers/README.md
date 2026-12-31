@@ -1,6 +1,6 @@
 # CoCivium white papers (working drafts R0, December 2026)
 
-**Status: public working drafts.** The steward, rick Ballard, is revising them himself, iterating with AIs (expected January 2027). Each paper opens with a contribution statement and the same "How to assess this paper" section: the steward's own assessment framework, offered alongside, not instead of, a university's criteria. Each ends with Appendix Z, "Beyond flat-pack".
+**Status: public working drafts.** The steward, rick Ballard, is revising them himself, iterating with AIs (expected January 2027). Each longer paper opens with a contribution statement and the same "How to assess this paper" section ([also on its own page](HOW_TO_ASSESS.md)): the steward's own assessment framework, offered alongside, not instead of, a university's criteria. Each ends with Appendix Z, "Beyond flat-pack".
 
 They are the prior works behind a proposed PhD-by-prior-publication route and a proposed **DhP** (WP08): an assessment of a whole body of work rather than one thesis.
 
@@ -27,21 +27,11 @@ They are the prior works behind a proposed PhD-by-prior-publication route and a 
 
 **How ready is each paper?** See [MATURITY_BAR_R0.md](MATURITY_BAR_R0.md). None has yet passed it in full.
 
-**Placeholders, 30 December 2026.** Every numbered paper now has at least a page: a claim, what would count against it, a first test and open questions. They are clearly marked as drafts, not papers. The flagship trilogy still comes first; a placeholder grows only when its test is designed.
+**Short papers, 31 December 2026.** The eleven placeholders are gone. Their earlier work had not been checked, and half of each page was the same text, so they were not fit to show to a stranger ([the least each reader should find](../Academic/WHAT_EACH_READER_NEEDS_R0.md)). Ten became short papers, with sources and, for six of them, a small count, test or model of our own. The eleventh became [an invitation](../Academic/WORKING_WITH_COCIVIUM_R0.md). The list, with what each one asks, is in [Publications](../PUBLICATIONS.md#short-papers), and the papers are in [`short/`](short). The rules of the three tests were [made public before they were run](evidence/short/PROTOCOL_20261231.md).
 
-| Placeholder | Title |
-|---|---|
-| [WP12](placeholders/WP12_cme.md) | The Room With Doors: Communal mindshare environments, and the right to leave one |
-| [WP13](placeholders/WP13_cofailureatlas.md) | CoFailureAtlas: One atlas for the ways people, AIs and mixed teams go wrong |
-| [WP14](placeholders/WP14_nobody-wrote-this-alone.md) | Nobody Wrote This Alone: Limits of authorship assessment in AI-assisted work, and a receipts-based alternative |
-| [WP15](placeholders/WP15_colead.md) | Who Leads When Everyone Leads?: CoLead: bounded, reversible shared leadership between people and AI agents |
-| [WP16](placeholders/WP16_step-bound-consent-evolve.md) | Step, Bound, Consent, Evolve: Why living works still need releases |
-| [WP17](placeholders/WP17_joy-as-evidence.md) | Joy as Evidence: Can laughter tell us something a benchmark cannot? |
-| [WP18](placeholders/WP18_progress-without-busywork.md) | Progress You Can See Without Busywork: Counting outcomes that survive a check |
-| [WP19](placeholders/WP19_pace.md) | Pace: Speeds, delays and productivity when people and AIs work together |
-| [WP20](placeholders/WP20_working-with-cocivium.md) | Working With CoCivium: What research organisations could gain, give and refuse |
-| [WP21](placeholders/WP21_every-institution-should-ask.md) | Every Institution Should Ask: Consulting AIs and IAs without handing them the crown |
-| [WP22](placeholders/WP22_context-is-the-new-bandwidth.md) | Context Is the New Bandwidth: Sending minds an index, not a flood |
+**Every longer paper now ends with "What remains",** and with the smallest honest next result somebody could get.
+
+**Ten of the longer papers were also printed in a book.** Living edition 7 of *CoTheoryAll* printed WP01 to WP10 in full, as they stood on 26 December. From edition 8 it carries a one-page synopsis of each. **Please cite the paper, not the copy.**
 
 *Numbering note:* WP12 had been given to two papers. It stays with "The Room With Doors" (CME, named first, 26 December); "Working With CoCivium" is now WP20. Older titles without a number remain in [WHITEPAPER_PIPELINE.md](WHITEPAPER_PIPELINE.md) as a backlog.
 

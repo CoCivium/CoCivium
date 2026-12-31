@@ -158,6 +158,18 @@ Later proposals moved the addressee from the machine to people. Murphy and Woods
 - **Namesakes are interpretive.** Each fit is CoCivium's reading.
 - **Proximity.** Proposed by the steward and drafted with AI help, the CoLaws need independent review before any is more than a candidate.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Give each of the five rules its expiry date in the text, since the paper says that every rule should have one.
+2. Find out whether the five are really three, by asking three outsiders to sort them blind.
+3. Drop any rule that nobody outside CoCivium would ever use.
+
+*Smallest honest next result:* two outsiders sort forty norms as norm or need, and we publish how far they agree. Below 80%, that test is dead by its own rule.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Anders, K. L., et al. (2025). Long-term durability and public health impact of city-wide wMel *Wolbachia* mosquito releases in Niterói, Brazil, during a dengue epidemic surge. *Tropical Medicine and Infectious Disease*, 10(9), 237.

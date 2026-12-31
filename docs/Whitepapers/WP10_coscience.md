@@ -139,6 +139,18 @@ Section 3 is the prior work, and it is strong. Design of experiments already set
 - **Our own fan-out is not yet independent.** CoCivium's overnight lane (worker and grader from different model families, the lower of two grades kept, a known-bad calibration sample) is a small working instance of this design. Its grades are not evidence for H1 or H2 until they are checked against held-out tasks the worker has never seen, owned by someone other than the builder.
 - **Author proximity.** The proposer is a possible first participant in H4.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Add the result of the small panel test in [WP21](short/WP21_three-minds-or-one.md). It is a first, tiny look at H2, and **it went against H2**: a mixed panel lost to its best member asked three times, though its mistakes were more varied.
+2. Run H1 on a set of claims whose replication results are already public.
+3. Report the electricity used by both ways, not only the accuracy.
+
+*Smallest honest next result:* thirty published claims, one path against a fan-out, with the rule for combining fixed in advance.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Botvinik-Nezer, R., et al. (2020). Variability in the analysis of a single neuroimaging dataset by many teams. *Nature*, 582, 84–88.

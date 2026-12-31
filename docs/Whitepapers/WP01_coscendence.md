@@ -175,6 +175,18 @@ Detecting d = 0.5 between two arms with 80% power at a two-sided 5% level needs 
 - **The essay sources are first-person.** The phases in rick Ballard's posts are one account. They generate hypotheses; they are not data.
 - **Author proximity.** CS-1 should be analysed by a team without a stake in the outcome.
 
+## What remains
+
+*Added 31 December 2026. A paper that knows its own gaps is easier to help. This one is a working draft: the argument and the tests are here, and the results are not, except where the text says so.*
+
+1. Ask an ethics board to look at the CS-1 volunteer design, as it is, and publish what they say.
+2. Run a two-week pilot with ten people only to test the measures, not the hypothesis. If the unaided tasks cannot be scored the same way twice, stop and fix them.
+3. Reread the evidence published since this draft on people doing worse without AI after learning with it. H2 may already be half answered.
+
+*Smallest honest next result:* two raters score the same twenty unaided tasks, and we publish how far they agree.
+
+**Want to take one of these?** [Open an issue](https://github.com/CoCivium/CoCivium/issues/new). You would be credited, and you may disagree in print.
+
 ## References
 
 - Chen, Y., et al. (2024). Designing a dashboard for transparency and control of conversational AI. arXiv:2406.07882.
