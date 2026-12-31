@@ -45,7 +45,7 @@ Both worked, offline, with `fu/makers/fu_make.py`. Every file carries a receipt.
 
 - **Pictures.** Three kittens from one order, all far better than ours. It took one to three minutes each, because FU's thinking models were holding the card at the same time. That must be fixed: one of them has to step aside.
 - **It forged a signature.** We asked for no text, and one of the three came back with an artist's initials in the corner. No such artist exists. **Rule: look for signatures, and throw the picture away or say so.** Never leave one in.
-- **Voice.** Three voices, six seconds of speech in one to seven. Only their length and loudness were checked by machine. A person has to listen.
+- **Voice.** Three voices, six seconds of speech in one to seven. Only their length and loudness were checked by machine. A person has to listen. **rick listened, and chose voice A for CoCivia** (Kokoro's `bf_emma`), 31 December, 15:23. The wall now has *hear it* beside each mark. It reads only what is already written there, and stays silent beside a paragraph that worried us.
 - Not done yet: the blind test, seven of ten, and anything for CoCivia.
 
 ## The test for each tool

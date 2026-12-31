@@ -7,6 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
 import cards, care
+from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
 PORT = int(os.environ.get("FU_WALL_PORT", 8765)); OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
@@ -204,24 +205,28 @@ def show(url):
 
 def serve(wall, port=PORT):
     here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None
+    talk = Voice(wall.dir.parent) if wall else None
     if wall: wall.home = home
     ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a): pass
         def out(self, code, body=b"", kind="application/json"):
-            self.send_response(code); self.send_header("Content-Type", kind + "; charset=utf-8"); self.send_header("Cache-Control", "no-store"); self.send_header("Content-Security-Policy", "default-src 'self' 'unsafe-inline'; frame-ancestors 'none'"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+            self.send_response(code); self.send_header("Content-Type", kind + ("" if kind.startswith("audio") else "; charset=utf-8")); self.send_header("Cache-Control", "no-store"); self.send_header("Content-Security-Policy", "default-src 'self' 'unsafe-inline'; frame-ancestors 'none'"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
         def mine(self, post=False):                                             # other web pages must not read or write the wall
             o = self.headers.get("Origin"); return self.headers.get("Host") in ok and (o is None and not post or o in {"http://" + h for h in ok})
         def do_GET(self):
-            self.path = self.path.split("?")[0]
+            self.path, _, ask = self.path.partition("?")
             if not self.mine(): return self.out(403)
             if self.path in ("/", "/wall"): return self.out(200, (here / ("home.html" if self.path == "/" else "wall.html")).read_bytes(), "text/html")
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready()}, ensure_ascii=False).encode())
+            if self.path == "/voice":
+                with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
+                a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)
             self.out(404)
         def do_POST(self):
             n = int(self.headers.get("Content-Length") or 0)
@@ -242,7 +247,7 @@ def serve(wall, port=PORT):
                 else: return self.out(404)
             except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)
             self.out(200, b"{}")
-    return ThreadingHTTPServer(("127.0.0.1", port), H)
+    srv = ThreadingHTTPServer(("127.0.0.1", port), H); srv.voice = talk; return srv
 
 
 if __name__ == "__main__":
