@@ -30,3 +30,9 @@ def test_an_empty_echo_is_not_a_mark():
 def test_the_gauge_only_reports_what_was_measured():
     w = make(); assert w.gauge(0) is None or "left" in w.gauge(0); w.dir = w.dir / "wall"; (w.dir.parent / "lane").mkdir(); f = w.dir.parent / "lane" / "status.txt"
     f.write_text("x|100|900"); assert w.gauge(1000)["pace"] is None; f.write_text("x|400|600"); assert w.gauge(1300) == {"done": 400, "left": 600, "pace": 60}
+def test_lists_waves_and_pause():
+    w = make(); r = w.dir / "co"; w.dir = r / "wall"; (r / "fu_sched").mkdir(parents=True); (r / "lane" / "plan").mkdir(parents=True); h = W.Home(r); l = h.lists[2]["id"]
+    h.change({"op": "add", "list": l, "text": "  Turkey  "}); i = h.lists[2]["items"][0]; h.change({"op": "tick", "list": l, "item": i["id"]}); assert "- [x] Turkey" in (r / "wall" / "LISTS.md").read_text(encoding="utf-8") and W.Home(r).lists[2]["items"][0]["done"]
+    h.pause(True); assert h.state(None)["paused"]; h.pause(False); assert not (r / "fu_sched" / "PAUSE").exists(); f = r / "lane" / "plan" / "waves.json"
+    f.write_text(json.dumps({"n": 10, "limit": 10, "half": "judge", "stopped": "", "waves": []})); h.more(); assert json.loads(f.read_text())["limit"] == 10
+    f.write_text(json.dumps({"n": 10, "limit": 10, "half": "", "stopped": "x", "waves": []})); h.more(); s = json.loads(f.read_text()); assert s["limit"] == 20 and not s["stopped"]

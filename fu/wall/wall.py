@@ -1,9 +1,10 @@
 """FU Wall: a shared surface. You write or talk; local AIs leave a few marks beside it. No send button.
    python wall.py [folder] [--open]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
 What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing is sent anywhere, and nothing is acted on."""
-import hashlib, json, os, random, re, sys, threading, time, urllib.request, uuid, webbrowser
+import hashlib, json, os, random, re, subprocess, sys, threading, time, urllib.request, uuid, webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
 
 PORT = int(os.environ.get("FU_WALL_PORT", 8765)); OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
 MODELS = ["qwen3:14b", "gemma3:12b", "phi4:14b"]; QUIET, KEEP, IDLE = 12, 2, 600     # wait for a pause; marks per paragraph; slow second thoughts
@@ -110,8 +111,15 @@ class Wall:
             time.sleep(3)
 
 
+def show(url):
+    for e in (os.environ.get("ProgramFiles(x86)", ""), os.environ.get("ProgramFiles", "")):
+        x = Path(e) / "Microsoft/Edge/Application/msedge.exe"
+        if e and x.exists(): return subprocess.Popen([str(x), "--app=" + url, "--window-size=1180,900"])
+    webbrowser.open(url)
+
+
 def serve(wall, port=PORT):
-    page = (Path(__file__).parent / "wall.html").read_bytes(); ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
+    here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None; ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -121,7 +129,9 @@ def serve(wall, port=PORT):
             o = self.headers.get("Origin"); return self.headers.get("Host") in ok and (o is None and not post or o in {"http://" + h for h in ok})
         def do_GET(self):
             if not self.mine(): return self.out(403)
-            if self.path == "/": return self.out(200, page, "text/html")
+            if self.path in ("/", "/wall"): return self.out(200, (here / ("home.html" if self.path == "/" else "wall.html")).read_bytes(), "text/html")
+            if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
+            if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time())}, ensure_ascii=False).encode())
             self.out(404)
@@ -132,17 +142,21 @@ def serve(wall, port=PORT):
                 b = json.loads(self.rfile.read(n))
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.write(b["id"], str(b["text"]), b.get("after"))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
+                elif self.path == "/list": home.change(b)
+                elif self.path == "/pause": home.pause(b["on"] is True)
+                elif self.path == "/more": home.more()
                 else: return self.out(404)
-            except (ValueError, KeyError, TypeError): return self.out(400)
+            except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)
             self.out(200, b"{}")
     return ThreadingHTTPServer(("127.0.0.1", port), H)
 
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]; url = f"http://127.0.0.1:{PORT}/"
+    url += "wall" if "--wall" in sys.argv else ""
     try: srv = serve(None)
-    except OSError: webbrowser.open(url) if "--open" in sys.argv else None; sys.exit(0)      # already burning
+    except OSError: show(url) if "--open" in sys.argv else None; sys.exit(0)      # already burning
     srv.server_close(); w = Wall(a[0] if a else Path.home() / "Documents" / "CoPIA" / "wall"); srv = serve(w)
     threading.Thread(target=w.burn, daemon=True).start()
-    if "--open" in sys.argv: threading.Timer(0.5, webbrowser.open, (url,)).start()
+    if "--open" in sys.argv: threading.Timer(0.5, show, (url,)).start()
     srv.serve_forever()
