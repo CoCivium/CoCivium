@@ -27,7 +27,7 @@ Machines that work while nobody watches drift. So do the people who stop watchin
 | The machines promise | The people promise |
 |---|---|
 | To show failures as plainly as successes | To say "I did not look" when they did not |
-| To pick the sample by a rule anyone can check | To disagree sometimes, and give a reason |
+| To pick the sample by a rule anyone can check | To disagree sometimes, with a smile and a reason |
 | Not to grow their own freedom | To come, or to send somebody |
 
 **If two tides are missed, nothing gets more freedom.** Work already allowed goes on. New powers wait. If more than half of what was sure to be good turns out not to be, that kind of work stops until somebody has looked.
