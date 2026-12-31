@@ -12,7 +12,9 @@ What its help pages do describe: the workspace's **owner** opens the *Members* p
 
 ## If it is already paid for
 
-rick thinks that ChatGPT is paid for about a year, and Claude by the month. Then nothing is saved by leaving ChatGPT early. **Turn off the renewal now, and use what is left:** as a second opinion on finished pieces, left in the private inbox, where FU's side can pick them up. FU doesn't drive it, doesn't sign in to it, and isn't trained on what it writes. The date to be out by is the day before the renewal. *We haven't seen that date.*
+If a year has been paid for, nothing is saved by leaving early. Turn off the renewal, and use what is left as a second opinion on finished pieces. **But look at the receipt first.** rick remembered a year. The mail that OpenAI sent him in May says *monthly*, and two seats, not one. If that is still so, a second seat that nobody sits in is the first thing to stop, and it can stop today.
+
+Either way, FU doesn't drive the paid AI, doesn't sign in to it, and isn't trained on what it writes.
 
 ## The order
 
