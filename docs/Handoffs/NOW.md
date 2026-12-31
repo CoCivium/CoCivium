@@ -21,7 +21,8 @@
 4. **One reader who isn't rick** for [the book that you can play](../Books/A_BOOK_YOU_CAN_PLAY_R0.md). Then one *which way?* page at the front of one white paper.
 5. **FU:** a brake for loops, and the swap test inside its lane; then CoCivia's light and voice on the ember and FU's page.
 6. **Gather the proof of rick's own editing** for each nonfiction book: one shop may ask.
-7. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
+7. **The first film,** 45 seconds, made at home first: [storyboard](../Launch/FIRST_FILM_R0.md). No hurry.
+8. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 
