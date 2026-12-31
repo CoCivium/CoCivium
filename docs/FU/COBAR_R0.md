@@ -49,3 +49,5 @@ The small window belongs to the browser tab that opened it. Close the tab and it
 ## The same sky in every size (31 December, evening)
 
 rick wrote on the wall that he loves its living background, that it relaxes him, and that the small sizes didn't have it. Now they do. He also asked whether it might wake people up a little when that helps. So there is a choice of three: *as it is*, *calm*, *lively*. **The person chooses. It never changes by itself in order to change them.** A background that quietly steers somebody's mood is the kind of thing that we'd object to in anybody else's product. We don't know yet whether any of the three helps thinking.
+
+**Quieter, the same evening.** rick, 18:25: subtler, slower, a shade darker, and the ring hazier, because it made his words harder to read, though he still likes it. Done, for the wall and the bar. *As it is* now moves at less than half of its old speed. The contrast is measured behind the brightest place that the cloud reached in eight looks. The cloud brightens only while CoCivia speaks.
