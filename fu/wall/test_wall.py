@@ -33,7 +33,7 @@ def test_the_gauge_only_reports_what_was_measured():
 def test_lists_waves_and_pause():
     w = make(); r = w.dir / "co"; w.dir = r / "wall"; (r / "fu_sched").mkdir(parents=True); (r / "lane" / "plan").mkdir(parents=True); h = W.Home(r); l = h.lists[2]["id"]
     h.change({"op": "add", "list": l, "text": "  Turkey  "}); i = h.lists[2]["items"][0]; h.change({"op": "tick", "list": l, "item": i["id"]}); assert "- [x] Turkey" in (r / "wall" / "LISTS.md").read_text(encoding="utf-8") and W.Home(r).lists[2]["items"][0]["done"]
-    h.pause(True); assert h.state(None)["paused"]; h.pause(False); assert not (r / "fu_sched" / "PAUSE").exists(); f = r / "lane" / "plan" / "waves.json"
+    h.pause(True, "stop"); s = h.state(None); assert s["paused"] and not s["full"]; h.pause(True, "STOP"); assert h.state(None)["full"]; h.pause(False); assert not (r / "fu_sched" / "PAUSE").exists(); f = r / "lane" / "plan" / "waves.json"
     f.write_text(json.dumps({"n": 10, "half": "judge", "stopped": "x", "waves": []})); h.more(); assert json.loads(f.read_text())["stopped"] == "x"
     f.write_text(json.dumps({"n": 10, "half": "", "stopped": "x", "waves": []})); h.more(); s = json.loads(f.read_text()); assert s["since"] == 10 and not s["stopped"]
 def test_the_garden_hides_the_others_and_counts_fairly():
