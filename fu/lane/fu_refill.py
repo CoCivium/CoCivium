@@ -1,7 +1,7 @@
 """FU picks its own next job.   python -I fu_refill.py <lane folder>
 
 Run just before the lane. If work is waiting it does nothing. If the queue is empty it reads the ledger, sees which stage is
-finished, and writes the next one. After the last stage it writes REPORT.md and stops: when nothing useful is left, FU rests.
+finished, and writes the next one. After the last stage it writes REPORT.md and starts on the long tail, which has no end.
 
   mend   (given)  which of four passages most needs mending?          -> a ranking for each book
   ask             one real question a reader is left with, per passage; and, for every third passage, what a visitor who has
@@ -11,6 +11,9 @@ finished, and writes the next one. After the last stage it writes REPORT.md and 
   open            is each book's best question already answered somewhere in that same book?  -> the truly open ones
   mend2           the "fix" stage again, with the format checked by rule: on 30 Dec 2026 the model copied the passage back 100 times in 101
   report          the top of each list, on one page. Nothing is changed in any book: FU suggests, others decide.
+  the tail        for ever: take passages from two different books and ask what they have to say to each other that neither says alone.
+                  The new answers meet the ten best so far, and the best ten stay. WONDERS.md is always one page: the work is endless,
+                  the reading is not (rick, 31 Dec 2026: "FU should never rest, as it does not need to").
 Clock: before each stage FU writes down how long it expects to take, and afterwards how long it took (TIMES.jsonl). A mind that is
 not running has no sense of the gap, so the gap has to be written down by something that is: the PC's clock.
 Plan file: plan/passages.json = [{"id", "book", "text"}]. Only the standard library is used."""
@@ -34,6 +37,9 @@ OPEN = ("A reader of this book asked the question below. Does THIS passage answe
         "'partly' means it helps. 'no' means it does not. Most passages do not.")
 MEND = ("Find the ONE sentence in the source that most needs mending: it contradicts another, makes no sense, uses a term a new reader cannot follow, or states a doubtful claim as fact. "
         "Do not copy the passage. Reply with exactly three lines and nothing else, starting with these words:\nWORDS: the sentence, copied exactly\nBETTER: a repaired sentence, no longer, adding no facts\nWHY: under 15 words")
+LINK = ("Two passages, from two different books by the same people. Write ONE sentence that says what they have to tell each other that neither says alone: a tension, a shared mistake, "
+        "or a use one could make of the other. Under 35 words. Plain words. Name the actual ideas. No introduction. Do not write that they 'both explore' or 'both highlight' something.")
+BEST = ("Four sentences, A, B, C and D, each joining two ideas. Which one would make a thoughtful stranger stop and think, because it is true, specific and not obvious? You must choose one.")
 STAGES = ("ask", "pick", "fix", "open", "mend2")
 SECONDS = {"ask": 2.9, "pick": 1.7, "fix": 12.6, "open": 0.9, "mend2": 8.0}     # per job, measured on X2 on 30 Dec 2026, except the last two, which are guesses
 
@@ -147,6 +153,36 @@ def report(lane, led, queue, plan):
     (lane / "REPORT.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 
+def tail(lane, led, plan, size=48, keep=10):
+    """One turn of the endless list. A turn has two halves, written one at a time: new links, then a contest with the best so far."""
+    f = lane / "plan" / "tail.json"; s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"turn": 0, "half": "contest", "top": []}
+    name = lambda n, half: f"tail_{n:05d}_{half}.json"; save = lambda: f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+    def put(half, J): (lane / "queue" / name(s["turn"], half)).write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); s["half"] = half; save(); return f"wrote {len(J)} jobs for the long tail, turn {s['turn']}, {half}"
+    def tidy(half):
+        q = lane / "queue" / name(s["turn"], half); (lane / "retired").mkdir(exist_ok=True)
+        if q.exists(): q.replace(lane / "retired" / q.name)
+    pre = f"-{s['turn']:05d}-"
+    if s["half"] == "links":
+        new = [{"id": r["id"], "text": answer(lane, r).strip().strip('"'), "from": r["id"].split(pre, 1)[1], "won": 0, "met": 0} for r in led if r.get("group") == "link" and pre in r["id"]]
+        new = [x for x in new if "\n" not in x["text"] and 8 <= len(x["text"].split()) <= 45 and not re.search(r"both (explore|highlight|emphasi|discuss)", x["text"])]
+        s["field"] = s["top"] + new; J = [{"id": f"best{pre}r{r}-{i:03d}", "group": "best", "kind": "vote", "priority": 6, "voters": [Q, P], "options": list("ABCD"), "task": BEST, "source": "\n\n".join(f"{l}. {x['text']}" for l, x in zip("ABCD", four)), "members": [x["id"] for x in four]}
+                                          for r, i, four in fours(s["field"], 4, s["turn"])]
+        tidy("links"); return put("contest", J)
+    if s.get("field"):
+        q = json.loads((lane / "queue" / name(s["turn"], "contest")).read_text(encoding="utf-8")); score = tally([r for r in led if pre in r["id"]], "best", q)
+        for x in s["field"]:
+            if x["id"] in score: x["won"] = round(x["won"] + score[x["id"]], 3); x["met"] += 1
+        s["top"] = sorted(s.pop("field"), key=lambda x: -(x["won"] + 0.25) / (x["met"] + 1))[:keep]; tidy("contest")      # a new one has to win more than its luck
+        L = [f"# Wonders\n\n*The best {keep} so far, after {s['turn']} turns of an endless list. Written {time.strftime('%d %B %Y, %H:%M')}. Local models made the links and voted. Nobody has checked them, and a pleasing sentence can be false.*\n"]
+        L += [f"{n}. {x['text']}  \n   *{x['from']}. Turns survived: {x['met']}.*\n" for n, x in enumerate(s["top"], 1)]; (lane / "WONDERS.md").write_text("\n".join(L), encoding="utf-8")
+    s["turn"] += 1; rng = random.Random(s["turn"]); J = []
+    for n in range(size):
+        a = rng.choice(plan); b = rng.choice([p for p in plan if p["book"] != a["book"]])
+        J.append({"id": f"link-{s['turn']:05d}-{a['id']}+{b['id']}", "group": "link", "kind": "draft", "priority": 6, "workers": [(Q, G)[n % 2]], "judges": [P], "max_words": 40, "task": LINK,
+                  "source": f"FROM {a['book']}:\n{a['text'][:2200]}\n\n==========\n\nFROM {b['book']}:\n{b['text'][:2200]}\n\n[END. Now write the one sentence.]", "rubric": "One sentence. It joins a specific idea from each passage, and says something neither passage says alone."})
+    return put("links", J)
+
+
 def main(lane):
     lane = Path(lane); plan = json.loads((lane / "plan" / "passages.json").read_text(encoding="utf-8")); led = rows(lane / "ledger.jsonl"); m = lane / "plan" / "members.json"; EXTRA.update(json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}); done = {r["job"] for r in led}
     queue = [j for p in sorted((lane / "queue").glob("*.json")) for d in [json.loads(p.read_text(encoding="utf-8"))] for j in (d if isinstance(d, list) else [d])]
@@ -159,8 +195,8 @@ def main(lane):
         J = build(stage, lane, led, queue, plan); tmp = f.with_suffix(".tmp"); tmp.write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); tmp.replace(f); clock(lane, stage, len(J))
         return f"wrote {len(J)} jobs for stage {stage}"
     mark = lane / "plan" / f"reported_{tag}_{len(STAGES)}"
-    if not mark.exists(): clock(lane, None, 0); report(lane, led, queue, plan); mark.write_text(time.strftime("%Y-%m-%dT%H:%M:%S")); return "wrote REPORT.md; nothing left to do"
-    return "nothing left to do"
+    if not mark.exists(): clock(lane, None, 0); report(lane, led, queue, plan); mark.write_text(time.strftime("%Y-%m-%dT%H:%M:%S")); return "wrote REPORT.md"
+    return tail(lane, led, plan)
 
 
 if __name__ == "__main__": print(json.dumps({"refill": main(sys.argv[1])}))
