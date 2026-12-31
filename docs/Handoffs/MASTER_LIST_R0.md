@@ -274,3 +274,4 @@ This list was built from today's work. The older backlogs below hold more, and t
 241. rick, 31 Dec 09:30: "disagree to smile, agree to shrug". Kept in docs/Patterns/MEMEABLES_R0.md, and now part of the CoTide contract.
 242. rick, 31 Dec 09:32: "a baby learns faster than the proudest wizard". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to the kids' book and to WP09 (schools).
 243. rick, 31 Dec 09:34: "not all things have sides, but all sides have things". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to WP07 (faiths) and to CoPolitic.
+244. rick, 31 Dec 09:35: "giving is to pass on, sharing is to amplify". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to CoPay and to the free-books page.
