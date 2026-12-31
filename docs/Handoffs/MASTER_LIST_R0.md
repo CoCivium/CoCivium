@@ -271,3 +271,4 @@ This list was built from today's work. The older backlogs below hold more, and t
 238. First nudge answered, 31 Dec: of 24 "kept" drafts, 1 useful, 2 wrong, 21 "the book does not say". NEXT for FU: count "answered" and "silent" apart; search the whole book before calling it silent. NEXT for authors: six real holes (WP03 contamination check, SynthLetters2 stewards, WP04 reviewers, WP08 panel, WP06 forgetting tool and test prompts).
 239. rick, 31 Dec 09:26, a three-line verse: kept in his words in docs/Patterns/MEMEABLES_R0.md. NEXT: offer it to CoSong and to the next edition of the Letters, if he likes.
 240. rick, 31 Dec 09:28: "the fish that catches itself can also release itself". Kept in docs/Patterns/MEMEABLES_R0.md. NEXT: the tide's brake must not be something FU can lift by itself.
+241. rick, 31 Dec 09:30: "disagree to smile, agree to shrug". Kept in docs/Patterns/MEMEABLES_R0.md, and now part of the CoTide contract.

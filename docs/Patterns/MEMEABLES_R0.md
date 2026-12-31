@@ -24,6 +24,11 @@ Harmony is the better picture of the two. Singers who all hold the same note are
 
 It cuts both ways. For a person, it is hope: a habit you tied yourself, you can untie. For a machine, it is a warning: a limit it set for itself is one it can slip. So somebody else should hold the other end of the line. That is what the [tide](COTIDE_R0.md) is for.
 
+> **Disagree to smile, agree to shrug.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]*
+
+One way to read it: a shrug costs nothing, so an easy yes says little. Somebody who disagrees with a smile has looked, and is still your friend.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
