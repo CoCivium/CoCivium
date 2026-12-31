@@ -11,6 +11,15 @@
 
 **The work is endless. The reading is one page.** That is the whole design. A machine that never rests and shows you everything is not a helper. It is weather.
 
+**When nobody is there.** rick wants to go away for months and come back to find things better. So the rule is:
+
+- **Silence is not a stop.** Work already agreed goes on. Nobody has to come back and nod to keep it alive.
+- **Silence is not a yes.** Publishing, spending, deleting, or anything that cannot be undone waits for a named yes, however long that takes.
+- **FU never nods for a person.** When it carries on by itself, its own record says so. It does not type a human's "yes" for them.
+- **Coming back is easy.** One page: what changed, what needs you, what is next.
+
+How far we have come: one night. Next to show: a week, then a month, then ninety days, on real clocks. *(The four rules were sharpened with an independent review by ChatGPT, 31 December 2026.)*
+
 **What keeps this honest**
 
 - It steps aside whenever someone uses the PC's models, and it stops if a file called `PAUSE` appears.

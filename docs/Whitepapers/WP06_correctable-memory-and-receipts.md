@@ -8,7 +8,7 @@ rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26
 
 ## Contribution statement
 
-The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Claude (Anthropic) drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
+The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Claude (Anthropic) drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard directs this work, reads and edits it, often after a draft is public, and answers for it (his statement, 31 December 2026). [Nobody types alone any more](../Credits/WHO_MADE_THIS_R0.md).
 
 ---
 
@@ -141,7 +141,7 @@ So our finding that FU kept 20 of 20 "forgotten" facts in its logs and history i
 
 - The evidence presented is a handful of checks on a small prototype, run by its own builders.
 - **One outside re-run, 31 December 2026.** A model from a different developer ran the same published code on another machine and got the same results in every field. That shows the test can be repeated. It is not a blind, independent experiment.
-- **The same review then attacked the tools, and won.** (1) The auditor proves only that the record *up to the anchor* is unchanged. It accepts a false entry added after the anchor, an old anchor with a rolled-back log, and a swapped anchor. (2) The forget tool emptied a whole settings file to remove one entry, and could stop half-way if the history held a certain kind of tag. The forget tool was mended the same day, with tests for both. The auditor's limits stand.
+- **The same review then attacked the tools, and won.** (1) The auditor proves only that the record *up to the anchor* is unchanged. It accepts a false entry added after the anchor, an old anchor with a rolled-back log, and a swapped anchor. (2) The forget tool emptied a whole settings file to remove one entry, and could stop half-way if the history held a certain kind of tag. The forget tool was mended the same day, with tests for both. The auditor was then rewritten by the reviewer to answer in words and not with one yes: how many lines are covered by the anchor, how many are not, and whether the anchor is missing, old or changed. We ran its 24 tests and the full pilot again here, with the same published results. One limit stands: if somebody swaps both the record *and* the anchor, no such tool can tell. The anchor must live somewhere else.
 - Plain files on a personal device can be stolen or lost. Encryption and backup are needed and are not yet specified.
 - Correctable retrieval memory does not touch model weights.
 - Receipts are not yet anchored or signed, so they do not yet resist a dishonest operator. Chaining alone does not stop a rollback, a fork of the chain, or an attacker who rewrites the whole chain. That needs external anchors, authenticated writers, a single elected writer (or transactional storage) and tested backup and restore.

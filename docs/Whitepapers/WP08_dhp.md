@@ -6,7 +6,7 @@ rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26
 
 ---
 
-**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written by Claude (Anthropic) for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard will revise this statement himself.
+**Contribution statement.** The ideas, research direction and core hypotheses come from rick Ballard's 26.5 years of R&D. This draft was written by Claude (Anthropic) for his revision, drawing on CoCivium's public materials. Credit stays open to all contributors, past and future. rick Ballard directs this work, reads and edits it, often after a draft is public, and answers for it (his statement, 31 December 2026). [Nobody types alone any more](../Credits/WHO_MADE_THIS_R0.md).
 
 **Revision R1 (29 December 2026).** Added, on rick Ballard's direction: where the trial lives (4.5, a home school plus a cross-faculty panel, and a possible future centre), authorship without ownership and the "enough" test with public-only evidence (4.6), a novelty ledger (4.7), pigeonholing and serial doctorates (5.6), and two limitations. Drafted by Claude; not yet reviewed by another model.
 
