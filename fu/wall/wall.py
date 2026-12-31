@@ -6,6 +6,7 @@ import hashlib, json, os, random, re, subprocess, sys, threading, time, urllib.r
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
+import cards, care
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
 PORT = int(os.environ.get("FU_WALL_PORT", 8765)); OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
@@ -92,9 +93,23 @@ class Wall:
         """One AI answers at once. The slower ones may add a second thought when the person has gone."""
         text, of = s["text"], sha(s["text"]); L = []
         for x in [x for x in self.d["strokes"] if x["id"] != s["id"] and x["text"].strip()][-5:]: L.append("THEY WROTE: " + x["text"][-900:] + "".join(f"\nSOMEBODY BESIDE THEM SAID: {m['text'][:300]}" for m in self.marks(x)[:2]))
-        self.busy = FIRST; self.tried[s["id"]] = of
-        try: a = " ".join(str(self.ask(FIRST, SAY, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
-        except Exception as e: self.tried.pop(s["id"], None); self.warmed = 0; print("wall:", FIRST, e, file=sys.stderr); time.sleep(1); return
+        self.busy = FIRST; soft = care.recent(self.d["strokes"], time.time())
+        try: worry = care.needs(text, self.ask, FIRST, [x["text"] for x in self.d["strokes"] if x["id"] != s["id"] and x["text"].strip()][-2:])
+        except Exception: worry = care.hit(text)
+        if care.other(text) and not care.hit(text): a = care.THEM; self.tried[s["id"]] = of; s["care"] = time.time() - (care.HOURS - 1) * 3600; worry = None
+        elif worry: s["care"] = time.time() - (0 if care.hit(text) else (care.HOURS - 1) * 3600)
+        if worry is None: pass
+        elif worry and not soft: a = care.FIRST; self.tried[s["id"]] = of
+        elif soft:
+            self.tried[s["id"]] = of
+            try: a = " ".join(str(self.ask(FIRST, care.SOFT, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split()) + care.UNDER
+            except Exception: a = "I'm still here on this screen. Please tell a person too." + care.UNDER
+        elif cards.ALL.search(text): a = cards.LIST; self.tried[s["id"]] = of
+        else:
+          card = cards.now(self.d["strokes"], s); how = SAY + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
+          self.busy = FIRST; self.tried[s["id"]] = of
+          try: a = " ".join(str(self.ask(FIRST, how, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
+          except Exception as e: self.tried.pop(s["id"], None); self.warmed = 0; print("wall:", FIRST, e, file=sys.stderr); time.sleep(1); return
         with self.lock:
             if sha(s["text"]) != of or not 2 <= len(a.split()) <= 90: return
             self.d["marks"] = [m for m in self.d["marks"] if m["stroke"] != s["id"] or m["who"] == BIG] + [{"id": uuid.uuid4().hex[:12], "stroke": s["id"], "who": FIRST, "text": a, "t": time.time(), "of": of, "first": True}]; self.save({"quick": s["id"], "said": a, "after": round(time.time() - s["t"], 1)})
@@ -125,7 +140,7 @@ class Wall:
     def due(self, now):
         """The newest paragraph that has settled and that nobody has answered as it now stands."""
         for s in sorted(self.d["strokes"], key=lambda s: -s["t"]):
-            if len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
+            if not s.get("care") and len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
 
     def contest(self, s, keep):
         """Every model proposes, every model votes without knowing who wrote what. A model's vote for its own mark does not count."""
@@ -158,14 +173,15 @@ class Wall:
 
     def turn(self, now, last):
         if now - self.seen_at < AWAY:
-            s = next((s for s in sorted(self.d["strokes"], key=lambda s: -s["t"])[:1] if len(s["text"].split()) >= 3 and now - s["t"] > PAUSE and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s))), None)
+            s = next((s for s in sorted(self.d["strokes"], key=lambda s: -s["t"])[:1] if (len(s["text"].split()) >= 3 or care.hit(s["text"])) and now - s["t"] > PAUSE and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s))), None)
             if not s: self.busy = ""; return False
             self.quick(s); self.busy = ""; return True
-        s = self.due(now) or next((s for s in self.d["strokes"] if len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
+        if care.recent(self.d["strokes"], now): self.busy = ""; return False          # no second opinions, and no contests, for the rest of this night
+        s = self.due(now) or next((s for s in self.d["strokes"] if not s.get("care") and len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
         if s: self.tried["2" + s["id"]] = sha(s["text"]); self.contest(s, [])
         elif now - last > IDLE and [m for m in self.d["marks"] if m["who"] != BIG]:                              # the fire keeps moving: one old mark must defend its place
             m = random.choice([m for m in self.d["marks"] if m["who"] != BIG]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)
-            if s and m["of"] == sha(s["text"]): self.contest(s, [x for x in self.marks(s) if x["id"] != m["id"] and x["who"] != BIG][:1] )
+            if s and not s.get("care") and m["of"] == sha(s["text"]): self.contest(s, [x for x in self.marks(s) if x["id"] != m["id"] and x["who"] != BIG][:1] )
         elif self.home and self.home.poll(self.ask): return False
         else: return False
         self.busy = ""; return True
@@ -198,6 +214,7 @@ def serve(wall, port=PORT):
         def mine(self, post=False):                                             # other web pages must not read or write the wall
             o = self.headers.get("Origin"); return self.headers.get("Host") in ok and (o is None and not post or o in {"http://" + h for h in ok})
         def do_GET(self):
+            self.path = self.path.split("?")[0]
             if not self.mine(): return self.out(403)
             if self.path in ("/", "/wall"): return self.out(200, (here / ("home.html" if self.path == "/" else "wall.html")).read_bytes(), "text/html")
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")

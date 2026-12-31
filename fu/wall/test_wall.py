@@ -62,7 +62,7 @@ def test_the_first_answer_comes_at_once_and_the_others_wait(tmp_path):
     asked = []
     def ask(m, system, user, schema): asked.append(m); return {"answer": "A quick warm reply to you."} if system == w.SAY else {"number": 1} if system == w.VOTE else {"kind": "back", "note": f"A slower second thought from {m} about the words you wrote."}
     W = w.Wall(tmp_path / "wall", ask=ask); W.here(); W.write("a", "one two three four five six seven"); now = time.time()
-    assert not W.turn(now, now) and W.turn(now + 2, now) and asked == [w.FIRST] and (tmp_path / "wall/HERE").exists()          # one AI only, two seconds after the pause
+    assert not W.turn(now, now) and W.turn(now + 2, now) and set(asked) == {w.FIRST} and (tmp_path / "wall/HERE").exists()          # one AI only, two seconds after the pause
     assert not W.turn(now + 5, now) and len(W.d["marks"]) == 1
     assert W.turn(now + 200, now + 200); who = [m["who"] for m in W.d["marks"]]; assert who[0] == w.FIRST and W.d["marks"][0].get("first") and len(who) == 2 and who[1] != w.FIRST          # the person has gone: one more thought, and the first one stays
     n = len(asked); assert not W.turn(now + 210, now + 200) and len(asked) == n
