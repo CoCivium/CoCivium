@@ -143,7 +143,19 @@ A design for review; nothing has been run.
 
 **Surveillance capitalism, and its critics.** Zuboff (2019) argues that platforms claim human experience as raw material for behavioural data and prediction products [INT, her thesis]. Morozov (2019) argues that she stresses surveillance at the expense of capitalism; Doctorow (2020), that the core problem is monopoly, not surveillance's power to persuade. One reviewer called the book "a decent history, but a bad call to arms" (DiBella, 2019). [INT] Person-owned context answers part of each reading, since vendors hold less and switching costs fall, but none fully: every prompt to a rented model still leaves the person's hands. Concern about lock-in crosses political lines: privacy advocates, competition economists and market-minded critics of incumbency all have reason to want exit to be cheap.
 
-**What this paper adds.** The parts exist. The contribution is the *session*, not only the data, as the unit of portability; the separation of context from capability; named inversions; and a blind continuity test that any vendor or project could run.
+**Portable agent memory: the closest work, found late.** An earlier draft of this paper missed it. Several groups proposed portable AI memory in 2026, before this draft was written [EST].
+
+| Who and when | What it does | What it covers that we thought was ours |
+|---|---|---|
+| Ravindran, May 2026 (arXiv 2605.11032) | An open protocol for moving an agent's memory between different models, with cryptographic checks. Shown between GPT-4, Claude, Gemini and Llama | Moving *working state*, not only facts, between vendors |
+| Verma, 2026 (*Engram*, SSRN 6878038) | An open protocol for signed context, governed by the user, that any AI can fetch | Context owned by the person, apart from the model |
+| W3C community group on AI agent memory interoperability, charter adopted 19 June 2026 | Working toward a shared specification across vendors | The call for a common standard |
+| MacPaw Research, July 2026 (*Portable Memory*) | An open file format, two working implementations, import from ChatGPT and Claude, and deletion that can be verified | Plain, local, vendor-neutral memory |
+
+*Search note: one general web search and the abstract or project page of each item below, 30 December 2026. The full papers have not been read. Some terms and numbers may need correcting once they are.*
+
+**What this paper adds, after that search [INT].** Less than an earlier draft claimed. Person-owned, portable context separated from the model is **not** new here. What we did not find in those pages is a *behavioural* test of continuity: whether a person, judging blind, can tell that the work was interrupted and moved. The protocols above report tests of the software and the format. If a full reading finds such a test, this paper's remaining contribution is its list of inversions and its plain framing for non-specialists. **The sensible next step is to run the blind test on one of those existing formats, and not to invent another.**
+
 
 ## 8. Limitations
 
@@ -174,6 +186,10 @@ A design for review; nothing has been run.
 - Morozov, E. (2019). Capitalism's new clothes. *The Baffler*, February 2019.
 - OpenAI (2026). Exporting your ChatGPT history and data. help.openai.com/en/articles/7260999 (accessed 26 December 2026).
 - Packer, C., Wooders, S., Lin, K., Fang, V., Patil, S. G., Stoica, I., and Gonzalez, J. E. (2023). MemGPT: towards LLMs as operating systems. arXiv:2310.08560.
+- MacPaw Research: Kryvoblotskyi, S., Stulova, N., and Hamolia, V. (2026). Memory belongs to the user: Portable Memory, an open standard proposal for cross-vendor AI memory. 6 July 2026. research.macpaw.com/publications/portable-memory
+- Ravindran, S. K. (2026). Portable Agent Memory: a protocol for cryptographically-verified memory transfer across heterogeneous AI agents. arXiv:2605.11032.
+- Verma, A. (2026). Engram: an open protocol for portable, governed AI memory. SSRN 6878038.
+- W3C (2026). AI Agent Memory Interoperability Community Group, charter v1.0, adopted 19 June 2026. w3.org/community/ai-agent-memory-interop
 - rick Ballard, RickPublic, 2026-10-06. I fired my AI providers tonight. Here is the receipt. https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here
 - rick Ballard (2026a). Rendered mathematics. CoCivium white paper WP02, draft 0.1.
 - rick Ballard (2026b). Correctable memory and receipts. CoCivium white paper WP06, draft 0.1.

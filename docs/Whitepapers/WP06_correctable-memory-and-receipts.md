@@ -129,7 +129,13 @@ The tests also found a fault: two threads writing at once could break an honest 
 
 **Assumption registers.** [EST] RAND's assumption-based planning asks planners to list load-bearing assumptions and the signposts that would show them failing (Dewar, 2002). Pre-registration does similar work for scientific hypotheses (Nosek et al., 2018). Model cards document a model's intended use and limits (Mitchell et al., 2019). [INT] The forkable ledger combines these. Its specific addition is the right of anyone to fork the premises and run a rival version.
 
-**Originality claim [INT].** As FU's own map says, every ingredient exists in open source (CoCivium, 2026c). The contribution, if any, is the combination under one rule set, with the affected person as the first reader of every record.
+**Forgetting in AI memory: the closest work, found late.** An earlier draft missed it [EST]. Xie and colleagues (2026) built a benchmark for whether AI memory systems forget when asked. They tested six systems, and report that almost no request passed from end to end. *MemCut* (2026) reports that much of a "deleted" secret can still be recovered. A survey of agent memory security (2026) asks for deletion that is verifiable across raw logs, summaries and indexes. A second survey (2026) names the very conflict this paper runs into: a log that cannot be altered makes a true forget request hard to honour. MacPaw's *Portable Memory* (July 2026) proposes a file format in which deletion can be verified.
+
+*Search note: one general web search and the abstract or project page of each item below, 30 December 2026. The full papers have not been read. Some terms and numbers may need correcting once they are.*
+
+So our finding that FU kept 20 of 20 "forgotten" facts in its logs and history is **not a discovery**. It is one more small example of a problem others have measured properly, on a home-made system, published by the people who built it.
+
+**Originality claim [INT].** Smaller than before. As FU's own map says, every ingredient exists in open source (CoCivium, 2026c). What may be left is the combination under one rule set, with the affected person as the first reader of every record, and the assumptions ledger that anyone can fork. **The sensible next step is to test FU on the published benchmark, and not on questions we wrote ourselves.**
 
 ## 7. Limitations
 
@@ -163,6 +169,11 @@ The tests also found a fault: two threads writing at once could break an honest 
 - Kleppmann, M., Wiggins, A., van Hardenberg, P. and McGranaghan, M. (2019). Local-first software: you own your data, in spite of the cloud. *Proceedings of Onward! 2019*, ACM, 154–178.
 - Laurie, B., Langley, A. and Kasper, E. (2013). Certificate Transparency. RFC 6962, IETF.
 - Mitchell, M. et al. (2019). Model cards for model reporting. *Proceedings of FAT\* 2019*, ACM, 220–229.
+- MacPaw Research: Kryvoblotskyi, S., Stulova, N. and Hamolia, V. (2026). Memory belongs to the user: Portable Memory. 6 July 2026. research.macpaw.com/publications/portable-memory
+- *MemCut: every secret leaves a trail in the long-term memory of LLM agents* (2026). arXiv:2610.21405.
+- *A survey on the security of long-term memory in LLM agents: toward mnemonic sovereignty* (2026). arXiv:2604.16548.
+- *Always-on agents: a survey of persistent memory, state, and governance in LLM agents* (2026). arXiv:2606.30306.
+- Xie, B. and others (2026). Can agents forget when asked? A benchmark for memory unlearning in LLM agents. arXiv:2610.18052.
 - Moreau, L. and Missier, P. (eds) (2013). PROV-DM: The PROV Data Model. W3C Recommendation, 30 April 2013.
 - noyb (2024). ChatGPT provides false information about people, and OpenAI can't correct it. Press release and complaint, April 2024.
 - Nosek, B. A., Ebersole, C. R., DeHaven, A. C. and Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences*, 115(11), 2600–2606.

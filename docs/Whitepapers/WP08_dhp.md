@@ -172,6 +172,10 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 **Competency-based education** awards credit for demonstrated competencies rather than time spent (Klein-Collins, 2012) [EST]. The DhP shares the principle but assesses integration across a whole corpus rather than discrete competencies.
 
+**The oral defence and AI, in 2026.** Others are asking the same question [EST]. A March 2026 paper argues for bringing the oral defence back as a real checkpoint now that AI can write a thesis. A review of 55 institutional policies on generative AI found that 21 mention oral or process verification (arXiv 2611.01330). An Australian graduate research council session in April 2026 covered a "PhD by Portfolio" model and asked whether a viva is needed to verify authorship. The DhP belongs in that conversation, and is not ahead of it.
+
+*Search note: one general web search and the abstract or project page of each item below, 30 December 2026. The full papers have not been read. Some terms and numbers may need correcting once they are.*
+
 **What this paper adds.** Every component has a precedent. The contribution is the combination: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
 
 ## 7. Limitations
@@ -187,6 +191,9 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 ## References
 
+- *When AI writes the doctoral thesis: reclaiming the oral defence as a learning development intervention* (2026). Issue 39, March 2026.
+- *From policing provenance to designing for evidence: testing four propositions on generative AI against research and institutional policy* (2026). arXiv:2611.01330.
+- Stadler, J., Kinnear, S. and Mitchell, P. (2026). PhDs including prior publications: quality assurance and risks. Session slides, ACGR, April 2026.
 - Boyer, E. L. (1990). *Scholarship Reconsidered: Priorities of the Professoriate*. Carnegie Foundation for the Advancement of Teaching.
 - Campbell, D. T. (1979). Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90.
 - Chase, C. C., Chin, D. B., Oppezzo, M. A., and Schwartz, D. L. (2009). Teachable agents and the protégé effect: increasing the effort towards learning. *Journal of Science Education and Technology*, 18(4), 334–352.
