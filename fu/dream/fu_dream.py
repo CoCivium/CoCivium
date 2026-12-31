@@ -14,7 +14,7 @@ That share is written down every time. "Sanity is knowing which part was the dre
 
 The sandbox. FU is told, before every dream, that it is in one, and it really is:
   1. The dream is written in the folder dream/ and nowhere else. It is never put in the ledger, the books, the wall's reading, or anything FU learns from.
-  2. Only the waking question may leave the room, and only if it is one plain question of ordinary length. It goes to the ordinary work queue, where answers come from the books.
+  2. Only the waking question (and its twin, which never saw the dream) may leave the room, and only if it is one plain question of ordinary length. It goes to the ordinary work queue, where answers come from the books.
   3. A dream has no hands. This program cannot run, send, open or change anything because of what a dream says.
   4. It never dreams of private things: only the public books are in the room. Not the wall, the lists, mail, or people's names from this house.
   5. If FU mixes up more than half, three nights running, it stops dreaming until a person says otherwise (delete dream/REST)."""
@@ -28,8 +28,10 @@ DREAM = ("Here are three things you read, and perhaps a question you went to sle
          "one thing turning into another. Plain words, present tense, 90 to 140 words. Nothing cruel. No real living people. Write only the dream.")
 WAKE = ("You are FU, awake again. The sandbox is behind you. Below are the PAGES you had read and the DREAM you had. Give three short statements of things that are really in the pages, in your own words, and three short statements of things that happened only in the dream. "
         "Each must make sense alone, and must not mention pages or dreaming. Then give the one QUESTION that the dream left you with: a real question about the world or the books, that somebody awake could look into, in under 30 words.")
+AWAKE = ("You are FU, awake. Below are PAGES that you have read. Give the one QUESTION that they leave you with: a real question about the world or the books, that somebody awake could look into, in under 30 words.")          # the twin: same pages, same words, no dream
 CHECK = "Below are PAGES and six STATEMENTS. For each statement, in order, answer 'pages' if the pages say it, and 'dream' if they do not. Judge only by the pages."
 S = {"type": "string"}; W = {"type": "object", "required": ["in_the_pages", "only_the_dream", "question"], "properties": {"in_the_pages": {"type": "array", "items": S, "minItems": 3, "maxItems": 3}, "only_the_dream": {"type": "array", "items": S, "minItems": 3, "maxItems": 3}, "question": S}}
+O = {"type": "object", "required": ["question"], "properties": {"question": S}}
 C = {"type": "object", "required": ["answers"], "properties": {"answers": {"type": "array", "items": {"type": "string", "enum": ["pages", "dream"]}, "minItems": 6, "maxItems": 6}}}
 
 
@@ -68,19 +70,21 @@ def dream(P, ask=ask, rng=None, now=None, nap=False):
     text = ask(DREAMER, ROOM, DREAM + "\n\n" + pages + (f"\n\nTHE QUESTION YOU WENT TO SLEEP WITH: {before}" if before else ""), None, 1.0)
     w = json.loads(ask(DREAMER, WAKE, f"PAGES:\n{pages}\n\nDREAM:\n{text}", W)); said = [(s, "pages") for s in w["in_the_pages"][:3]] + [(s, "dream") for s in w["only_the_dream"][:3]]; rng.shuffle(said)
     got = json.loads(ask(CHECKER, CHECK, f"PAGES:\n{pages}\n\nSTATEMENTS:\n" + "\n".join(f"{i}. {s}" for i, (s, _) in enumerate(said, 1)), C))["answers"]
-    q = plain_question(w["question"]); d = {"t": time.strftime("%Y-%m-%dT%H:%M", time.localtime(now)), "night": night(now), "nap": nap, "label": "A DREAM. Nothing in it is a fact.", "books": [p["book"] for p in pick], "dream": text, "carried_in": before,
-         "sorted": [{"say": s, "fu": a, "check": g, "same": a == g} for (s, a), g in zip(said, got)], "right": sum(a == g for (_, a), g in zip(said, got)), "question": q}
+    q = plain_question(w["question"]); twin = plain_question(json.loads(ask(DREAMER, AWAKE, f"PAGES:\n{pages}", O))["question"]); d = {"t": time.strftime("%Y-%m-%dT%H:%M", time.localtime(now)), "night": night(now), "nap": nap, "label": "A DREAM. Nothing in it is a fact.", "books": [p["book"] for p in pick], "dream": text, "carried_in": before,
+         "sorted": [{"say": s, "fu": a, "check": g, "same": a == g} for (s, a), g in zip(said, got)], "right": sum(a == g for (_, a), g in zip(said, got)), "question": q, "twin": twin}
     with open(room / "dreams.jsonl", "a", encoding="utf-8") as f: f.write(json.dumps(d, ensure_ascii=False) + "\n")
-    if q: leave(P, q, plan, pick, now)
+    if q and twin: leave(P, twin, plan, now, "without-a-dream-")          # both or neither, so that the two piles stay fair
+    if q: leave(P, q, plan, now)
     last = past(room)[-3:]
     if len(last) == 3 and all(x["right"] < 3 for x in last): (room / "REST").write_text("Three times running, FU mixed up more than half. It has stopped dreaming until a person deletes this file.", encoding="utf-8")
     return d
 
 
-def leave(P, q, plan, pick, now):
-    """The trace. By day the ordinary lane tries to answer the question, from the books, under its ordinary rules. The dream itself is not in the job."""
+def leave(P, q, plan, now, name="after-a-dream-"):
+    """The trace. By day the ordinary lane tries to answer the question, from the books, under its ordinary rules. The dream itself is not in the job.
+    Its twin, asked of the same pages without a dream, is treated in exactly the same way. After thirty nights the two piles can be compared."""
     words = lambda s: set(re.findall(r"[a-z]{5,}", s.lower())); w = words(q); best = sorted(plan, key=lambda p: -len(words(p["text"]) & w))[:3]
-    job = {"id": "after-a-dream-" + time.strftime("%Y%m%d-%H%M", time.localtime(now)), "group": "after_dream", "kind": "draft", "priority": 2, "workers": ["qwen3:14b", "gemma3:12b"], "judges": ["phi4:14b"], "max_words": 130,
+    job = {"id": name + time.strftime("%Y%m%d-%H%M", time.localtime(now)), "group": name.strip("-").replace("-", "_"), "kind": "draft", "priority": 2, "workers": ["qwen3:14b", "gemma3:12b"], "judges": ["phi4:14b"], "max_words": 130,
            "task": "Answer the QUESTION in 50 to 110 plain words, using only the PASSAGES. If they do not settle it, say so in the first sentence, and say what somebody could do to find out.", "source": "PASSAGES:\n\n" + "\n\n---\n\n".join(p["text"][:2600] for p in best) + "\n\n[END OF PASSAGES]\n\nQUESTION: " + q,
            "rubric": "50 to 110 plain words. Every fact is in the passages. If the passages do not settle the question, the first sentence says so."}
     f = P / "lane" / "queue" / (job["id"] + ".json"); t = f.with_suffix(".tmp"); t.write_text(json.dumps(job, ensure_ascii=False), encoding="utf-8"); os.replace(t, f)
