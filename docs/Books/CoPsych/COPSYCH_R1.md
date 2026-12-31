@@ -22,6 +22,8 @@ That is the whole course. The rest is field notes.
 
 *Synth* here means a computer system like today's AIs, or something that may follow them. We make no claim, either way, that synths feel anything. When we picture many synths working together, with separate histories and rules about what they share, that is a design, not a discovery.
 
+Each note rests on something, and some of it is thin. *How sure are we?*, near the end, says which.
+
 Neither student is a broken version of the other. If a lecture on two ways of knowing ends with only one way of being, the lecture has failed.
 
 And the easy story is too easy. "Humans do one thing at a time, machines do everything at once" makes a good poster. Then somebody asks a synth to count the objects in a crowded picture. AI systems that read pictures often get it wrong, in much the way a person does who only glances. The researchers think the cause may be shared: when one mind holds several things at once, they blur (Campbell and others, 2024). The human takes another look. The machine, often, does not. **The synth examiner failed its own counting question.** It has asked for the marks to be reviewed.
@@ -173,6 +175,18 @@ CoPsych does not mend humans into synths, or synths into humans. It teaches each
 **Invented:** the university, the exam, the students, the network, the uncle.
 
 **Ours, small, and not independently checked:** the 56 claims, the twenty facts, and the time guesses. Each was one test, on one home computer, in December 2026.
+
+**How sure are we?**
+
+| Note | Rests on | Sure? |
+|---|---|---|
+| 1. Refrigerator | Old, much-repeated findings, plus one new theory | The limit: fairly. The *reason* for it: still argued |
+| 2. Bus | A respected way of looking at thinking, plus our own small check | Useful, not settled |
+| 3. Librarian | A classic review of memory, plus our own failed test | The human half: fairly. FU's half: one program, one day |
+| 4. Spreadsheet | One small experiment for talking, one against, one study of machines | That order matters is our reading, and needs the laboratory |
+| 5. Rain | Three models, one question | Barely. It is mostly a thought |
+| 6. Checklist | Tests of particular language models | That explanations *can* mislead: fairly. How often: unknown |
+| 7. Lunch network | One brain-scanning study, and common sense | That privacy has limits: fairly |
 
 **Real research:**
 

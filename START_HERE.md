@@ -14,7 +14,8 @@
 
 - **Real:** the books, the browser experiments, the research notes, and the tests we publish, including the ones we fail.
 - **Being built:** FU, a free AI helper that runs on your own computer. It works on ours. It is not ready for yours.
-- **Not proven:** that our bigger ideas are right. So far, many AIs have read this work and very few people have. **You may be one of the first.**
+- **Tested, and failed:** we asked whether FU can truly forget something. [It could not, 20 times out of 20](docs/Whitepapers/evidence/wp06/RESULTS.md). We publish these.
+- **Not proven:** that our bigger ideas are right, that anyone will want them, or that publishing them has changed anything yet. So far, many AIs have read this work and very few people have. **You may be one of the first.**
 
 ## If you want more
 
