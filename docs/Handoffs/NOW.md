@@ -14,7 +14,7 @@
 ## Next, in order
 
 1. Read FU's new `REPORT.md`. The questions marked NOT ANSWERED are the best list we have for the next editions. Check every mend against the book by eye.
-2. WP08: apply the rest of the 31 December review (CoInbox, `chatgpt/2026-12-31/WP08_FRESH_REVIEW.md`): the candidate chooses what is in scope, no judging of a whole person, the same protocol for everyone. Then read the 2026 papers behind WP06 and WP11 in full.
+2. WP08 is revised (R3). Read the 2026 papers behind WP06 and WP11 in full.
 3. *The Sunday calls* (private, draft 6): missing sources, cold readers, then the next edition of The Order of Collapsing Norms.
 4. *Wake Tom first*: repeat the test with twenty messages written by people. Then a Blabex prototype.
 5. Intelligent Aliens: compare the two private builds (master list 201), then the next edition.
