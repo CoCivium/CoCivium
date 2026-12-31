@@ -88,6 +88,13 @@ class T(unittest.TestCase):
         (self.d / "events.jsonl").write_text(json.dumps({"t": self.stamp(61), "who": "FU-scheduler@X2"}) + "\n" + json.dumps({"t": self.stamp(0), "who": "rick@X2"})); self.run_("AMBER", "Scheduler")
     def test_autoevo_stale(self):
         t = self.now - 49 * 3600; os.utime(self.d / "log.csv", (t, t)); self.run_("AMBER", "AutoEvo")
+    def test_queue_going_round_in_circles(self):
+        """31 Dec 2026: one question failed for ever, the queue file kept being touched, and everything looked green."""
+        ev = lambda d: json.dumps({"t": self.stamp(1), "who": "FU-scheduler@X2", "detail": d})
+        bad = ev("lane: 0 checks finished, 2 waiting, 3 errors phi4:14b: HTTP Error 500"); away = ev("lane: 0 checks finished, 2 waiting, 0 errors the person is using qwen3:4b"); good = ev("lane: 5 checks finished, 2 waiting, 0 errors time is up")
+        f = self.d / "events.jsonl"
+        f.write_text("\n".join([bad, bad])); self.run_("GREEN"); f.write_text("\n".join([good, away, away, away])); self.run_("GREEN")
+        f.write_text("\n".join([good, bad, away, bad, bad])); self.assertIn("nothing finished", self.run_("AMBER", "Queue")["summary"]); f.write_text("\n".join([bad, bad, bad, good])); self.run_("GREEN")
     def test_low_disk(self): h.check_disk.__defaults__ = (10**9,); self.run_("AMBER", "Disk")
     def test_write_is_whole(self):
         p = self.d / "o.json"; h.write(p, "one"); h.write(p, "two"); self.assertEqual(p.read_text(), "two")

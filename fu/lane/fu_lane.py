@@ -11,7 +11,7 @@ Job kinds
          every voter answers alone; the result records agreement. "expect" marks a planted test item.
 Only the standard library is used.
 """
-import argparse, concurrent.futures, hashlib, json, os, re, sys, time, urllib.request
+import argparse, concurrent.futures, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 OLLAMA = os.environ.get("FU_OLLAMA", "http://127.0.0.1:11434")
@@ -49,7 +49,13 @@ class Models:
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         if schema: body["format"] = schema
         if self.family(model) == "qwen": body["think"] = False
-        return post("/api/chat", body, 600)["message"]["content"]
+        for turn in (0, 1):
+            try: return post("/api/chat", body, 600)["message"]["content"]
+            except urllib.error.HTTPError as e:
+                if e.code != 500: raise
+                body["options"].update(seed=1007, temperature=0.7)      # the same question and seed would fail the same way for ever, so ask once more differently
+        post("/api/generate", {"model": model, "prompt": "Say hi", "stream": False, "options": {"num_ctx": ctx, "num_predict": 3}}, 120)       # raises if the model itself is broken
+        return ""       # the model is well and this one question defeats it: the lane records "(no answer)" and moves on
 
 
 def draft(job, models):

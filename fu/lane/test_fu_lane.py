@@ -93,5 +93,22 @@ def test_share_steps_aside_only_when_the_person_needs_the_machine():
     for n in (2, 5): scr[0] = n; assert s() == "" # a full-screen film or an ordinary desktop: carry on
     for n in (3, 4): scr[0] = n; assert "full-screen" in s()
 
+
+def test_one_question_the_model_cannot_answer_does_not_block_the_queue():
+    import urllib.error, fu_lane; old, asked = fu_lane.post, []
+    def post(well):
+        def f(path, body, t):
+            if path == "/api/show": return {"details": {"family": body["model"].split("-")[0]}}
+            if path == "/api/generate" and well: return {"response": "hi"}
+            if path == "/api/chat" and "easy" in body["messages"][1]["content"]: return {"message": {"content": A("yes")}}
+            asked.append(body["options"].get("seed")); raise urllib.error.HTTPError(path, 500, "no", {}, None)
+        return f
+    try:
+        fu_lane.post = post(True); r, m, l = lane([{**V, "source": "hard"}, {**V, "id": "e", "source": "easy"}], None); l.models = fu_lane.Models(); x = l.run()
+        assert x["finished"] == 2 and not x["stopped"] and asked[:2] == [7, 1007] and {e["id"]: e["answer"] for e in led(r)} == {"v": None, "e": "yes"}
+        fu_lane.post = post(False); r, m, l = lane([{**V, "id": str(i), "source": f"hard {i}"} for i in range(5)], None); l.models = fu_lane.Models(); x = l.run()
+        assert x["stopped"] and not (r / "cache.jsonl").exists()          # a broken model must never fill the record with "no answer"
+    finally: fu_lane.post = old
+
 if __name__ == "__main__":
     t = [v for k, v in list(globals().items()) if k.startswith("test_")]; [f() for f in t]; print(f"{len(t)} of {len(t)} passed")
