@@ -71,6 +71,8 @@ The middle column matters most. It says what a field knows that AI makes more va
 | Trades and technical colleges | Skill you can stand on | Stay; bring closer to the university, as equals |
 | Professional staff | How the place actually works | At the table from the first day, not told at the end |
 
+*Added 31 December:* another way in is to ask what each field was short of when it was founded, and whether it still is. See [CoEconomics, section 4](COECONOMICS_R0.md).
+
 ## The three rick asked about
 
 **CoPsych: link first, and do not swallow psychology.** Human psychology has its own evidence, ethics boards and patients. The study of synthetic minds has none of these yet. Put them in one shared laboratory with two sets of rules. Our own November note already says so: studying synths is not human psychology with extra steps. *Fork* it into a department only if the lab keeps asking questions that neither parent can answer. *Close it* if it does not.
