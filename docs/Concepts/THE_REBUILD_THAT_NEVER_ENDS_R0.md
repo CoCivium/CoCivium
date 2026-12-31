@@ -23,6 +23,33 @@ A body does this. Most of its parts are replaced, on very different clocks, whil
 
 **A tie goes to the old version.** Readers already know it, and links already point to it.
 
+## Cultural drag: why the order matters
+
+rick, 19:55: "as we go to public, cultural drag makes all this way harder". He is right, and it is the best argument for rebuilding *anything* before a launch.
+
+While nobody is watching, a change costs only the work. Once people know a thing, a change also costs their habits, their links, their quotes, and a little of their trust. That cost grows with every reader, and synths do not feel it. **[EST]** The wider idea is a century old: William Ogburn (1922) wrote of *cultural lag*, where tools change faster than the customs around them. **[INT]** Drag is not only a nuisance. It is also people showing that they have made something theirs.
+
+So sort by how hard a thing is to change *later*, not by how bad it looks today.
+
+| Sets hard, like concrete: settle it before many people arrive | Stays soft, like clay: let it out rough |
+|---|---|
+| Names of things, and the title on a book's cover | The words inside the book |
+| Web addresses | What is at the address |
+| Licences, and any promise about price | Features |
+| How a person says no, leaves, or gets forgotten | How the page looks |
+| Anything about a child or someone's health | Examples and jokes |
+| The first sentence people repeat about us | Everything after it |
+
+**Three habits that lower the drag:**
+
+1. **Let readers know from the first page that it will change.** "Living edition" does this already. People forgive a moving thing that said it moves.
+2. **Never move the door.** Rebuild the house behind it. Old links keep working.
+3. **Change one thing they can feel at a time,** and say what it was in one line.
+
+**[HYP]** Readers told on page one that a book will change complain less about a later change than readers who were not told. *It fails if* they complain as much.
+
+And a small, slow launch is a kindness to ourselves: ten readers make very little drag. Ten thousand make concrete.
+
 ## What gets rebuilt first
 
 Whichever part is **most read and least trusted.** Tonight that was the front page and the CoPsych chapter. Both were remade, and the earlier versions kept. The next candidates:
