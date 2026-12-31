@@ -1,0 +1,17 @@
+{"about": "The kinds of thing rick has asked frontier AIs to do, and whether FU can do each one at home. 'home' needs a test that was passed, not a feeling. Anybody may add a kind: the total is meant to move.",
+ "kinds": [
+ {"kind": "Say a thought, and get an answer in seconds", "where": "home", "test": "the wall answers in under 5 seconds", "seen": "1.6 to 2.4 seconds on 31 December"},
+ {"kind": "Keep every word I said, where I can find it", "where": "home", "test": "words survive a restart of the wall", "seen": "the wall and its history, 31 December"},
+ {"kind": "Work on while I am away", "where": "home", "test": "a day's work finished with nobody there", "seen": "over 10,000 small jobs on 31 December"},
+ {"kind": "Answer a question from our own books", "where": "partly", "test": "8 of 10 answers called true and useful by a person", "seen": "of 24 drafts, a larger AI called 1 useful, 21 'the book does not say' and 2 wrong"},
+ {"kind": "Remember what matters to me", "where": "partly", "test": "a fact told on the wall is used, rightly, a week later", "seen": "it reads the last few paragraphs only"},
+ {"kind": "Let me talk instead of type", "where": "partly", "test": "ten minutes of talk with no typing", "seen": "Windows key and H works on the wall"},
+ {"kind": "Tell me honestly whether a draft is good", "where": "away", "test": "agrees with a person on 8 of 10, planted bad ones included", "seen": "its judge passed all of the first 43 word tests, which is too kind"},
+ {"kind": "Look something up in the world, with sources", "where": "away", "test": "10 facts, each with a page that says so", "seen": "not tested"},
+ {"kind": "Write a page worth publishing", "where": "away", "test": "three readers cannot tell it from the usual, and one says it is better", "seen": "not tested"},
+ {"kind": "Write a program, and test it", "where": "away", "test": "a small tool that passes tests it did not write", "seen": "the code for this is not approved yet"},
+ {"kind": "Put work on GitHub", "where": "away", "test": "a branch and a proposal, with a person pressing merge", "seen": "not allowed yet, on purpose"},
+ {"kind": "Draft an email in my voice", "where": "away", "test": "sent with fewer than five words changed", "seen": "not tested"},
+ {"kind": "Look at a picture and say what is there", "where": "away", "test": "ten screenshots, nine right", "seen": "one of its models can see, but nobody has tested it"},
+ {"kind": "Make something to look at", "where": "away", "test": "a page that works on a phone at the first try", "seen": "not tested"}
+ ]}
