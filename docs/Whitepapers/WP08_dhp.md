@@ -43,7 +43,7 @@ First, thesis-like text is now cheap to produce. A long, fluent, well-referenced
 
 Second, many people now build large public bodies of work outside the academy: books, open-source code, essays, talks, datasets. Its volume defeats ordinary reading. AI tools can map such a corpus, trace its claims and check its citations at a scale no examiner could manage unaided [INT; the reliability of such tools for assessment is untested, see H1].
 
-Existing routes recognise published work, but narrowly. A PhD by published work usually requires a set of peer-reviewed outputs plus a critical commentary (Smith, 2015; Jackson, 2013). Higher doctorates assess a body of published work but are often limited to an institution's own graduates or staff; at the time of writing, Oxford's higher-doctorate page stated that applications were suspended for 2025–26 to 2027–28 (University of Oxford, 2026) [EST]. None of these routes was designed for a corpus that is mostly not peer reviewed, partly written with AIs and published in forms such as repositories.
+Existing routes recognise published work, and some of them more broadly than earlier drafts of this paper said (section 6: Middlesex and South Wales). Many are narrow. A PhD by published work usually requires a set of peer-reviewed outputs plus a critical commentary (Smith, 2015; Jackson, 2013). Higher doctorates assess a body of published work but are often limited to an institution's own graduates or staff; at the time of writing, Oxford's higher-doctorate page stated that applications were suspended for 2025–26 to 2027–28 (University of Oxford, 2026) [EST]. None of these routes was designed for a corpus that is mostly not peer reviewed, partly written with AIs and published in forms such as repositories.
 
 ## 2. The DhP, defined
 
@@ -158,9 +158,19 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 ## 6. Prior work
 
-**What this paper adds, in one sentence [INT].** Of the routes reviewed here, none examines a whole public body of mostly unrefereed work together with recorded conversations under challenge; the DhP combines the two, and offers a trial that could show it does not work. Every part is borrowed. In our own ledger (4.7) that makes it a **C**, a recombination, and not a new idea in itself.
+**What this paper adds, in one sentence [INT].** Broad routes for public work already exist, with a critical commentary and an oral examination. What the DhP would add is a *testable protocol* on top of them: declared AI help, checked trails from claim to source, and repeated conversations under challenge, compared against the existing way of judging. Whether that improves decisions, or only adds work, is untested. Every part is borrowed. In our own ledger (4.7) that makes it a **C**, a recombination, and not a new idea in itself.
 
 **PhD by published work.** Long established in the UK and Australia, usually requiring peer-reviewed outputs and an integrative commentary, examined by viva (Smith, 2015; Jackson, 2013) [EST]. Current rules can be strict. The University of Portsmouth, for example, bases its route on work already published, excluding self-publishing, describes it as being for people with a significant peer-reviewed record, and does not admit anyone who already holds a doctorate (University of Portsmouth, 2026a, 2026b) [EST]. A mostly self-published corpus, such as the first volunteer's, would not fit that route as it stands. That is the gap the trial is about, not a fault in the route. The DhP extends the idea to unrefereed and non-textual work, and adds structured conversations and AI analysis.
+
+**Degrees for work already in public: the closest existing routes, found late.** An independent review by a different developer's model (31 December 2026) pointed out that earlier drafts missed these. We then read the universities' own pages [EST, as described there on that date].
+
+| Route | What it takes | Format |
+|---|---|---|
+| Middlesex University, *PhD by Public Works* | Works already publicly accessible, "equivalent in originality, coherence and significance to a PhD". Examples include books, reports and artefacts. Normally a Master's degree, and an interview with an expert | A statement of up to 30,000 words, and a viva. Part-time, 12 to 24 months |
+| Middlesex University, *Doctor of Professional Studies by Portfolio* | A substantial public portfolio, judged influential by an independent reviewer. No earlier degree required | A critique of 25,000 to 45,000 words, and a viva. Online, two years |
+| University of South Wales, *PhD by Portfolio* | Up to three projects and their outputs | A critical overview of up to 15,000 words, and a defence |
+
+None of these pages says how it would treat work that is self-published, or made with AI. That is a question to ask, and not a gap to announce. **[INT]** The most useful trial may be to run the DhP's protocol *inside* one of these routes, and not to invent another title.
 
 **Higher doctorates** (DSc, DLitt and similar) assess a substantial body of published work, often by senior scholars, judged for significance (University of Oxford, 2026) [EST]. The DhP borrows their scope but opens eligibility and assesses mental approach directly.
 
@@ -176,7 +186,7 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 *Search note: one general web search and the abstract or project page of each item below, 30 December 2026. The full papers have not been read. Some terms and numbers may need correcting once they are.*
 
-**What this paper adds.** Every component has a precedent. The contribution is the combination: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
+**What this paper adds.** Every component has a precedent. The proposed contribution is a protocol, not a new kind of degree: whole-corpus assessment across media, provenance statements that include AI contribution, multi-model analysis with an echo safeguard and receipts, a conversation series with an unaided session, a short route that turns existing PhDs into a calibration group, and four falsifiable hypotheses that could end the idea.
 
 ## 7. Limitations
 
@@ -191,7 +201,9 @@ A university that declines the DhP route may still assess the corpus as a conven
 
 ## References
 
-- *When AI writes the doctoral thesis: reclaiming the oral defence as a learning development intervention* (2026). Issue 39, March 2026.
+- Storey, V. A. (2026). When AI writes the doctoral thesis: reclaiming the oral defence as a learning development intervention. *Journal of Learning Development in Higher Education*, 39, 1–8. doi:10.47408/jldhe.vi39.1809
+- Middlesex University (2026). PhD by Public Works; and Doctor of Professional Studies by Portfolio. Course pages, 2026/27, read 31 December 2026. mdx.ac.uk
+- University of South Wales (2026). PhD by Portfolio. Graduate School page, read in part 31 December 2026. southwales.ac.uk
 - *From policing provenance to designing for evidence: testing four propositions on generative AI against research and institutional policy* (2026). arXiv:2611.01330.
 - Stadler, J., Kinnear, S. and Mitchell, P. (2026). PhDs including prior publications: quality assurance and risks. Session slides, ACGR, April 2026.
 - Boyer, E. L. (1990). *Scholarship Reconsidered: Priorities of the Professoriate*. Carnegie Foundation for the Advancement of Teaching.

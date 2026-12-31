@@ -1,19 +1,20 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Wednesday 30 December 2026, about 21:15 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:10 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it and is resting this week. **Do not ask him anything this week, even when something is unclear.** Choose the option that can be undone, write down what you chose, and carry on.
 
 ## Running without anyone
 
-- **FU**, on rick's PC (X2), reads the ebooks and white papers. When its queue is empty it picks its own next stage: *mend, ask, pick, fix, report*. Then it rests. The report will be at `Documents/CoPIA/lane/REPORT.md` on X2. Code: `fu/lane/fu_refill.py`. To stop it: make a file called `PAUSE` in `fu_sched`.
+- **FU**, on rick's PC (X2), checks which reader questions each book already answers, then retries its suggested mends, writes `REPORT.md`, and goes on to an endless list. Its page is `WONDERS.md`: never more than ten lines. Both are in `Documents/CoPIA/lane/` on X2, with `TIMES.jsonl` (what it expected, and what happened). To stop it: a file called `PAUSE` in `fu_sched`.
 
 ## Next, in order
 
-1. When FU's report exists, read it. Check every suggested mend against the book by eye. Apply the few that are right, as one edition per book.
-2. White papers: WP06, WP08 and WP11 now credit the closest 2026 work. **Read those papers in full,** starting with arXiv 2605.11032 and 2610.18052, and correct what we say. Then "every norm dies" in WP04.
-3. *The Sunday calls* (a story for The Order of Collapsing Norms, draft 6, private): add the missing sources, test it on cold readers, then place it in the next edition.
-4. WP01 rebuilt as a blind twin, before 10 January. See [the rebuild that never ends](../Concepts/THE_REBUILD_THAT_NEVER_ENDS_R0.md).
+1. Read FU's new `REPORT.md`. The questions marked NOT ANSWERED are the best list we have for the next editions. Check every mend against the book by eye.
+2. WP08: apply the rest of the 31 December review (CoInbox, `chatgpt/2026-12-31/WP08_FRESH_REVIEW.md`): the candidate chooses what is in scope, no judging of a whole person, the same protocol for everyone. Then read the 2026 papers behind WP06 and WP11 in full.
+3. *The Sunday calls* (private, draft 6): missing sources, cold readers, then the next edition of The Order of Collapsing Norms.
+4. *Wake Tom first*: repeat the test with twenty messages written by people. Then a Blabex prototype.
+5. WP01 rebuilt as a blind twin, before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 
