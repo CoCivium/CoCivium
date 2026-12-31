@@ -7,7 +7,20 @@ rick asked for this: that FU, in no hurry, should go through all his old session
 
 **Built today, tested, waiting for its first real export.** [`fu/home/fu_drain.py`](../../fu/home/fu_drain.py)
 
-## How it goes
+## The way without the platform (31 December 2026, evening)
+
+rick has stopped asking for exports: *his came late, cut short, or unreadable.* So the export is now the second way. The first way needs nothing from the service except that you can still see your own chat.
+
+1. **Ask the chat for its own handoff first.** One message: *what we decided, what is still open, what I should not lose, in my words where you can.* 69 such pages are already at home. For most chats this is enough.
+2. **For the few that matter word for word, copy them by hand.** Click in the chat, Ctrl+A, Ctrl+C. A small program that rick has had since the autumn ("CoCarry Catcher") sees any copy longer than 500 letters, saves it as a file, writes down its fingerprint, and skips anything it has already.
+3. **Look at the first line and the last line of what was saved.** A long chat may show only part of itself until you scroll. *Not tested yet on a very long one.* If the beginning is missing, scroll to the top and copy again: overlaps do no harm.
+4. **FU reads the files,** as below, from step 4.
+
+**What we won't do:** let a program walk through the website and take everything. A person looking at their own chat and copying it is one thing. A robot doing it can cost them the account, and we'd be teaching everybody a trick that breaks when the page changes.
+
+**Better still: stop filling the drawer.** What is said to FU at home never needs bringing home.
+
+## How it goes, with an export
 
 1. **You ask the service for your data.** In ChatGPT: *Settings, Data controls, Export data*. **On a Business, Enterprise or health plan that button isn't offered.** The owner may be able to do it from the *Members* page: see [Leaving a paid AI](LEAVING_A_PAID_AI_R0.md). *(Corrected 31 December. We had missed it.)* OpenAI says that it may take up to seven days. rick's own note from May says that his often never came. If that happens, ask again through their Privacy Portal. *Newer requests cancel older ones, so ask once and wait.*
 2. **The file lands in Downloads.** FU sees it. Nothing to press.

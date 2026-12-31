@@ -22,5 +22,5 @@ def test_an_answer_never_brings_the_next_one(tmp_path):
 def test_an_answer_is_waiting_only_if_it_is_on_the_wall(tmp_path):
     n = new(tmp_path, sent=3); (tmp_path / "wall/history.jsonl").write_text(json.dumps({"t": T, "came_home": ["a.md"]})); assert not n.now(t=T)
     w = json.loads((tmp_path / "wall/wall.json").read_text()); w["marks"] = [{"who": "bigger", "t": T}]; (tmp_path / "wall/wall.json").write_text(json.dumps(w)); assert n.now(t=T)["kind"] == "back"
-def test_old_chats_are_asked_for_once_and_released_when_read(tmp_path):
-    n = new(tmp_path, sent=3); assert not n.now(t=T); h = tmp_path / "home/home.json"; h.write_text('{"chats": 2, "read": 2}'); assert "archive" in n.now(t=T)["say"]; h.unlink(); assert "Export" in n.now(t=T)["say"]
+def test_old_chats_are_never_asked_for_and_released_when_read(tmp_path):
+    n = new(tmp_path, sent=3); assert not n.now(t=T); h = tmp_path / "home/home.json"; h.write_text('{"chats": 2, "read": 2}'); assert "archive" in n.now(t=T)["say"]; h.unlink(); assert not n.now(t=T)
