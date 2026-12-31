@@ -1,6 +1,6 @@
 """FU's home page: what FU is doing, the lists people and FU share, what it found, and the details for anyone who wants them.
 Reads FU's own files and changes nothing in them, except: the lists, the pause file, and permission for ten more waves. All three need a person's click."""
-import cards, care, nag, tide
+import cards, care, meaning, nag, tide
 import hashlib, json, os, re, threading, time, uuid
 from collections import OrderedDict
 from pathlib import Path
@@ -27,7 +27,7 @@ def load(p, d):
 
 class Home:
     def __init__(self, root):
-        self.root = Path(root); (self.root / "wall").mkdir(parents=True, exist_ok=True); self.tide = tide.Tide(self.root); self.nag = nag.Nag(self.root); self.f = self.root / "wall" / "lists.json"; self.lock = threading.RLock(); self.lists = load(self.f, None) or [{"id": i, "name": n, "items": [{"id": uuid.uuid4().hex[:10], "text": t, "done": bool(d)} for t, d in x]} for i, n, x in START]
+        self.root = Path(root); (self.root / "wall").mkdir(parents=True, exist_ok=True); self.tide = tide.Tide(self.root); self.nag = nag.Nag(self.root); self.mean = meaning.Meaning(self.root); self.f = self.root / "wall" / "lists.json"; self.lock = threading.RLock(); self.lists = load(self.f, None) or [{"id": i, "name": n, "items": [{"id": uuid.uuid4().hex[:10], "text": t, "done": bool(d)} for t, d in x]} for i, n, x in START]
         if not self.f.exists(): self.save()
         self.vf = self.root / "wall" / "votes.json"; self.votes = load(self.vf, {})
 
@@ -50,19 +50,20 @@ class Home:
         with self.lock:
             s = self.seeds(); live = {i["id"] for i in s}; mine = {k: n for k, n in self.votes.get("you", {"give": {}})["give"].items() if k in live and n}; left = PETALS - sum(mine.values()); others = {v: self.votes[v] for v in VOTERS if v in self.votes} if left == 0 else {}
             return {"left": left, "waiting": sum(v in self.votes and self.votes[v]["of"] == self.sign() for v in VOTERS), "reasons": [{"who": v, "for": next((i["text"] for i in s if i["id"] == o["first"]), ""), "why": o["why"]} for v, o in others.items() if o["first"] in live],
-                    "blooms": [{"id": i["id"], "text": i["text"], "by": {**({"you": mine[i["id"]]} if i["id"] in mine else {}), **{v: o["give"][i["id"]] for v, o in others.items() if o["give"].get(i["id"])}}} for i in s]}
+                    "blooms": [{"id": i["id"], "text": i["text"], **self.mean.of(i["text"]), "by": {**({"you": mine[i["id"]]} if i["id"] in mine else {}), **{v: o["give"][i["id"]] for v, o in others.items() if o["give"].get(i["id"])}}} for i in s]}
 
-    def sign(self): return hashlib.sha256("|".join(i["id"] for i in self.seeds()).encode()).hexdigest()[:12]
+    def sign(self): s = self.seeds(); return hashlib.sha256(("|".join(i["id"] for i in s) + self.mean.sign([i["text"] for i in s])).encode()).hexdigest()[:12]          # when a meaning changes, the AIs vote again
 
     def poll(self, ask):
         """Ask one AI that has not voted on the present choices. They never see the person's petals, or each other's."""
+        if self.mean.guess([i["text"] for i in self.seeds()], ask, VOTERS[0]): return True
         with self.lock: s = self.seeds(); of = self.sign()
         if len(s) < 3: return False
         for v in VOTERS:
             if self.votes.get(v, {}).get("of") == of or time.time() < self.votes.get(v, {}).get("again", 0): continue
             r = VOTERS.index(v) * 2; o = s[r % len(s):] + s[:r % len(s)]                       # each reads the list from a different place, so that being first is no advantage
             try:
-                a = ask(v, WHICH, "\n".join(f"{n}. {i['text']}" for n, i in enumerate(o, 1)), {"type": "object", "properties": {"first": {"type": "integer"}, "second": {"type": "integer"}, "why": {"type": "string"}}, "required": ["first", "second", "why"]})
+                a = ask(v, WHICH, "\n".join(f"{n}. {i['text'][:120]}" + (f" (It means: {m['means']} {meaning.STATE.get(m['state'], '')})" if (m := self.mean.of(i["text"]))["means"] else "") for n, i in enumerate(o, 1)), {"type": "object", "properties": {"first": {"type": "integer"}, "second": {"type": "integer"}, "why": {"type": "string"}}, "required": ["first", "second", "why"]})
                 x, y = o[int(a["first"]) - 1], o[int(a["second"]) - 1]; assert x is not y and int(a["first"]) > 0 and int(a["second"]) > 0; new = {"of": of, "first": x["id"], "give": {x["id"]: 3, y["id"]: 2}, "why": " ".join(str(a["why"]).split())[:240]}
             except Exception: new = {**self.votes.get(v, {"give": {}, "first": "", "why": ""}), "of": self.votes.get(v, {}).get("of", ""), "again": time.time() + 900}
             with self.lock: self.votes[v] = new; self.keep({"voter": v, **new})

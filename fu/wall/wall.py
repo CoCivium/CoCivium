@@ -237,6 +237,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/carry": wall.carry(b["id"], b["go"])
                 elif self.path == "/more": home.more()
                 elif self.path == "/tide": home.tide.say(b)
+                elif self.path == "/means": home.mean.say(str(b["text"]), b.get("means"))
                 elif self.path == "/nag": home.nag.answer(str(b["kind"]), str(b["word"]))
                 else: return self.out(404)
             except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)
