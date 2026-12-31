@@ -1,6 +1,7 @@
 import json, subprocess, sys, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import fu_stim as s
+s.FROM = 0
 
 def world(t, asks=(), good=0, ok=True):
     P = t / "P"; [(P / d).mkdir(parents=True, exist_ok=True) for d in ("lane/plan", "wall", "fu_sched")]
@@ -32,3 +33,7 @@ def test_whole_circle_and_privacy(tmp_path):
 
 def test_shared_folder_gone(tmp_path):
     assert "could not reach" in s.main(world(tmp_path, ["x"]), tmp_path)
+
+def test_waits_for_the_whole_morning(tmp_path, monkeypatch):
+    monkeypatch.setattr(s, "FROM", 13 * 60 + 15); P, C = world(tmp_path, ["x"]), shared(tmp_path); at = lambda h, m: time.mktime((2027, 1, 5, h, m, 0, 0, 0, -1))
+    assert "after 13:15" in s.main(P, C, now=at(0, 10)) and "left note" in s.main(P, C, now=at(13, 25))

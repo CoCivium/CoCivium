@@ -8,7 +8,7 @@ lines in the list a person made for this (its name starts with ASK), and from th
 import hashlib, json, subprocess, sys, time
 from pathlib import Path
 
-ASK, MANY = "Ask a bigger AI", 12
+ASK, MANY, FROM = "Ask a bigger AI", 12, 13 * 60 + 15          # the note goes after 13:15, so that it holds the whole morning, and the sleeper wakes at 13:43
 
 
 def load(p, d):
@@ -60,6 +60,8 @@ def main(P, C, look=False, now=None):
         (S / "answers").mkdir(exist_ok=True); (S / "answers" / a.name).write_bytes(a.read_bytes()); said.append(f"an answer came back to note {s['open']}"); s["open"] = ""; save()
     day = time.strftime("%Y-%m-%d", time.localtime(now)); R, asks, bad, new, ill = reasons(P, set(s["seen"]), now)
     if not R or s["last"] == day: return "stim: " + ("; ".join(said) or ("nothing worth waking anybody for" if not R else "one note a day is enough"))
+    at = time.localtime(now)
+    if at.tm_hour * 60 + at.tm_min < FROM: return "stim: " + "; ".join(said + ["the note goes after 13:15"])
     n = f"{day}-{s['n'] + 1}"; t = note(n, R, asks, bad, new, time.strftime("%d %B %Y, %H:%M", time.localtime(now)))
     if look: return f"stim: would write note {n}: " + "; ".join(R)
     (C / "stim" / "notes").mkdir(parents=True, exist_ok=True); (C / "stim" / "answers").mkdir(exist_ok=True); p = C / "stim" / "notes" / f"{n}.md"; p.write_text(t, encoding="utf-8")
