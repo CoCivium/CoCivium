@@ -24,3 +24,20 @@ def test_a_wrong_key_is_refused():
     try: d.pages(bad)
     except ValueError: return
     assert False
+
+
+def test_the_walk_about_book():
+    q = json.load(open(os.path.join(os.path.dirname(__file__), "doors", "play.json"), encoding="utf-8")); P = d.pages(q); L = {i: [b[2] for b in bl if b[0] == "go"] for i, _, bl in P}
+    for a in L:
+        for b in L[a]: assert b in L and a not in L[b], (a, b)
+        assert L[a] or a == "way"                                        # only the last page is a stop
+        seen, todo = set(), [a]
+        while todo: x = todo.pop(); seen.add(x); todo += [y for y in L[x] if y not in seen]
+        assert "way" in seen
+    seen, todo = set(), ["start"]
+    while todo: x = todo.pop(); seen.add(x); todo += [y for y in L[x] if y not in seen]
+    assert seen == set(L)                                                # nothing is lost behind a wall
+    p = os.path.join(tempfile.mkdtemp(), "y.epub"); d.epub(q, p); z = zipfile.ZipFile(p); N = z.namelist()
+    for n in N:
+        if n.endswith("xhtml"):
+            for h in re.findall(r'(?:href|src)="([^":]+)"', z.read(n).decode()): assert "b/" + h in N, h

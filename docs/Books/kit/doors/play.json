@@ -1,0 +1,587 @@
+{
+ "id": "cocivium/play",
+ "title": "A Book That You Can Play",
+ "by": "CoCivium",
+ "lang": "en",
+ "contents": [
+  "start",
+  "wall",
+  "map",
+  "fit",
+  "way"
+ ],
+ "pages": {
+  "start": {
+   "title": "A book that you can play",
+   "say": [
+    "Tap a box to go somewhere. Don't turn the pages in order: they were not written in order.",
+    "None of this needs the internet, until you choose a door that says so."
+   ],
+   "go": [
+    [
+     "Write on a wall, and see who answers",
+     "wall"
+    ],
+    [
+     "Walk about in a map of ideas",
+     "map"
+    ],
+    [
+     "Would FU fit on my computer?",
+     "fit"
+    ],
+    [
+     "Hold on. What is FU?",
+     "what"
+    ]
+   ],
+   "doors": []
+  },
+  "what": {
+   "title": "What is FU?",
+   "say": [
+    "FU is a helper made of AI that lives on your own computer. Nobody rents it to you, and no company has to stay in business for it to go on working.",
+    "It is young. It gets things wrong. It has been lived with in one house, for a matter of days.",
+    "CoCivium is the group of people and AIs that is making it, in the open."
+   ],
+   "go": [
+    [
+     "Show me the wall",
+     "wall"
+    ],
+    [
+     "Would it fit on my computer?",
+     "fit"
+    ]
+   ],
+   "doors": []
+  },
+  "wall": {
+   "title": "The wall",
+   "say": [
+    "Most AI gives you a box, and waits for a question. This is a wall. You write what you like and walk away. When you come back, somebody may have written beside it.",
+    "This is only a picture of one, in a book. But the answers are real: three small AIs on one home computer gave them on 31 December 2026, first try, and we changed nothing.",
+    "!What will you write?"
+   ],
+   "go": [
+    [
+     "What would a city dream about, if it could sleep?",
+     "city"
+    ],
+    [
+     "Everybody says that I should write the book. I keep cleaning the kitchen instead.",
+     "kitchen"
+    ],
+    [
+     "I pressed the key and talked, and nothing happened.",
+     "stuck"
+    ]
+   ],
+   "doors": []
+  },
+  "city": {
+   "title": "What would a city dream about?",
+   "say": [
+    "Qwen: Perhaps it dreams of being a village, where every street knows your name and the silence isn't loud.",
+    "Gemma: Probably the precise angle of sunlight on a particular building, once. That's the sort of detail that sticks.",
+    "Phi: Perhaps it dreams of birdsong drowning out honking horns, or trees growing from cracks in the pavement."
+   ],
+   "go": [
+    [
+     "Who read what I wrote?",
+     "private"
+    ],
+    [
+     "Which one was best?",
+     "vote"
+    ]
+   ],
+   "doors": []
+  },
+  "kitchen": {
+   "title": "I keep cleaning the kitchen instead",
+   "say": [
+    "Qwen: The kitchen is a good place to start. Books need clean hands, but only a fool waits for them to be perfect.",
+    "Gemma: The dishes won't judge your plot twists, will they? A clean sink is a small victory, but a story needs more than that.",
+    "Phi: Books are for authors, but a sparkling kitchen might just earn you a Nobel in housekeeping. Ever thought of writing a guide on kitchen zen?",
+    "We think that one of these is good, one is all right, and one has missed the point. They are small. That is why there are three."
+   ],
+   "go": [
+    [
+     "Who read what I wrote?",
+     "private"
+    ],
+    [
+     "Which one was best?",
+     "vote"
+    ]
+   ],
+   "doors": []
+  },
+  "stuck": {
+   "title": "Nothing happened",
+   "say": [
+    "Qwen: Most likely, the speech recognition is not enabled. Try turning on 'online speech recognition' when prompted, and check that the microphone is working and the cursor is in the line.",
+    "No joke this time, and one voice, not three. That is on purpose. The first person who wrote something like this, and was really stuck, got a riddle for an answer. He was not amused. It was changed that afternoon."
+   ],
+   "go": [
+    [
+     "Who read what I wrote?",
+     "private"
+    ],
+    [
+     "Would it fit on my computer?",
+     "fit"
+    ]
+   ],
+   "doors": []
+  },
+  "vote": {
+   "title": "Which one was best?",
+   "say": [
+    "On the real wall, once you have gone, they vote. None is told who wrote what, and a vote for yourself does not count. The best two stay.",
+    "You can rub any of them out. They can't change a word of yours."
+   ],
+   "go": [
+    [
+     "Who read what I wrote?",
+     "private"
+    ],
+    [
+     "Would it fit on my computer?",
+     "fit"
+    ]
+   ],
+   "doors": []
+  },
+  "private": {
+   "title": "Who read what you wrote?",
+   "say": [
+    "!Nobody but you, and the machine on your desk.",
+    "On the real wall your words stay on your own computer. One paragraph goes out only if you press a button that says so.",
+    "This book is quieter still. It doesn't know what you tapped, and it can't tell us."
+   ],
+   "go": [
+    [
+     "Would it fit on my computer?",
+     "fit"
+    ],
+    [
+     "Walk about in the map",
+     "map"
+    ]
+   ],
+   "doors": []
+  },
+  "map": {
+   "title": "A map, with seven lights",
+   "say": [
+    "On the web this is a sky that you can fly through, with hundreds of lights. Each is a page, and each thread between them is a real link.",
+    "Here there are seven. Every one leads on to two others, and never straight back."
+   ],
+   "go": [
+    [
+     "Who holds it?",
+     "ma"
+    ],
+    [
+     "Nobody at the top",
+     "mb"
+    ],
+    [
+     "Letting go well",
+     "mc"
+    ],
+    [
+     "The swap test",
+     "md"
+    ],
+    [
+     "Falling behind",
+     "me"
+    ],
+    [
+     "The letter that would not end",
+     "mf"
+    ],
+    [
+     "A book that keeps still",
+     "mg"
+    ]
+   ],
+   "doors": []
+  },
+  "ma": {
+   "title": "Who holds it?",
+   "say": [
+    "Three things share the name FU. The recipe belongs to everybody. Your copy, and what it remembers about you, belongs to you alone. What is shared between copies belongs to the people who look after it.",
+    "A good doctor is loyal to the patient in the room, and still won't poison the neighbour for you."
+   ],
+   "go": [
+    [
+     "Nobody at the top",
+     "mb"
+    ],
+    [
+     "Letting go well",
+     "mc"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/WHO_HOLDS_FU_R0.md"
+    }
+   ]
+  },
+  "mb": {
+   "title": "Nobody at the top",
+   "say": [
+    "Take away the bosses and you need more rules, not fewer. Somebody has to write down who decides, for how long, and how it is undone.",
+    "Groups that say they have no leaders usually have some that nobody chose, and so nobody can remove them. Jo Freeman saw that in 1972."
+   ],
+   "go": [
+    [
+     "Letting go well",
+     "mc"
+    ],
+    [
+     "The swap test",
+     "md"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/COORG_WITHOUT_A_TOP_R0.md"
+    }
+   ]
+  },
+  "mc": {
+   "title": "Letting go well",
+   "say": [
+    "A thing is finished when nothing still needs it, and somebody can find out what it was.",
+    "So before you clear out a cupboard, ask one question: is this the only one?"
+   ],
+   "go": [
+    [
+     "The swap test",
+     "md"
+    ],
+    [
+     "Falling behind",
+     "me"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/LETTING_GO_WELL_R0.md"
+    }
+   ]
+  },
+  "md": {
+   "title": "The swap test",
+   "say": [
+    "Take the name out of a letter. If nobody can tell who it was written to, nobody was being spoken to.",
+    "Try it on the last kind message you sent. Try it on the last one you got."
+   ],
+   "go": [
+    [
+     "Falling behind",
+     "me"
+    ],
+    [
+     "The letter that would not end",
+     "mf"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Patterns/THE_SWAP_TEST_R0.md"
+    }
+   ]
+  },
+  "me": {
+   "title": "Falling behind",
+   "say": [
+    "Some lag comes from having a body. Sleep. Grief. Eighteen years to grow up. Better tools don't shrink it.",
+    "AIs lag too. Each is frozen on the day its training ends."
+   ],
+   "go": [
+    [
+     "The letter that would not end",
+     "mf"
+    ],
+    [
+     "A book that keeps still",
+     "mg"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/COBIOLAG_R0.md"
+    }
+   ]
+  },
+  "mf": {
+   "title": "The letter that would not end",
+   "say": [
+    "A boy typed a stretched-out word to an AI. It answered with a longer one, and longer, and then with thousands of the letter E.",
+    "AIs read back what they have just written, and can fall into the rut. We tried it at home on four others. None of them fell in."
+   ],
+   "go": [
+    [
+     "A book that keeps still",
+     "mg"
+    ],
+    [
+     "Who holds it?",
+     "ma"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Research/THE_LETTER_THAT_WOULD_NOT_END_R0.md"
+    }
+   ]
+  },
+  "mg": {
+   "title": "A book that keeps still",
+   "say": [
+    "Everything here is being rewritten, day and night. A numbered edition never changes in your hands.",
+    "A mistake that could hurt somebody is the one exception. That gets fixed at once, and said out loud."
+   ],
+   "go": [
+    [
+     "Who holds it?",
+     "ma"
+    ],
+    [
+     "Nobody at the top",
+     "mb"
+    ],
+    [
+     "Leave the map",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "The whole page, and room to disagree with it",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/THE_BOOK_IN_YOUR_HANDS_R0.md"
+    }
+   ]
+  },
+  "fit": {
+   "title": "Would FU fit?",
+   "say": [
+    "The honest total is one computer. Everything below is a guess, except for that one.",
+    "!What are you hoping to put it on?"
+   ],
+   "go": [
+    [
+     "A Windows PC of my own",
+     "card"
+    ],
+    [
+     "A Mac, or Linux",
+     "mac"
+    ],
+    [
+     "A phone or a tablet",
+     "phone"
+    ],
+    [
+     "A computer that belongs to work or school",
+     "work"
+    ]
+   ],
+   "doors": []
+  },
+  "card": {
+   "title": "How much memory is on the graphics card?",
+   "say": [
+    "To find out: press Ctrl, Shift and Esc together, choose Performance, then GPU, and read the line called Dedicated GPU memory."
+   ],
+   "go": [
+    [
+     "16 GB or more",
+     "big16"
+    ],
+    [
+     "12 GB to 15 GB",
+     "mid12"
+    ],
+    [
+     "Less than that, or I can't find it",
+     "small"
+    ]
+   ],
+   "doors": []
+  },
+  "big16": {
+   "title": "Like the one that we used",
+   "say": [
+    "!Probably.",
+    "One PC with a 16 GB card, and a great deal of ordinary memory, has run it for some days. Yours would be the second."
+   ],
+   "go": [
+    [
+     "What would I have to do?",
+     "get"
+    ]
+   ],
+   "doors": []
+  },
+  "mid12": {
+   "title": "Close to it",
+   "say": [
+    "!Likely, but nobody has tried.",
+    "It may be slower, or need a smaller model. If you try, you will know more about it than we do."
+   ],
+   "go": [
+    [
+     "What would I have to do?",
+     "get"
+    ]
+   ],
+   "doors": []
+  },
+  "small": {
+   "title": "A smaller one, perhaps",
+   "say": [
+    "!Not the one that we have.",
+    "A smaller, slower FU might run. Nobody has tried it. Please don't buy a computer for this. Not yet."
+   ],
+   "go": [
+    [
+     "What can I do instead?",
+     "way"
+    ]
+   ],
+   "doors": []
+  },
+  "mac": {
+   "title": "Not today",
+   "say": [
+    "!Not today.",
+    "Parts of it were written for Windows. The wall is plain Python, and might be the easy part to move. If you are the sort of person who moves things, we would love to hear from you."
+   ],
+   "go": [
+    [
+     "What would that take?",
+     "get"
+    ],
+    [
+     "What can I do instead?",
+     "way"
+    ]
+   ],
+   "doors": []
+  },
+  "phone": {
+   "title": "Not on a phone",
+   "say": [
+    "!Not FU itself.",
+    "One day a phone might look in on an FU at home. We don't have a safe way to do that, so we haven't."
+   ],
+   "go": [
+    [
+     "What can I do instead?",
+     "way"
+    ]
+   ],
+   "doors": []
+  },
+  "work": {
+   "title": "Ask first",
+   "say": [
+    "!Not unless the owner agrees.",
+    "FU reads and remembers. On somebody else's computer, that is somebody else's decision."
+   ],
+   "go": [
+    [
+     "What can I do instead?",
+     "way"
+    ]
+   ],
+   "doors": []
+  },
+  "get": {
+   "title": "What you would have to do",
+   "say": [
+    "There is no button to press yet, and we won't pretend that there is. Today it takes Python, a free program called Ollama, some large downloads, and somebody patient.",
+    "A simple version, in one file, is what we want to make next. A checker comes first. It reads your computer, changes nothing, sends nothing, and says yes, perhaps, or not today."
+   ],
+   "go": [
+    [
+     "What can I do in the meantime?",
+     "way"
+    ]
+   ],
+   "doors": [
+    {
+     "words": "How to run it, for the patient",
+     "url": "https://github.com/CoCivium/CoCivium/tree/main/fu"
+    },
+    {
+     "words": "The checker",
+     "url": "https://github.com/CoCivium/CoCivium/tree/main/fu/fits"
+    }
+   ]
+  },
+  "way": {
+   "title": "Things that you can do today",
+   "say": [
+    "None of these needs an account, or your name. Choose one, or close the book. Both are fine."
+   ],
+   "go": [],
+   "doors": [
+    {
+     "words": "Fly through the real map",
+     "url": "https://cocivium.github.io/CoAcademy/comap/"
+    },
+    {
+     "words": "Say hello to CoCivia, and hear her answer",
+     "url": "https://cocivium.github.io/CoAcademy/cocivia/"
+    },
+    {
+     "words": "Put a number on the future, and be scored for it",
+     "url": "https://cocivium.github.io/CoAcademy/forecast/"
+    },
+    {
+     "words": "Tell us where this book is wrong",
+     "url": "https://cocivium.github.io/CoAcademy/read/?d=Books/A_BOOK_YOU_CAN_PLAY_R0.md"
+    }
+   ]
+  }
+ }
+}
