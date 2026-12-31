@@ -1,0 +1,141 @@
+{
+ "schema": "CoCivium.CoGame.Hidden.v0",
+ "date": "2026-12-31",
+ "hidden": [
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "1. \"A photo, video or voice is proof\"",
+   "egg": "us-9"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "2. \"Take-home work shows what a student learned\"",
+   "egg": "me-4"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "3. \"We share one trusted set of facts\"",
+   "egg": "words-2"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "4. \"The climate stays within the range we built for\"",
+   "egg": "world-10"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "5. \"Elections and courts keep power in check on their own\"",
+   "egg": "rules-1"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "6. \"Most people own a home by their thirties\"",
+   "egg": "world-3"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "7. \"Entry-level jobs are the ladder into a career\"",
+   "egg": "machines-7"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "8. \"Friendship and community happen by themselves\"",
+   "egg": "us-4"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "9. \"Any home can be insured at a price people can pay\"",
+   "egg": "making-7"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "10. \"Governments can always borrow more at low cost\"",
+   "egg": "rules-5"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "11. \"A nurse or doctor will be there when you need one\"",
+   "egg": "us-8"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "12. \"Energy means fuel we dig up and burn\"",
+   "egg": "time-10"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "13. \"Money is national cash and bank deposits\"",
+   "egg": "world-7"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "14. \"Capital is the gatekeeper\"",
+   "egg": "us-6"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "15. \"You retire in your mid-sixties on a secure pension\"",
+   "egg": "me-6"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "16. \"Family members will care for the old at home\"",
+   "egg": "time-5"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "17. \"Children grow up inside their parents' faith community\"",
+   "egg": "huge-6"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "18. \"Only humans can be 'someone'\"",
+   "egg": "machines-6"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "19. \"Most people live out their lives in the country where they were born\"",
+   "egg": "world-8"
+  },
+  {
+   "work": "The Order of Collapsing Norms, living edition 7",
+   "where": "20. \"Clean water and enough food will always be there\"",
+   "egg": "time-4"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part One: The Wrong Question",
+   "egg": "huge-8"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part Two: The Porch Song",
+   "egg": "words-8"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part Three: CoScendence",
+   "egg": "me-1"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part Four: CoVerses of the Pull",
+   "egg": "huge-7"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part Five: Songs for Everyone",
+   "egg": "time-3"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "Part Six: Seeds to Sing",
+   "egg": "words-10"
+  },
+  {
+   "work": "The Wrong Question, living edition 8",
+   "where": "last page",
+   "egg": "empty"
+  }
+ ]
+}
