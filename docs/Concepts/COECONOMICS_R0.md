@@ -63,7 +63,9 @@ Each row belongs to its own people, to correct or throw out. How a department ma
 
 ## 5. None of the above
 
-rick wanted the reader taken all the way down, asked how much hope was left, and then told that every answer on the list was wrong. **[It is built. Try it first](https://cocivium.github.io/CoAcademy/none/)**, and read the rest of this section afterwards.
+rick wanted the reader taken all the way down, asked how much hope was left, and told that every answer on the list was wrong. Then built back up, with hope and something to do. **[Try it first](https://cocivium.github.io/CoAcademy/none/)**, and read the rest of this section afterwards. How it works is in [The Turn](../Patterns/THE_TURN_R0.md).
+
+*Corrected the same day:* sections 1 and 2 weigh his chain as if it were a forecast. **He meant it as a scenario**, written to make people think. The checking is still useful, for what the story must own up to afterwards. It is not a list of his mistakes.
 
 His reason is that anything stated has endless inversions, so that whatever we state is right only within a small, fenced system. We kept the page and changed the reason, because we think that this one proves too much. *There are endless wrong answers to seven times eight, and fifty-six is still right.* Counting the alternatives is not the same as weighing them. **What is wrong with those four questions is what they had already decided**, and that can be shown for each of them.
 

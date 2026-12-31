@@ -2,6 +2,8 @@
 
 First-known document date below is not a claim of first invention. Retain all existing pattern IDs, historical citations and prior works; source refs identify the version observed on 2026-12-29. A repeated observation is necessary for pattern promotion per CoLoop's rule.
 
+**Start with [EXEMPLARS_R0.md](EXEMPLARS_R0.md): which move, and when.**
+
 | Source | First-known document date | Use |
 |---|---|---|
 | [COLOOP_PATTERNS_R0.md](COLOOP_PATTERNS_R0.md) | 2026-12-27 (some observations earlier) | numbered incidents, guards, candidate 12 |

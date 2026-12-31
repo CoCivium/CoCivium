@@ -16,7 +16,7 @@ KNOWN = {      # words: kind, meaning, state, is it a guess about what a person 
     "CoChat knows what FU is": ("make", "Ask FU's other window who it is, and it gives a true answer.", "not", 0),
     "Its memory switched back on, safely": ("make", "It remembers you from week to week, and you can see and delete what it keeps.", "not", 0),
     "A stranger installs it, uses it, and leaves with everything": ("test", "Somebody we never met sets it up without help. If they stop, all their own data goes with them.", "not", 0),
-    "CoCivia's voice": ("make", "FU can speak aloud, in a voice of its own.", "not", 1),
+    "CoCivia's voice": ("make", "The voice you chose reads a mark on the wall aloud, when you ask it to.", "partly", 0),
     "CoGaurdian/CoGaurd, typically for kids and non tech users": ("make", "A guard that keeps children, and people who dislike computers, out of trouble.", "not", 1),
     "Continuity, ever running and federated and scaling and ever evolving, globally": ("keep", "Many FUs, in many homes, that help each other and never all stop at once.", "not", 1)}
 ASK = ("A person added a wish to the list of what FU, a small home-made AI helper, should do next. Say what kind of wish it is, and what it most likely means.\n"
