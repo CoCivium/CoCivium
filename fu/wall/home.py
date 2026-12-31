@@ -31,7 +31,7 @@ class Home:
         self.vf = self.root / "wall" / "votes.json"; self.votes = load(self.vf, {})
 
     # The garden. Everyone gets five petals. The others' petals stay hidden until the person has given all of theirs, so that nobody is swayed.
-    def seeds(self): return [i for i in next((l for l in self.lists if l["id"] == "fu"), {"items": []})["items"] if not i["done"]][:9]
+    def seeds(self): return [i for i in next((l for l in self.lists if l["id"] == "fu"), {"items": []})["items"] if not i["done"]][:16]
 
     def keep(self, event):
         t = self.vf.with_suffix(".tmp"); t.write_text(json.dumps(self.votes, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, self.vf)
@@ -122,7 +122,7 @@ class Home:
         paused = (self.root / "fu_sched" / "PAUSE").exists(); fresh = time.time() - h.get("observed_epoch", 0) < 400
         wonders = [m.strip() for m in re.findall(r"^\d+\. (.+?)\s*$", read(self.root / "lane" / "WONDERS.md"), re.M)]
         return {"paused": paused, "health": {"state": h.get("state", "") if fresh else "UNKNOWN", "checks": [{"name": c["name"], "ok": c["ok"], "say": c["detail"]} for c in h.get("checks", [])]}, "gauge": gauge,
-                "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
+                "page": hashlib.sha256((Path(__file__).with_name("home.html")).read_bytes()).hexdigest()[:12], "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
                 "waves": {"n": len(w["waves"]), "limit": w["limit"], "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"]]},
                 "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"]) for i in x["items"] if not i["trap"]]}
 

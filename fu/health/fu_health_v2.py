@@ -11,7 +11,7 @@ The tray runs this itself, so it still reports when the scheduler is dead or pau
 Standard library only. Prior art used: the kernel's own /health (alive) and /ready (dependencies) split,
 and the candidate FU_Health_Lock_Client_Carry_R0 (stale or malformed evidence is never green).
 """
-import argparse, datetime as dt, json, os, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.request
+import argparse, datetime as dt, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.request
 from pathlib import Path
 
 SCHEMA = "CoCivium.FU.Health.v2"
@@ -140,6 +140,25 @@ def check_scheduler(events, paused, now):
     return row("Scheduler", "amber", ok, "no activity on record" if last is None else f"last active {last:.0f} min ago")
 
 
+def check_queue(events, paused, runs=3):
+    """The queue file is touched on every run, so its age cannot show a queue that goes round in circles. The run records can."""
+    if paused:
+        return row("Queue", "amber", True, "paused by steward")
+    said = []
+    for line in reversed(tail(events)):
+        try:
+            d = str(json.loads(line).get("detail", ""))
+        except (ValueError, AttributeError):
+            continue
+        m = re.match(r"lane: (\d+) checks finished, (\d+) waiting, (\d+) errors ?(.*)", d)
+        if m and not m[4].startswith("the person is using"):        # stepping aside for a person is not being stuck
+            said.append(m)
+        if len(said) == runs:
+            break
+    stuck = len(said) == runs and all(m[1] == "0" and m[2] != "0" and m[3] != "0" for m in said)
+    return row("Queue", "amber", not stuck, f"nothing finished in the last {runs} runs, {said[0][4]}" if stuck else "moving")
+
+
 def check_autoevo(log, paused, now, limit_h=48):
     if paused:
         return row("AutoEvo", "amber", True, "paused by steward")
@@ -187,6 +206,7 @@ def probe(cfg, prior=None, now=None):
     code, _ = get(cfg["cochat"] + "/health")
     rows += [inbox, row("CoChat", "amber", code == 200, "answering" if code == 200 else "not answering"),
              check_scheduler(cfg["events"], paused, now), check_autoevo(cfg["evolog"], paused, now),
+             check_queue(cfg["events"], paused),
              check_disk(cfg["disks"])]
     state = judge(rows)
     return {"schema": SCHEMA, "observed_epoch": int(now), "observed": dt.datetime.fromtimestamp(now).isoformat(timespec="seconds"),
