@@ -12,7 +12,7 @@ What its help pages do describe: the workspace's **owner** opens the *Members* p
 
 ## If it is already paid for
 
-If a year has been paid for, nothing is saved by leaving early. Turn off the renewal, and use what is left as a second opinion on finished pieces. **But look at the receipt first.** rick remembered a year. The mail that OpenAI sent him in May says *monthly*, and two seats, not one. If that is still so, a second seat that nobody sits in is the first thing to stop, and it can stop today.
+If a year has been paid for, nothing is saved by leaving early. Turn off the renewal, and use what is left as a second opinion on finished pieces. **But look at the receipt first.** rick remembered a year. The mail that OpenAI sent him in May says *monthly*, and two seats, not one. If that is still so, he can stop at the end of any month. **Business has a two-seat minimum for most workspaces,** so there is probably no cheaper step in between: the way down is from Business straight to a free personal account. The old chats stay behind in the Business workspace, so the copy comes first. OpenAI says that it doesn't train on Business chats by default. A free account has its own setting for that, to be looked at on the first day.
 
 Either way, FU doesn't drive the paid AI, doesn't sign in to it, and isn't trained on what it writes.
 
