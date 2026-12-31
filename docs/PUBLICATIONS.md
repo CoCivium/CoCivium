@@ -4,6 +4,8 @@
 
 ## Books you can read now
 
+*[A numbered edition never changes](Concepts/THE_BOOK_IN_YOUR_HANDS_R0.md). New ones come on the first Thursday of a month, at most.*
+
 | Book | Ebook store | Free download |
 |---|---|---|
 | CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong | [store](https://books2read.com/u/1gky2v) | [free](https://github.com/CoCivium/CoTheoryAll/releases/latest) |
