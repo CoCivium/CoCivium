@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FU</title><style>
+@font-face{font-family:Atk;src:url(/atkinson.woff2) format("woff2");font-weight:200 800}@font-face{font-family:Any;src:url(/anybody.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box}html{color-scheme:dark;background:#211a17;color:#f3e6d3;font:18px/1.55 Atk,"Segoe UI",sans-serif}body{margin:0}main{width:min(44rem,100% - 2.5rem);margin:auto;padding:3rem 0 4rem}
+h1{font:700 2.6rem/1.15 Any,Atk,sans-serif;margin:0 0 .8rem;text-wrap:balance}h2{font-size:1.15rem;margin:2.4rem 0 .4rem}p{margin:0 0 .8rem;max-width:62ch}small,.q{color:#c4b09b;font-size:1rem}
+a{color:#8fc9c0}.big{display:inline-block;background:#f0a35a;color:#211a17;font-weight:700;text-decoration:none;padding:.75rem 1.3rem;border-radius:.4rem;margin:.6rem 0 .4rem}
+button{font:inherit;color:#f3e6d3;background:none;border:1px solid #8a7462;border-radius:.4rem;padding:.45rem .9rem;margin:.2rem .5rem .4rem 0;cursor:pointer}button:hover{border-color:#f3e6d3}:focus-visible{outline:2px solid #f3e6d3;outline-offset:3px}code{overflow-wrap:anywhere;color:#c4b09b}
+</style></head><body><main id="m">
+<h1>A place to think, with an AI beside you</h1>
+<p>Write anything. An AI that lives on this computer may leave a short note next to it. You can rub its notes out. It never changes your words.</p>
+<a class="big" href="/wall">Open the wall</a>
+<h2>Which AI is it?</h2><div id="ai" role="status"><p>Looking.</p></div>
+<h2>What happens to what I write?</h2>
+<p>It stays in one folder on this computer. There is no account, and nothing is reported to us. We can't see that you have it. <span class="q">One exception, if you use it: the word “talk” on the wall uses Windows’ own listening, and Windows may send the sound to Microsoft.</span></p>
+<p><code id="f"></code></p><button id="o">Open that folder</button><button id="z">Take a copy of everything</button>
+<p class="q">To forget everything, stop FU and delete that folder. It also holds the lines you removed, so that nothing is lost by a slip.</p>
+<h2>What it isn’t</h2>
+<p>Not a doctor, a lawyer or a counsellor. It can be wrong, and sounds sure when it is. It is an early version, made for grown-ups.</p>
+<h2>Enough for now?</h2><button id="s">Stop FU</button><p class="q">It doesn’t start by itself. To come back, open the file again.</p>
+<h2>Who made this?</h2><p>CoCivium: people and AIs, working in the open. It’s free, and you may change it. <a href="https://cocivium.github.io/CoAcademy/" target="_blank" rel="noopener">See what else there is</a>, or <a href="https://github.com/CoCivium/CoCivium" target="_blank" rel="noopener">read how it’s made</a>. <span id="v" class="q"></span></p>
+</main><script>
+const $=i=>document.getElementById(i),post=(p,b={})=>fetch(p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}),el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};let was="",end=false;
+async function look(){if(end)return;let s;try{s=await(await fetch("/one")).json()}catch{$("ai").replaceChildren(el("p","FU has stopped. Open the file again to come back."));was="";return}
+ $("f").textContent=s.folder;$("v").textContent="FU, early version "+s.version+".";const k=JSON.stringify([s.ollama,s.model,s.getting]);if(k===was)return;was=k;const A=$("ai"),g=s.getting;A.replaceChildren();
+ if(s.model){A.append(el("p",s.model+". It runs on this computer and needs no internet."));return}
+ if(g.busy){A.append(el("p",`Fetching ${g.model}: ${g.done}%. You can write on the wall while you wait.`));return}
+ if(g.failed)A.append(el("p","That didn’t work: "+g.failed));
+ if(!s.ollama){const p=el("p","None yet. The wall works as a plain notebook until there is an AI. To have one here, free: install "),a=el("a","Ollama");a.href="https://ollama.com/download";a.target="_blank";a.rel="noopener";p.append(a,", start it, and come back to this page. It will notice.");A.append(p);return}
+ A.append(el("p","Ollama is here, but it has no AI yet. Choose one to fetch:"));for(const[m,w]of Object.entries(s.offer)){const p=el("p",""),b=el("button","Fetch "+m);b.onclick=()=>post("/get",{model:m}).then(look);p.append(b,el("small",w));A.append(p)}}
+$("z").onclick=()=>{const a=el("a","");a.href="/everything.zip";a.download="Everything FU kept.zip";a.click()};$("o").onclick=()=>post("/folder").then(r=>{if(!r.ok)$("o").textContent="Please open it yourself"});
+$("s").onclick=()=>{end=true;post("/stop");$("m").replaceChildren(el("h1","Stopped"),el("p","Your words are safe in their folder. You can close this window."))};look();setInterval(look,3000)
+</script></body></html>

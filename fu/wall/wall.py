@@ -208,7 +208,7 @@ def show(url):
     webbrowser.open(url)
 
 
-def serve(wall, port=PORT):
+def serve(wall, port=PORT, front=None):          # front: another first page, with its own few doors (fu/one)
     here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None
     talk = Voice(wall.dir.parent) if wall else None
     if wall: wall.home = home
@@ -223,13 +223,14 @@ def serve(wall, port=PORT):
         def do_GET(self):
             self.path, _, ask = self.path.partition("?")
             if not self.mine(): return self.out(403)
+            if front and (f := front.get(self.path)): return self.out(*f)
             if self.path in ("/", "/wall"): return self.out(200, (here / ("home.html" if self.path == "/" else "wall.html")).read_bytes(), "text/html")
             if self.path in ("/bar", "/bar.js"): return self.out(200, (here / ("bar.html" if self.path == "/bar" else "bar.js")).read_bytes(), "text/html" if self.path == "/bar" else "text/javascript")
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready()}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, **(front.state() if front else {})}, ensure_ascii=False).encode())
             if self.path == "/voice":
                 with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
                 a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)
@@ -239,6 +240,7 @@ def serve(wall, port=PORT):
             if not self.mine(True) or n > 2_000_000: return self.out(403)
             try:
                 b = json.loads(self.rfile.read(n))
+                if front and (f := front.post(self.path, b)) is not None: return self.out(f, b"{}")
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.here(); wall.write(b["id"], str(b["text"]), b.get("after"))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
                 elif self.path == "/list": home.change(b)
