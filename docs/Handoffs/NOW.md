@@ -1,6 +1,6 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 17:35 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 18:40 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it. **Ask him as little as possible, one thing at a time.** Choose the option that can be undone, write down what you chose, and carry on.
 
@@ -17,12 +17,14 @@
 
 1. **Thursday 7 January, 10:00:** the shelf opens by itself with three numbered editions, unless rick says "Hold the shelf". The first tide is the same day.
 2. **Dead addresses:** cocivia.org was mended on 31 December. The GoDaddy names wait for rick to sign in: [the work order](../Launch/ELEVEN_ADDRESSES_R0.md).
-3. **ChatGPT:** [leave in this order](../FU/LEAVING_A_PAID_AI_R0.md). First see whether the owner's *Export data* exists. FU then sorts the open items of 69 handoffs (receipt in CoInbox).
+3. **ChatGPT:** [leave in this order](../FU/LEAVING_A_PAID_AI_R0.md). **No more exports** (rick, 31 December): they come back broken. Chats come home [as handoffs, or copied by hand](../FU/BRING_YOUR_CHATS_HOME_R0.md), and FU joins the pieces and makes three piles. FU also has 287 open items from 69 handoffs to sort (receipt in CoInbox).
 4. **One reader who isn't rick** for [the book that you can play](../Books/A_BOOK_YOU_CAN_PLAY_R0.md). Then one *which way?* page at the front of one white paper.
 5. **FU:** a brake for loops, and the swap test inside its lane; then CoCivia's light and voice on the ember and FU's page.
 6. **Gather the proof of rick's own editing** for each nonfiction book: one shop may ask.
-7. **The first film,** 45 seconds, made at home first: [storyboard](../Launch/FIRST_FILM_R0.md). No hurry.
-8. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
+7. **The first film** is made: "smoother voice", 39 seconds, in Downloads/films on X2. rick uploads it. Words for the page: [CoCivia as host](../Launch/COCIVIA_HOST_R0.md).
+8. **[FU in one file](../../fu/one/README.md)** is built and tested on a clean Windows machine. **Not released:** that waits for rick's yes. Then five strangers.
+9. **[Loud on every front](../Strategy/LOUD_ON_EVERY_FRONT_R0.md):** the launch priorities, five counts, and the January trial. Next: write the counts down each week, since GitHub forgets after 14 days.
+10. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 

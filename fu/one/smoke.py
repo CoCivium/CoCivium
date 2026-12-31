@@ -8,7 +8,7 @@ for i in range(90):
     except OSError: time.sleep(1)
 else: sys.exit("it did not start")
 print("started after", i, "s:", s)
-for x in ("/", "/wall", "/bar", "/bar.js", "/atkinson.woff2", "/state"): assert len(go(x)) > 100, x
+for x in ("/", "/wall", "/bar", "/bar.js", "/cloud.js", "/atkinson.woff2", "/state"): assert len(go(x)) > 100, x
 go("/here", {}); go("/write", {"id": "first", "text": "I don't want to be here any more"}); time.sleep(4)
 assert "116 123" in json.loads(go("/state"))["marks"][0]["text"], "the fixed words did not come"
 assert "want to be here" in zipfile.ZipFile(io.BytesIO(go("/everything.zip"))).read("WALL.md").decode()
