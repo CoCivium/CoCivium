@@ -8,7 +8,7 @@ rick Ballard, CoSteward the least, CoCivium (github.com/CoCivium). Draft 0.1, 26
 
 ## Contribution statement
 
-The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Claude (Anthropic) drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard will revise this statement as he revises the paper.
+The ideas, research direction and core hypotheses in this paper come from rick Ballard's 26.5 years of research and development. Claude (Anthropic) drafted the text for his revision, from CoCivium's public materials. Those materials were themselves made with help from other AI systems, including ChatGPT, Gemini, Meta AI, open-source models and FU, CoCivium's proto-IA. No AI is the sole author. Credit stays open to all contributors, past and future. rick Ballard directs this work, reads and edits it, often after a draft is public, and answers for it (his statement, 31 December 2026). [Nobody types alone any more](../Credits/WHO_MADE_THIS_R0.md).
 
 ---
 

@@ -126,7 +126,7 @@ def test_b():
             truth[name] = (who, kind)
         for label, a in anchors.items():
             (Path(d) / "anchors.json").write_text(json.dumps(a))
-            v = json.loads(subprocess.run([sys.executable, "-I", str(HERE / "auditor.py"), d], capture_output=True, text=True, check=True).stdout)
+            v = json.loads(subprocess.run([sys.executable, "-I", str(HERE / "auditor.py"), d, "--legacy-pilot"], capture_output=True, text=True, check=True).stdout)
             res = {}
             for who in ("careless", "careful"):
                 names = [n for n, t in truth.items() if t[0] == who]

@@ -1,6 +1,6 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:10 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:40 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it and is resting this week. **Do not ask him anything this week, even when something is unclear.** Choose the option that can be undone, write down what you chose, and carry on.
 
@@ -14,7 +14,8 @@
 2. WP08: apply the rest of the 31 December review (CoInbox, `chatgpt/2026-12-31/WP08_FRESH_REVIEW.md`): the candidate chooses what is in scope, no judging of a whole person, the same protocol for everyone. Then read the 2026 papers behind WP06 and WP11 in full.
 3. *The Sunday calls* (private, draft 6): missing sources, cold readers, then the next edition of The Order of Collapsing Norms.
 4. *Wake Tom first*: repeat the test with twenty messages written by people. Then a Blabex prototype.
-5. WP01 rebuilt as a blind twin, before 10 January.
+5. Intelligent Aliens: compare the two private builds (master list 201), then the next edition.
+6. WP01 rebuilt as a blind twin, before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 
