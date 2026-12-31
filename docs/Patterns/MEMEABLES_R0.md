@@ -39,6 +39,11 @@ A baby falls over all day and is not embarrassed. The wizard has a hat to keep o
 
 A question need not be a fight. But once people have taken sides, each side is carrying something: a fear, a fact, a child. Ask what it is before you ask who is right.
 
+> **Giving is to pass on, sharing is to amplify.**  
+> *CoSteward{rick}, CoSHAT 2026-12-31 [said]*
+
+Give away a loaf, and you have no loaf. Share a song, and there are two singers. Amplifying has no taste of its own, though: it makes a rumour louder just as gladly. So check before you share.
+
 ## How we sprinkle
 
 1. **One to a page, at the top.** Two are half as strong. Ten are wallpaper.
