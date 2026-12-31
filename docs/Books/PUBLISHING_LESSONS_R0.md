@@ -10,6 +10,7 @@ What we learned getting free, AI-assisted books into the world, December 2026. F
 - There is a daily limit on new titles (about three in 24 hours). Plan releases.
 - A clean EPUB3 that passes W3C EPUBCheck goes straight through D2D's checks.
 - The rights confirmation ("I am the original creator" or "I have secured the rights") belongs to the human who holds the rights. An AI assistant should never tick it.
+- **Read before the next upload (its FAQ, seen 31 Dec 2026):** D2D takes AI-assisted books. It refuses books made wholly by AI unless a person has edited them extensively. It also says that it does not accept AI-produced nonfiction from authors without credentials in the subject, and may ask for proof of expertise. It doesn't say what counts. So keep the record of the human editing ready, describe the making truthfully, and don't let one shop be the only door.
 
 ## Quality before release
 - An AI checking its own work as "a panel" missed continuity errors that a fresh reader caught at once. Use reviewers who did not write the text, with a fresh context each round.

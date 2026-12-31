@@ -60,6 +60,7 @@ void main(){vec2 q=(gl_FragCoord.xy-.5*r)/min(r.x,r.y),c=q-vec2(-.2,-.16);float 
  vec3 odd=vec3(-.012,.004,.030)*smoothstep(.35,.75,w.x)+vec3(-.010,.020,.016)*smoothstep(.45,.8,v.y);C=dark+(C-dark)*(.50+.22*exp(-d*d*1.8)+.16*beat)+odd*body*.9;
  float R=.235+.012*b+.022*o,l=length(q-vec2(-.2,-.16)+.012*(v-.5)),in1=smoothstep(R,R-.05,l),edge=exp(-pow((l-R*.93)/.034,2.)),hz=smoothstep(R*.2,R,l);
  C+=(a*1.5+vec3(.10,.09,.10))*(edge*(.17+.10*b+.55*o)*(.55+.9*z)+in1*(1.-hz)*(.10+.08*b+.60*o)*(.5+z))*(.75+.5*g);
+ vec3 calm=dark+(a*.62+vec3(.05,.035,.03))*(1.-.45*hz)*(.86+.14*z+.12*b+.7*o);C=mix(C,calm,in1*.62); // even glow: hollows in a round light read as a skull
  float veil=smoothstep(.0,1.,length(q*vec2(.55,.62)));C=mix(C,dark*.72,veil*.55);
  float e=h(gl_FragCoord.xy+fract(t)*91.7)+h(gl_FragCoord.yx+fract(t*1.7)*53.1)-1.;gl_FragColor=vec4(C+e*1.6/255.,1.);}`;
 const sh=(k,x)=>{const s=g.createShader(k);g.shaderSource(s,x);g.compileShader(s);return s},P=g.createProgram();g.attachShader(P,sh(g.VERTEX_SHADER,V));g.attachShader(P,sh(g.FRAGMENT_SHADER,F));g.linkProgram(P);if(!g.getProgramParameter(P,g.LINK_STATUS)){console.warn(g.getProgramInfoLog(P));return null}

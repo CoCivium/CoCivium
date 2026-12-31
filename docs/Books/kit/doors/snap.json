@@ -1,0 +1,12 @@
+{"id": "cocivium/snap", "title": "Snap, crackle and pop", "by": "CoCivium", "lang": "en",
+ "start": ["Four quick guesses, about things that speed up. Almost everybody gets some of them wrong, and that is the point.", "Tap the answer that you would bet on. It needs no internet. Please don't turn the page to go on: the next page is somebody else's answer."],
+ "go": "Go on, then", "finish": "So what?",
+ "questions": [
+  {"set": "Take thirty steps. How far do you get?", "ask": "Now take thirty steps, but make each one twice as long as the last. Your first is an ordinary step.", "answers": ["Across the city", "Across the country", "Once round the Earth", "Twenty times round the Earth"], "right": 3, "reveal": "Twenty times round the Earth.", "why": "Thirty ordinary steps cross a street. Thirty doubling ones cover about 805,000 kilometres. The last step alone is half the journey."},
+  {"set": "Fold a sheet of paper in half, and in half again.", "ask": "If you could keep going, how many folds until it reached the Moon?", "answers": ["42", "420", "4,200", "It never would"], "right": 0, "reveal": "Forty-two.", "why": "After 41 folds it is a little over half way there. Then you fold it once more."},
+  {"set": "A lily doubles every day. On day 30 it covers the whole pond.", "ask": "When was the pond half covered?", "answers": ["Day 15", "Day 20", "Day 25", "Day 29"], "right": 3, "reveal": "The day before.", "why": "On day 25 it covered about 3% of the pond, and somebody said that there was no hurry."},
+  {"set": "You warm a block of ice, one degree at a time, from twenty below.", "ask": "After nineteen degrees, how much has it changed?", "answers": ["Completely", "About half", "A little", "Hardly at all"], "right": 3, "reveal": "Hardly at all. Then one more degree, and it starts to run.", "why": "Some things do not speed up. They wait, and then they step."}],
+ "end_title": "So what?",
+ "end": ["We feel the straight line. It is what walking, ageing and saving up are like. Doubling and stepping feel like nothing at all, for a long time, and then like an ambush.", "Next time somebody tells you that a thing is growing fast, do not ask how fast. Ask how long it takes to double, and whether it is the kind that steps."],
+ "doors": [{"words": "Put a number on something real, and be scored for it", "url": "https://cocivium.github.io/CoAcademy/forecast/"},
+           {"words": "Read the page behind this, and tell us where it is wrong", "url": "https://cocivium.github.io/CoAcademy/read/?d=Concepts/COBIOLAG_R0.md"}]}
