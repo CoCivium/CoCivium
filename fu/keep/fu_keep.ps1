@@ -22,6 +22,8 @@ if (-not $Look) { $r = & "$py\python.exe" -I "$P\lane\code\fu_reread.py" "$P\lan
 if (Test-Path "$P\stim\shared\.git") { $env:GIT_TERMINAL_PROMPT = '0'; $m = & "$py\python.exe" "$P\lane\code\fu_stim.py" "$P" "$P\stim\shared" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'left note|came back') { Say "$m" } }
 # Tuning: FU looks at its own surroundings every time, and tries one setting when the person has been gone for a while. See fu/tune/fu_tune.py.
 if (Test-Path "$P\lane\code\fu_tune.py") { $m = & "$py\python.exe" "$P\lane\code\fu_tune.py" "$P" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -and $m -notmatch 'nothing to change') { Say "$m" } }
+# Dreaming: once a night, when nobody is there, inside a sandbox. See fu/dream/fu_dream.py.
+if (Test-Path "$P\lane\code\fu_dream.py") { $m = & "$py\python.exe" "$P\lane\code\fu_dream.py" "$P" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'dreamed|did not come|until a person') { Say "$m" } }
 # The shelf: a folder named after its day. It waits if the person has ticked "Hold the shelf" on FU's page, or put a file called HOLD in the folder.
 $lists = try { Get-Content "$P\wall\lists.json" -Raw -Encoding UTF8 | ConvertFrom-Json } catch { $null }
 if ($null -eq $lists) { Say 'cannot read the lists, so no shelf will open'; exit }
