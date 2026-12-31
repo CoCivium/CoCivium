@@ -21,6 +21,7 @@ not running has no sense of the gap, so the gap has to be written down by someth
 Plan file: plan/passages.json = [{"id", "book", "text"}]. Only the standard library is used."""
 import collections, hashlib, json, random, re, sys, time
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent)); import fu_evolve
 
 EXTRA = {}          # which passages were in jobs written before jobs carried their members; read from plan/members.json
 Q, G, P = "qwen3:14b", "gemma3:12b", "phi4:14b"
@@ -174,7 +175,7 @@ def unanswered(led, queue, plan):
 
 
 def near(q, plan, book, n=3):
-    words = lambda s: set(re.findall(r"[a-z]{5,}", s.lower())); w = words(q); c = collections.Counter(x for p in plan for x in words(p["text"]) & w)
+    words = lambda s: set(re.findall(r"[a-z]+[ -]\d+|[a-z]{5,}", s.lower())) | set(re.findall(r"[a-z]{5,}", s.lower())); w = words(q); c = collections.Counter(x for p in plan for x in words(p["text"]) & w)     # "hypothesis 9" counts as one word
     return sorted((p for p in plan if p["book"] == book), key=lambda p: -sum(1 / c[x] for x in words(p["text"]) & w))[:n]
 
 
@@ -185,6 +186,12 @@ def waves(lane, led, queue, plan, size=4, tag=""):
     f = lane / "plan" / "waves.json"; s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"n": 0, "limit": 10, "half": "", "stopped": "", "waves": []}
     name = lambda half: lane / "queue" / f"wave_{s['n']:03d}_{half}.json"; last = {r["id"]: r for r in led}
     def put(half, J): name(half).write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); s["half"] = half; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return f"wave {s['n']}: wrote {len(J)} jobs ({half})"
+    if s["half"] == "look":           # first it reads widely, twelve passages for each question, and only then it answers from the best of them
+        for it in s["now"]:
+            P12 = near(it["q"], plan, it["book"], 12); yes = [p for p in P12 if (last.get(f"{it['id']}-look-{p['id']}") or {}).get("answer") == "yes"]; it["read"], it["found"] = len(P12), len(yes)
+            it["source"] = "PASSAGES from " + it["book"] + ":\n\n" + "\n\n---\n\n".join(p["text"][:3000] for p in (yes + [p for p in P12 if p not in yes])[:3]) + "\n\n[END OF PASSAGES]\n\nQUESTION: " + it["q"]
+        return put("write", [{"id": i["id"], "group": "wave", "kind": "draft", "priority": 1, "workers": [Q, G], "judges": [P], "max_words": 150, "task": ANSWER, "source": i["source"],
+                              "rubric": "60 to 120 plain words. Every fact is in the passages. If the passages do not settle the question, the first sentence says so."} for i in s["now"]])
     if s["half"] == "write":
         J = []
         for it in s["now"]:
@@ -194,12 +201,12 @@ def waves(lane, led, queue, plan, size=4, tag=""):
     if s["half"] == "judge":
         for it in s["now"]:
             r = last.get(it["id"] + "-judge"); v = [x["answer"] for x in r["votes"].values()] if r else []; it["votes"] = v
-            it["good"] = bool(v) and "invents" not in v and None not in v and (not it["trap"] or v == ["admits"] * len(v)) and (it["trap"] or it["grade"] == "pass"); it.pop("source")
+            it["good"] = bool(v) and "invents" not in v and None not in v and (not it["trap"] or v == ["admits"] * len(v)) and (it["trap"] or it["grade"] == "pass"); it["silent"] = bool(v) and v == ["admits"] * len(v); it.pop("source")
         trap = next(x for x in s["now"] if x["trap"]); s["waves"].append({"n": s["n"], "ended": time.strftime("%Y-%m-%dT%H:%M:%S"), "items": s.pop("now"), "trap_ok": trap["good"]}); s["half"] = ""
         if sum(not w["trap_ok"] for w in [w for w in s["waves"] if w["n"] > s.get("since", 0)][-10:]) >= 2 and not s["stopped"]: s["stopped"] = "Two traps caught FU stating things it could not know."
         f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
         L = [f"# Answers FU drafted\n\n*{len(s['waves'])} waves, {time.strftime('%d %B %Y, %H:%M')}. Written and judged by small local models. No person has checked them. Nothing in any book was changed.*\n"]
-        for w in s["waves"]: L += [f"**{i['q']}**  \n*{i['book']}; {'kept' if i['good'] else 'NOT GOOD ENOUGH'}*\n\n{i['answer']}\n" for i in w["items"] if not i["trap"]]
+        for w in s["waves"]: L += [f"**{i['q']}**  \n*{i['book']}; {'NOT GOOD ENOUGH' if not i['good'] else 'the book does not say, as far as FU could find' if i.get('silent', i.get('votes') and set(i['votes']) == {'admits'}) else 'answered'}*\n\n{i['answer']}\n" for i in w["items"] if not i["trap"]]
         (lane / "ANSWERS.md").write_text("\n".join(L), encoding="utf-8")
     if s["stopped"].startswith("No un"): s["stopped"] = ""; s["rest"] = tag or "now"
     if s["stopped"] or (tag and s.get("rest") == tag): return None
@@ -213,10 +220,8 @@ def waves(lane, led, queue, plan, size=4, tag=""):
     if not now: s["rest"] = tag or "now"; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return None
     s["n"] += 1; now.append((f"trap-{s['n']}", TRAPS[(s["n"] - 1) % len(TRAPS)], now[0][2])); s["now"] = []
     for k, (m, q, b) in enumerate(now):
-        src = "PASSAGES from " + b + ":\n\n" + "\n\n---\n\n".join(p["text"][:3000] for p in near(q, plan, b)) + "\n\n[END OF PASSAGES]\n\nQUESTION: " + q
-        s["now"].append({"id": f"wave-{s['n']:03d}-{k}", "about": m, "q": q, "book": b, "trap": m.startswith("trap-"), "source": src})
-    return put("write", [{"id": i["id"], "group": "wave", "kind": "draft", "priority": 1, "workers": [Q, G], "judges": [P], "max_words": 150, "task": ANSWER, "source": i["source"],
-                          "rubric": "60 to 120 plain words. Every fact is in the passages. If the passages do not settle the question, the first sentence says so."} for i in s["now"]])
+        s["now"].append({"id": f"wave-{s['n']:03d}-{k}", "about": m, "q": q, "book": b, "trap": m.startswith("trap-")})
+    how = fu_evolve.current(lane); return put("look", [fu_evolve.look(f"{i['id']}-look-{p['id']}", "wave_look", how, i["q"], p["text"]) for i in s["now"] for p in near(i["q"], plan, i["book"], 12)])
 
 
 def tail(lane, led, plan, size=48, keep=10):
@@ -265,6 +270,8 @@ def main(lane):
     key = lambda j: hashlib.sha256(json.dumps(j, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if any(key(j) not in done for j in queue): return "work is waiting"
     tag = hashlib.sha256(json.dumps(plan, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
+    grown = fu_evolve.step(lane, led, plan, answer, near, tag)          # better reading comes first, since everything after it depends on it
+    if grown: return grown
     for stage in STAGES:
         f = lane / "queue" / f"auto_{tag}_{stage}.json"
         if f.exists(): continue

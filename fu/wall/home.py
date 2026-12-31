@@ -120,6 +120,11 @@ class Home:
             if len(x) > 5 and "calibration" not in x[1]: a = d.setdefault(x[0], [0, 0]); a[1] += 1; a[0] += x[5] == "True"
         return [{"day": k, "good": g, "all": n} for k, (g, n) in list(d.items())[-14:]]
 
+    def mood(self):
+        """What the fire on the wall is made of: only things FU has measured."""
+        h = load(self.root / "fu_sched" / "health_v2.json", {}); T = [x for x in map(load_line, read(self.root / "lane" / "TIMES.jsonl").splitlines()[-1:]) if x]
+        return {"health": h.get("state", "UNKNOWN") if time.time() - h.get("observed_epoch", 0) < 400 else "UNKNOWN", "resting": (self.root / "fu_sched" / "PAUSE").exists(), "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else ""}
+
     def state(self, gauge, last=""):
         h = load(self.root / "fu_sched" / "health_v2.json", {}); w = load(self.root / "lane" / "plan" / "waves.json", {"n": 0, "limit": 10, "half": "", "stopped": "", "waves": []}); T = [load_line(l) for l in read(self.root / "lane" / "TIMES.jsonl").splitlines()]; T = [t for t in T if t]
         paused = (self.root / "fu_sched" / "PAUSE").exists(); fresh = time.time() - h.get("observed_epoch", 0) < 400
@@ -130,7 +135,8 @@ class Home:
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
                 "tide": self.tide.look(w["waves"]),
                 "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
-                "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
+                "evolve": {k: v for k, v in load(self.root / "lane" / "plan" / "evolve.json", {}).items() if k in ("n", "half", "now", "rest", "rounds")},
+                "answers": [{**{k: i[k] for k in ("q", "book", "answer", "good")}, "silent": bool(i.get("silent", i.get("votes") and set(i["votes"]) == {"admits"}))} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
 
 
 def load_line(l):

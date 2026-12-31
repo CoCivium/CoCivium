@@ -46,3 +46,12 @@ def test_the_garden_hides_the_others_and_counts_fairly():
     h.petal(s[1]["id"], 1); h.petal(s[2]["id"], 1); g = h.garden(); assert g["left"] == 0 and len(g["reasons"]) == 3 and sum(sum(b["by"].values()) for b in g["blooms"]) == 20
     h.petal(s[0]["id"], -1); assert h.garden()["reasons"] == [] and W.Home(r).garden()["left"] == 1; h.petal("nonsense", 1); assert h.garden()["left"] == 1
     bad = W.Home(r); bad.votes = {}; assert bad.poll(lambda *a: {"first": 99, "second": 1, "why": ""}) and bad.garden()["waiting"] == 0
+
+
+def test_a_paragraph_goes_out_and_the_answer_lands_beside_it(tmp_path):
+    import json, wall as w
+    W = w.Wall(tmp_path / "wall", ask=lambda *a: {}); W.write("a", "private words that stay at home"); W.write("b", "a verse to send"); W.write("c", "there is so much to do, CoLead all please"); W.carry("b", True)
+    go = {s["id"]: s.get("go") for s in W.d["strokes"]}; assert go == {"a": None, "b": True, "c": True}; W.carry("c", False); W.write("c", "still CoLead all, please"); assert W.d["strokes"][2]["go"] is False          # kept back, and stays kept back
+    d = tmp_path / "stim" / "answers"; d.mkdir(parents=True); (d.parent / "state.json").write_text(json.dumps({"seen": ["b"]})); (d / "n.md").write_text("# Answer\n\n### `b`\n\nA kind reply.\nSecond line.\n\n### `zzz`\n\nnobody\n\n## Not done\n\nx"); W.home_again(); W.home_again()
+    m = [x for x in W.d["marks"] if x["who"] == w.BIG]; assert len(m) == 1 and m[0]["stroke"] == "b" and m[0]["text"] == "A kind reply.\nSecond line." and W.d["strokes"][1]["sent"]
+    W.carry("b", False); assert W.d["strokes"][1]["go"]; W.write("b", "a verse to send, now longer than six words long"); W.contest(W.d["strokes"][1], []); assert any(x["who"] == w.BIG for x in W.d["marks"])

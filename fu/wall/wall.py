@@ -1,6 +1,7 @@
 """FU Wall: a shared surface. You write or talk; local AIs leave a few marks beside it. No send button.
    python wall.py [folder] [--open]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
-What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing is sent anywhere, and nothing is acted on."""
+What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing leaves this computer, except a paragraph that you send to a bigger AI:
+press the words under it, or write "Claude" at its start or "CoLead" anywhere in it. You can still keep it back until FU's next note goes."""
 import hashlib, json, os, random, re, subprocess, sys, threading, time, urllib.request, uuid, webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -18,6 +19,7 @@ Write 12 to 30 plain words, as 'you'. Mention something particular from the para
 Example, for a paragraph about moving a book club outdoors:
 {"kind": "doubt", "note": "You solve the noise, but not the rain. Four of your last six dates were wet. Who decides, and by what hour, that you stay inside?"}"""
 VOTE = "Some marks were left beside a paragraph. Which ONE would help the writer most? Distrust praise, vagueness and anything invented. Answer with its number."
+CALLS = re.compile(r"^\W*claude\b|\bcolead\b", re.I); BIG = "bigger"
 sha = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
 
 
@@ -57,8 +59,29 @@ class Wall:
                 if not text.strip(): return
                 s = {"id": sid}; at = next((i + 1 for i, x in enumerate(self.d["strokes"]) if x["id"] == after), len(self.d["strokes"])); self.d["strokes"].insert(at, s)
             s["text"], s["t"] = text, time.time()
+            if "go" not in s and CALLS.search(text): s["go"] = True             # called by name
             if not text.strip(): self.d["marks"] = [m for m in self.d["marks"] if m["stroke"] != sid]
             self.save({"wrote": sid, "text": text})
+
+    def carry(self, sid, go):
+        with self.lock:
+            s = next((x for x in self.d["strokes"] if x["id"] == sid), None)
+            if s and not s.get("sent"): s["go"] = bool(go); self.save({"carry": sid, "go": bool(go)})
+
+    def home_again(self):
+        """Bring answers from bigger AIs to the paragraph they belong to. In an answer file, each one starts with ### `the paragraph's id`."""
+        d = self.dir.parent / "stim"
+        try: sent = set(json.loads((d / "state.json").read_text(encoding="utf-8-sig"))["seen"])
+        except (OSError, ValueError, KeyError): sent = set()
+        with self.lock:
+            new = [s for s in self.d["strokes"] if s.get("go") and not s.get("sent") and s["id"] in sent]
+            for s in new: s["sent"] = True
+            had = set(self.d.setdefault("read", [])); files = [f for f in sorted((d / "answers").glob("*.md")) if f.name not in had]
+            for f in files:
+                self.d["read"].append(f.name)
+                for sid, words in re.findall(r"^### `([^`]+)`[^\n]*\n(.*?)(?=^#|\Z)", f.read_text(encoding="utf-8"), re.S | re.M):
+                    if words.strip() and any(s["id"] == sid for s in self.d["strokes"]): self.d["marks"].append({"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "text": words.strip()[:4000], "t": time.time(), "of": ""})
+            if new or files: self.save({"came_home": [f.name for f in files]})
 
     def rub(self, mid):
         with self.lock: self.d["marks"] = [m for m in self.d["marks"] if m["id"] != mid]; self.save({"rubbed": mid})
@@ -90,15 +113,15 @@ class Wall:
             if sha(s["text"]) != of: return                                     # the person has moved on; leave it
             old = {(m["who"], m["text"]): m for m in self.marks(s)}; new = [old.get(got[i]) or {"id": uuid.uuid4().hex[:12], "stroke": s["id"], "who": got[i][0], "text": got[i][1], "t": time.time()} for i in best]
             for m in new: m["of"] = of
-            self.d["marks"] = [m for m in self.d["marks"] if m["stroke"] != s["id"]] + new; self.tried[s["id"]] = of
+            self.d["marks"] = [m for m in self.d["marks"] if m["stroke"] != s["id"] or m["who"] == BIG] + new; self.tried[s["id"]] = of
             self.save({"contest": s["id"], "offered": got, "votes": votes})
 
     def turn(self, now, last):
         s = self.due(now)
         if s: self.contest(s, [])
-        elif now - last > IDLE and self.d["marks"]:                              # the fire keeps moving: one old mark must defend its place
-            m = random.choice(self.d["marks"]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)
-            if s and m["of"] == sha(s["text"]): self.contest(s, [x for x in self.marks(s) if x["id"] != m["id"]][:1] )
+        elif now - last > IDLE and [m for m in self.d["marks"] if m["who"] != BIG]:                              # the fire keeps moving: one old mark must defend its place
+            m = random.choice([m for m in self.d["marks"] if m["who"] != BIG]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)
+            if s and m["of"] == sha(s["text"]): self.contest(s, [x for x in self.marks(s) if x["id"] != m["id"] and x["who"] != BIG][:1] )
         elif self.home and self.home.poll(self.ask): return False
         else: return False
         self.busy = ""; return True
@@ -136,7 +159,8 @@ def serve(wall, port=PORT):
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time())}, ensure_ascii=False).encode())
+                wall.home_again(); mood = home.mood()
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood}, ensure_ascii=False).encode())
             self.out(404)
         def do_POST(self):
             n = int(self.headers.get("Content-Length") or 0)
@@ -148,6 +172,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/list": home.change(b)
                 elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
                 elif self.path == "/pause": home.pause(b["on"] is True, str(b.get("word", "")))
+                elif self.path == "/carry": wall.carry(b["id"], b["go"])
                 elif self.path == "/more": home.more()
                 elif self.path == "/tide": home.tide.say(b)
                 else: return self.out(404)
