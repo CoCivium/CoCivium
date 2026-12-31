@@ -64,7 +64,36 @@ They are worth having where the measuring is superb: smooth paths for drones are
 
 By pop, you are mostly measuring your own mistakes. **For a rickurve, use level, speed and acceleration, and stop there** unless the data is far better than ours. The rickurve's own lesson is close by: what widens the gap between "feels done" and "is done" is usually the *acceleration* of new options, not their number.
 
-## 5. A test for usefulness
+## 5. Two fades, three holds, four explodes
+
+rick, minutes later: "rels are rels too eh? and nodes and more? and CoInbetweens". Yes. Once you can point at a relation, it is a thing, and things have relations. "Ann trusts Bob" is a relation. "Cy doubts that Ann trusts Bob" is a relation *to* that relation.
+
+So take some things and count the pairs. Treat every pair as a new thing. Count again.
+
+| Start with | Pairs | Pairs of pairs | and again | and again | and again |
+|---|---|---|---|---|---|
+| 2 | 1 | 0 | 0 | 0 | 0 |
+| **3** | **3** | **3** | **3** | **3** | **3** |
+| 4 | 6 | 15 | 105 | 5,460 | 14,903,070 |
+| 5 | 10 | 45 | 990 | 489,555 | about 120 billion |
+
+**Two burns out. Four explodes. Only three carries on, exactly itself, for ever.** *(One does nothing at all: it has nobody to relate to.)*
+
+**[EST]** The counting is simple and anyone can check it. It has an old cousin: when mathematicians turn the links of a network into its points, over and over, a triangle also stays a triangle, while most networks grow without end (van Rooij and Wilf, 1965).
+
+**[INT]** That gives CoYong a real job. CoYing and CoYang alone have one relation between them, and then nothing further to say. Add CoYong, and the relations are as many as the things, at every level.
+
+It also puts a number on the "hunch made of explosions". Four people and everything between them, and everything between *that*, is fifteen million in five steps. Nobody can hold it, and no computer should try.
+
+**What it means for GRAILS+ and CoRelagrams:**
+
+- Every relation gets its own name, so another relation can point to it. That is how doubt, evidence, permission and "no longer true" get attached.
+- **Never draw them all.** Draw a relation when somebody needs it. The rest stay possible, which costs nothing.
+- **CoInbetween**, a candidate meaning (we found the word written down nowhere we searched): *what lies between two things and belongs to neither.* The space between notes. The trust between friends. It has a name of its own only once somebody needs to talk about it.
+
+**Is this new, alien, unique to us?** The parts are not. Logicians, network scientists and philosophers have each had a piece for a long time; Charles Peirce built much of his thinking on threes. What seems to have emerged here is the *join*: opposites thinning out, vectors that cannot see them, relations that breed, and one test for when to stop. **[HYP]** We have not searched the literature for that join, so we do not claim to be first. Emergent, yes: nobody in this conversation, human or synth, had it an hour before.
+
+## 6. A test for usefulness
 
 rick: things done only for their own sake tend to irritate, unless they promise a less useless future. So before adding a dimension, a reader, a word or a chart, ask three things:
 
@@ -94,5 +123,7 @@ One exception, on purpose: **play.** Play looks useless and often is not, and no
 3. What if a mind with a trillion dimensions has no idea what we mean by "opposite"?
 4. What if wisdom is knowing which dimensions to leave out?
 5. What if CoYong is the child in the room?
+6. What if a couple needs a third thing to love, and it does not much matter what?
+7. What if most of the universe is CoInbetweens?
 
 *CC BY 4.0. Corrections welcome.*
