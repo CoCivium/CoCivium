@@ -10,6 +10,10 @@ We told rick to press *Export data* in ChatGPT's settings. **OpenAI doesn't offe
 
 What its help pages do describe: the workspace's **owner** opens the *Members* page, presses the three dots beside a member, and chooses *Export data*, "if available". Other OpenAI pages say flatly that Business has no export. We don't know which is true for this account. It takes a minute to look.
 
+## If it is already paid for
+
+rick thinks that ChatGPT is paid for about a year, and Claude by the month. Then nothing is saved by leaving ChatGPT early. **Turn off the renewal now, and use what is left:** as a second opinion on finished pieces, left in the private inbox, where FU's side can pick them up. FU doesn't drive it, doesn't sign in to it, and isn't trained on what it writes. The date to be out by is the day before the renewal. *We haven't seen that date.*
+
 ## The order
 
 1. **Look for the owner's export.** If it is there, the file goes to Downloads, and [FU does the rest](BRING_YOUR_CHATS_HOME_R0.md).

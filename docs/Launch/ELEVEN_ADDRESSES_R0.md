@@ -18,6 +18,6 @@
 
 All eleven names are looked after at GoDaddy. **Use temporary forwarding (302), not permanent (301)**, so that browsers don't remember it when the doorman takes over.
 
-**cocivia.org** is at Cloudflare. Its placeholder isn't built from any repository that we found, so it was probably uploaded by hand. Replace it with [CoCivia's page](https://cocivium.github.io/CoAcademy/cocivia/).
+**cocivia.org: DONE, 31 December, 17:31.** One temporary redirect rule at Cloudflare, *Home page to CoCivia (temporary)*, sends the home page only to [CoCivia's page](https://cocivium.github.io/CoAcademy/cocivia/). Checked from X2. The old site is still behind it, untouched. To undo: switch the rule off.
 
 **Done when** each opens over https, from a computer that isn't ours, without a warning.
