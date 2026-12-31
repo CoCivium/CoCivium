@@ -45,3 +45,7 @@ The small window belongs to the browser tab that opened it. Close the tab and it
 
 **H1 [HYP].** In a week, rick opens the bar more often than the wall. *Against it:* he doesn't, and then the bar is clutter and should go.
 **H2 [HYP].** Of ten readers shown a page with the button, three press it. *Against it:* none do, or somebody says that it was in the way.
+
+## The same sky in every size (31 December, evening)
+
+rick wrote on the wall that he loves its living background, that it relaxes him, and that the small sizes didn't have it. Now they do. He also asked whether it might wake people up a little when that helps. So there is a choice of three: *as it is*, *calm*, *lively*. **The person chooses. It never changes by itself in order to change them.** A background that quietly steers somebody's mood is the kind of thing that we'd object to in anybody else's product. We don't know yet whether any of the three helps thinking.

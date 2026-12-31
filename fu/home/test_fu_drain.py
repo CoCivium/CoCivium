@@ -51,3 +51,15 @@ def test_other_zips_and_broken_ones(tmp_path):
     d = tmp_path / "dl"; d.mkdir(); (d / "bad.zip").write_bytes(b"nope"); z = d / "x.zip"
     with zipfile.ZipFile(z, "w") as f: f.writestr("photo.txt", "x")
     os.utime(z, (1, 1)) if os.name == "nt" else os.utime(z, (time.time() - 300,) * 2); assert run(tmp_path) == "chats: nothing new"
+
+
+def test_pieces_copied_while_scrolling_become_one_chat(tmp_path):
+    L = [f"Line {i}: something was said here about the small boat and the winter." for i in range(40)]; C = tmp_path / "co" / "home" / "copies"; C.mkdir(parents=True)
+    def put(n, x, t): (C / n).write_text("\n\n".join(x), encoding="utf-8"); os.utime(C / n, (time.time() - t,) * 2)
+    put("a.md", ["Menu"] + L[20:40] + ["Ask anything"], 900); put("b.md", ["Menu"] + L[8:25] + ["Ask anything"], 800); put("c.md", L[0:12], 700); put("d.md", L[0:12], 600); put("z.md", ["Quite another matter, about soup and the doctor.", "It goes on.", "And stops."], 500)
+    m = run(tmp_path); H = tmp_path / "co" / "home"; I = json.loads((H / "index.json").read_text()); assert "2 came home" in m and len(I) == 2
+    t = (H / next(e["file"] for e in I.values() if e["words"] > 100)).read_text(); assert [l for l in t.splitlines() if l.startswith("Line ")] == L
+    assert "is each one whole" in (H / "HOME.md").read_text() and json.loads((H / "home.json").read_text())["exported"] == 0; assert run(tmp_path) == "chats: nothing new"
+
+def test_two_chats_that_only_share_a_footer_stay_two():
+    assert len(D.join([("a", "Good morning to all of you here\nYes\nOK\nBye"), ("b", "A different day and a different thing\nYes\nOK\nBye")])) == 2

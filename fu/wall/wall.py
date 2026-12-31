@@ -225,7 +225,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if not self.mine(): return self.out(403)
             if front and (f := front.get(self.path)): return self.out(*f)
             if self.path in ("/", "/wall"): return self.out(200, (here / ("home.html" if self.path == "/" else "wall.html")).read_bytes(), "text/html")
-            if self.path in ("/bar", "/bar.js"): return self.out(200, (here / ("bar.html" if self.path == "/bar" else "bar.js")).read_bytes(), "text/html" if self.path == "/bar" else "text/javascript")
+            if self.path in ("/bar", "/bar.js", "/cloud.js"): return self.out(200, (here / ("bar.html" if self.path == "/bar" else self.path[1:])).read_bytes(), "text/html" if self.path == "/bar" else "text/javascript")
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":

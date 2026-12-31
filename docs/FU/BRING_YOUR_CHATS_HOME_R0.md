@@ -14,7 +14,8 @@ rick has stopped asking for exports: *his came late, cut short, or unreadable.* 
 1. **Ask the chat for its own handoff first.** One message: *what we decided, what is still open, what I should not lose, in my words where you can.* 69 such pages are already at home. For most chats this is enough.
 2. **For the few that matter word for word, copy them by hand.** Click in the chat, Ctrl+A, Ctrl+C. A small program that rick has had since the autumn ("CoCarry Catcher") sees any copy longer than 500 letters, saves it as a file, writes down its fingerprint, and skips anything it has already.
 3. **Look at the first line and the last line of what was saved.** A long chat may show only part of itself until you scroll. *Not tested yet on a very long one.* If the beginning is missing, scroll to the top and copy again: overlaps do no harm.
-4. **FU reads the files,** as below, from step 4.
+4. **FU joins the pieces,** in whatever order you copied them, into one file from the oldest line to the newest. Overlaps are laid on each other. It shows you the first and last line, so that you can see whether it is whole.
+5. **FU reads it, and makes three piles:** *only yours*, *could be public*, and *you say*. When it isn't sure, it asks, and until you answer it stays private. Nothing goes out by itself. *(rick's idea, 18:13 the same evening.)*
 
 **What we won't do:** let a program walk through the website and take everything. A person looking at their own chat and copying it is one thing. A robot doing it can cost them the account, and we'd be teaching everybody a trick that breaks when the page changes.
 
