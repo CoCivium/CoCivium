@@ -149,6 +149,7 @@ def serve(wall, port=PORT):
                 elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
                 elif self.path == "/pause": home.pause(b["on"] is True, str(b.get("word", "")))
                 elif self.path == "/more": home.more()
+                elif self.path == "/tide": home.tide.say(b)
                 else: return self.out(404)
             except (ValueError, KeyError, TypeError, StopIteration): return self.out(400)
             self.out(200, b"{}")

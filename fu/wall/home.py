@@ -1,5 +1,6 @@
 """FU's home page: what FU is doing, the lists people and FU share, what it found, and the details for anyone who wants them.
 Reads FU's own files and changes nothing in them, except: the lists, the pause file, and permission for ten more waves. All three need a person's click."""
+import tide
 import hashlib, json, os, re, threading, time, uuid
 from collections import OrderedDict
 from pathlib import Path
@@ -26,7 +27,7 @@ def load(p, d):
 
 class Home:
     def __init__(self, root):
-        self.root = Path(root); self.f = self.root / "wall" / "lists.json"; self.lock = threading.RLock(); self.lists = load(self.f, None) or [{"id": i, "name": n, "items": [{"id": uuid.uuid4().hex[:10], "text": t, "done": bool(d)} for t, d in x]} for i, n, x in START]
+        self.root = Path(root); (self.root / "wall").mkdir(parents=True, exist_ok=True); self.tide = tide.Tide(self.root); self.f = self.root / "wall" / "lists.json"; self.lock = threading.RLock(); self.lists = load(self.f, None) or [{"id": i, "name": n, "items": [{"id": uuid.uuid4().hex[:10], "text": t, "done": bool(d)} for t, d in x]} for i, n, x in START]
         if not self.f.exists(): self.save()
         self.vf = self.root / "wall" / "votes.json"; self.votes = load(self.vf, {})
 
@@ -127,6 +128,8 @@ class Home:
                 "page": hashlib.sha256((Path(__file__).with_name("home.html")).read_bytes()).hexdigest()[:12], "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
                 "waves": {"n": len(w["waves"]), "rest": bool(w.get("rest")), "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"][-10:]]},
                 "diary": [t for t in map(load_line, read(self.root / "lane" / "days.jsonl").splitlines()) if t][-60:][::-1],
+                "tide": self.tide.look(w["waves"]),
+                "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
                 "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
 
 

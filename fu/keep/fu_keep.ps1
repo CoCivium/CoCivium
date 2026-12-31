@@ -17,6 +17,8 @@ if (-not (Up 'http://127.0.0.1:11434/api/version')) { Say 'started the model ser
 if (-not ($cmds -match 'fu_scheduler\.ps1')) { Say 'started the FU scheduler again'; if (-not $Look) { Start-Process conhost.exe -ArgumentList '--headless', "`"$pwsh`"", '-NoProfile', '-File', "`"$P\fu_sched\fu_scheduler.ps1`"" } }
 if (-not (Up 'http://127.0.0.1:8765/home')) { Say 'started the FU page again'; if (-not $Look) { Start-Process "$py\pythonw.exe" -ArgumentList "`"$P\wall_app\wall.py`"" -WorkingDirectory "$P\wall_app" } }
 if (-not $Look) { $r = & "$py\python.exe" -I "$P\lane\code\fu_reread.py" "$P\lane" 2>$null; if ($r -match 'wrote|could not|only') { Say "$r" } }
+# The nudge: one note a day at most, with a reason, for whichever larger mind wakes next. See fu/stim/fu_stim.py.
+if (Test-Path "$P\stim\shared\.git") { $env:GIT_TERMINAL_PROMPT = '0'; $m = & "$py\python.exe" "$P\lane\code\fu_stim.py" "$P" "$P\stim\shared" $(if ($Look) { '--look' }) 2>$null; if ($Look) { $m } elseif ($m -match 'left note|came back') { Say "$m" } }
 # The shelf: a folder named after its day. It waits if the person has ticked "Hold the shelf" on FU's page, or put a file called HOLD in the folder.
 $lists = try { Get-Content "$P\wall\lists.json" -Raw -Encoding UTF8 | ConvertFrom-Json } catch { $null }
 if ($null -eq $lists) { Say 'cannot read the lists, so no shelf will open'; exit }
