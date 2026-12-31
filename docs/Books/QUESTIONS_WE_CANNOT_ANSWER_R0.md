@@ -26,7 +26,7 @@ It did not make sure. The next morning a different AI, working separately, found
 ## How far to trust this
 
 - One small model decided whether each passage was an answer. It will have made mistakes both ways.
-- We looked for three of them by hand. The books did not answer any of the three. But the first one above was no discovery: the book already lists it as an open question, in the same words.
+- We searched for four of them by hand (1, 2, 4 and 6) and found no answer. But the first two were no discovery: the book already lists both as open questions, the first in the same words.
 
 ## If you know an answer
 
