@@ -1,5 +1,7 @@
 # CoCivium white papers (working drafts R0, December 2026)
 
+> **Short of time, or allergic to speculation?** [Read these papers with a setting](https://cocivium.github.io/CoAcademy/read/): only what others have shown, our claims with their tests, or everything. What is folded is counted, and opens.
+
 **Status: public working drafts.** The steward, rick Ballard, is revising them himself, iterating with AIs (expected January 2027). Each longer paper opens with a contribution statement and the same "How to assess this paper" section ([also on its own page](HOW_TO_ASSESS.md)): the steward's own assessment framework, offered alongside, not instead of, a university's criteria. Each ends with Appendix Z, "Beyond flat-pack".
 
 They are the prior works behind a proposed PhD-by-prior-publication route and a proposed **DhP** (WP08): an assessment of a whole body of work rather than one thesis.
