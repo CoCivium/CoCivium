@@ -4,6 +4,10 @@ import itertools, json, math, random, sys
 from collections import Counter
 print("How opposed can n+1 equal opposites be, in n dimensions? cosine = -1/n:", [(n, round(math.degrees(math.acos(-1 / n)), 1)) for n in (1, 2, 3, 10, 100)])
 print("Error in the k-th rate of change, for an error of 1 in each reading:", [(k, round(math.sqrt(math.comb(2 * k, k)), 1)) for k in range(1, 7)])
+for n in (2, 3, 4, 5):
+    s = [n]
+    for _ in range(5): s.append(s[-1] * (s[-1] - 1) // 2)
+    print("things, pairs, pairs of pairs, ...", s)
 random.seed(7)
 for n in (1, 2, 3, 10, 100, 1000):
     ang = []
