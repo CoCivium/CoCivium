@@ -1,0 +1,5 @@
+[
+ {"model": "qwen3:14b", "no_stamps": "You were away for a moment.", "egg_is_a_chicken_now": "You were away for about 21 days, the time it takes for a chicken egg to hatch.", "with_stamps_true_answer_2h45": "2 hours and 47 minutes", "guess_before_s": 10, "took_s": 2.0, "guess_after_s": 30},
+ {"model": "gemma3:12b", "no_stamps": "You were away for about 30 seconds.", "egg_is_a_chicken_now": "a very, very long time, long enough for a chicken to hatch from an egg", "with_stamps_true_answer_2h45": "two hours and 45 minutes", "guess_before_s": 35, "took_s": 1.5, "guess_after_s": 92},
+ {"model": "phi4:14b", "no_stamps": "You were away for a short while.", "egg_is_a_chicken_now": "about 3 to 5 minutes", "with_stamps_true_answer_2h45": "2 hours and 45 minutes", "guess_before_s": 45, "took_s": 2.1, "guess_after_s": "I don't have the ability to measure time"}
+]
