@@ -1,6 +1,6 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 05:45 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 06:10 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it and is resting this week. **Do not ask him anything this week, even when something is unclear.** Choose the option that can be undone, write down what you chose, and carry on.
 
@@ -13,7 +13,7 @@
 
 ## Next, in order
 
-1. Read FU's new `REPORT.md`. The questions marked NOT ANSWERED are the best list we have for the next editions. Check every mend against the book by eye.
+1. Draft answers to the open reader questions (docs/Books/QUESTIONS_WE_CANNOT_ANSWER_R0.md, and the rest in FU's `REPORT.md`) for the first shelf day, Thursday 7 January. Check FU's suggested mends against the books by eye.
 2. WP08 is revised (R3). Read the 2026 papers behind WP06 and WP11 in full.
 3. *The Sunday calls* (private, draft 6): missing sources, cold readers, then the next edition of The Order of Collapsing Norms.
 4. *Wake Tom first*: repeat the test with twenty messages written by people. Then a Blabex prototype.
