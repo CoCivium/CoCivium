@@ -9,6 +9,7 @@
 - **FU**, on rick's PC (X2), checks which reader questions each book already answers, then retries its suggested mends, writes `REPORT.md`, and goes on to an endless list. Its page is `WONDERS.md`: never more than ten lines. Both are in `Documents/CoPIA/lane/` on X2, with `TIMES.jsonl` (what it expected, and what happened). To stop it: a file called `PAUSE` in `fu_sched`.
 
 - **FU's home page** on X2 (desktop icon "FU", or `127.0.0.1:8765`) shows the ten waves, the lists and what FU found. FU's drafted answers are in `Documents/CoPIA/lane/ANSWERS.md`: check them by eye before any goes into a book.
+- **What next?** rick and three local models vote on FU's home page (`Documents/CoPIA/wall/votes.json`). Take the fullest bloom first.
 - **The wall**, on X2 (desktop icon "FU Wall"): where rick writes and talks. Read `Documents/CoPIA/wall/WALL.md` first in any new session. It is private: quote nothing from it in public without asking.
 - **Standing word from rick:** carry on without being told. Named approvals still apply to publishing under his name to new places, sending, spending and deleting.
 

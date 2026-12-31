@@ -34,6 +34,8 @@ The same program serves a home page at `/`. Plain things on top: what FU is doin
 
 The shape at the top has no face on purpose. It breathes at FU's real pace, and lies still when FU rests. The small marks by the headings are grown from the words beside them. They are a pattern, not a language.
 
+**The garden** is how we choose what FU does next. Each thing still to do is a bud. Everybody has five petals to give: the person, and each of three AIs. The AIs choose without seeing anyone else's petals, and each reads the list from a different place. Their petals stay hidden until the person has given all five, because a suggestion seen first can sway anybody. Then every petal opens in its owner's colour, with one sentence from each AI. The fullest bloom goes first. It is advice, and a person can overrule it.
+
 From this page a person can pause FU, let it carry on, or allow ten more waves. Nothing else can be started here.
 
 Run: `python wall.py --open` (add `--wall` to go straight to the wall). It needs Python, and Ollama for the marks. Without Ollama it is still a wall. Tests: `python -m pytest test_wall.py`.

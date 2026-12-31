@@ -30,7 +30,7 @@ def ollama(model, system, user, schema):
 
 class Wall:
     def __init__(self, folder, ask=ollama):
-        self.dir = Path(folder); self.dir.mkdir(parents=True, exist_ok=True); self.f = self.dir / "wall.json"; self.ask = ask; self.lock = threading.RLock(); self.busy = ""; self.tried = {}
+        self.dir = Path(folder); self.dir.mkdir(parents=True, exist_ok=True); self.f = self.dir / "wall.json"; self.ask = ask; self.lock = threading.RLock(); self.busy = ""; self.tried = {}; self.home = None
         self.d = json.loads(self.f.read_text(encoding="utf-8")) if self.f.exists() else {"strokes": [], "marks": []}
 
     def save(self, event):
@@ -99,6 +99,7 @@ class Wall:
         elif now - last > IDLE and self.d["marks"]:                              # the fire keeps moving: one old mark must defend its place
             m = random.choice(self.d["marks"]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)
             if s and m["of"] == sha(s["text"]): self.contest(s, [x for x in self.marks(s) if x["id"] != m["id"]][:1] )
+        elif self.home and self.home.poll(self.ask): return False
         else: return False
         self.busy = ""; return True
 
@@ -119,7 +120,9 @@ def show(url):
 
 
 def serve(wall, port=PORT):
-    here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None; ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
+    here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None
+    if wall: wall.home = home
+    ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a): pass
@@ -143,6 +146,7 @@ def serve(wall, port=PORT):
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.write(b["id"], str(b["text"]), b.get("after"))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
                 elif self.path == "/list": home.change(b)
+                elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
                 elif self.path == "/pause": home.pause(b["on"] is True)
                 elif self.path == "/more": home.more()
                 else: return self.out(404)

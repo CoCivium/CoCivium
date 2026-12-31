@@ -36,3 +36,13 @@ def test_lists_waves_and_pause():
     h.pause(True); assert h.state(None)["paused"]; h.pause(False); assert not (r / "fu_sched" / "PAUSE").exists(); f = r / "lane" / "plan" / "waves.json"
     f.write_text(json.dumps({"n": 10, "limit": 10, "half": "judge", "stopped": "", "waves": []})); h.more(); assert json.loads(f.read_text())["limit"] == 10
     f.write_text(json.dumps({"n": 10, "limit": 10, "half": "", "stopped": "x", "waves": []})); h.more(); s = json.loads(f.read_text()); assert s["limit"] == 20 and not s["stopped"]
+def test_the_garden_hides_the_others_and_counts_fairly():
+    w = make(); r = w.dir / "co"; (r / "wall").mkdir(parents=True); h = W.Home(r); s = h.seeds(); seen = []
+    def ask(m, sy, u, sc): seen.append(u); return {"first": 1, "second": 2, "why": "It matters."}
+    while h.poll(ask): pass
+    assert len(seen) == 3 and len(set(seen)) == 3 and "petal" not in " ".join(seen)
+    for i in range(4): h.petal(s[0]["id"], 1)
+    g = h.garden(); assert g["left"] == 1 and g["reasons"] == [] and g["waiting"] == 3 and set(g["blooms"][0]["by"]) <= {"you"} and not g["blooms"][1]["by"]
+    h.petal(s[1]["id"], 1); h.petal(s[2]["id"], 1); g = h.garden(); assert g["left"] == 0 and len(g["reasons"]) == 3 and sum(sum(b["by"].values()) for b in g["blooms"]) == 20
+    h.petal(s[0]["id"], -1); assert h.garden()["reasons"] == [] and W.Home(r).garden()["left"] == 1; h.petal("nonsense", 1); assert h.garden()["left"] == 1
+    bad = W.Home(r); bad.votes = {}; assert bad.poll(lambda *a: {"first": 99, "second": 1, "why": ""}) and bad.garden()["waiting"] == 0

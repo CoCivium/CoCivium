@@ -1,12 +1,17 @@
 """FU's home page: what FU is doing, the lists people and FU share, what it found, and the details for anyone who wants them.
 Reads FU's own files and changes nothing in them, except: the lists, the pause file, and permission for ten more waves. All three need a person's click."""
-import json, os, re, threading, time, uuid
+import hashlib, json, os, re, threading, time, uuid
 from collections import OrderedDict
 from pathlib import Path
 
 START = [("fu", "What FU needs to become", [("Works day and night by itself", 1), ("Keeps its own clock", 1), ("Finds the questions our books do not answer", 1), ("A wall you can write on", 1), ("Ten careful waves without a slip", 0),
           ("One useful job with the internet cable out", 0), ("Starts again on a second machine", 0), ("CoChat knows what FU is", 0), ("Its memory switched back on, safely", 0), ("A stranger installs it, uses it, and leaves with everything", 0)]),
          ("you", "For you, when you feel like it", []), ("home", "Around the house", [])]
+
+
+PETALS = 5; VOTERS = ["qwen3:14b", "gemma3:12b", "phi4:14b"]
+WHICH = ("You are one of a small household of people and AIs. Each of you has five petals to give to the things FU, a small home-made AI helper, should do next. Choose the ONE that matters most, and a second. "
+         "Think about what would hurt most if it stayed undone. Then give your reason in one plain sentence of at most 22 words, about the first choice. Do not flatter anyone.")
 
 
 def read(p, d=""):
@@ -23,6 +28,45 @@ class Home:
     def __init__(self, root):
         self.root = Path(root); self.f = self.root / "wall" / "lists.json"; self.lock = threading.RLock(); self.lists = load(self.f, None) or [{"id": i, "name": n, "items": [{"id": uuid.uuid4().hex[:10], "text": t, "done": bool(d)} for t, d in x]} for i, n, x in START]
         if not self.f.exists(): self.save()
+        self.vf = self.root / "wall" / "votes.json"; self.votes = load(self.vf, {})
+
+    # The garden. Everyone gets five petals. The others' petals stay hidden until the person has given all of theirs, so that nobody is swayed.
+    def seeds(self): return [i for i in next((l for l in self.lists if l["id"] == "fu"), {"items": []})["items"] if not i["done"]][:9]
+
+    def keep(self, event):
+        t = self.vf.with_suffix(".tmp"); t.write_text(json.dumps(self.votes, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, self.vf)
+        with open(self.vf.with_name("votes_history.jsonl"), "a", encoding="utf-8") as f: f.write(json.dumps({"t": time.strftime("%Y-%m-%dT%H:%M:%S"), **event}, ensure_ascii=False) + "\n")
+
+    def petal(self, item, by):
+        with self.lock:
+            live = {i["id"] for i in self.seeds()}; mine = self.votes.setdefault("you", {"give": {}}); g = mine["give"]
+            if item not in live or by not in (1, -1): return
+            if by == 1 and sum(n for k, n in g.items() if k in live) < PETALS: g[item] = g.get(item, 0) + 1
+            if by == -1 and g.get(item, 0) > 0: g[item] -= 1
+            self.keep({"voter": "you", "give": g})
+
+    def garden(self):
+        with self.lock:
+            s = self.seeds(); live = {i["id"] for i in s}; mine = {k: n for k, n in self.votes.get("you", {"give": {}})["give"].items() if k in live and n}; left = PETALS - sum(mine.values()); others = {v: self.votes[v] for v in VOTERS if v in self.votes} if left == 0 else {}
+            return {"left": left, "waiting": sum(v in self.votes and self.votes[v]["of"] == self.sign() for v in VOTERS), "reasons": [{"who": v, "for": next((i["text"] for i in s if i["id"] == o["first"]), ""), "why": o["why"]} for v, o in others.items() if o["first"] in live],
+                    "blooms": [{"id": i["id"], "text": i["text"], "by": {**({"you": mine[i["id"]]} if i["id"] in mine else {}), **{v: o["give"][i["id"]] for v, o in others.items() if o["give"].get(i["id"])}}} for i in s]}
+
+    def sign(self): return hashlib.sha256("|".join(i["id"] for i in self.seeds()).encode()).hexdigest()[:12]
+
+    def poll(self, ask):
+        """Ask one AI that has not voted on the present choices. They never see the person's petals, or each other's."""
+        with self.lock: s = self.seeds(); of = self.sign()
+        if len(s) < 3: return False
+        for v in VOTERS:
+            if self.votes.get(v, {}).get("of") == of or time.time() < self.votes.get(v, {}).get("again", 0): continue
+            r = VOTERS.index(v) * 2; o = s[r % len(s):] + s[:r % len(s)]                       # each reads the list from a different place, so that being first is no advantage
+            try:
+                a = ask(v, WHICH, "\n".join(f"{n}. {i['text']}" for n, i in enumerate(o, 1)), {"type": "object", "properties": {"first": {"type": "integer"}, "second": {"type": "integer"}, "why": {"type": "string"}}, "required": ["first", "second", "why"]})
+                x, y = o[int(a["first"]) - 1], o[int(a["second"]) - 1]; assert x is not y and int(a["first"]) > 0 and int(a["second"]) > 0; new = {"of": of, "first": x["id"], "give": {x["id"]: 3, y["id"]: 2}, "why": " ".join(str(a["why"]).split())[:240]}
+            except Exception: new = {**self.votes.get(v, {"give": {}, "first": "", "why": ""}), "of": self.votes.get(v, {}).get("of", ""), "again": time.time() + 900}
+            with self.lock: self.votes[v] = new; self.keep({"voter": v, **new})
+            return True
+        return False
 
     def save(self):
         with self.lock:
@@ -78,7 +122,7 @@ class Home:
         paused = (self.root / "fu_sched" / "PAUSE").exists(); fresh = time.time() - h.get("observed_epoch", 0) < 400
         wonders = [m.strip() for m in re.findall(r"^\d+\. (.+?)\s*$", read(self.root / "lane" / "WONDERS.md"), re.M)]
         return {"paused": paused, "health": {"state": h.get("state", "") if fresh else "UNKNOWN", "checks": [{"name": c["name"], "ok": c["ok"], "say": c["detail"]} for c in h.get("checks", [])]}, "gauge": gauge,
-                "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "wonders": wonders, "events": self.events(), "days": self.days(),
+                "stage": T[-1]["stage"] if T and "took_s" not in T[-1] else "", "times": T[-8:], "lists": self.lists, "garden": self.garden(), "wonders": wonders, "events": self.events(), "days": self.days(),
                 "waves": {"n": len(w["waves"]), "limit": w["limit"], "going": bool(w["half"]), "stopped": w["stopped"], "list": [{"n": x["n"], "trap_ok": x["trap_ok"], "good": sum(i["good"] for i in x["items"] if not i["trap"]), "of": sum(not i["trap"] for i in x["items"])} for x in w["waves"]]},
                 "answers": [{k: i[k] for k in ("q", "book", "answer", "good")} for x in reversed(w["waves"]) for i in x["items"] if not i["trap"]]}
 
