@@ -1,8 +1,8 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 06:59 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 17:35 Toronto time, by Claude.*
 
-**What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it and is resting this week. **Do not ask him anything this week, even when something is unclear.** Choose the option that can be undone, write down what you chose, and carry on.
+**What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it. **Ask him as little as possible, one thing at a time.** Choose the option that can be undone, write down what you chose, and carry on.
 
 ## Running without anyone
 
@@ -15,12 +15,13 @@
 
 ## Next, in order
 
-1. Draft answers to the open reader questions (docs/Books/QUESTIONS_WE_CANNOT_ANSWER_R0.md, and the rest in FU's `REPORT.md`) for the first shelf day, Thursday 7 January. Check FU's suggested mends against the books by eye.
-2. WP08 is revised (R3). Read the 2026 papers behind WP06 and WP11 in full.
-3. *The Sunday calls* (private, draft 6): missing sources, cold readers, then the next edition of The Order of Collapsing Norms.
-4. *Wake Tom first*: repeat the test with twenty messages written by people. Then a Blabex prototype.
-5. Intelligent Aliens: compare the two private builds (master list 201), then the next edition.
-6. WP01 rebuilt as a blind twin, before 10 January.
+1. **Thursday 7 January, 10:00:** the shelf opens by itself with three numbered editions, unless rick says "Hold the shelf". The first tide is the same day.
+2. **Dead addresses:** cocivia.org was mended on 31 December. The GoDaddy names wait for rick to sign in: [the work order](../Launch/ELEVEN_ADDRESSES_R0.md).
+3. **ChatGPT:** [leave in this order](../FU/LEAVING_A_PAID_AI_R0.md). First see whether the owner's *Export data* exists. FU then sorts the open items of 69 handoffs (receipt in CoInbox).
+4. **One reader who isn't rick** for [the book that you can play](../Books/A_BOOK_YOU_CAN_PLAY_R0.md). Then one *which way?* page at the front of one white paper.
+5. **FU:** a brake for loops, and the swap test inside its lane; then CoCivia's light and voice on the ember and FU's page.
+6. **Gather the proof of rick's own editing** for each nonfiction book: one shop may ask.
+7. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 

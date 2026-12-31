@@ -343,3 +343,5 @@ This list was built from today's work. The older backlogs below hold more, and t
 310. rick, 31 Dec 17:23: drain ChatGPT, end the paid seat, and shed logins. **Plan:** docs/FU/LEAVING_A_PAID_AI_R0.md. **Correction:** his plan is Business, which has no ordinary export; our advice in the chat-drain work was wrong. WAITS ON RICK: look for *Export data* beside his name on ChatGPT's Members page.
 311. **Roll call of 69 ChatGPT handoffs on X2:** all there, all readable. Receipt in CoInbox, claude/2026-12-31. Three chats that waited for X2 have their answer. NEXT: FU sorts their open items into done, still wanted, and no longer needed here, and somebody checks the sorting.
 312. **Our own Git host:** run Forgejo, don't build one. X1, after its hold is lifted. NEXT: a trial on X2 that restores one repository with GitHub blocked.
+313. **cocivia.org mended**, 31 Dec 17:31, with rick's leave of 17:05: one temporary redirect. The ten or so GoDaddy names still wait for his sign-in there.
+314. rick, 31 Dec 17:31: ChatGPT may be prepaid for a year, Claude by the month. So: no hurry, renewal off, and use the rest as a second opinion. docs/FU/LEAVING_A_PAID_AI_R0.md.
