@@ -1,4 +1,6 @@
-# The wall
+# The wall, now called CoWall
+
+*Named by CoSteward{rick}, 31 December 2026. A quick search found no product of that name, only a near one, GoWall, for meetings. That was a look, and not a trademark check.*
 
 *R0, 31 December 2026. A first sketch that works, on one home PC.*
 

@@ -345,3 +345,6 @@ This list was built from today's work. The older backlogs below hold more, and t
 312. **Our own Git host:** run Forgejo, don't build one. X1, after its hold is lifted. NEXT: a trial on X2 that restores one repository with GitHub blocked.
 313. **cocivia.org mended**, 31 Dec 17:31, with rick's leave of 17:05: one temporary redirect. The ten or so GoDaddy names still wait for his sign-in there.
 314. rick, 31 Dec 17:31: ChatGPT may be prepaid for a year, Claude by the month. So: no hurry, renewal off, and use the rest as a second opinion. docs/FU/LEAVING_A_PAID_AI_R0.md.
+315. **Corrects 314.** OpenAI's mail of May says that the ChatGPT Business plan is billed **monthly, for two seats**. WAITS ON RICK: look at the billing page.
+316. rick, 31 Dec 17:33: FU as the keeper of one memory for many minds. Idea and test: docs/FU/ONE_MEMORY_MANY_MINDS_R0.md. NEXT: the twenty questions; run the home half first.
+317. rick, 31 Dec 17:34: "Talk with FU" belongs on the wall, and **the wall is now CoWall**. The big button goes there; CoChat is the second one. FU's reminder about exporting ChatGPT is corrected.

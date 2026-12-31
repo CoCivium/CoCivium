@@ -19,7 +19,7 @@ public class Ember : Form {
     k = DeviceDpi / 96f; FormBorderStyle = FormBorderStyle.None; ShowInTaskbar = false; TopMost = true; StartPosition = FormStartPosition.Manual; DoubleBuffered = true; BackColor = Rock; ClientSize = new Size(S(390), S(520)); Text = "FU"; KeyPreview = true; AccessibleName = "FU. Say something, and press Enter.";
     box = new TextBox { BorderStyle = BorderStyle.None, BackColor = Rock, ForeColor = Bone, Font = new Font("Candara", 15), Multiline = true, Location = new Point(S(30), S(398)), Size = new Size(S(330), S(58)), AccessibleName = "Say something to FU" }; Controls.Add(box);
     hint = new Label { Text = "Say something", ForeColor = Dim, BackColor = Rock, Font = box.Font, AutoSize = true, Location = new Point(0, 0), Cursor = Cursors.IBeam }; hint.Click += (o, e) => box.Focus(); box.Controls.Add(hint);
-    Link("The wall", 30, () => OpenWall()); Link("What FU is doing", 108, () => OpenFU()); Link("Fly through it all", 238, () => OpenMap());
+    Link("CoWall", 30, () => OpenWall()); Link("What FU is doing", 108, () => OpenFU()); Link("Fly through it all", 238, () => OpenMap());
     box.TextChanged += (o, e) => { hint.Visible = box.Text.Length == 0; kick = Math.Min(1.4, kick + .35); Warm(); };
     box.KeyDown += (o, e) => { if (e.KeyCode == Keys.Enter && !e.Shift) { e.SuppressKeyPress = true; Say(); } };
     KeyDown += (o, e) => { if (e.KeyCode == Keys.Escape) Hide(); }; Deactivate += (o, e) => Hide();
