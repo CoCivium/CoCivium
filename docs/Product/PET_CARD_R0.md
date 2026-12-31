@@ -5,7 +5,7 @@
 
 rick would like every user to have one pet, by default a kitten: made by them, or picked and compared, tried out in some small game, telling "very bad jokes perhaps", with strengths and weaknesses that make up for their person's own; free, open, and able one day to follow them. *[said, shortened]*
 
-**Live, first version:** [Pick a pet](https://cocivium.github.io/CoAcademy/pets/). Six bodies, six colours, five dials, four ordinary moments to try it in. It joins [the kitten who was here first](https://cocivium.github.io/CoAcademy/kitten/), who helps people to make worlds and stories.
+**Live, first version:** [Pick a pet](https://cocivium.github.io/CoAcademy/pets/). Six bodies (pictures from Fluent Emoji, MIT), six colours, five dials, four ordinary moments to try it in. It joins [the kitten who was here first](https://cocivium.github.io/CoAcademy/kitten/), who helps people to make worlds and stories.
 
 ## The whole pet
 
