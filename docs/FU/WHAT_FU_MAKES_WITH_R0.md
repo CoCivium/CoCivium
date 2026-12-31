@@ -39,6 +39,15 @@ We hold: a copy of each tool at a fixed version, its licence, its fingerprint, a
 - **Everybody:** says what it is. No real person's face or voice, unless that person asked, here, for that use.
 - **No studio's characters.** Ours or nobody's.
 
+## First trial, 31 December 2026, on rick's own PC
+
+Both worked, offline, with `fu/makers/fu_make.py`. Every file carries a receipt.
+
+- **Pictures.** Three kittens from one order, all far better than ours. It took one to three minutes each, because FU's thinking models were holding the card at the same time. That must be fixed: one of them has to step aside.
+- **It forged a signature.** We asked for no text, and one of the three came back with an artist's initials in the corner. No such artist exists. **Rule: look for signatures, and throw the picture away or say so.** Never leave one in.
+- **Voice.** Three voices, six seconds of speech in one to seven. Only their length and loudness were checked by machine. A person has to listen.
+- Not done yet: the blind test, seven of ten, and anything for CoCivia.
+
 ## The test for each tool
 
 Ten orders. A person who does not know which is which picks between the new tool, the Fluent picture, and Claude's drawing. If the new one does not win seven of ten, it goes back in the box.
