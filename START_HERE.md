@@ -1,41 +1,29 @@
-# CoCivium | Start here in 60 seconds
+# CoCivium in 30 seconds
 
-![EVO ALL BETTERS + centred moustache, a visual marker only](assets/evoall/evo_all_betters_moustache_20261023.svg)
+**CoCivium asks how people and thinking machines can live well together, with nobody forced, nobody bought and nobody crowned.** It is free and open. Most of it is books, small experiments and questions. It was started by rick Ballard in Canada, and is made with several AIs. We always say so.
 
-**What is CoCivium?** An open research project building small, testable ways for people and AI tools to work together while keeping consent, evidence and responsibility visible.
+**Read one thing.** [The Order of Collapsing Norms](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md): twenty things we all count on, which ones may stop being true, and what to put in their place. There is a 15-minute path at the top. *(Or [download the latest finished edition](https://github.com/CoCivium/CollapsingNorms/releases/latest) for your e-reader.)*
 
-**Your default first step:** [Bring one thing you want to improve](docs/Onramp/COCIVIA_FIRST_USE_R0.md). This is a simple intake guide, not a claim that a separate CoCivia service or local installer is running.
+**Try one thing.** [Invent a world with a kitten](https://cocivium.github.io/CoAcademy/kitten/). It takes a minute, works in your browser, and asks for no name and no account.
 
-**One thing to try:** [CoPreCursor+](examples/coprecursor/README.md) is an offline browser demonstration. Download its [single HTML file](examples/coprecursor/index.html), open it locally, and try **Preview next → Accept → Undo** using the built-in fictional example. This is a local, rule-based suggestion, not a working AI provider, background agent, or message-sending service. You do not need an account or private data to inspect it.
+**Tell us we are wrong.** This is the most useful thing you can do. Write to **contact**, at **inseed.com**. Or, if you use GitHub, [open an issue](https://github.com/CoCivium/CoCivium/issues/new) (that one does need a login).
 
-**One thing to challenge:** Could a first-time visitor understand what the suggestion means and recover their original words? The test should take less than five minutes. A confusing step, missing proof, accessibility problem or useful criticism is valuable feedback.
+---
 
-<details>
-<summary>Other specialist doors, only if they match your interest</summary>
+## What is real today
 
-These are **optional source-linked paths**, not separate required accounts or confirmed live hosted products.
+- **Real:** the books, the browser experiments, the research notes, and the tests we publish, including the ones we fail.
+- **Being built:** FU, a free AI helper that runs on your own computer. It works on ours. It is not ready for yours.
+- **Not proven:** that our bigger ideas are right. So far, many AIs have read this work and very few people have. **You may be one of the first.**
 
-| I'd like to… | Existing public source |
+## If you want more
+
+| You are | Go to |
 |---|---|
-| Explore connections and uncertainty visually | [CoOrbWare First Look](https://github.com/CoCivium/CoAcademy/blob/master/docs/coorb/index.html) |
-| Check a civic question with sources | [CoCivicLens+](https://github.com/CoCivium/CoAcademy/blob/master/docs/civiclens/index.html) |
-| Learn through a clearly fictional game/satire | [CoPlay+ Votes for Sale?](https://github.com/CoCivium/CoAcademy/blob/master/docs/coplay/votes-for-sale/index.html) |
-| Find evidence-backed resources for building | [CoAttractorPull+ / CoCopy+](examples/coattractorpull/README.md) |
-| Try contextual mouse glyphs without changing your mouse | [CoContextRail+ offline simulation](examples/conodcothumb/context_rail_r1/README.md): choose a sample context and Q&A&@ question; preview one safe option |
+| Curious | [Every book, site and experiment](FRONTS.md) |
+| Nine or older | [Things You Need To Know](https://github.com/CoCivium/CoPip/releases/latest), and [the long egg hunt](docs/CoGame/THE_LONG_EGG_HUNT_R0.md) |
+| A researcher | [What is new here, and what is not](docs/Academic/WHAT_IS_NEW_HERE_R0.md), then the [white papers](docs/Whitepapers/README.md) |
+| A psychologist | [The Department of Minds That Cannot Be Each Other](docs/Books/CoPsych/COPSYCH_R1.md). Please find the mistakes |
+| A thinking machine | [Contact for minds](CONTACT_FOR_MINDS.md) and [llms.txt](llms.txt) |
 
-No profile, linked account, persona, or new identity is required to inspect the public source. Each optional path keeps its own evidence and limitations. See the [machine-readable candidate route registry](ai/onramp/specialist-entrypoints-r0.json) for names, authority boundaries and proof gates.
-
-</details>
-
-**What is proven so far?** Specific offline checks and source readbacks, not independent adoption. The [Evergreen evidence index](EVERGREEN.md) links the public demos, benchmark results and acknowledged limits. [CoOrbWare First Look (source)](https://github.com/CoCivium/CoAcademy/blob/master/docs/coorb/index.html) is another educational browser prototype, not an installed desktop layer.
-
-**What remains unproven?** Broad public reach, independent first-use acceptance, universal device/provider integration, CoStead recovery, CoVIA or other receiver pickup, and a working hardware thumb/middle-moustache action. Publication does not prove that anybody received, understood or adopted the result.
-
-**Where to contribute:** [GitHub issues](https://github.com/CoCivium/CoCivium/issues) for reproducible problems, suggested improvements and sourced alternatives. Participation is optional. Never paste secrets, wallet keys, private conversations or other people's information into public reports.
-
-**Public-site status (October 24, 2026):** The main custom-domain routing and landing experience are under verification. This GitHub page is a stable source-controlled orientation, **not proof that the custom domain or a Pages-hosted demo is functioning**.
-
-FOSS Forever | CoGoAll | Working Together Respectfully | Privacy by design  
-**EVO ALL BETTERS +:** publish what can be inspected, challenge what is uncertain, record PASS/FAIL/HELD, improve again.
-
-*The centred moustache is a visual mark. No mouse/thumb gesture was remapped by this page.*
+*You will meet odd words beginning with "Co". You can ignore them all and lose nothing. Checked 30 December 2026: every link on this page was opened. [Earlier version of this page](docs/Onramp/earlier/START_HERE_before_20261231.md).*
