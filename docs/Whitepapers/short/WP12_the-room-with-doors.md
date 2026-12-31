@@ -31,7 +31,7 @@ The studies above vary *how much* people see of each other. They mostly do not v
 | **Nobody is kept** | You can leave with your own work, whole, in a form you can use | Export gives you a pile of files and no context |
 | **No price for closing the door** | Your absence is not shown, scored or explained | "Last seen", streaks, a read receipt |
 
-A fourth idea follows. A good room also has **quiet corners**: a member can think alone and return without having to publish what they thought.
+One practical detail follows. A good room also has a **private page** for each member. Neither the group nor its AI can see it, and nobody is told that it is being used.
 
 ## What would prove us wrong
 

@@ -30,7 +30,7 @@ Less than it may seem. Release trains, version numbers and living reviews all ex
 
 The promise we now print is short: *a numbered edition never changes; a new one comes on the first Thursday of a month at most; a mistake that could hurt somebody is fixed at once, and we say so.* ([The book in your hands](../../Concepts/THE_BOOK_IN_YOUR_HANDS_R0.md).)
 
-We adopted it after getting it wrong. In late December 2026 some of our books went through several editions within days. On the day this page was written, a check found that one book still carried older copies of two papers that had since been corrected. **Continuous change had not kept the work in step with itself.** It had hidden the gap.
+We adopted it after getting it wrong. In late December 2026 some of our books went through several editions within days. On the day this page was written, a check found that one book still carried older copies of two papers that had since been corrected. **Constant change had let two copies drift apart,** and because everything was always changing, nobody noticed.
 
 ## What would prove us wrong
 

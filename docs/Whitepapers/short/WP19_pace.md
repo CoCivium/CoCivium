@@ -10,7 +10,7 @@ rick Ballard, CoSteward the least, CoCivium. WP19, short paper R1, 31 December 2
 
 ## In plain words
 
-If a person has to check each piece of work, adding helpers soon stops helping. There is a simple rule for where. **Divide the time it takes to make a piece by the time it takes to check it, and add one.** Past that number of helpers, little more gets finished, and everything waits longer. The arithmetic is old. Using it to decide how many AI agents to start is less common than it should be. We would be wrong if checked output kept rising in step with the number of helpers while the checking stayed as good.
+If a person has to check each piece of work, adding helpers soon stops helping. There is a simple rule for where. **Divide the time it takes to make a piece by the time it takes to check it, and add one.** Past that number of helpers, little more gets finished, and everything waits longer. The arithmetic is old. We suggest using it to decide how many AI agents to start. We would be wrong if checked output kept rising in step with the number of helpers while the checking stayed as good.
 
 ## What is already known
 

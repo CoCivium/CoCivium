@@ -40,7 +40,7 @@ FU is CoCivium's helper. It runs small open models on one desktop computer and w
 
 We read eight of the suggested repairs ourselves. None improved the book. They were smoother and said less.
 
-**The 38 unanswered questions are the real yield.** They tell the authors where the books are silent, which nobody knew before. At 9,855 jobs, that is one useful finding for about every 260 jobs. It may well have been worth it: the computer was idle, the electricity was cheap, and no person had to wait. **But the large number did not tell us so. The small one did.**
+**We judge the 38 unanswered questions to be the useful part.** They tell the authors where the books are silent, which we did not know before. At 9,855 jobs, that is one useful finding for about every 260 jobs. It may well have been worth it: the computer was idle, the electricity was cheap, and no person had to wait. **But the large number did not tell us so. The small one did.**
 
 ## What this paper adds [INT]
 

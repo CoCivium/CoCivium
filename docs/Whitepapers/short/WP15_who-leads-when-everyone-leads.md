@@ -27,7 +27,7 @@ The closest paper sends an action to a person when its *risk score* passes a thr
 |---|---|---|---|
 | **Undone in a moment** | An agent, alone | A draft, a test, a change on a branch | The undo is tried, not assumed |
 | **Undone with effort** | An agent, who says so at once | A change to a live page | The way back is written beside it |
-| **Cannot be undone** | A person, each time, by name | Sending, publishing to a store, paying, deleting, anything about a child | The person's own words |
+| **Cannot be undone** | A person, each time, by name | Sending, publishing to a store, paying, deleting, anything about a child | The person has said yes to this very act |
 
 Three details matter more than the table.
 

@@ -10,7 +10,7 @@ rick Ballard, CoSteward the least, CoCivium. WP22, short paper R1, 31 December 2
 
 ## In plain words
 
-In December 2026 we handed an AI 86 megabytes of our own work, and most of it could not be read. So we came to think that an index should go first, with the pages fetched as needed. We tested the idea on a made-up register of 40 lighthouses. **The whole text won on right answers: 79% against 41%. By the rule we had fixed, our claim fails.** But look at *how* each way went wrong. With the whole text in front of them, the models gave **50 wrong answers and never once said "I don't know".** With the index, they gave **5 wrong answers, and said "not found" 137 times.** So the choice is not simply about size. It is about whether you would rather be told more, or bluffed less. We would be wrong if other models, given a whole text, admitted gaps as often as they do with an index.
+In December 2026 we handed an AI 86 megabytes of our own work, and most of it could not be read. So we came to think that an index should go first, with the pages fetched as needed. We tested the idea on a made-up register of 40 lighthouses. We had claimed that the index would give more right answers. **It gave fewer: 41%, against 79% for the whole text. Our claim fails.** But look at *how* each way went wrong. With the whole text in front of them, the models gave **50 wrong answers and never once said "I don't know".** With the index, they gave **5 wrong answers, and said "not found" 137 times.** So the choice is not simply about size. It is about whether you would rather be told more, or bluffed less. We would be wrong if other models, given a whole text, admitted gaps as often as they do with an index.
 
 ## What is already known
 

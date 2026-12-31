@@ -10,7 +10,7 @@ rick Ballard, CoSteward the least, CoCivium. WP21, short paper R1, 31 December 2
 
 ## In plain words
 
-CoCivium advises people to ask several different minds, and not one mind several times. It sounds wise, so we tested it. Three different AI models voted on 115 questions with known answers. **The mixed panel got 73% right. The best single model, asked three times, got 83%.** The panel's mistakes *were* more varied. It lost because two weaker members can outvote a stronger one. So our advice needs a condition: a mixed panel protects you when you do **not** know which mind to trust, or when no one mind is clearly better. It is no substitute for finding out. We would be glad to be shown a case where the panel wins fairly.
+CoCivium advises people to ask several different minds, and not one mind several times. It sounds wise, so we tested it. Three different AI models voted on 115 questions with known answers. **The mixed panel got 73% right. The best single model, asked three times, got 83%.** The panel's mistakes *were* more varied. It lost because two weaker members can outvote a stronger one. So our advice needs a condition: a mixed panel may protect you when no one mind is clearly better. It is no substitute for finding out which one is. We would be glad to be shown a case where the panel wins fairly.
 
 ## What is already known
 
@@ -46,7 +46,7 @@ Asking one model three times barely helped either: 82.6% against 81.7%.
 |---|---|
 | **One mind is clearly better at this** | Ask it. Use the others to *challenge* it, not to outvote it |
 | **They are about equally good** | A mixed panel should help, if their mistakes differ |
-| **You do not know who is good** | A mixed panel was a little better than the average member here (73% against 71%). First, though, test them on questions you can check |
+| **You do not know who is good** | A mixed panel did about as well as the average member here (73% against 71%, too close to call). First, test them on questions you can check |
 | **The answer matters to people** | Ask people, including those it will happen to. Three machines are not a public |
 
 The old version of this paper proposed that every institution ask its own people, an AI, and an independent AI, without letting them see each other's answers. We keep the part about people, the part about not peeking, and the rule that the decision stays human. **We withdraw the suggestion that adding AI models is, by itself, a safeguard.**
