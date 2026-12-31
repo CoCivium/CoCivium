@@ -9,8 +9,9 @@ finished, and writes the next one. After the last stage it writes REPORT.md and 
   pick            which of four questions would most improve the book? -> a ranking for each book
   fix             for the passages that lost most often: the exact words, a repaired version, and why
   open            is each book's best question already answered somewhere in that same book?  -> the truly open ones
-  waves           ten short rounds it starts by itself: draft answers to the unanswered questions, with one trap in each; then it waits for a person
-  mend2           the "fix" stage again, with the format checked by rule: on 30 Dec 2026 the model copied the passage back 100 times in 101
+  waves           short rounds it starts by itself: draft answers to the unanswered questions, with one trap in each. It goes on for as long as
+                  at least half the answers are kept and no more than one trap in ten catches it. Otherwise it leaves this work until the books change. Nobody has to say "go on".
+  fix, mend2      retired 31 Dec 2026: suggested repairs to single sentences. 2 of 101 passed, and none that a person read was better than the original.
   report          the top of each list, on one page. Nothing is changed in any book: FU suggests, others decide.
   the tail        for ever: take passages from two different books and ask what they have to say to each other that neither says alone.
                   The new answers meet the ten best so far, and the best ten stay. WONDERS.md is always one page: the work is endless,
@@ -41,7 +42,7 @@ MEND = ("Find the ONE sentence in the source that most needs mending: it contrad
 LINK = ("Two passages, from two different books by the same people. Write ONE sentence that says what they have to tell each other that neither says alone: a tension, a shared mistake, "
         "or a use one could make of the other. Under 35 words. Plain words. Name the actual ideas. No introduction. Do not write that they 'both explore' or 'both highlight' something.")
 BEST = ("Four sentences, A, B, C and D, each joining two ideas. Which one would make a thoughtful stranger stop and think, because it is true, specific and not obvious? You must choose one.")
-STAGES = ("ask", "pick", "fix", "open", "mend2")
+STAGES = ("ask", "pick", "open")
 SECONDS = {"ask": 2.9, "pick": 1.7, "fix": 12.6, "open": 0.9, "mend2": 8.0}     # per job, measured on X2 on 30 Dec 2026, except the last two, which are guesses
 
 
@@ -177,9 +178,10 @@ def near(q, plan, book, n=3):
     return sorted((p for p in plan if p["book"] == book), key=lambda p: -sum(1 / c[x] for x in words(p["text"]) & w))[:n]
 
 
-def waves(lane, led, queue, plan, size=4):
+def waves(lane, led, queue, plan, size=4, tag=""):
     """Short rounds that FU starts by itself: four answers to reader questions, and one trap, a question that cannot be answered from the book.
-    It stops by itself after `limit` waves, or as soon as two traps have caught it inventing. Only a person can allow more."""
+    There is no fixed number of waves. After each one it looks at how it is doing: if fewer than half of its last twelve answers were kept, it leaves this
+    work until the books have changed (a new `tag`). If two traps in ten catch it inventing, it stops, and only a person can allow more. The rest of its work goes on either way."""
     f = lane / "plan" / "waves.json"; s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"n": 0, "limit": 10, "half": "", "stopped": "", "waves": []}
     name = lambda half: lane / "queue" / f"wave_{s['n']:03d}_{half}.json"; last = {r["id"]: r for r in led}
     def put(half, J): name(half).write_text(json.dumps(J, ensure_ascii=False), encoding="utf-8"); s["half"] = half; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return f"wave {s['n']}: wrote {len(J)} jobs ({half})"
@@ -199,12 +201,16 @@ def waves(lane, led, queue, plan, size=4):
         L = [f"# Answers FU drafted\n\n*{len(s['waves'])} waves, {time.strftime('%d %B %Y, %H:%M')}. Written and judged by small local models. No person has checked them. Nothing in any book was changed.*\n"]
         for w in s["waves"]: L += [f"**{i['q']}**  \n*{i['book']}; {'kept' if i['good'] else 'NOT GOOD ENOUGH'}*\n\n{i['answer']}\n" for i in w["items"] if not i["trap"]]
         (lane / "ANSWERS.md").write_text("\n".join(L), encoding="utf-8")
-    if s["stopped"] or s["n"] >= s["limit"]: return None
+    if s["stopped"].startswith("No un"): s["stopped"] = ""; s["rest"] = tag or "now"
+    if s["stopped"] or (tag and s.get("rest") == tag): return None
+    if tag and s.get("rest"): s["rest"] = ""; s["since"] = s["n"]            # the books have changed: there is something new to ask
+    real = [i["good"] for w in [w for w in s["waves"] if w["n"] > s.get("since", 0)][-3:] for i in w["items"] if not i["trap"]]
+    if len(real) >= 3 * size and 2 * sum(real) < len(real): s["rest"] = tag or "now"; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return None
     ids, text = unanswered(led, queue, plan); used = {i["about"] for w in s["waves"] for i in w["items"]}; byid = {p["id"]: p for p in plan}; now = []
     for m in ids:
         q = answer(lane, last[m]).splitlines()[0] if m in last and answer(lane, last[m]) else ""
         if len(now) < size and m not in used and q and q.lower() not in text and m[4:] in byid: now.append((m, q, byid[m[4:]]["book"]))
-    if not now: s["stopped"] = "No unanswered questions left."; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return None
+    if not now: s["rest"] = tag or "now"; f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8"); return None
     s["n"] += 1; now.append((f"trap-{s['n']}", TRAPS[(s["n"] - 1) % len(TRAPS)], now[0][2])); s["now"] = []
     for k, (m, q, b) in enumerate(now):
         src = "PASSAGES from " + b + ":\n\n" + "\n\n---\n\n".join(p["text"][:3000] for p in near(q, plan, b)) + "\n\n[END OF PASSAGES]\n\nQUESTION: " + q
@@ -243,8 +249,18 @@ def tail(lane, led, plan, size=48, keep=10):
     return put("links", J)
 
 
+def diary(lane, led, now=None):
+    """One line for each finished day, so that somebody who has been away can see what each day came to. Small numbers first: what was kept, then how much was done."""
+    f = lane / "days.jsonl"; have = {d["day"] for d in rows(f)}; today = time.strftime("%Y-%m-%d", time.localtime(now)); w = lane / "plan" / "waves.json"; W = json.loads(w.read_text(encoding="utf-8"))["waves"] if w.exists() else []
+    best = json.loads((lane / "plan" / "tail.json").read_text(encoding="utf-8")).get("top", []) if (lane / "plan" / "tail.json").exists() else []; days = collections.Counter(r["ts"][:10] for r in led)
+    for d in sorted(days):
+        if d < today and d not in have:
+            it = [i for x in W if x["ended"][:10] == d for i in x["items"]]; rec = {"day": d, "kept": sum(i["good"] for i in it if not i["trap"]), "of": sum(not i["trap"] for i in it), "traps": sum(i["trap"] for i in it), "fooled": sum(i["trap"] and not i["good"] for i in it), "jobs": days[d], "thought": best[0]["text"] if best else ""}
+            with f.open("a", encoding="utf-8") as o: o.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+
 def main(lane):
-    lane = Path(lane); plan = json.loads((lane / "plan" / "passages.json").read_text(encoding="utf-8")); led = rows(lane / "ledger.jsonl"); m = lane / "plan" / "members.json"; EXTRA.update(json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}); done = {r["job"] for r in led}
+    lane = Path(lane); plan = json.loads((lane / "plan" / "passages.json").read_text(encoding="utf-8")); led = rows(lane / "ledger.jsonl"); m = lane / "plan" / "members.json"; EXTRA.update(json.loads(m.read_text(encoding="utf-8")) if m.exists() else {}); done = {r["job"] for r in led}; diary(lane, led)
     queue = [j for p in sorted((lane / "queue").glob("*.json")) for d in [json.loads(p.read_text(encoding="utf-8"))] for j in (d if isinstance(d, list) else [d])]
     key = lambda j: hashlib.sha256(json.dumps(j, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if any(key(j) not in done for j in queue): return "work is waiting"
@@ -256,7 +272,7 @@ def main(lane):
         return f"wrote {len(J)} jobs for stage {stage}"
     mark = lane / "plan" / f"reported_{tag}_{len(STAGES)}"
     if not mark.exists(): clock(lane, None, 0); report(lane, led, queue, plan); mark.write_text(time.strftime("%Y-%m-%dT%H:%M:%S")); return "wrote REPORT.md"
-    return waves(lane, led, queue, plan) or tail(lane, led, plan)
+    return waves(lane, led, queue, plan, tag=tag) or tail(lane, led, plan)
 
 
 if __name__ == "__main__": print(json.dumps({"refill": main(sys.argv[1])}))
