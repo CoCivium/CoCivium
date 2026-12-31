@@ -1,0 +1,24 @@
+name: FU in one file
+on:
+  pull_request: {paths: ["fu/one/**", "fu/wall/**", ".github/workflows/fu-one.yml"]}
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyinstaller==6.11.1 pytest==8.3.4
+      - run: python -m pytest -q fu/one
+      - shell: bash
+        run: |
+          cd fu/wall
+          pyinstaller --noconfirm --onefile --noconsole --name FU --paths . --add-data "wall.html;." --add-data "bar.html;." --add-data "bar.js;." --add-data "fonts;fonts" --add-data "../one/one.html;." --add-data "../../LICENSE;." --distpath ../../out ../one/fu_one.py
+      - run: python fu/one/smoke.py out/FU.exe
+      - shell: bash
+        run: cd out && sha256sum FU.exe | tee FU.exe.sha256 && ls -l
+      - uses: actions/upload-artifact@v4
+        with: {name: FU-one-file, path: out, retention-days: 30}

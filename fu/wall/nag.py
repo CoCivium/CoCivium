@@ -46,9 +46,9 @@ class Nag:
                 "dream_new": bool(d) and time.mktime(time.strptime(d, "%Y-%m-%dT%H:%M")) > s.get("dream", {}).get("done", 0), "ember": (r / "fu_tray" / "ember_first_seen.txt").exists(), "chats": self.chats()}
 
     def chats(self):
-        """Old conversations with other AIs. Asked for once; and told, when they are all read, that they may be put away."""
+        """Old conversations with other AIs. Told, when they are all read, that they may be put away."""
         h = load(self.root / "home" / "home.json", {})
-        if not h.get("chats"): return "Your old chats with other AIs could live here too. On ChatGPT Business: Workspace settings, Members, the three dots beside your name, Export data if it is there. On other plans: Settings, Data controls. FU does the rest when the file lands in Downloads."
+        if not h.get("chats"): return ""          # it used to ask for an export. On 31 December 2026 rick said that those come back broken, and no more of them: copying by hand is the way (docs/FU/BRING_YOUR_CHATS_HOME_R0.md)
         return f"FU has read all {h['chats']} of your old chats. You may archive them where they came from, if you like." if h.get("read") == h["chats"] else ""
 
     def now(self, tide_in=False, t=None):
