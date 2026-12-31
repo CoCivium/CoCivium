@@ -1,0 +1,31 @@
+# The wall
+
+*R0, 31 December 2026. A first sketch that works, on one home PC.*
+
+> "Villages would gather around a fire that lit up a cave wall, and all would finger paint on shared surfaces, with reverence for each other's contributions." CoSteward{rick}, 31 December 2026
+
+A chat box makes you ask, wait, and ask again. This is a surface. You write or talk on it. There is no send button. When you pause, local AIs come up and leave a mark beside your words.
+
+**How the marks work**
+
+- Three small models from three makers each offer one mark. Then each votes, without being told who wrote what, and a vote for your own does not count. The best two stay.
+- When nobody is writing, the fire keeps moving: every ten minutes or so, one old mark has to defend its place.
+- A mark may say something back more clearly, ask, disagree, or name one small step. It may not flatter.
+
+**What is promised**
+
+- No AI changes the person's words. Rub out any mark, and it stays out unless you change the paragraph.
+- Everything stays on the computer. Nothing is sent, and nothing written here is carried out as an order.
+- Every change is kept in `history.jsonl`. `WALL.md` is a plain copy that opens in anything.
+
+**The fire is the gauge.** Its size follows how fast FU is really working, and one line says what is left and roughly how long. No scores. A number that can be chased will be chased.
+
+**Where it could go [INT].** One surface in place of many: the ticker as its bottom edge, the orb as the door you open it with, the old bars retired. Other views (a map, a book, a picture) would be other walls behind the same door. First it has to earn its place as one plain wall.
+
+**What it cannot do yet:** more than one computer; pictures; finding what you wrote about this before; handing a paragraph to the wider team. Marks can be wrong, and nobody has checked them.
+
+**It has failed if** the person goes back to a plain text file within a month.
+
+**Before growing it:** many people have built good shared editors, and some are free to use (Etherpad, Yjs). For several computers at once we should borrow one of those, and not write our own.
+
+Run: `python wall.py --open`. It needs Python, and Ollama for the marks. Without Ollama it is still a wall. Tests: `python -m pytest test_wall.py`.

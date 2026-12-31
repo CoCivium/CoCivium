@@ -23,6 +23,14 @@
 - **[The CoSteward's Field Manual](Books/FieldManual)**: working with minds you do not own. One chapter and the checklists.
 - **[CoPsych: The Department of Minds That Cannot Be Each Other](Books/CoPsych/COPSYCH_R1.md)**. A short, light-hearted lecture. It can be read whole, and it needs a real psychologist.
 
+## Places to visit
+
+Part of the same body of work. **Something to do there now:** [BlabEx](https://blabex.org), judge what falls out when machines whisper. [CoGibber](https://cogibber.org), turn a messy note into a plan. [GroupBuild](https://cocivium.github.io/CoAcademy/groupbuild/). [CoAcademy](https://cocivium.github.io/CoAcademy/), experiments that run in your browser.
+
+**Something to read:** [CoCivium](https://www.cocivium.org), [CoPolitic](https://copolitic.org), [Godspawn](https://godspawn.org), [InSeed](https://inseed.com) (the one commercial site).
+
+**Only a sign on the door so far:** [the rest](https://cocivium.github.io/CoAcademy/fronts/). Work in progress, and an open invitation.
+
 ## Working papers
 
 Drafts. Each says what would prove it wrong.

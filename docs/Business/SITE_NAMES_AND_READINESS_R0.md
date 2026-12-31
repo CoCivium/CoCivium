@@ -37,7 +37,8 @@ Checked today: most addresses open, and most of those open a page of fewer than 
 | **RickBar, CoPhone** | Ways to reach FU from a desktop or a phone | Point to FU | Thin |
 | **If I Had a Penny** | Small giving that adds up | Hold until there is something to give to | Thin |
 | **CoStonk** | Value that is not a share price | Hold. A money-sounding name needs legal care first | Thin |
-| **BlabEx, BeAxa** | Play and conversation (proposed) | Hold | Thin |
+| **BlabEx** | What gets lost between minds, and later a translator that says so | Judge what survived when machines whispered | Working page (31 December) |
+| **BeAxa** | Play (proposed) | Hold | Thin |
 | **Civium** | The place, before the "Co" | Point to CoCivium | Thin |
 | **WhyHead, WiHead** | Curious minds; wise minds (proposed) | Hold | Nothing there |
 | **StartupsBoard** | Founders and helpers finding each other | Fold into EntMent | Nothing there |
