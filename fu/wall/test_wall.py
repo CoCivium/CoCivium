@@ -84,3 +84,9 @@ def test_the_score_is_only_what_happened(tmp_path):
 
 def test_a_long_link_cannot_push_the_page_wider():
     h = (Path(W.__file__).parent / "wall.html").read_text(encoding="utf-8"); assert "min-width:0;overflow-wrap:anywhere" in h and ".k{min-width:0}" in h
+
+
+def test_years_of_notes_do_not_slow_a_save():
+    w = make(); n = 5000; w.d["strokes"] = [{"id": f"s{i:05}", "text": LONG, "t": 1000 + i} for i in range(n)]; w.d["marks"] = [{"id": f"m{i:05}", "stroke": f"s{i:05}", "who": "FU", "text": f"note {i}", "t": 1} for i in range(n)]
+    t = time.time(); w.write("s04999", LONG + "!"); took = time.time() - t
+    md = (w.dir / "WALL.md").read_text(encoding="utf-8"); assert took < .5, took; assert md.count("> FU: note ") == n and md.rstrip().endswith("> FU: note 4999")
