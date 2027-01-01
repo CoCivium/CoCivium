@@ -44,8 +44,9 @@ def test_secrets_never_reach_the_model(tmp_path):
     d = tmp_path / "dl"; d.mkdir(); seen = []; pack(d, "a.zip", [gpt("g1", [("user", "my key is sk-" + "a1B2" * 8 + " ok, the soup is better on the second day")])])
     D.main(tmp_path / "co", places=[d], ask=lambda s, u: seen.append(u) or ask(s, u), away=lambda P: True); assert "sk-a1" not in seen[0] and json.loads((tmp_path / "co/home/home.json").read_text())["with_secrets"] == 1
 
-def test_not_while_somebody_is_there(tmp_path):
-    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [CL]); D.main(tmp_path / "co", places=[d], ask=None, away=lambda P: False); assert json.loads((tmp_path / "co/home/home.json").read_text()) ["read"] == 0
+def test_beside_the_person_but_never_while_resting(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [CL]); D.main(tmp_path / "co", places=[d], ask=ask, away=lambda P: False); assert json.loads((tmp_path / "co/home/home.json").read_text())["read"] == 1          # it reads beside the person, in short turns
+    (tmp_path / "co/fu_sched").mkdir(); (tmp_path / "co/fu_sched/PAUSE").write_text("x"); assert "resting" in D.main(tmp_path / "co", places=[d], ask=ask)
 
 def test_other_zips_and_broken_ones(tmp_path):
     d = tmp_path / "dl"; d.mkdir(); (d / "bad.zip").write_bytes(b"nope"); z = d / "x.zip"
@@ -63,3 +64,8 @@ def test_pieces_copied_while_scrolling_become_one_chat(tmp_path):
 
 def test_two_chats_that_only_share_a_footer_stay_two():
     assert len(D.join([("a", "Good morning to all of you here\nYes\nOK\nBye"), ("b", "A different day and a different thing\nYes\nOK\nBye")])) == 2
+
+def test_a_second_look_can_only_add_a_yes(tmp_path):
+    d = tmp_path / "dl"; d.mkdir(); pack(d, "a.zip", [CL]); seen = []
+    D.main(tmp_path / "co", places=[d], ask=ask, away=lambda P: True, look=lambda t: seen.append(t) or "small boat" in t); H = tmp_path / "co/home"; h = json.loads((H / "home.json").read_text()); assert seen and h["maybe_for_others"] == 0 and "because of:" in (H / "HOME.md").read_text()
+    assert len(D.bits("one " * 250)) == 3
