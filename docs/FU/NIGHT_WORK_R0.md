@@ -59,4 +59,18 @@ What is still wrong:
 
 In the morning there's **one line**: what we expected, what we found, and where the gap was.
 
+## Endless questions, from almost nothing
+
+*CoSteward{rick}, 18:47: surely we can make endless new prompts for FU, even from noise that gets guessed at, then tested, and compared with what came before. So it never runs out.*
+
+Yes. Twelve people, twelve troubles, twelve small joys, eight ways of saying it and six times of day make more than 13,000 different lines. A program can mix them all night. The first 120 found what our own careful examples had missed.
+
+**But noise is a good question and a poor food.** Three rules keep it from becoming another wheel:
+
+1. **It must be able to prove us wrong.** A mix is worth making only if there's a right answer to hold it against: a count, a source, a test, or a person.
+2. **Keep the surprises and throw the rest away.** What FU guessed correctly teaches nothing. What it got wrong goes on one page.
+3. **FU never learns from its own writing as if it were the world.** AIs that are trained again and again on what AIs wrote get steadily stranger and narrower. Each week something has to come in from outside: a reader, a book, a measurement.
+
+If a question from noise ever finds a real fault in a published page, we'll say so there. **That's the test of whether this is as basic as it looks.** One good evening isn't enough to know.
+
 *For the next quiet day: count the faults found, and not the jobs done.*
