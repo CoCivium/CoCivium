@@ -14,7 +14,7 @@ public class Orb : Form {
   [DllImport("shell32.dll")] static extern int SHQueryUserNotificationState(out int s); [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr a, int x, int y, int w, int t, uint f);
   const string U = "http://127.0.0.1:8765"; static readonly HttpClient H = new HttpClient { Timeout = TimeSpan.FromSeconds(8) };
   public Action Touch = () => { }, OpenWall = () => { }, OpenFU = () => { }; public Action<string> Say = s => { }; public string Home = "";
-  public bool Waiting; public string Line = "FU"; string health = "UNKNOWN"; bool resting, seen, on = true; double since; int size = 1, faint = 1; float k = 1; double t, show = .4, ring; bool over, down, moved; Point grab, from; Timer tick; Task<string> ask; DateTime asked = DateTime.MinValue, faded = DateTime.MinValue; ToolTip tip = new ToolTip { InitialDelay = 250, ShowAlways = true }; readonly ContextMenuStrip menu = new ContextMenuStrip { Font = new Font("Segoe UI", 11) };
+  public bool Waiting; public string Line = "FU"; string health = "UNKNOWN"; bool resting, seen, on = true; double since; int size = 1, faint = 1; float k = 1; double t, show = .4, ring; bool over, down, moved; Point grab, from; Point? home; Timer tick; Task<string> ask; DateTime asked = DateTime.MinValue, faded = DateTime.MinValue; ToolTip tip = new ToolTip { InitialDelay = 250, ShowAlways = true }; readonly ContextMenuStrip menu = new ContextMenuStrip { Font = new Font("Segoe UI", 11) };
   static readonly double[] Faint = { .24, .42, .75 }; static readonly int[] Sizes = { 44, 64, 96 };
   int D => (int)Math.Round(Sizes[size] * k); string Mem => Path.Combine(Home, "orb.json");
   public Orb() {
@@ -33,15 +33,20 @@ public class Orb : Form {
   public void Begin() { var w = Screen.PrimaryScreen.WorkingArea; var p = new Point(w.Right - D - (int)(24 * k), w.Bottom - D - (int)(24 * k));
     try { using var j = JsonDocument.Parse(File.ReadAllText(Mem)); var r = j.RootElement; on = r.GetProperty("on").GetBoolean(); size = Math.Clamp(r.GetProperty("size").GetInt32(), 0, 2); faint = Math.Clamp(r.GetProperty("faint").GetInt32(), 0, 2); p = new Point(r.GetProperty("x").GetInt32(), r.GetProperty("y").GetInt32()); } catch { }
     Location = Fit(p); if (on) { Show(); Draw(); } tick.Start(); }
-  void Keep() { try { File.WriteAllText(Mem, JsonSerializer.Serialize(new Dictionary<string, object> { ["on"] = on, ["size"] = size, ["faint"] = faint, ["x"] = Left, ["y"] = Top })); } catch { } }
+  void Keep() { try { File.WriteAllText(Mem, JsonSerializer.Serialize(new Dictionary<string, object> { ["on"] = on, ["size"] = size, ["faint"] = faint, ["x"] = (home ?? Location).X, ["y"] = (home ?? Location).Y })); } catch { } }
   public void Set(bool v) { on = v; if (v) { Location = Fit(Location); Show(); Draw(); } else Hide(); Keep(); }
   void See() { since = Now(); Waiting = false; }
   protected override void OnMouseEnter(EventArgs e) { over = true; base.OnMouseEnter(e); tip.SetToolTip(this, Line); }
   protected override void OnMouseLeave(EventArgs e) { over = false; base.OnMouseLeave(e); }
   protected override void OnMouseDown(MouseEventArgs e) { if (e.Button == MouseButtons.Left) { down = true; moved = false; grab = Cursor.Position; from = Location; } }
   protected override void OnMouseMove(MouseEventArgs e) { if (!down) return; var c = Cursor.Position; if (!moved && Math.Abs(c.X - grab.X) + Math.Abs(c.Y - grab.Y) < 6 * k) return; moved = true; Location = new Point(from.X + c.X - grab.X, from.Y + c.Y - grab.Y); Draw(); }
-  protected override void OnMouseUp(MouseEventArgs e) { if (e.Button == MouseButtons.Right) { menu.Show(Cursor.Position); return; } if (!down) return; down = false; if (moved) { Location = Fit(Location); Keep(); Draw(); } else { See(); Touch(); } }
+  protected override void OnMouseUp(MouseEventArgs e) { if (e.Button == MouseButtons.Right) { menu.Show(Cursor.Position); return; } if (!down) return; down = false; if (moved) { home = null; Location = Fit(Location); Keep(); Draw(); } else { See(); Touch(); } }
+  // When FU's own panel opens over the orb's place, the orb waits beside it, so that it never sits on a word. Then it goes home.
+  void Aside() { if (down) return; var mine = new Rectangle(home ?? Location, new Size(D, D)); var other = Rectangle.Empty; foreach (Form f in Application.OpenForms) if (f != this && f.Visible && f.Bounds.IntersectsWith(mine)) other = f.Bounds;
+    Point to; if (other.IsEmpty) { if (home == null) return; to = home.Value; home = null; } else { int gap = (int)(10 * k); var w = Screen.FromRectangle(other).WorkingArea; to = other.Left - D - gap >= w.Left ? new Point(other.Left - D - gap, mine.Y) : Fit(new Point(mine.X, other.Top - D - gap)); home = mine.Location; }
+    if (to != Location) { Location = to; show = 0; } }
   void Step() {
+    Aside();
     if (ask != null && ask.IsCompleted) { if (ask.Status == TaskStatus.RanToCompletion) { try { Read(ask.Result); seen = true; } catch { seen = false; } } else seen = false; if (!seen) Line = "I can't see FU just now. Its keeper looks again within a quarter of an hour."; ask = null; }
     if (ask == null && (DateTime.Now - asked).TotalSeconds > 4) { asked = DateTime.Now; try { ask = H.GetStringAsync(U + "/state"); } catch { } }
     if ((DateTime.Now - faded).TotalSeconds > 2) { faded = DateTime.Now; int s; bool full = SHQueryUserNotificationState(out s) == 0 && (s == 2 || s == 3 || s == 4); if (on && Visible == full) { if (full) Hide(); else Show(); } if (on && !full) SetWindowPos(Handle, (IntPtr)(-1), 0, 0, 0, 0, 0x13); }
