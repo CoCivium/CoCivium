@@ -15,6 +15,7 @@ class Fake:
         if "QUESTION:" in user and "TASK:" in user: return "The passages do not settle this. They suggest something plain, and somebody would have to go and look."
         if "FROM B" in user: return f"One idea number {abs(hash(user)) % 9999} quietly depends on the other idea being wrong in a way neither book admits."
         return f"Why does {abs(hash(user)) % 999} matter?"
+real_tail = R.tail; R.tail = lambda *a, **k: real_tail(*a, gap=0); R.fu_evolve.SUBJECTS = [R.fu_evolve.READ]          # here the hour passes at once, and the newer lesson has tests of its own
 with tempfile.TemporaryDirectory() as d:
     lane = Path(d); (lane / "plan").mkdir(); (lane / "queue").mkdir()
     plan = [{"id": f"B{i % 2}-{i:03d}", "book": f"B{i % 2}", "text": f"Passage {i} says something plain. And more."} for i in range(40)]
@@ -48,4 +49,8 @@ with tempfile.TemporaryDirectory() as d:          # when does it leave this work
     assert after(1)["rest"] == "t1" and asked[-1] == 0          # doing badly: it leaves this work without asking for more
     assert after(1, rest="t0")["since"] == 40 and asked[-1] == 1          # the books have changed: a fresh start, whatever went before
     R.unanswered = real
+with tempfile.TemporaryDirectory() as d:          # the endless list may have one turn an hour, and no more
+    lane = Path(d); (lane / "plan").mkdir(); (lane / "queue").mkdir(); two = [{"id": f"B{i}", "book": f"B{i}", "text": "x"} for i in range(2)]; s = {"turn": 5, "half": "contest", "top": []}
+    (lane / "plan" / "tail.json").write_text(json.dumps({**s, "began": __import__("time").time() - 60})); assert real_tail(lane, [], two) is None
+    (lane / "plan" / "tail.json").write_text(json.dumps({**s, "began": __import__("time").time() - 3700})); assert "turn 6" in real_tail(lane, [], two)
 print("PASS: every stage ran once, the report was written, and the endless list keeps its page at ten")

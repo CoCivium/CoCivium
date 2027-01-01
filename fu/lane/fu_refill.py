@@ -224,7 +224,7 @@ def waves(lane, led, queue, plan, size=4, tag=""):
     how = fu_evolve.current(lane); return put("look", [fu_evolve.look(f"{i['id']}-look-{p['id']}", "wave_look", how, i["q"], p["text"]) for i in s["now"] for p in near(i["q"], plan, i["book"], 12)])
 
 
-def tail(lane, led, plan, size=48, keep=10):
+def tail(lane, led, plan, size=48, keep=10, gap=3600):
     """One turn of the endless list. A turn has two halves, written one at a time: new links, then a contest with the best so far."""
     f = lane / "plan" / "tail.json"; s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"turn": 0, "half": "contest", "top": []}
     name = lambda n, half: f"tail_{n:05d}_{half}.json"; save = lambda: f.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -233,6 +233,7 @@ def tail(lane, led, plan, size=48, keep=10):
         q = lane / "queue" / name(s["turn"], half); (lane / "retired").mkdir(exist_ok=True)
         if q.exists(): q.replace(lane / "retired" / q.name)
     pre = f"-{s['turn']:05d}-"
+    if s["half"] == "contest" and time.time() - s.get("began", 0) < gap: return None          # once an hour. On 1 January 2027 it had taken 9,147 of the day's 9,147 checks, and its ten best had hardly changed in a hundred turns
     if s["half"] == "links":
         new = [{"id": r["id"], "text": answer(lane, r).strip().strip('"'), "from": r["id"].split(pre, 1)[1], "won": 0, "met": 0} for r in led if r.get("group") == "link" and pre in r["id"]]
         new = [x for x in new if "\n" not in x["text"] and 8 <= len(x["text"].split()) <= 45 and not re.search(r"both (explore|highlight|emphasi|discuss)", x["text"])]
@@ -246,7 +247,7 @@ def tail(lane, led, plan, size=48, keep=10):
         s["top"] = sorted(s.pop("field"), key=lambda x: -(x["won"] + 0.25) / (x["met"] + 1))[:keep]; tidy("contest")      # a new one has to win more than its luck
         L = [f"# Wonders\n\n*The best {keep} so far, after {s['turn']} turns of an endless list. Written {time.strftime('%d %B %Y, %H:%M')}. Local models made the links and voted. Nobody has checked them, and a pleasing sentence can be false.*\n"]
         L += [f"{n}. {x['text']}  \n   *{x['from']}. Turns survived: {x['met']}.*\n" for n, x in enumerate(s["top"], 1)]; (lane / "WONDERS.md").write_text("\n".join(L), encoding="utf-8")
-    s["turn"] += 1; rng = random.Random(s["turn"]); J = []
+    s["turn"] += 1; s["began"] = time.time(); rng = random.Random(s["turn"]); J = []
     for n in range(size):
         a = rng.choice(plan); b = rng.choice([p for p in plan if p["book"] != a["book"]])
         J.append({"id": f"link-{s['turn']:05d}-{a['id']}+{b['id']}", "group": "link", "kind": "draft", "priority": 6, "workers": [(Q, G)[n % 2]], "judges": [P], "max_words": 40, "task": LINK,
@@ -270,7 +271,7 @@ def main(lane):
     key = lambda j: hashlib.sha256(json.dumps(j, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if any(key(j) not in done for j in queue): return "work is waiting"
     tag = hashlib.sha256(json.dumps(plan, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:8]
-    grown = fu_evolve.step(lane, led, plan, answer, near, tag)          # better reading comes first, since everything after it depends on it
+    grown = fu_evolve.school(lane, led, plan, answer, near, tag)          # lessons come first: better reading, and knowing what is private
     if grown: return grown
     for stage in STAGES:
         f = lane / "queue" / f"auto_{tag}_{stage}.json"

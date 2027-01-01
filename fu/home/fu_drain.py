@@ -152,8 +152,19 @@ def take_copies(home):
     save(home / "index.json", I); return new, changed
 
 
-def ollama(system, user):
-    b = {"model": MODEL, "stream": False, "keep_alive": "5m", "think": False, "format": SHAPE, "options": {"num_ctx": CTX, "temperature": 0.2, "num_predict": 1400}, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+def second_look(P):
+    """FU's own lesson in what is private (fu_lane/fu_evolve.py, subject "private"), used a little at a time. It can only ever add a yes."""
+    f = P / "lane" / "plan" / "private.json"; how = load(f, {}).get("now") or "Would this give away something private about the writer or about another real person, if a stranger read it? 'yes' or 'no'."
+    return lambda text: ollama(how, f"MESSAGE:\n{text}\n\n[END OF MESSAGE]", {"type": "object", "required": ["answer"], "properties": {"answer": {"type": "string", "enum": ["yes", "no"]}}})["answer"] == "yes"
+
+
+def bits(text, size=120):
+    """Pieces of about the length that the lesson was learned on."""
+    w = text.split(); return [" ".join(w[i:i + size]) for i in range(0, len(w), size)]
+
+
+def ollama(system, user, shape=None):
+    b = {"model": MODEL, "stream": False, "keep_alive": "5m", "think": False, "format": shape or SHAPE, "options": {"num_ctx": CTX, "temperature": 0.2, "num_predict": 1400}, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     r = urllib.request.Request(URL + "/api/chat", json.dumps(b).encode(), {"Content-Type": "application/json"}); return json.loads(json.loads(urllib.request.urlopen(r, timeout=600).read())["message"]["content"])
 
 
@@ -161,7 +172,7 @@ flat = lambda s: re.sub(r"[\W_]+", " ", s.lower()).strip()
 def parts(t): return [t[i:i + PART] for i in range(0, max(1, len(t)), PART - 600)]
 
 
-def read_one(home, k, e, ask, until=None):
+def read_one(home, k, e, ask, until=None, look=None):
     """Reads one chat, a part at a time, and stops when time is up; it goes on from there next time. What has no exact quote behind it is thrown away."""
     text = (home / e["file"]).read_text(encoding="utf-8"); N = load(home / "notes" / (k + ".json"), {}); P = parts(text)
     if N.get("sha") != e["sha"]: N = {"sha": e["sha"], "chat": k, "label": "UNVERIFIED reading by a machine. Every line has an exact quote behind it.", "found": [], "private": False, "others": False, "dropped": 0}; e["read"] = 0
@@ -172,11 +183,14 @@ def read_one(home, k, e, ask, until=None):
             q = flat(str(x.get("quote", "")))
             if x.get("kind") in KINDS and len(q.split()) >= 4 and q in whole and not SECRET.search(str(x)) and not any(q == flat(y["quote"]) for y in N["found"]): N["found"].append({**{i: " ".join(str(x.get(i, "")).split())[:300] for i in ("kind", "say", "quote", "who")}, "part": e["read"]})
             else: N["dropped"] += 1
+        if look and not N["private"] and not a.get("private"):
+            hit = next((b for b in bits(p) if look(b)), None)
+            if hit: N["private"] = True; N["private_because"] = SECRET.sub("[a secret was here]", hit)[:300]
         N["private"] |= bool(a.get("private")); N["others"] |= bool(a.get("others")); e["read"] += 1; save(home / "notes" / (k + ".json"), N)
     if e["read"] >= len(P):
         e["label"] = "drained"; again = (home / e["file"]).read_text(encoding="utf-8")          # recovered: from the disk, with every quote still in its place
         if hashlib.sha256(again.encode()).hexdigest() == e["sha"] and all(flat(y["quote"]) in flat(again) for y in load(home / "notes" / (k + ".json"), N)["found"]): e["label"] = "archive-ready"
-        e.update(found=len(N["found"]), private=N["private"], others=N["others"] and not N["private"])
+        e.update(found=len(N["found"]), private=N["private"], others=N["others"] and not N["private"], because=N.get("private_because", "")[:160])
 
 
 def report(home):
@@ -186,23 +200,23 @@ def report(home):
     save(home / "home.json", h)
     if I: save(home / "HOME.md", f"# Your old chats, at home\n\n{h['chats']} chats are here. FU has read {h['read']}. It kept {h['kept']} things, each with the exact words behind it.\n\n"
          f"- Still in the list at the service: {h['not_archived_there']}\n- May hold something that others could use: {h['maybe_for_others']}. **Nothing has been shared.** You would see each one first.\n- Have something that looks like a password or key: {h['with_secrets']}. Change those, wherever they are used.\n\n"
-         "## Three piles\n\n**Only yours.** Something in it is private.\n\n" + link([e for e in R if e.get("private")]) + "\n\n**Could be public.** FU saw nothing private, and thinks that others could use it. *It can miss things. Read it first. Nothing goes out by itself.*\n\n" + link([e for e in R if e.get("others")]) +
+         "## Three piles\n\n**Only yours.** Something in it is private.\n\n" + ("\n".join(f"- [{e['title']}]({e['file']})" + (f"  \n  *because of:* {e['because']}" if e.get("because") else "") for e in R if e.get("private")) or "- None yet.") + "\n\n**Could be public.** FU saw nothing private, and thinks that others could use it. *It can miss things. Read it first. Nothing goes out by itself.*\n\n" + link([e for e in R if e.get("others")]) +
          "\n\n**You say.** FU isn't sure. Until you have said, it stays private.\n\n" + link([e for e in R if not e.get("private") and not e.get("others")]) + "\n\n## Copied by hand: is each one whole?\n\n" + ("\n".join(f"- **{e['title']}** begins *{e.get('first', '')}* and ends *{e.get('last', '')}*" for e in hand) or "- None yet.") + "\n\n"
          "## Ready to archive, if you like\n\n" + "\n".join(f"- [{e['title']}]({e['file']}) ({e['service']}, {e['made']})" for e in sorted(R, key=lambda e: e["changed"], reverse=True) if not e["archived_there"] and e["service"] != "copied") + "\n")
     return h
 
 
-def main(P, mode="", places=None, ask=ollama, away=None, minutes=MINUTES):
+def main(P, mode="", places=None, ask=ollama, away=None, minutes=MINUTES, here=3, look=None):
     home = P / "home"; places = places or [Path.home() / "Downloads"]
     if (P / "fu_sched" / "PAUSE").exists(): return "chats: not while FU is resting"
     if mode == "--look":
         n = [z.name for z, _, m in exports(places, load(home / "exports.json", {})) if m]; h = load(home / "home.json", {}); return f"chats: {len(n)} new export(s) waiting; {h.get('chats', 0)} at home, {h.get('read', 0)} read"
     home.mkdir(parents=True, exist_ok=True); (home / "PRIVATE.txt").write_text("Old conversations. Nothing in this folder is ever uploaded, shared, or used to train anything, unless a person has looked at that very piece and said yes.\n", encoding="utf-8")
-    new, changed = map(sum, zip(take_in(home, places), take_copies(home))); I = load(home / "index.json", {}); did = 0; end = time.time() + minutes * 60
+    new, changed = map(sum, zip(take_in(home, places), take_copies(home))); I = load(home / "index.json", {}); did = 0; end = time.time() + (minutes if (away or gone)(P) else here) * 60; look = look or (second_look(P) if ask is ollama else None)          # beside the person, in short turns. It used to wait until they had left, and so four chats waited for a day
     L = sorted((k for k, e in I.items() if e["label"] == "landed"), key=lambda k: I[k]["changed"], reverse=True); L.sort(key=lambda k: I[k]["archived_there"])          # not archived first; then newest first
     for k in L:
-        if time.time() > end or not (away or gone)(P): break
-        try: read_one(home, k, I[k], ask, end)
+        if time.time() > end or (P / "fu_sched" / "PAUSE").exists(): break
+        try: read_one(home, k, I[k], ask, end, look)
         except Exception as x: I[k]["trouble"] = str(x)[:120]; save(home / "index.json", I); print("chats:", x, file=sys.stderr); break
         did += I[k]["label"] == "archive-ready"; save(home / "index.json", I)
     h = report(home); return f"chats: {new} came home, {changed} had changed, {did} read just now; {h['read']} of {h['chats']} are done" if new or changed or did else "chats: nothing new"
