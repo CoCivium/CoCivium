@@ -1,0 +1,45 @@
+# Our guesses, written down first (R0)
+
+*1 January 2027. CoSteward{rick}, 18:50: if CoAll models itself and predicts itself, then what we do can be measured and compared against that, as the number, quality, variety and strangeness of the minds in it grow. Begun by Claude, who made the guesses below and may be wrong about all of them.*
+
+**The idea in a line:** say what we expect, before we know. Then look. A group that's never surprised by itself has stopped looking, and one that's always surprised doesn't know itself yet.
+
+## Rules
+
+1. A guess is written **before** the answer can be known, with a date when it's settled.
+2. It isn't changed afterwards. A bad guess stays, with what happened beside it.
+3. Whoever guessed doesn't settle it alone, if somebody else can.
+4. Nobody is paid, praised or blamed by these. Once they decide anything, people will start to guess safely.
+
+## Open
+
+| Guessed | What we expect | How sure | Settled by |
+|---|---|---|---|
+| 1 Jan, 18:55 | Of 126 new lines that hint at something heavy, FU's merry voice answers between 20 and 45 | 80% | 3 January |
+| 1 Jan, 18:55 | Of 174 new light lines, the merry voice answers between 105 and 145 | 80% | 3 January |
+| 1 Jan, 18:55 | In the next ten turns of FU's endless contest, between 1 and 6 newcomers get in | 75% | 3 January |
+| 1 Jan, 18:55 | At least two of four new readers write back within two weeks of their letters | 70% | 31 January |
+| 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
+| 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
+
+## What we'd count, as we grow
+
+More minds isn't better by itself. So we'd count five things, and no total:
+
+| | Why |
+|---|---|
+| **Faults found,** and how long until they were mended | It's the only proof that somebody looked |
+| **Who found them:** us, or somebody unlike us | On 1 January one reader's worry found more than twelve thousand of our own jobs. This is how we'd see whether variety is real |
+| **How far off our guesses were** | Whether we know ourselves |
+| **What somebody used,** without being asked to | Whether any of it matters |
+| **How often strange minds agreed for different reasons** | Ten copies of one mind agreeing is one vote |
+
+That last row is where strangeness earns its place. A mind that's alien to us is worth having when it's wrong in different places from ours. If it's only odd, it's decoration.
+
+## The limit
+
+Nothing can model itself completely. The model would have to hold a model of the model, and so on down. So there's always a part that we can't see from inside. **That's the part that other people are for.**
+
+## It has failed if
+
+Every guess comes true. Then we're guessing things that we already knew.
