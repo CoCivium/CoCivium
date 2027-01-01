@@ -66,6 +66,8 @@ Two to four pages each. The label says whether there is a result. **A small resu
 | [WP16, Step, Pause, Look, Step](Whitepapers/short/WP16_step-pause-look-step.md) | Why does a living book still need editions? | Not yet |
 | [WP17, Joy as Evidence](Whitepapers/short/WP17_joy-as-evidence.md) | Can laughter tell us something a benchmark cannot? | Not yet |
 
+**For readers:** [becoming a CoSteward](People/BECOMING_A_COSTEWARD_R0.md). Read the finished books. You needn't agree with them.
+
 **For research groups:** [three ways to work with us, or against us](Academic/WORKING_WITH_COCIVIUM_R0.md).
 
 ## Ideas for books, not started
