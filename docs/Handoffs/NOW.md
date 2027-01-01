@@ -1,5 +1,7 @@
 # NOW
 
+**1 January, 18:20.** rick needn't type "CoLead all" any more: whoever works here takes the lead. That never covers sending, publishing under his name, paying, or anything that is waiting for his own yes. Newest: [FU's night work](../FU/NIGHT_WORK_R0.md). **The one-file FU is on hold** until the heavy lines and the [danger words](../FU/CHECK_THESE_WORDS_R0.md) have been checked by somebody trained.
+
 *One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Friday 1 January 2027, about 13:55 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it. **Ask him as little as possible, one thing at a time.** Choose the option that can be undone, write down what you chose, and carry on.

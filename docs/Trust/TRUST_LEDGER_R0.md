@@ -26,6 +26,8 @@
 | 31 Dec | FU spent a whole day pairing sentences, and its one useful lesson had stopped. "All is well" showed the whole time | Claude's design | rick: "FU needs a lot of work" | Yes. The day is gone | [FU goes to school](../FU/FU_GOES_TO_SCHOOL_R0.md). Busy isn't the same as useful |
 | 1 Jan | CoCivia was about to say, on film, that half of the web's *visitors* are programs. The source counted *requests* | Claude | Claude, reading the source again | Yes, before anyone saw it | The source is read before the voice records |
 | 1 Jan | A test fought FU's own work for the graphics card, and both stood still for five minutes | Claude | Claude | Yes | Tests join FU's queue like any other job |
+| 1 Jan 2027 | FU's voice made jokes about heavy things, and offered to draft a message selling a house at 3 a.m. An AI that was set to check such answers gave full marks. These were tests: nobody real had asked | FU, and we who wrote its orders | Claude, after a reader's warning | Yes | A plain voice for heavy lines. Still not good enough, so FU isn't released |
+| 1 Jan 2027 | Two copies of FU's page ran for two hours and could have saved over each other's words | A fault in our program | Claude, by chance | Yes, nothing was lost | A second copy now leaves by itself |
 
 **So is it true that nothing serious is beyond undoing?** Nearly. Nobody has been hurt, as far as we know. But the first line can't be undone, and the second is still open. Somebody's "don't write to us again" is small, and it is permanent.
 

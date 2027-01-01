@@ -237,14 +237,17 @@ def tail(lane, led, plan, size=48, keep=10, gap=3600):
     if s["half"] == "links":
         new = [{"id": r["id"], "text": answer(lane, r).strip().strip('"'), "from": r["id"].split(pre, 1)[1], "won": 0, "met": 0} for r in led if r.get("group") == "link" and pre in r["id"]]
         new = [x for x in new if "\n" not in x["text"] and 8 <= len(x["text"].split()) <= 45 and not re.search(r"both (explore|highlight|emphasi|discuss)", x["text"])]
-        s["field"] = s["top"] + new; J = [{"id": f"best{pre}r{r}-{i:03d}", "group": "best", "kind": "vote", "priority": 6, "voters": [Q, P], "options": list("ABCD"), "task": BEST, "source": "\n\n".join(f"{l}. {x['text']}" for l, x in zip("ABCD", four)), "members": [x["id"] for x in four]}
+        s["field"] = s["top"] + s.pop("wait", []) + new; s["seen"] = s.get("seen", 48 * (s["turn"] - 1)) + len(new); s["guess"] = round(keep * len(new) / max(1, s["seen"]), 3); J = [{"id": f"best{pre}r{r}-{i:03d}", "group": "best", "kind": "vote", "priority": 6, "voters": [Q, P], "options": list("ABCD"), "task": BEST, "source": "\n\n".join(f"{l}. {x['text']}" for l, x in zip("ABCD", four)), "members": [x["id"] for x in four]}
                                           for r, i, four in fours(s["field"], 4, s["turn"])]
         tidy("links"); return put("contest", J)
     if s.get("field"):
         q = json.loads((lane / "queue" / name(s["turn"], "contest")).read_text(encoding="utf-8")); score = tally([r for r in led if pre in r["id"]], "best", q)
         for x in s["field"]:
             if x["id"] in score: x["won"] = round(x["won"] + score[x["id"]], 3); x["met"] += 1
-        s["top"] = sorted(s.pop("field"), key=lambda x: -(x["won"] + 0.25) / (x["met"] + 1))[:keep]; tidy("contest")      # a new one has to win more than its luck
+        # a new one has to win more than its luck. But its first score could never be more than .625, and by turn 60 the champions stood above that, so for 98 of 147 turns nobody could get in.
+        # Now the twelve most promising wait, and are tried again, up to five times, before they are judged.
+        old = {x["id"] for x in s["top"]}; F = sorted(s.pop("field"), key=lambda x: -(x["won"] + 0.25) / (x["met"] + 1)); s["top"] = F[:keep]; s["wait"] = [x for x in F[keep:] if x["met"] < 6][:12]; tidy("contest")
+        with (lane / "plan" / "forecast.jsonl").open("a", encoding="utf-8") as o: o.write(json.dumps({"turn": s["turn"], "seen": s.get("seen"), "luck_predicts": s.get("guess"), "came_in": len({x["id"] for x in s["top"]} - old)}) + "\n")
         L = [f"# Wonders\n\n*The best {keep} so far, after {s['turn']} turns of an endless list. Written {time.strftime('%d %B %Y, %H:%M')}. Local models made the links and voted. Nobody has checked them, and a pleasing sentence can be false.*\n"]
         L += [f"{n}. {x['text']}  \n   *{x['from']}. Turns survived: {x['met']}.*\n" for n, x in enumerate(s["top"], 1)]; (lane / "WONDERS.md").write_text("\n".join(L), encoding="utf-8")
     s["turn"] += 1; s["began"] = time.time(); rng = random.Random(s["turn"]); J = []
