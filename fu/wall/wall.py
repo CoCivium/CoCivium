@@ -56,7 +56,9 @@ class Wall:
     def save(self, event):
         with self.lock:
             t = self.f.with_suffix(".tmp"); t.write_text(json.dumps(self.d, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, self.f)
-            (self.dir / "WALL.md").write_text("\n\n".join([s["text"] + "".join(f"\n> {m['who']}: {m['text']}" for m in self.marks(s)) for s in self.d["strokes"] if s["text"].strip()]) + "\n", encoding="utf-8")
+            by = {}          # one pass over the notes: with years of them, looking them all through for every paragraph took seconds a save
+            for m in self.d["marks"]: by.setdefault(m["stroke"], []).append(f"\n> {m['who']}: {m['text']}")
+            (self.dir / "WALL.md").write_text("\n\n".join([s["text"] + "".join(by.get(s["id"], [])) for s in self.d["strokes"] if s["text"].strip()]) + "\n", encoding="utf-8")
             with open(self.dir / "history.jsonl", "a", encoding="utf-8") as h: h.write(json.dumps({"t": round(time.time()), **event}, ensure_ascii=False) + "\n")
 
     def gauge(self, now):

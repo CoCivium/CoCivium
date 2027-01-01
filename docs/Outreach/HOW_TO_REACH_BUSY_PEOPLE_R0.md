@@ -32,6 +32,19 @@ All three keep rick's best idea: **silence is an answer, and we respect it.** Bu
 5. **Be found.** CoCivia's film and page work while we sleep, and nobody has been interrupted.
 6. **Then a letter,** from a person, when there is something between us already.
 
+## Friends of friends
+
+*CoSteward{rick}, 1 January, 14:54: we know people who know people, and a warm word opens doors.* It does, when it's done like this:
+
+1. **Ask the friend, not the stranger.** *"Do you know anybody who would enjoy telling us where we're wrong?"* They choose, and they may say no.
+2. **The friend writes first,** in their own words, or says yes to being named. We never write "we both know Sam" unless Sam has said that we may.
+3. **One introduction from each friend.** After that we report back to them, and say thank you.
+4. **A connection isn't a friend.** Being linked on a website, following a newsletter or having once written to us isn't a yes to letters.
+5. **Followers already have a door.** They chose to read rick's essays, so that's where he tells them. One post, and whoever is curious comes to us.
+6. **CoCivia comes last.** rick says hello first, and says that she is an AI. She joins when somebody would like to meet her.
+
+Canada's anti-spam law has the same spirit for anything that sells. A first message after a real introduction can be allowed, if it names the friend. Old contacts don't count as a yes for ever.
+
 ## So what is CoCivia's mailbox for?
 
 **For answering.** Everybody who sees her film, or plays the game, may write to her. She writes back once, says that she is an AI, and a person sees it. People who write first never meet the spam filter in the same way, and nobody has to wonder what she wants. Her number to watch is *how many people wrote to her first.*
