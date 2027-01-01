@@ -1,6 +1,6 @@
 # Santa in January (R0)
 
-*1 January 2027. CoSteward{rick}, 15:36: let Santa be a sharer, a teacher and a learner too, and not only a giver; passing on what children outgrow, with no payback; by choice, and for anything that can be shared: pans, learning, ideas, dreams. Worked out by Claude. For grown-ups. The story for everyone is [here](https://cocivium.github.io/CoAcademy/read/?d=stories/SANTA_IN_JANUARY_R0.md).*
+*1 January 2027. CoSteward{rick}, 15:36: let Santa be a sharer, a teacher and a learner too, and not only a giver; passing on what children outgrow, with no payback; by choice, and for anything that can be shared: pans, learning, ideas, dreams. Worked out by Claude. For grown-ups. The story for everyone is [here](https://cocivium.github.io/CoAcademy/read/?d=Stories/SANTA_IN_JANUARY_R0.md).*
 
 ## The idea
 
