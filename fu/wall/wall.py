@@ -220,6 +220,8 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             self.send_response(code); self.send_header("Content-Type", kind + ("" if kind.startswith("audio") else "; charset=utf-8")); self.send_header("Cache-Control", "no-store"); self.send_header("Content-Security-Policy", "default-src 'self' 'unsafe-inline'; frame-ancestors 'none'"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
         def mine(self, post=False):                                             # other web pages must not read or write the wall
             o = self.headers.get("Origin"); return self.headers.get("Host") in ok and (o is None and not post or o in {"http://" + h for h in ok})
+        def page(self):          # when the page itself has changed, an open one fetches itself again, in a quiet moment
+            return max(int((here / f).stat().st_mtime) for f in ("wall.html", "cloud.js", "home.html", "bar.js") if (here / f).exists())
         def do_GET(self):
             self.path, _, ask = self.path.partition("?")
             if not self.mine(): return self.out(403)
@@ -230,7 +232,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, **(front.state() if front else {})}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
             if self.path == "/voice":
                 with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
                 a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)

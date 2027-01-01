@@ -27,7 +27,7 @@ let last=0;function draw(n){const w=Math.max(2,Math.round(win.innerWidth/2)),H=M
  g.uniform2f(U.r,w,H);g.uniform1f(U.t,S.t);g.uniform1f(U.b,still.matches?.25:hb(S.ph));g.uniform1f(U.f,S.fl);g.uniform1f(U.g,.55*S.glow*Math.min(1,.8+.3*Math.sqrt(S.v)));S.o1=(S.o1||0)+((S.voice?S.voice():0)-(S.o1||0))*Math.min(1,d*14);g.uniform1f(U.o,S.o1);g.uniform3fv(U.a,S.a);g.uniform3fv(U.k,S.k);g.drawArrays(g.TRIANGLES,0,3)}
 S.want=0;let at=0;function loop(n){if(!win.document.hidden&&n-at>(still.matches?5000:40)){at=n;draw(n)}win.requestAnimationFrame(loop)}win.requestAnimationFrame(loop);
 c.addEventListener("webglcontextlost",e=>{e.preventDefault();win.document.body.classList.remove("cloud")});
-return{mood(v){S.v=v},voice(f){S.voice=f},set(a,k,beat,glow){S.ta=rgb(a);S.tk=rgb(k);S.beat=beat;S.glow=glow},touch(){S.want=1;clearTimeout(S.o);S.o=setTimeout(()=>S.want=0,700)}}};
+return{now(){return{beat:S.beat/Math.sqrt(S.v),glow:S.glow,voice:S.o1||0,speed:S.v}},mood(v){S.v=v},voice(f){S.voice=f},set(a,k,beat,glow){S.ta=rgb(a);S.tk=rgb(k);S.beat=beat;S.glow=glow},touch(){S.want=1;clearTimeout(S.o);S.o=setTimeout(()=>S.want=0,700)}}};
 // Calm, as it is, or lively. The person chooses, it is kept in this browser, and nothing ever changes it behind their back.
 CoCloud.M=[["as it is",.45],["calm",.2],["lively",1.3]];
 CoCloud.at=()=>{try{return(+localStorage.getItem("cocloud")||0)%3}catch{return 0}};
