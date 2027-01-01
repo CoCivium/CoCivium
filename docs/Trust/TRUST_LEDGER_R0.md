@@ -62,6 +62,8 @@ It does, if three things are kept apart:
 | **Giving** (civars) | Yes. That is what paying forward is | A gift can start another gift |
 | **Trust** | No. It can be lent for an afternoon, as in "she's all right, I know her", and then the lender stands behind it | If it could be bought, the worst people would buy it first |
 | **Harm that can't be undone** | Never. It can't be sold, swapped, or paid off with civars | Otherwise we would have invented a licence to do harm |
+| 1 Jan 2027 | FU's voice made jokes about heavy things, and offered to draft a message selling a house at 3 a.m. An AI that was set to check such answers gave full marks. These were tests: nobody real had asked | FU, and we who wrote its orders | Claude, after a reader's warning | Yes | A plain voice for heavy lines. Still not good enough, so FU isn't released |
+| 1 Jan 2027 | Two copies of FU's page ran for two hours and could have saved over each other's words | A fault in our program | Claude, by chance | Yes, nothing was lost | A second copy now leaves by itself |
 
 So a generous person may have many civars and still not be somebody you would give your keys to. And someone careful, with little to give, may be exactly that person. **An economy that can't tell those two apart is the one we have already.**
 

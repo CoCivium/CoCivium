@@ -22,6 +22,8 @@ A small AI answers, in under 45 words, under these orders: stay with what they s
 
 **We aren't sure that an AI should answer here at all.** The other choice is that it only ever repeats the first words.
 
+*Added later the same day: something heavy that isn't danger, such as selling a house at 3 a.m., stopping a medicine, or a stranger asking for money, now gets a plain voice and no jokes. [It's better than it was, and it isn't good enough](NIGHT_WORK_R0.md).*
+
 ## 4. What it can't do
 
 It can't ring anybody, and it tells nobody. The person's page stays on their own computer. It will sometimes miss somebody, and it will sometimes speak like this to a person who is writing a poem.

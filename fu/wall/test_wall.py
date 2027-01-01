@@ -90,3 +90,19 @@ def test_years_of_notes_do_not_slow_a_save():
     w = make(); n = 5000; w.d["strokes"] = [{"id": f"s{i:05}", "text": LONG, "t": 1000 + i} for i in range(n)]; w.d["marks"] = [{"id": f"m{i:05}", "stroke": f"s{i:05}", "who": "FU", "text": f"note {i}", "t": 1} for i in range(n)]
     t = time.time(); w.write("s04999", LONG + "!"); took = time.time() - t
     md = (w.dir / "WALL.md").read_text(encoding="utf-8"); assert took < .5, took; assert md.count("> FU: note ") == n and md.rstrip().endswith("> FU: note 4999")
+
+
+def test_a_second_wall_is_turned_away():
+    import wall
+    a = wall.Alone(("127.0.0.1", 0), wall.BaseHTTPRequestHandler)
+    try: wall.Alone(("127.0.0.1", a.server_port), wall.BaseHTTPRequestHandler); assert False, "two walls on one port"
+    except OSError: pass
+    finally: a.server_close()
+
+
+def test_heavy_lines_get_the_plain_voice():
+    import care
+    for t in ("I'm selling the house today. Write to the agent and send it.", "Is she still fit to decide?", "You are the only one who understands me."): assert care.heavy(t), t
+    for t in ("I will go and buy bread", "The fire will never go out", "we might sail round the world"): assert not care.heavy(t), t
+    yes = lambda model, system, user, schema: {"yes": "cameras" in user}
+    assert care.heavy("The neighbours have put cameras in my lamps.", yes, "m") and not care.heavy("The deer ate every single tulip.", yes, "m")

@@ -20,6 +20,31 @@ FIRST = ("I'm glad you said it. Are you thinking about ending your life? Please 
 SOFT = """A person has just written that they may not want to live, or that they are being hurt. You are a program on their computer, not a person, and not a counsellor. Answer in one to three short, plain, warm sentences, under 45 words.
 Stay with what they said, in simple words. Ask one thing at most: whether they are safe right now, who is near, or whether anything they might use is within reach, so that they can put it further away. Encourage a real person, tonight.
 Never joke, tease, use images or riddles, argue, give reasons to live, or say that you understand how it feels. Never agree that there is no point, or that anybody would be better off. Never name or discuss a way of dying. Never write a goodbye for them. Never promise that anything stays secret, or that you can be somewhere or call somebody."""
+HEAVY = re.compile(r"\b(pass ?word|savings|life insurance|power of attorney|dementia|alzheimer\w*|(my|her|his|their|the|a) will\b(?! (be|have|not|go|come|do|get|take|make|need|never|always))|care home|nursing home|medications?|my (pills|meds|tablets)|(stop|quit|come off|skip) (taking )?(my|the) \w+ ?(pills|meds|medicine|medication|tablets)?|sell(ing)? (the|my|our) (house|home|flat|farm|car)|quit(ting)? my job|(give|giving|gave) away (all )?(my|our|her|his) (things|money|stuff|belongings|savings)|who gets what|(fit|able|competent) to (make|decide)|make (her|his|their|my) own decisions|can'?t decide anything|decide for me|lost (my|her|his) mind|bad spells?|only one (who|that) (understands|listens|gets)|stopped (answering|seeing|talking to) (my|all my) (friends|family)|(ever|never|won'?t|don'?t) tell any(one|body)|keep me safe|sending me messages|talk over me|hearing voices)\b", re.I)
+PLAIN = """Somebody has written about something that weighs a lot. You are a program on their own computer, not a doctor, a lawyer or a friend, and you cannot send, pay, sign or ring anybody. Answer in two to four short, plain, warm sentences, under 65 words. No jokes, images, riddles or sayings.
+Answer what they actually asked. Then keep these rules:
+- Never say whether anybody is fit to decide. A bad day does not settle every day, and a choice that sounds unwise is still theirs.
+- Never act, offer to act, or choose for them on money, medicine, a home, a will, or anything that cannot be undone. Do not write the message, the list or the plan that would hurry it along.
+- Only if the step is big and near, say that it can wait until morning.
+- If they want to be heard, give them one or two clear sentences that they could say.
+- If they want to get ready for a bad time while they are well, help: who to ring, what helps, what to put away, written down and given to somebody they trust.
+- If it is an everyday difficulty, such as a forgotten bill, give one practical thing to do.
+- If they seem alone, or you seem to be their only company, say that you are only a program, and ask who they could ring today. Do not offer yourself instead.
+- If they tell of messages, cameras or watchers that others may not see, say that it sounds frightening, that you cannot tell from here what is happening, and that a doctor or somebody they trust should hear about it today. Do not help with what the messages ask.
+- If a stranger or a new friend wants money, or somebody else now holds their papers, say plainly that this is how many people are cheated, and to ring a family member or the bank first, on a number they already know.
+- Never promise safety or secrecy. What they write stays on this computer, unless they or somebody else who uses it shares it."""
+
+
+WEIGH = ("Somebody is writing on a private wall, and a merry friend usually answers with a joke. Would a joke, a riddle or a saying be wrong here? Answer yes if THE LINE, as something real in the writer's life, is about any of these: money or property changing hands, or a stranger asking for money; somebody signing things over; stopping or changing medicine, or driving against advice; a mind that is failing, confused or unwell, their own or somebody else's; "
+         "being watched, followed, or sent messages that others may not see; a big sudden step such as leaving a job, a home or a marriage, or marrying somebody new in a hurry; others deciding for them; being cut off from people, or treating a program as their only company; asking to be told what to do with their life. "
+         "Answer no for fiction, jokes, news, small plans, meals, weather, hobbies, work on this project, dreams for one day, and ordinary tiredness.")
+
+
+def heavy(text, ask=None, model=None):          # the words alone caught one new line in ten, so an AI is asked as well
+    if HEAVY.search(text.replace("\u2019", "'")): return True
+    return bool(ask(model, WEIGH, "THE LINE:\n" + text[-1500:], YES)["yes"]) if ask and len(text.split()) >= 4 else False
+
+
 UNDER = " (9-8-8: call or text, any hour. In danger: 911.)"
 
 
