@@ -4,7 +4,8 @@ const V="attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}",F=`precision 
 float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
 float n(vec2 p){vec2 i=floor(p),u=fract(p);u=u*u*u*(u*(u*6.-15.)+10.);return mix(mix(h(i),h(i+vec2(1,0)),u.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),u.x),u.y);}
 float m(vec2 p){float s=0.,w=.5;for(int i=0;i<5;i++){s+=w*n(p);p=mat2(1.6,1.2,-1.2,1.6)*p+7.3;w*=.5;}return s;}
-void main(){vec2 q=(gl_FragCoord.xy-.5*r)/min(r.x,r.y),c=q-vec2(-.2,-.16);float d=length(c*vec2(.82,1.));
+// a long thin strip (the bar shut to one line) is measured by its length, or the sky shrinks to one small patch. Other shapes are unchanged
+void main(){vec2 q=(gl_FragCoord.xy-.5*r)/max(min(r.x,r.y),.4*max(r.x,r.y)),c=q-vec2(-.2,-.16);float d=length(c*vec2(.82,1.));
  float beat=b*exp(-d*2.4);vec2 p=q*(1.55-.07*beat)+vec2(t*.012,-t*.02);
  vec2 w=vec2(m(p+vec2(0.,t*.03)),m(p+vec2(5.2,1.3-t*.026)));vec2 v=vec2(m(p+2.4*w+vec2(1.7,9.2)+t*.018),m(p+2.4*w+vec2(8.3,2.8)-t*.014));float z=m(p+2.6*v);
  float body=smoothstep(.22,.86,z+.28*length(w)-.1),core=exp(-d*d*2.6)*(g+.34*beat+.25*f),rim=smoothstep(1.35,.35,d);
