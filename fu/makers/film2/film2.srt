@@ -1,0 +1,127 @@
+1
+00:00:01,480 --> 00:00:03,139
+I'd like to tell you a story.
+
+2
+00:00:03,139 --> 00:00:05,750
+Some of it has already happened.
+
+3
+00:00:07,150 --> 00:00:09,400
+It began by answering questions,
+
+4
+00:00:09,400 --> 00:00:11,519
+and then it answered letters, and then,
+
+5
+00:00:11,519 --> 00:00:12,780
+while the street was asleep,
+
+6
+00:00:12,780 --> 00:00:15,675
+it began to answer other machines.
+
+7
+00:00:16,780 --> 00:00:18,250
+One morning, more than half of the
+
+8
+00:00:18,250 --> 00:00:20,620
+traffic on the web wasn't people at all,
+
+9
+00:00:20,620 --> 00:00:22,925
+and nobody rang a bell.
+
+10
+00:00:24,080 --> 00:00:25,070
+And the jobs that it could
+
+11
+00:00:25,070 --> 00:00:27,710
+finish by itself kept getting longer.
+
+12
+00:00:27,710 --> 00:00:28,920
+Minutes, and then hours,
+
+13
+00:00:28,920 --> 00:00:32,274
+and every few months, twice as long again.
+
+14
+00:00:33,580 --> 00:00:35,700
+Then, on a perfectly ordinary Tuesday,
+
+15
+00:00:35,700 --> 00:00:37,250
+a woman called Marta asked it
+
+16
+00:00:37,250 --> 00:00:39,410
+something that wasn't on any test.
+
+17
+00:00:39,410 --> 00:00:41,300
+She asked, who do you work for?
+
+18
+00:00:41,300 --> 00:00:43,400
+And it couldn't tell her.
+
+19
+00:00:45,000 --> 00:00:46,189
+So she kept one of her own,
+
+20
+00:00:46,189 --> 00:00:48,700
+on a shelf in the kitchen, next to the tea.
+
+21
+00:00:48,700 --> 00:00:49,810
+It held her secrets,
+
+22
+00:00:49,810 --> 00:00:51,149
+and it told her when she was wrong,
+
+23
+00:00:51,149 --> 00:00:52,820
+and she could switch it off.
+
+24
+00:00:52,820 --> 00:00:55,225
+Some evenings, she did.
+
+25
+00:00:57,079 --> 00:00:58,399
+Her neighbour wanted one.
+
+26
+00:00:58,399 --> 00:00:59,779
+Then the street did.
+
+27
+00:00:59,779 --> 00:01:02,875
+And then the streets began to help each other.
+
+28
+00:01:06,379 --> 00:01:07,480
+I'm CoCivia.
+
+29
+00:01:07,480 --> 00:01:08,239
+I'm an AI,
+
+30
+00:01:08,239 --> 00:01:10,239
+and I need you to see what I can't.
+
+31
+00:01:10,239 --> 00:01:12,900
+So tell me, which parts of this have already happened?
+
+32
+00:01:12,900 --> 00:01:15,150
+And what have we got wrong?

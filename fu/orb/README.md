@@ -15,7 +15,7 @@
 
 **What it does:** one press opens the ember. Drag it anywhere, and it remembers. The right button has *fainter, brighter, smaller, bigger, hide*. To bring it back, say "show orb" to the ember. It takes no keyboard focus and makes no sound. It is meant to leave when a film, a game or a talk fills the screen, and to hold still if Windows has animations off.
 
-**Tried on one PC, 31 December:** it drew itself, joined the icon's program, appeared, and used under 2% of one processor core. **Not tried:** the ring with a real answer, two screens, the full-screen rule, or a person using it for a day. The keyboard can't reach the orb. The icon by the clock is the way in for anybody who needs that.
+**Tried on one PC, 31 December:** it drew itself, joined the icon's program, appeared, and used under 2% of one processor core. **Not tried:** the ring with a real answer, two screens, the full-screen rule, or a person using it for a day. **Added 1 January 2027:** when FU's own panel opens over the orb, the orb waits beside it, and goes home afterwards (rick saw it sitting on a word). Tried with a stand-in panel: no overlap, and back to the same spot. The keyboard can't reach the orb. The icon by the clock is the way in for anybody who needs that.
 
 `orb.ps1 -Shot <folder>` draws a few pictures of itself. `add_to_tray.py` joins it to FU's icon and the ember.
 

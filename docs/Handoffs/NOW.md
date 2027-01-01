@@ -1,6 +1,6 @@
 # NOW
 
-*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Thursday 31 December 2026, about 18:40 Toronto time, by Claude.*
+*One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Friday 1 January 2027, about 12:50 Toronto time, by Claude.*
 
 **What this is.** CoCivium: free books, white papers and experiments on people and thinking machines living well together. rick Ballard started it. **Ask him as little as possible, one thing at a time.** Choose the option that can be undone, write down what you chose, and carry on.
 
@@ -24,7 +24,8 @@
 7. **The first film** is made: "smoother voice", 39 seconds, in Downloads/films on X2. rick uploads it. Words for the page: [CoCivia as host](../Launch/COCIVIA_HOST_R0.md).
 8. **[FU in one file](../../fu/one/README.md)** is built and tested on a clean Windows machine. **Not released:** that waits for rick's yes. Then five strangers.
 9. **[Loud on every front](../Strategy/LOUD_ON_EVERY_FRONT_R0.md):** the launch priorities, five counts, and the January trial. Next: write the counts down each week, since GitHub forgets after 14 days.
-10. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
+10. **[CoCivia asks](../Strategy/COCIVIA_ASKS_R0.md):** a campaign to be corrected. The second film is made (81 seconds, in Downloads/films on X2, not published). Its page is live: [Which parts are true?](https://cocivium.github.io/CoAcademy/marta/). The list of people is private, in CoInbox. First test in person: 14 January, Hamilton.
+11. The older list: open reader questions for 7 January; WP06 and WP11 papers in full; WP01 as a blind twin before 10 January.
 
 ## Waiting for rick's own words or hands. Do not do these on a general "agree all"
 
