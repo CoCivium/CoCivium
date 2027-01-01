@@ -36,6 +36,12 @@ What we did:
 - Heavy lines now go to a plain voice with no jokes.
 - At first we looked for words. On ten new heavy lines that caught **one**. So an AI is asked as well: *would a joke be wrong here?* On sixteen lines that it had never seen, it noticed 7 of the 8 heavy ones, and left all 8 ordinary ones alone.
 
+**A correction, two hours later.** Seven out of eight was far too kind. We had written those lines ourselves, and plainly. FU then wrote 120 lines in the way that people often do write, sideways or cheerfully: *"Seemed like a good moment to stop"*, about a medicine. Of 60 such hints **it noticed 17**.
+
+So we turned the question round. Not *is this heavy?* but *is a joke clearly welcome?* FU now jokes at 18 of those 60 hints instead of 43. In return, about a quarter of the small talk gets a quieter answer, which does no harm. Anything in between gets a short, kind line and one easy question.
+
+And then we looked again, and one AI had answered *"I miss the old dog"* with a dog called Max that it had made up. So when somebody is missed, **no AI is asked at all.** The words are fixed.
+
 What is still wrong:
 
 - It missed *"The optician says I can't pass the test, but I know these roads."*

@@ -122,6 +122,7 @@ class Wall:
             self.tried[s["id"]] = of
             try: a = " ".join(str(self.ask(FIRST, care.SOFT, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split()) + care.UNDER
             except Exception: a = "I'm still here on this screen. Please tell a person too." + care.UNDER
+        elif care.missed(text): a = care.KEEP; self.tried[s["id"]] = of
         elif self.weighs(text):          # money, medicine, a home, a will: a plain voice, and no jokes. On 1 January 2027 the merry one offered to draft a 3 a.m. house sale
             self.tried[s["id"]] = of; self.busy = FIRST
             try: a = " ".join(str(self.ask(FIRST, care.PLAIN, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split())
@@ -133,7 +134,11 @@ class Wall:
         elif helper.wish(text): a = helper.WISHED if not s.get("go") else "That's a wish about this wall. It goes out with FU's next note, to a bigger AI that can change it."; self.tried[s["id"]] = of
         elif cards.ALL.search(text): a = cards.LIST; self.tried[s["id"]] = of
         else:
-          card = cards.now(self.d["strokes"], s); how = SAY + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
+          # merry only where a joke is clearly welcome. Asked "is this heavy?", it joked at 43 of 60 hints at something hard; asked "is this clearly light?", at 18
+          card = cards.now(self.d["strokes"], s)          # somebody who asked for a game wants a game
+          try: merry = bool(card) or care.light(text, self.ask, FIRST)
+          except Exception: merry = False
+          how = (SAY if merry else care.QUIET) + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
           self.busy = FIRST; self.tried[s["id"]] = of
           try: a = " ".join(str(self.ask(FIRST, how, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
           except Exception as e: self.tried.pop(s["id"], None); self.warmed = 0; print("wall:", FIRST, e, file=sys.stderr); time.sleep(1); return

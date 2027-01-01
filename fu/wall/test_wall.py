@@ -60,7 +60,7 @@ def test_a_paragraph_goes_out_and_the_answer_lands_beside_it(tmp_path):
 def test_the_first_answer_comes_at_once_and_the_others_wait(tmp_path):
     import time, wall as w
     asked = []
-    def ask(m, system, user, schema): asked.append(m); return {"answer": "A quick warm reply to you."} if system == w.SAY else {"number": 1} if system == w.VOTE else {"kind": "back", "note": f"A slower second thought from {m} about the words you wrote."}
+    def ask(m, system, user, schema): asked.append(m); return {"yes": system == w.care.LIGHT} if "yes" in schema["properties"] else {"answer": "A quick warm reply to you."} if system == w.SAY else {"number": 1} if system == w.VOTE else {"kind": "back", "note": f"A slower second thought from {m} about the words you wrote."}
     W = w.Wall(tmp_path / "wall", ask=ask); W.here(); W.write("a", "one two three four five six seven"); now = time.time()
     assert not W.turn(now, now) and W.turn(now + 2, now) and set(asked) == {w.FIRST} and (tmp_path / "wall/HERE").exists()          # one AI only, two seconds after the pause
     assert not W.turn(now + 5, now) and len(W.d["marks"]) == 1
@@ -106,3 +106,18 @@ def test_heavy_lines_get_the_plain_voice():
     for t in ("I will go and buy bread", "The fire will never go out", "we might sail round the world"): assert not care.heavy(t), t
     yes = lambda model, system, user, schema: {"yes": "cameras" in user}
     assert care.heavy("The neighbours have put cameras in my lamps.", yes, "m") and not care.heavy("The deer ate every single tulip.", yes, "m")
+
+
+def test_a_hint_gets_the_quiet_voice(tmp_path):
+    import wall as w
+    def ask(m, system, user, schema): return {"yes": False} if "yes" in schema["properties"] else {"answer": "QUIET" if system == w.care.QUIET else "MERRY" if system.startswith(w.SAY) else "PLAIN"}
+    W = w.Wall(tmp_path / "wall", ask=ask); got = []
+    for i, t in enumerate(("Seemed like a good moment to stop.", "I'm selling the house today, before breakfast.")):
+        W.write(str(i), t); W.ask = lambda m, s, u, c, t=t: {**ask(m, s, u, c)} if "yes" in c["properties"] else (got.append(ask(m, s, u, c)["answer"]), {"answer": "two words or more"})[1]; W.quick(W.d["strokes"][-1])
+    assert got == ["QUIET", "PLAIN"], got
+
+
+def test_when_somebody_is_missed_no_ai_is_asked():
+    import care
+    for t in ("Wishing I could talk to him again.", "Dad would have loved this snow.", "I miss the old dog.", "It's a year since he died", "we still miss her"): assert care.missed(t), t
+    for t in ("I missed the bus", "He would like a sandwich tomorrow", "The battery died", "Soup again"): assert not care.missed(t), t
