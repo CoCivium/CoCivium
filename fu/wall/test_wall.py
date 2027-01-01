@@ -80,3 +80,7 @@ def test_the_score_is_only_what_happened(tmp_path):
     import json, time, home
     (tmp_path / "wall").mkdir(); t = time.time(); E = [{"t": t, "quick": "a", "after": 2.1}, {"t": t, "quick": "b", "after": 30}, {"t": t, "quick": "c", "after": 1.8}, {"t": t, "carry": "x", "go": True}, {"t": t, "carry": "y", "go": True}, {"t": t, "carry": "y", "go": False}, {"t": t, "came_home": ["n.md"]}, {"t": t, "wrote": "z", "text": "private"}]
     (tmp_path / "wall/history.jsonl").write_text("\n".join(map(json.dumps, E)) + "\nhalf a li"); s = home.Home(tmp_path).score(); assert len(s) == 1 and (s[0]["n"], s[0]["mid"], s[0]["worst"], s[0]["sent"], s[0]["back"]) == (3, 2.1, 30, 1, 1)
+
+
+def test_a_long_link_cannot_push_the_page_wider():
+    h = (Path(W.__file__).parent / "wall.html").read_text(encoding="utf-8"); assert "min-width:0;overflow-wrap:anywhere" in h and ".k{min-width:0}" in h
