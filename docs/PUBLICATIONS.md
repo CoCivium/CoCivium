@@ -2,7 +2,7 @@
 
 *31 December 2026. One page for anyone who asks what there is. It changes as the work does. Everything is free. Nothing here has been peer-reviewed yet. [Who made it](Credits/WHO_MADE_THIS_R0.md).*
 
-**New here? [Pick one](Onramp/PICK_ONE_R0.md).** One thing to read, for the person you are.
+**New here?** [Six things that surprised us](Onramp/SIX_SURPRISES_R0.md): an AI that would close the ice cream shops, and five others. Or [pick one](Onramp/PICK_ONE_R0.md): one thing to read, for the person you are.
 
 ## Books you can read now
 
@@ -23,7 +23,7 @@
 
 ## Books being written
 
-- **[AI, IA and Intelligent Aliens](https://github.com/CoCivium/IntelligentAliens)**. Many chapters can be read now. The newest is [Wake Tom first](https://github.com/CoCivium/IntelligentAliens/blob/main/chapters/25-wake-tom-first.md).
+- **[AI, IA and Intelligent Aliens](https://github.com/CoCivium/IntelligentAliens)**. Many chapters can be read now. The newest is [Fewer fire engines](https://github.com/CoCivium/IntelligentAliens/blob/main/chapters/26-fewer-fire-engines.md).
 - **[The CoSteward's Field Manual](Books/FieldManual)**: working with minds you do not own. One chapter and the checklists.
 - **[CoPsych: The Department of Minds That Cannot Be Each Other](Books/CoPsych/COPSYCH_R1.md)**. A short, light-hearted lecture. It can be read whole, and it needs a real psychologist.
 
@@ -83,6 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
+- [Cause and harm](https://github.com/CoCivium/CoCivium/tree/main/fu/cause): would fewer fire engines make smaller fires? One rule in Lisp, Python and JavaScript.
 - [CoTime](Concepts/COTIME_R1.md): four small AIs, and when to look again. 77% right with dates, 96% when a program does the clock.
 - [Can an AI system forget when asked?](Whitepapers/evidence/wp06/RESULTS.md) Ours could not, at first.
 - [What can bend a braid](CoPriMath/BRAID_NULL_R0.md)

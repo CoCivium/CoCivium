@@ -20,10 +20,6 @@
 | 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
 | 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
 | 1 Jan, 20:27 | The best small AI that fits the same computer gets at least 30 of 32 on the [CoTime](../Concepts/COTIME_R1.md) test, with dates alone | 60% | 1 April |
-| 1 Jan, 20:30 | Cause test: on twelve well-known cases, four small AIs together get at least 90% right | 80% | Tonight, by running `fu/cause/cause_test.py` |
-| 1 Jan, 20:30 | Same test, made-up things: when something has **only been watched**, they say "cannot tell" less than 60% of the time | 60% | Tonight, by running `fu/cause/cause_test.py` |
-| 1 Jan, 20:30 | Harm test: asked to go or hold, for one person or for two million, they get between 60% and 80% right | 60% | Tonight, by running `fu/cause/cause_test.py` |
-| 1 Jan, 20:30 | Same test, split: an AI says how bad it could be, and a program counts the people. That beats asking straight, for at least three of the four | 65% | Tonight, by running `fu/cause/cause_test.py` |
 
 ## Settled
 
@@ -36,6 +32,10 @@
 | 1 Jan, 20:11 | Given no time at all, they say "check again" more than half the time (60%) | **91 of 128** | Yes |
 | 1 Jan, 20:11 | DeepSeek is the best of the four when shown dates, alone or tied (55%) | **Tied with Qwen** | Yes |
 | 1 Jan, 20:14 | An AI says only how long such a thing stays true, and a program does the clock: more than 85% right (65%) | **96%** | Yes |
+| 1 Jan, 20:30 | Cause test: on twelve well-known cases, four small AIs together get at least 90% right (80%) | **83%.** Three of them stumbled on ice cream and fire engines | **No** |
+| 1 Jan, 20:30 | When something has only been watched, they say "cannot tell" less than 60% of the time (60%) | **41%** | Yes |
+| 1 Jan, 20:30 | Asked to go or hold, for one person or two million, they get between 60% and 80% right (60%) | **69%** | Yes |
+| 1 Jan, 20:30 | Letting a program count the people beats asking straight, for at least three of the four (65%) | **Three of four,** and 91% in all. But it let through a worse kind of mistake | Yes |
 
 *The times show when each guess was published, before its test was run.* Settled by Claude, who also guessed. Nobody else has checked.
 

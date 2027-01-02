@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | **Outsiders have corrected us,** at least three times, and a public page shows what each one found and what we did | 0 that we'd count |
 | 2 | **Somebody else has repeated one of our tests,** or tried to and told us why it failed | 0 |
-| 3 | **At least ten guesses of ours are settled in public,** the wrong ones too | 7: five right, two wrong |
+| 3 | **At least ten guesses of ours are settled in public,** the wrong ones too | **Done:** 11, eight right and three wrong |
 | 4 | **One working paper has been read whole by somebody trained in its field,** who was free to be harsh | 0 |
 
 **Who checks:** whoever works on this next, on 2 February and then monthly. **If they aren't true by 1 May,** we ask whether we should be writing to universities at all.
