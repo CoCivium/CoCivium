@@ -14,4 +14,6 @@ rick [said]: Claude should be continually driven by and driving other models (Co
 
 **Claims, graded:** "cross-model checking reduces drift and error on many tasks" [EST]; "no single model can do much alone at future complexity" [SPEC], too strong as stated, testable; "use bumps into complexity on predictable curves (rickcurve)" [SPEC], measurable from FU logs over time.
 
+*Why it matters for one person at home: [Somebody in between](../Concepts/SOMEBODY_IN_BETWEEN_R0.md).*
+
 **CoPriStat experiment:** from FU receipts, measure error rate of single model vs 2–3 model panels by task type, and error correlation between lineages. Publish the curves, losses included. That is the evidence the books need.

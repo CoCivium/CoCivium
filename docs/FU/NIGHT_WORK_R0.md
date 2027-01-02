@@ -50,6 +50,18 @@ What is still wrong:
 
 **So FU isn't ready for strangers,** and small models may never be good enough at this. The better answer may be fixed words, written by people who know, as we already do for danger.
 
+## The three strongest objections
+
+*Added 2 January 2027 by another Claude, asked to break this page.*
+
+| | What's wrong | The cheapest test |
+|---|---|---|
+| **1. Two things changed at once** | The busy hour had a new question. It also had rick awake, and a much bigger AI at work. The page gives the credit to the question. It may have been the bigger AI | Three quiet nights with a good question and no bigger AI, and three with the old contest. Toss a coin for which night gets which |
+| **2. Somebody looked** | "Faults found: 0 and 3." The first two faults, the shut contest and the second wall, were already there during the quiet night or came from how the program runs. Nobody was looking until the hour came. So we may have counted *looking*, and not *working* | Have the quiet night's own records read for an hour, by somebody who doesn't know what we found. Count the faults again |
+| **3. The ruler fits the winner** | The night's work was to make good sentences, and it's judged by faults found. The hour's work was to find faults, and it's judged by the same. And both were judged by the one who ran the hour | Choose the ruler before the next night, one for each kind of work. Let somebody else do the counting |
+
+**What still stands:** a contest that nobody could win for 98 of its 147 turns was wasted work, by any ruler. **What we'd no longer say so firmly:** "it isn't quiet that stops us. It's having nothing worth asking." One night and one hour can't show that.
+
 ## What FU does at night from now on
 
 1. Anything that a person asked for, first.

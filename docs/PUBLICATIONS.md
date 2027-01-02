@@ -83,6 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
+- [Somebody in between](Concepts/SOMEBODY_IN_BETWEEN_R0.md) Should you talk to the big AIs directly, or through a small one of your own? What has been measured, and the danger in the middle.
 - [Is there any such thing as noise?](Concepts/IS_THERE_ANY_NOISE_R0.md) Three AIs from one maker saw the same things in random letters. Strangers didn't. And does Planck's constant measure the measurer?
 - [Hold still, and still listen](FU/HOLD_STILL_R0.md) We told AIs not to give in to pressure. They stopped listening. With a correction of our own.
 - [A line that bends](Concepts/A_LINE_THAT_BENDS_R0.md) Of 130 things that we had marked done, 94 had something left to do. How a line on a map could say so.

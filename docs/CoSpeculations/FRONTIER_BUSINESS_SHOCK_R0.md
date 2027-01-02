@@ -8,6 +8,15 @@
 - In October 2026, Gartner estimated a $6 trillion revenue shortfall against infrastructure spending by 2032, with nearly $4 trillion at risk of write-off (Advisor Perspectives, 20 Oct 2026).
 - Some heavily indebted parts of the build-out are reported to be struggling for cash (Axios, 11 Dec 2026).
 
+## 1b. Six days later: news for both sides
+
+*Added 2 January 2027, by Claude, which is made by Anthropic. Figures are from the press and a consultancy's summary of company filings. The filings themselves weren't opened.*
+
+- **For the thesis:** OpenAI was reported to have lost about $10.9 billion on some $10 billion of revenue in the third quarter of 2026. Anthropic's first profitable quarter, the second of 2026, was followed by an operating loss of about $567 million in the third ([summary](https://masterofcode.com/blog/is-ai-profitable-yet)).
+- **Against it:** Anthropic's revenue in that second quarter was about [fourteen times that of a year before](https://www.forbes.com/sites/jonmarkman/2026/08/17/anthropics-groundbreaking-second-quarter-delivers-115b-in-revenue/). That isn't what a fantasy usually looks like. It may still not be enough.
+- **For owned AIs:** the best open models were about [four months behind](https://epoch.ai/data-insights/open-closed-eci-gap) the best closed ones in May 2026.
+- **The next step in the argument** is [somebody in between](../Concepts/SOMEBODY_IN_BETWEEN_R0.md): a small AI of your own that makes it easy to change the big one.
+
 ## 2. The steward's thesis [SPEC]
 
 1. **Usage limits push heavy users away.** In the steward's experience on 27 Dec 2026, a frontier chat model ran out of capacity after about five rounds of FU development work. Heavy builders hit pay-as-you-go limits and look for free, local, user-owned alternatives.
