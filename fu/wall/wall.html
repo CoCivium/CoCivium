@@ -50,6 +50,7 @@ const XT=document.getElementById("xt");let seen={};function twice(){if(document.
 ["The heartbeat",c?`One beat every ${c.beat.toFixed(1)} seconds. It quickens when FU works faster: now ${m.p?Math.round(m.p)+" small jobs a minute":"no jobs are being counted"}.`:"Not drawn here."],
 ["The glow",c?`${c.glow.toFixed(2)} times its usual light. The rule: 0.8, and a little more for each job a minute, up to 1.35.`:"Not drawn here."],
 ["The ring",c&&c.voice>.02?"CoCivia is speaking, and this is how loud she is.":"Where CoCivia's voice comes from. She is silent now."],
+["The haze",c?`${c.haze<.25?"Thin: it is guessing the beat of your typing well.":c.haze<.65?"Middling: it does not know what comes next.":"Thick: that was not what it expected."} It follows the beat, never the words, and keeps nothing.`:"Not drawn here."],
 ["The drifting","Nothing at all. It is only beautiful."]];XT.replaceChildren(...R.map(r=>{const t=document.createElement("tr");t.append(...r.map(x=>{const d=document.createElement("td");d.textContent=x;return d}));return t}))}setInterval(twice,1000);
 document.getElementById("e").onclick=e=>{const x=document.getElementById("x");x.hidden=!x.hidden;twice();e.currentTarget.setAttribute("aria-expanded",!x.hidden)};
 
