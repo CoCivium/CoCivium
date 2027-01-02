@@ -24,11 +24,16 @@
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
+| 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 00:29 | 70% of the programs that small AIs write from words keep all eight cases (65%) | **132 of 180, 73%.** [Software without a body](../Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md) | Yes |
+| 2 Jan, 00:29 | Three examples beside the words lift that by 10 points (55%) | 8 points | **No** |
+| 2 Jan, 00:29 | On at least half of 18 odd cases, good programs disagree (75%) | On 8. On the other 10 they all agreed, and nobody had told them what to do | **No** |
+| 2 Jan, 00:40 | Without one misleading word, JavaScript goes from 57% to 80% (75%) | **91%** | Yes |
 | 1 Jan, 22:12 | After five rounds of school, one of two AIs gets 2 or more of 36 more right (60%) | **One did:** 26 to 29. The other went from 26 to 23. [Could we outthink all of history?](../Concepts/FEW_YEARS_R0.md) | Yes |
 | 1 Jan, 22:12 | Most of the gain comes in the first two rounds (65%) | 2 of the 3 points, and then flat. So small that it may be chance | Yes, just |
 | 1 Jan, 22:12 | Thinking it over helps both more than five rounds of lessons (55%) | It helped **neither** | **No** |

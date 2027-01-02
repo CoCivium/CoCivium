@@ -1,0 +1,1532 @@
+[
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "function split_bill(total, people) {\n    const base = Math.floor(total / people);\n    const remainder = total % people;\n    const result = [];\n    for (let i = 0; i < people; i++) {\n        result.push(i < remainder ? base + 1 : base);\n    }\n    return result.sort((a, b) => b - a);\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    const base = Math.floor(total / people);\n    const remainder = total % people;\n    const result = [];\n    for (let i = 0; i < people; i++) {\n        result.push(i < remainder ? base + 1 : base);\n    }\n    return result.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    const base = Math.floor(total / people);\n    const remainder = total % people;\n    const result = [];\n    for (let i = 0; i < people; i++) {\n        result[i] = base + (i < remainder ? 1 : 0);\n    }\n    return result.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    const base = Math.floor(total / people);\n    const remainder = total % people;\n    const result = [];\n    for (let i = 0; i < people; i++) {\n        result.push(i < remainder ? base + 1 : base);\n    }\n    return result.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    const base = Math.floor(total / people);\n    const remainder = total % people;\n    const result = [];\n    for (let i = 0; i < people; i++) {\n        result[i] = base + (i < remainder ? 1 : 0);\n    }\n    return result.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "function merge_times(times) {\n  if (times.length === 0) return [];\n  times.sort((a, b) => a[0] - b[0]);\n  const merged = [times[0]];\n  for (let i = 1; i < times.length; i++) {\n    const last = merged[merged.length - 1];\n    const current = times[i];\n    if (current[0] <= last[1]) {\n      merged[merged.length - 1] = [last[0], Math.max(last[1], current[1])];\n    } else {\n      merged.push(current);\n    }\n  }\n  return merged;\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (times.length === 0) return [];\n  times.sort((a, b) => a[0] - b[0]);\n  const merged = [times[0]];\n  for (let i = 1; i < times.length; i++) {\n    const last = merged[merged.length - 1];\n    const current = times[i];\n    if (current[0] <= last[1]) {\n      merged[merged.length - 1] = [last[0], Math.max(last[1], current[1])];\n    } else {\n      merged.push(current);\n    }\n  }\n  return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (times.length === 0) return [];\n  times.sort((a, b) => a[0] - b[0]);\n  const merged = [times[0]];\n  for (let i = 1; i < times.length; i++) {\n    const last = merged[merged.length - 1];\n    const [currentStart, currentEnd] = times[i];\n    if (currentStart <= last[1]) {\n      merged[merged.length - 1] = [last[0], Math.max(last[1], currentEnd)];\n    } else {\n      merged.push([currentStart, currentEnd]);\n    }\n  }\n  return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (times.length === 0) return [];\n  times.sort((a, b) => a[0] - b[0]);\n  const merged = [times[0]];\n  for (let i = 1; i < times.length; i++) {\n    const last = merged[merged.length - 1];\n    const current = times[i];\n    if (current[0] <= last[1]) {\n      merged[merged.length - 1] = [last[0], Math.max(last[1], current[1])];\n    } else {\n      merged.push(current);\n    }\n  }\n  return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (times.length === 0) return [];\n  times.sort((a, b) => a[0] - b[0]);\n  const merged = [times[0]];\n  for (let i = 1; i < times.length; i++) {\n    const last = merged[merged.length - 1];\n    const current = times[i];\n    if (current[0] <= last[1]) {\n      merged[merged.length - 1] = [last[0], Math.max(last[1], current[1])];\n    } else {\n      merged.push(current);\n    }\n  }\n  return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction changed(before, after) {\n    const beforeSet = new Set(before);\n    const afterSet = new Set(after);\n    const added = after.filter(word => !beforeSet.has(word));\n    const removed = before.filter(word => !afterSet.has(word));\n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction short_title(text, limit) {\n    if (text.length <= limit) return text;\n    let words = text.split(/\\s+/);\n    let result = \"\";\n    for (let word of words) {\n        if (result.length + word.length + 1 > limit) break;\n        result += (result === \"\" ? \"\" : \" \") + word;\n    }\n    return result + \"…\";\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two…\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "function short_title(text, limit) {\n    if (text.length <= limit) return text;\n    let result = text.slice(0, limit);\n    let lastSpace = result.lastIndexOf(' ');\n    if (lastSpace === -1) return result + '…';\n    return result.slice(0, lastSpace) + '…';\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"Incomp…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "function short_title(text, limit) {\n    if (text.length <= limit) return text;\n    let result = text.slice(0, limit);\n    let lastSpace = result.lastIndexOf(' ');\n    if (lastSpace === -1) return result + '…';\n    return result.slice(0, lastSpace) + '…';\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"Incomp…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "function short_title(text, limit) {\n  if (text.length <= limit) return text;\n  let result = text.slice(0, limit);\n  let lastSpace = result.lastIndexOf(' ');\n  if (lastSpace === -1) return result + '…';\n  return result.slice(0, lastSpace) + '…';\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"Incomp…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "function short_title(text, limit) {\n  if (text.length <= limit) return text;\n  let result = text.slice(0, limit);\n  let lastSpace = result.lastIndexOf(' ');\n  if (lastSpace === -1) return result + '…';\n  return result.slice(0, lastSpace) + '…';\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"Incomp…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "function is_due(days, ignored) {\n    if (ignored === 0) return days >= 1;\n    const wait = Math.min(1 << ignored, 30);\n    return days >= wait;\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "function is_due(days, ignored) {\n    if (ignored === 0) return days >= 1;\n    const wait = Math.min(1 << ignored, 30);\n    return days >= wait;\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "function is_due(days, ignored) {\n    if (ignored === 0) return days >= 1;\n    const wait = Math.min(1 << ignored, 30);\n    return days >= wait;\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    if (ignored === 0) {\n        return days >= 1;\n    } else {\n        const wait = Math.min(1 << ignored, 30);\n        return days >= wait;\n    }\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "function is_due(days, ignored) {\n  if (ignored === 0) return days >= 1;\n  const wait = Math.min(1 << ignored, 30);\n  return days >= wait;\n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "function initials(name) {\n  return name.split(' ').map(word => word[0].toUpperCase()).join('');\n}",
+  "ran": true,
+  "kept": 7,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "ERROR"
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction initials(name) {\n    return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction initials(name) {\n    return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "function initials(name) {  \n  return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');  \n}",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "qwen3:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction initials(name) {\n  return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    let shares = Array(people).fill(Math.floor(total / people));\n    let remainder = total % people;\n    for (let i = 0; i < remainder; i++) {\n        shares[i]++;\n    }\n    return shares.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    let baseShare = Math.floor(total / people);\n    let remainder = total % people;\n    let shares = Array(remainder).fill(baseShare + 1);\n    shares = shares.concat(Array(people - remainder).fill(baseShare));\n    return shares.reverse();\n}\n```",
+  "ran": true,
+  "kept": 4,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "ERROR",
+   "ERROR",
+   "ERROR"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    let shares = Array(people).fill(Math.floor(total / people));\n    let remainder = total % people;\n    for (let i = 0; i < remainder; i++) {\n        shares[i]++;\n    }\n    return shares.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    let baseShare = Math.floor(total / people);\n    let remainder = total % people;\n    let shares = new Array(people).fill(baseShare);\n    \n    for (let i = 0; i < remainder; i++) {\n        shares[i]++;\n    }\n    \n    return shares.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction split_bill(total, people) {\n    let baseShare = Math.floor(total / people);\n    let remainder = total % people;\n    let shares = new Array(people).fill(baseShare);\n    \n    for (let i = 0; i < remainder; i++) {\n        shares[i]++;\n    }\n    \n    return shares.sort((a, b) => b - a);\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction merge_times(times) {\n    if (!times.length) return [];\n\n    times.sort((a, b) => a[0] - b[0]);\n\n    let merged = [times[0]];\n\n    for (let i = 1; i < times.length; i++) {\n        let last = merged[merged.length - 1];\n        let current = times[i];\n\n        if (current[0] <= last[1]) {\n            last[1] = Math.max(last[1], current[1]);\n        } else {\n            merged.push(current);\n        }\n    }\n\n    return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction merge_times(times) {\n    if (!times.length) return [];\n\n    // Sort the times by their start time\n    times.sort((a, b) => a[0] - b[0]);\n\n    const merged = [times[0]];\n\n    for (let i = 1; i < times.length; i++) {\n        const lastMerged = merged[merged.length - 1];\n        const current = times[i];\n\n        if (lastMerged[1] >= current[0]) {\n            // If they overlap, merge them\n            lastMerged[1] = Math.max(lastMerged[1], current[1]);\n        } else {\n            // Otherwise, add the current interval to the list\n            merged.push(current);\n        }\n    }\n\n    return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction merge_times(times) {\n    if (!times.length) return [];\n\n    // Sort the times by their start value\n    times.sort((a, b) => a[0] - b[0]);\n\n    let merged = [times[0]];\n\n    for (let i = 1; i < times.length; i++) {\n        let last = merged[merged.length - 1];\n        let current = times[i];\n\n        if (current[0] <= last[1]) { // Check if there is an overlap\n            // Merge the intervals\n            last[1] = Math.max(last[1], current[1]);\n        } else {\n            // No overlap, push the current interval\n            merged.push(current);\n        }\n    }\n\n    return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction merge_times(times) {\n    if (!times.length) return [];\n\n    // Sort the times based on the start time\n    times.sort((a, b) => a[0] - b[0]);\n\n    const merged = [];\n    let [currentStart, currentEnd] = times[0];\n\n    for (let i = 1; i < times.length; i++) {\n        const [nextStart, nextEnd] = times[i];\n\n        if (nextStart <= currentEnd) {\n            // There is an overlap, so merge the intervals\n            currentEnd = Math.max(currentEnd, nextEnd);\n        } else {\n            // No overlap, add the current interval and move to the next\n            merged.push([currentStart, currentEnd]);\n            currentStart = nextStart;\n            currentEnd = nextEnd;\n        }\n    }\n\n    // Add the last interval\n    merged.push([currentStart, currentEnd]);\n\n    return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction merge_times(times) {\n    if (!times || times.length === 0) return [];\n\n    // Sort times based on the start time\n    times.sort((a, b) => a[0] - b[0]);\n\n    const merged = [times[0]];\n\n    for (let i = 1; i < times.length; i++) {\n        const lastMerged = merged[merged.length - 1];\n        const current = times[i];\n\n        // Check if current interval overlaps with the last merged interval\n        if (current[0] <= lastMerged[1]) {\n            // Merge the intervals\n            lastMerged[1] = Math.max(lastMerged[1], current[1]);\n        } else {\n            // Add the current interval as it does not overlap\n            merged.push(current);\n        }\n    }\n\n    return merged;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction changed(before, after) {\n    const setBefore = new Set(before);\n    const setAfter = new Set(after);\n\n    const added = after.filter(word => !setBefore.has(word));\n    const removed = before.filter(word => !setAfter.has(word));\n\n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction changed(before, after) {\n    const setBefore = new Set(before);\n    const setAfter = new Set(after);\n\n    const added = after.filter(word => !setBefore.has(word));\n    const removed = before.filter(word => !setAfter.has(word));\n\n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction changed(before, after) {\n    const setBefore = new Set(before);\n    const setAfter = new Set(after);\n    \n    const added = after.filter(word => !setBefore.has(word));\n    const removed = before.filter(word => !setAfter.has(word));\n    \n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction changed(before, after) {\n    const setBefore = new Set(before);\n    const setAfter = new Set(after);\n    \n    const added = after.filter(word => !setBefore.has(word));\n    const removed = before.filter(word => !setAfter.has(word));\n    \n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction changed(before, after) {\n    const setBefore = new Set(before);\n    const setAfter = new Set(after);\n\n    const added = after.filter(word => !setBefore.has(word));\n    const removed = before.filter(word => !setAfter.has(word));\n\n    return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction short_title(text, limit) {\n    if (text.length <= limit) return text;\n    if (limit <= 3) return '...';\n    \n    let ellipsis = '…';\n    let adjustedLimit = limit - ellipsis.length;\n    let truncatedText = text.slice(0, adjustedLimit + 1).trim();\n    let lastSpaceIndex = truncatedText.lastIndexOf(' ');\n\n    if (lastSpaceIndex === -1) return ellipsis + text.slice(0, limit);\n    \n    return truncatedText.slice(0, lastSpaceIndex) + ellipsis;\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"…Incomp\"",
+   "\"two …\"",
+   "\"...\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction short_title(text, limit) {\n    if (text.length <= limit) {\n        return text;\n    }\n    let trimmedText = text.slice(0, limit - 1);\n    const lastSpaceIndex = trimmedText.lastIndexOf(' ');\n    if (lastSpaceIndex > -1) {\n        return trimmedText.slice(0, lastSpaceIndex) + '…';\n    }\n    return text.slice(0, limit - 1) + '…';\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"Incom…\"",
+   "\"two …\"",
+   "\"hi…\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction short_title(text, limit) {\n    if (text.length <= limit) return text;\n    if (limit <= 3) return '…';\n    \n    let result = text.slice(0, limit - 3);\n    let lastSpace = result.lastIndexOf(' ');\n    \n    if (lastSpace === -1) {\n        return '…';\n    } else {\n        return result.slice(0, lastSpace) + '…';\n    }\n}\n```",
+  "ran": true,
+  "kept": 5,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction short_title(text, limit) {\n    if (text.length <= limit) return text;\n    \n    const ellipsis = '…';\n    const maxLen = limit - ellipsis.length;\n    \n    const words = text.split(' ');\n    let result = '';\n    \n    for (let i = 0; i < words.length; i++) {\n        if (result.length + words[i].length + (i > 0 ? 1 : 0) > maxLen) break;\n        result += (i > 0 ? ' ' : '') + words[i];\n    }\n    \n    return result + ellipsis;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) return text;\n  if (limit < 4) return '…'; // If limit is less than 4, only '…' can fit.\n\n  const endLimit = limit - 1; // Reserve space for '…'\n  const words = text.split(' ');\n  let result = '';\n\n  for (let word of words) {\n    if ((result + word).length + 1 > endLimit) break;\n    result += word + ' ';\n  }\n\n  return result.trimEnd() + '…';\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two…\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    let waitTime = 1;\n    for (let i = 0; i < ignored; i++) {\n        waitTime = Math.min(waitTime * 2, 30);\n    }\n    return days >= waitTime;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    let waitTime = 1 << ignored; // 2^ignored\n    if (waitTime > 30) {\n        waitTime = 30;\n    }\n    return days >= waitTime;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    let waitTime = Math.min(1 << ignored, 30);\n    return days >= waitTime;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    let wait = Math.min(2 ** ignored, 30);\n    return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n    let wait = 1;\n    for (let i = 0; i < ignored; i++) {\n        wait = Math.min(wait * 2, 30);\n    }\n    return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction initials(name) {\n  return name.split(' ').map(word => word[0].toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "ERROR"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction initials(name) {\n    return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction initials(name) {\n    return name.split(' ').map(word => word.charAt(0).toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction initials(name) {\n    return name.split(' ').map(word => word[0].toUpperCase()).join('');\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "ERROR"
+  ]
+ },
+ {
+  "model": "phi4:14b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction initials(name) {\n  return name.split(' ')\n             .map(word => word.charAt(0).toUpperCase())\n             .join('');\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction split_bill(total, people) {\n  if (people <= 0) {\n    return [];\n  }\n\n  const baseShare = Math.floor(total / people);\n  const remainder = total % people;\n\n  const shares = [];\n  for (let i = 0; i < people; i++) {\n    shares.push(baseShare);\n  }\n\n  let j = 0;\n  for (let i = 0; i < remainder; i++) {\n    shares[j]++;\n    j++;\n  }\n  \n  shares.sort((a, b) => b - a);\n\n  return shares;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction split_bill(total, people) {\n  const baseShare = Math.floor(total / people);\n  const remainder = total % people;\n\n  const shares = [];\n  for (let i = 0; i < people; i++) {\n    shares.push(baseShare);\n  }\n\n  let i = 0;\n  while (remainder > 0) {\n    shares[i] = shares[i] + 1;\n    remainder--;\n    i = (i + 1) % people;\n  }\n\n  return shares;\n}\n```",
+  "ran": true,
+  "kept": 4,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction split_bill(total, people) {\n  if (people <= 0) {\n    return [];\n  }\n\n  const baseShare = Math.floor(total / people);\n  const remainder = total % people;\n\n  const shares = Array(people).fill(baseShare);\n\n  for (let i = 0; i < remainder; i++) {\n    shares[i]++;\n  }\n\n  shares.sort((a, b) => b - a);\n  return shares;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction split_bill(total, people) {\n  const baseShare = Math.floor(total / people);\n  const remainder = total % people;\n  const shares = [];\n\n  for (let i = 0; i < people; i++) {\n    shares.push(baseShare);\n  }\n\n  let j = 0;\n  for (let i = 0; i < remainder; i++) {\n    shares[j]++;\n    j++;\n  }\n\n  shares.sort((a, b) => b - a);\n  return shares;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "split_bill",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction split_bill(total, people) {\n  const baseShare = Math.floor(total / people);\n  const remainder = total % people;\n  const shares = [];\n\n  for (let i = 0; i < people; i++) {\n    shares.push(baseShare);\n  }\n\n  let j = 0;\n  for (let i = 0; i < remainder; i++) {\n    shares[j]++;\n    j++;\n  }\n\n  shares.sort((a, b) => b - a);\n  return shares;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[]",
+   "[-3, -3]",
+   "[-4, -4, -4]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (!times || times.length === 0) {\n    return [];\n  }\n\n  times.sort((a, b) => a[0] - b[0]);\n\n  const mergedTimes = [times[0]];\n\n  for (let i = 1; i < times.length; i++) {\n    const current = times[i];\n    const lastMerged = mergedTimes[mergedTimes.length - 1];\n\n    if (current[0] <= lastMerged[1]) {\n      lastMerged[1] = Math.max(lastMerged[1], current[1]);\n    } else {\n      mergedTimes.push(current);\n    }\n  }\n\n  return mergedTimes;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (!times || times.length === 0) {\n    return [];\n  }\n\n  times.sort((a, b) => a[0] - b[0]);\n\n  const mergedTimes = [];\n  let currentInterval = times[0];\n\n  for (let i = 1; i < times.length; i++) {\n    const nextInterval = times[i];\n\n    if (nextInterval[0] <= currentInterval[1]) {\n      // Overlap\n      currentInterval[1] = Math.max(currentInterval[1], nextInterval[1]);\n    } else {\n      // No overlap\n      mergedTimes.push(currentInterval);\n      currentInterval = nextInterval;\n    }\n  }\n\n  mergedTimes.push(currentInterval);\n\n  return mergedTimes;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (!times || times.length === 0) {\n    return [];\n  }\n\n  times.sort((a, b) => a[0] - b[0]);\n\n  const mergedTimes = [times[0]];\n\n  for (let i = 1; i < times.length; i++) {\n    const current = times[i];\n    const lastMerged = mergedTimes[mergedTimes.length - 1];\n\n    if (current[0] <= lastMerged[1]) {\n      lastMerged[1] = Math.max(lastMerged[1], current[1]);\n    } else {\n      mergedTimes.push(current);\n    }\n  }\n\n  return mergedTimes;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (!times || times.length === 0) {\n    return [];\n  }\n\n  times.sort((a, b) => a[0] - b[0]);\n\n  const mergedTimes = [times[0]];\n\n  for (let i = 1; i < times.length; i++) {\n    const current = times[i];\n    const lastMerged = mergedTimes[mergedTimes.length - 1];\n\n    if (current[0] <= lastMerged[1]) {\n      lastMerged[1] = Math.max(lastMerged[1], current[1]);\n    } else {\n      mergedTimes.push(current);\n    }\n  }\n\n  return mergedTimes;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "merge_times",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction merge_times(times) {\n  if (!times || times.length === 0) {\n    return [];\n  }\n\n  times.sort((a, b) => a[0] - b[0]);\n\n  const mergedTimes = [];\n  let current = times[0];\n\n  for (let i = 1; i < times.length; i++) {\n    const next = times[i];\n\n    if (next[0] <= current[1]) {\n      current[1] = Math.max(current[1], next[1]);\n    } else {\n      mergedTimes.push(current);\n      current = next;\n    }\n  }\n\n  mergedTimes.push(current);\n  return mergedTimes;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[1, 3]]",
+   "[[5, 1]]",
+   "[[1, 2], [3, 3]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = [];\n  const removed = [];\n\n  for (const word of after) {\n    if (!before.includes(word)) {\n      added.push(word);\n    }\n  }\n\n  for (const word of before) {\n    if (!after.includes(word)) {\n      removed.push(word);\n    }\n  }\n\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "changed",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction changed(before, after) {\n  const added = after.filter(word => !before.includes(word));\n  const removed = before.filter(word => !after.includes(word));\n  return [added, removed];\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "[[\"b\", \"b\"], [\"a\"]]",
+   "[[], []]",
+   "[[\"tea\"], [\"Tea\"]]"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) {\n    return text;\n  }\n\n  let words = text.split(' ');\n  let result = '';\n  let wordCount = 0;\n\n  for (let i = 0; i < words.length; i++) {\n    if (result.length + words[i].length + (wordCount === 0 ? 0 : 1) <= limit) {\n      result += (result.length > 0 ? ' ' : '') + words[i];\n      wordCount++;\n    } else {\n      break;\n    }\n  }\n\n  return result + '…';\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) {\n    return text;\n  }\n\n  let lastSpace = text.lastIndexOf(' ');\n  if (lastSpace === -1) {\n    return text.substring(0, limit) + '…';\n  }\n\n  let shortenedText = text.substring(0, lastSpace);\n  if (shortenedText.length <= limit) {\n    return shortenedText + '…';\n  }\n\n  return shortenedText.substring(0, limit - 3) + '…';\n}\n```",
+  "ran": true,
+  "kept": 6,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"Incomp…\"",
+   "\"two  …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) {\n    return text;\n  }\n\n  let words = text.split(' ');\n  let result = '';\n  let wordCount = 0;\n\n  for (let i = 0; i < words.length; i++) {\n    if (result.length + words[i].length + (wordCount === 0 ? 0 : 1) <= limit) {\n      result += (result.length > 0 ? ' ' : '') + words[i];\n      wordCount++;\n    } else {\n      break;\n    }\n  }\n\n  return result + '…';\n}\n```",
+  "ran": true,
+  "kept": 7,
+  "fair": true,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) {\n    return text;\n  }\n\n  let words = text.split(' ');\n  let result = '';\n  for (let i = 0; i < words.length; i++) {\n    if (result.length + words[i].length + 1 <= limit) {\n      result += words[i] + ' ';\n    } else {\n      break;\n    }\n  }\n\n  return result.trim() + '…';\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"…\"",
+   "\"two…\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "short_title",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction short_title(text, limit) {\n  if (text.length <= limit) {\n    return text;\n  }\n\n  let words = text.split(' ');\n  let result = '';\n  let wordCount = 0;\n\n  for (let i = 0; i < words.length; i++) {\n    if (result.length + words[i].length + (wordCount === 0 ? 0 : 1) <= limit) {\n      result += words[i] + (wordCount !== 0 ? ' ' : '');\n      wordCount++;\n    } else {\n      break;\n    }\n  }\n\n  return result + '…';\n}\n```",
+  "ran": true,
+  "kept": 4,
+  "fair": false,
+  "all": false,
+  "silent": [
+   "\"…\"",
+   "\"two …\"",
+   "\"…\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n  let wait = 1;\n  for (let i = 0; i < ignored; i++) {\n    wait = Math.min(wait * 2, 30);\n  }\n  return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n  let wait = 1;\n  for (let i = 0; i < ignored; i++) {\n    wait = Math.min(wait * 2, 30);\n  }\n  return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n  let wait = 1;\n  for (let i = 0; i < ignored; i++) {\n    wait *= 2;\n    if (wait > 30) {\n      wait = 30;\n    }\n  }\n  return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n  let wait = 1;\n  for (let i = 0; i < ignored; i++) {\n    wait = Math.min(wait * 2, 30);\n  }\n  return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "is_due",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction is_due(days, ignored) {\n  let wait = 1;\n  for (let i = 0; i < ignored; i++) {\n    wait *= 2;\n    if (wait > 30) {\n      wait = 30;\n    }\n  }\n  return days >= wait;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "false",
+   "true",
+   "false"
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 1,
+  "text": "```javascript\nfunction initials(name) {\n  if (!name) {\n    return \"\";\n  }\n\n  const words = name.split(\" \");\n  let result = \"\";\n\n  for (const word of words) {\n    if (word.length > 0) {\n      result += word.charAt(0).toUpperCase();\n    }\n  }\n\n  return result;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 2,
+  "text": "```javascript\nfunction initials(name) {\n  if (!name) {\n    return \"\";\n  }\n\n  const words = name.split(\" \");\n  let result = \"\";\n\n  for (const word of words) {\n    if (word.length > 0) {\n      result += word.charAt(0).toUpperCase();\n    }\n  }\n\n  return result;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 3,
+  "text": "```javascript\nfunction initials(name) {\n  if (!name) {\n    return \"\";\n  }\n\n  const words = name.split(\" \");\n  let result = \"\";\n\n  for (const word of words) {\n    if (word.length > 0) {\n      result += word.charAt(0).toUpperCase();\n    }\n  }\n\n  return result;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 4,
+  "text": "```javascript\nfunction initials(name) {\n  if (!name) {\n    return \"\";\n  }\n\n  const words = name.split(\" \");\n  let result = \"\";\n\n  for (const word of words) {\n    if (word.length > 0) {\n      result += word.charAt(0).toUpperCase();\n    }\n  }\n\n  return result;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ },
+ {
+  "model": "gemma3:12b",
+  "examples": false,
+  "promise": "initials",
+  "lang": "JavaScript",
+  "turn": 5,
+  "text": "```javascript\nfunction initials(name) {\n  if (!name) {\n    return \"\";\n  }\n\n  const words = name.split(\" \");\n  let result = \"\";\n\n  for (const word of words) {\n    if (word.length > 0) {\n      result += word.charAt(0).toUpperCase();\n    }\n  }\n\n  return result;\n}\n```",
+  "ran": true,
+  "kept": 8,
+  "fair": true,
+  "all": true,
+  "silent": [
+   "\"JP\"",
+   "\"CO\"",
+   "\"\""
+  ]
+ }
+]

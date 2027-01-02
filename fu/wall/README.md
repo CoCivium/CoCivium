@@ -24,7 +24,9 @@ A chat box makes you ask, wait, and ask again. This is a surface. You write or t
 
 **Where it could go [INT].** One surface in place of many: the ticker as its bottom edge, the orb as the door you open it with, the old bars retired. Other views (a map, a book, a picture) would be other walls behind the same door. First it has to earn its place as one plain wall.
 
-**What it cannot do yet:** more than one computer; pictures; finding what you wrote about this before; handing a paragraph to the wider team. Marks can be wrong, and nobody has checked them.
+**Find or go** (Ctrl+K) looks through the wall and everything in the folders of `pages.txt`. **Take it to another AI** packs one paragraph that you carry yourself, and puts the answer beside it ([`find.py`](find.py)).
+
+**What it cannot do yet:** more than one computer; pictures. Marks can be wrong, and nobody has checked them.
 
 **It has failed if** the person goes back to a plain text file within a month.
 

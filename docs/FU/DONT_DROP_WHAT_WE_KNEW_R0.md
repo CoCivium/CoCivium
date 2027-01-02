@@ -71,6 +71,23 @@ It takes about a tenth of a second. *Not this one* hides a page for good. It say
 
 **What we'd guard:** it shows only the name and the day of an old page, and only to the person whose page it is. Somebody else's words in your old chats stay theirs. And there's a way to say *forget this one*, which [we know is hard](../Whitepapers/evidence/wp06/RESULTS.md).
 
+## Find or go: the wall as the one place
+
+*CoSteward{rick}, 2 January, 00:27: could the CoWall be where all sessions come together, for every model that somebody touches, with everything else as menus in it?*
+
+**We think so, and the first piece is in.** On the wall there's now *Find or go* (or Ctrl+K):
+
+- **Find.** One box looks through the wall, our pages, and every chat that you've brought home, whichever AI it was with. Whole words, no AI, a tenth of a second, and nothing leaves the computer.
+- **Go.** FU's page and lists, and the doors of five other AIs.
+- **Take it to another AI.** Under each paragraph. You see exactly what would go, you copy it, and you paste it there yourself. The three paragraphs before it go along only if you tick a box, and never one that was heavy.
+- **Bring the answer home.** Paste it, and it stands beside your words with that AI's name on it. Next to the others, so you can see where they differ.
+
+**What it isn't.** It doesn't sign in anywhere, and it doesn't read your other chats by itself. You carry the words. That's slower, and it's why it can't get your account closed. It's also only on one computer: a phone can't reach it yet, and that needs a lock on the door first.
+
+**Turned inside out:** we could have put FU into every chat window. Then each company's window stays the place, and you go on living in five houses. This way the place is yours, and they're visitors.
+
+**It has failed if,** by the end of January, rick has brought home fewer than three answers this way.
+
 ## One page, and not many chats
 
 *CoSteward{rick}, 21:18: many sessions confuse people, who can't cope with them as synths can.*
