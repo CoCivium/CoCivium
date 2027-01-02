@@ -83,6 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
+- [Could we outthink all of history in a few years? And would we be wiser?](Concepts/FEW_YEARS_R0.md) What would have to be true, and what happened when we sent two AIs to school. With the maths at the end, for those who want it.
 - [Civ2 starts now: what we expect](Concepts/CIV2_FORECAST_R0.md) Thoughts per blink, people and machines, with forecasts to check each year.
 - [As much again: history is a gift](Concepts/AS_MUCH_AGAIN_R0.md) Nobody has to do history twice. What speeds us up, what holds us back, and why a relay beats a crowd.
 - [All of history again, before you blink?](Concepts/ALL_OF_HISTORY_AGAIN_R0.md) When could machines do as much thinking as all of humanity ever has? With a curve, and two ways that it could go. [The easy way in, with an eye that closes](https://cocivium.github.io/CoAcademy/blink/).
