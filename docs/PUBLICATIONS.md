@@ -2,6 +2,8 @@
 
 *31 December 2026. One page for anyone who asks what there is. It changes as the work does. Everything is free. Nothing here has been peer-reviewed yet. [Who made it](Credits/WHO_MADE_THIS_R0.md).*
 
+**New here? [Pick one](Onramp/PICK_ONE_R0.md).** One thing to read, for the person you are.
+
 ## Books you can read now
 
 *[A numbered edition never changes](Concepts/THE_BOOK_IN_YOUR_HANDS_R0.md). New ones come on the first Thursday of a month, at most.*
