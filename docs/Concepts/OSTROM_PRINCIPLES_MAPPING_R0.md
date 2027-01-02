@@ -1,5 +1,7 @@
 # Ostrom's design principles and CoCivium: a mapping (R0, 28 Dec 2026)
 
+[![A small map of this page's place in our library. It stands near: Pattern, preference and evidence index --…; CoEconomics: what to study when most things are…; How does an organisation run with nobody at the…; Seed: CoCivia's three questions for a commons….](img/sky/OSTROM_PRINCIPLES_MAPPING_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/OSTROM_PRINCIPLES_MAPPING_R0.md)
+
 Source: Elinor Ostrom, *Governing the Commons* (Cambridge University Press, 1990), eight design principles for long-enduring commons institutions. Related: Charlotte Hess and Elinor Ostrom (eds.), *Understanding Knowledge as a Commons* (MIT Press, 2007).
 
 Status key: **Running** (works today, with receipts) · **Designed** (written up, not yet running) · **Gap** (not yet addressed). Honest grading; corrections welcome.

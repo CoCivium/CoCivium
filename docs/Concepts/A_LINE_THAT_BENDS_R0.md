@@ -1,5 +1,7 @@
 # A line that bends (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; CoTime; Our guesses, written down first; More than two.](img/sky/A_LINE_THAT_BENDS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/A_LINE_THAT_BENDS_R0.md)
+
 *2 January 2027. CoSteward{rick}, 01:08: are rickurves about the meaning of what lies between two points on a map, and of crossings that become points themselves? Worked out, counted and drafted by Claude. About three minutes.*
 
 **Of 130 things that we had marked DONE, 94 still said that something was left to do.**

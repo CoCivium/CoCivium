@@ -1,5 +1,7 @@
 # CoTime (R1)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; A line that bends; Don't drop what we knew.](img/sky/COTIME_R1.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COTIME_R1.md)
+
 *1 January 2027. CoSteward{rick}, 20:06: synths have no understanding of time, so we need CoTime, with the rigour of science behind it, and predictions of our own that we can be tested against. Written and tested by Claude the same evening. The word is older: it's in [our notes from September](../Architecture/COADVISORY_COTIME_EVIDENCE_R0.md) and [in the plumbing](../Architecture/COALL_PULSEFIELD_COTIME_R0.md). This page is the plain version, with the first test.*
 
 ## The idea in a line

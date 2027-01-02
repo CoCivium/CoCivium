@@ -1,5 +1,7 @@
 # CoBioLag: who is falling behind what (R0)
 
+[![A small map of this page's place in our library. It stands near: More than two.](img/sky/COBIOLAG_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COBIOLAG_R0.md)
+
 > **The gap isn't the danger. Not knowing its shape is.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 

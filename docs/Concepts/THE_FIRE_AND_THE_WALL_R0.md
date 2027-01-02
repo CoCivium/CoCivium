@@ -1,5 +1,7 @@
 # The fire and the wall: how people and AIs might share a screen
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished.](img/sky/THE_FIRE_AND_THE_WALL_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/THE_FIRE_AND_THE_WALL_R0.md)
+
 *31 December 2026. The story is worked up from CoSteward{rick}, that morning. Drafted by Claude. The wall is real and runs on one home PC. What comes after it is marked as a guess.*
 
 ## A morning with it

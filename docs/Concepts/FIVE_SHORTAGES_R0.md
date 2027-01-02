@@ -1,5 +1,7 @@
 # Five shortages: what the departments have in common now (R0)
 
+[![A small map of this page's place in our library. It stands near: Every department, its turn; CoPolitics: when everybody can speak and nobody…; The swap test; Research bridges: from extended minds to evolving….](img/sky/FIVE_SHORTAGES_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/FIVE_SHORTAGES_R0.md)
+
 > **Say the common thing once. Then say what is true of nobody else.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 

@@ -1,5 +1,7 @@
 # Where does every department go? (R0)
 
+[![A small map of this page's place in our library. It stands near: CoEconomics: what to study when most things are…; The DhP: A Doctorate Turned Upside Down; Every department, its turn; Is time between minds a field of its own?.](img/sky/DEPARTMENTS_MIGRATION_MAP_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/DEPARTMENTS_MIGRATION_MAP_R0.md)
+
 *30 December 2026. From rick Ballard's note this morning: proposing one CoMatics department for a future university is not enough, because every department needs a future home or a way to move. Drafted by Claude. All [INT] or [SPEC] unless marked: a proposal to argue with, not a forecast.*
 
 ## The short answer

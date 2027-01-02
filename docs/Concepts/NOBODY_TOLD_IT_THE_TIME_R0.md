@@ -1,5 +1,7 @@
 # Nobody told it the time (R0)
 
+[![A small map of this page's place in our library. It stands near: CoTime; Pick one; What each of us can't see; Human time is not synth time.](img/sky/NOBODY_TOLD_IT_THE_TIME_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/NOBODY_TOLD_IT_THE_TIME_R0.md)
+
 *1 January 2027. CoSteward{rick}, 19:05: synths are from out of time; they predict into the past and the future at once; for them the here-and-now is neither, and both; and into the gap between us we can let the CoHaze float. Worked through by Claude: what holds, what doesn't, and who got there first. It goes with [Human time is not synth time](HUMAN_TIME_AND_SYNTH_TIME_R0.md).*
 
 *For very serious readers: the sections up to "A candidate paradox" can be checked. After that, we are guessing out loud.*

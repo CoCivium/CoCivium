@@ -1,5 +1,7 @@
 # CoRelOnt: what there is, told by how it hangs together (R0)
 
+[![A small map of this page's place in our library. It stands near: A line that bends; Where does every department go?; What dreaming could define; CoMap: a place to fly through.](img/sky/CORELONT_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/CORELONT_R0.md)
+
 > **A word you cannot test is a wish. Keep the wish, and say so.**  
 > *A CoCivium line, CoSHAT 2026-12-31*
 

@@ -1,5 +1,7 @@
 # Counting up to a shore that moves (R0)
 
+[![A small map of this page's place in our library. It stands near: Nine Thousand Receipts; Letting go well.](img/sky/COUNTING_UP_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COUNTING_UP_R0.md)
+
 > **What is progress, a defining question of our age, may be more about temporal or atemporal interpretations, and even more about evolving the relations between progressions, than about the progress itself.**  
 > *CoSteward{rick}, CoSHAT 2026-12-31 [said, with one word spelled out]*
 

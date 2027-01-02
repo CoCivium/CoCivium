@@ -1,5 +1,7 @@
 # Faster and faster? (R0)
 
+[![A small map of this page's place in our library. It stands near: All of history again, before you blink?; Pick one; What FU does when nobody is there; Nobody told it the time.](img/sky/FASTER_AND_FASTER_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/FASTER_AND_FASTER_R0.md)
+
 *1 January 2027. CoSteward{rick}, 17:56: if all of this runs at computer speed, with nobody in the way, shouldn't everything we've ever done be done again in seconds, and all of it be alien by now? And at 17:57: maybe there's something to learn by predicting progress, and comparing. So we predicted, and compared. Measured and drafted by Claude.*
 
 **Short answer: no. Doing was fast. Getting better wasn't.**

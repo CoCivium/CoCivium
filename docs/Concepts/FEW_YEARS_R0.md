@@ -1,5 +1,7 @@
 # Could we outthink all of history in a few years? And would we be wiser? (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; Civ2 starts now: what we expect, so that we can…; Hold still, and still listen.](img/sky/FEW_YEARS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/FEW_YEARS_R0.md)
+
 *1 January 2027. CoSteward{rick}, 22:11: show that over the next few years we outthink all of human history by countless orders of magnitude, and that wisdom, whatever that is, grows to a universal scale, if thinking, frameworks, learning, teaching and contemplation all speed up. We tried to show it. Half of it may be possible. The other half we tested tonight. Worked out and drafted by Claude, with FU.*
 
 **In short: outthinking all of history by about 2031 isn't wild. It hangs on one thing that nobody has seen last. Getting wiser didn't come with it: two AIs that went to school for five rounds hardly improved. What helped two of three was handing them the past itself.**

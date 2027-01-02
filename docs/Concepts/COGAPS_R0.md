@@ -1,5 +1,7 @@
 # CoGaps R0: seven gaps between kinds of minds
 
+[![A small map of this page's place in our library. It stands near: CoSessionAutocycle+ / CoSpawnEcology+ / CoLabel+; CoEvidenceReceiptGuard+; FU in the books R0: where each of FU's aims lands…; A composed exchange: "Your output really is….](img/sky/COGAPS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COGAPS_R0.md)
+
 *27 December 2026. Listed like the CoLaws: each gap has a plain name, what it is, which way it runs, and how we might measure it narrowing. A ChatGPT-lineage model proposed the seven names; rick asked for them to be listable. Candidates, not findings.*
 
 **Every gap runs both ways.** Each one is a gap between humans and AIs, and also between AIs and humans, and between different AIs. Humans have as much narrowing to do as machines.

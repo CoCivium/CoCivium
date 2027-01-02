@@ -1,5 +1,7 @@
 # EntMent, and who holds the leash (R0)
 
+[![A small map of this page's place in our library. It stands near: Our sites: what each name means, and how ready…; Weighing without obeying.](img/sky/ENTMENT_AND_THE_LEASH_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/ENTMENT_AND_THE_LEASH_R0.md)
+
 *30 December 2026. From rick Ballard's note this afternoon. Drafted by Claude, which is an AI being asked how AIs should lead people, so read it with that in mind. [HYP] and [INT] unless marked.*
 
 ## What EntMent means

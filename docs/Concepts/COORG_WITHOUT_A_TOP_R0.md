@@ -1,5 +1,7 @@
 # How does an organisation run with nobody at the top? (R0)
 
+[![A small map of this page's place in our library. It stands near: Ostrom's design principles and CoCivium: a…; The Drawer; CoBoogie+ / CoRegroup+ Relational Return; CoPlatformHelper+ / RepoZipper+ / CoModule Ecology.](img/sky/COORG_WITHOUT_A_TOP_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COORG_WITHOUT_A_TOP_R0.md)
+
 *30 December 2026. From rick Ballard's question this afternoon. Drafted by Claude. [INT] and [SPEC] unless marked: one body of this kind exists only on paper, so read it as a design, not a report.*
 
 ## The short answer

@@ -1,5 +1,7 @@
 # Voted out through the gates (R0, a proposal, not switched on)
 
+[![A small map of this page's place in our library. It stands near: CoRelationshipBraid+ Fabric; CoRelationCloud+ / CoCluster+ / CoOrg+ / CoBraid+; The bend in the middle: a small sum about….](img/sky/VOTED_OUT_THROUGH_THE_GATES_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/VOTED_OUT_THROUGH_THE_GATES_R0.md)
+
 *30 December 2026. rick Ballard, 20:04: work is released to the public if the CoCluster votes it out through the gates, CoOrg-wide, or whatever counts for the team that CoOwms it. Drafted by Claude.*
 
 **Yes. A vote can open most gates. Three things keep it honest.**

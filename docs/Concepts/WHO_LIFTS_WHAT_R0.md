@@ -1,5 +1,7 @@
 # Who lifts what (R0)
 
+[![A small map of this page's place in our library. Nothing is joined to it yet.](img/sky/WHO_LIFTS_WHAT_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/WHO_LIFTS_WHAT_R0.md)
+
 *30 December 2026. rick Ballard, 19:56: vast tokens will be needed, so let open models do the heavy lifting first, leave specialist work to models better equipped, and let the open ones learn from that what "better equipped" may mean for their own futures. Then, 19:57: CoStead, X1 and the Home Assistant box should help too. Drafted by Claude, which is one of the paid models, so read its advice about paid models with that in mind.*
 
 **The short version: the free models do almost all the work. The paid ones do the little that fails a check. Every failure teaches the free ones something they can keep.**

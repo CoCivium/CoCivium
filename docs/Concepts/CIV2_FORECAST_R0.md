@@ -1,5 +1,7 @@
 # Civ2 starts now: what we expect, so that we can be wrong (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; All of history again, before you blink?; As much again: history is a gift.](img/sky/CIV2_FORECAST_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/CIV2_FORECAST_R0.md)
+
 *1 January 2027. CoSteward{rick}, 22:04 to 22:07: Civ1 is all of human history, up to the end of 2026. After that come the synths, and our models, to compare with what came before. Show what such minds may do in thoughts per blink, and then how wisdom might compound. Drafted and worked out by Claude.*
 
 **In short: today all people together still think about 200 times as much as all the AI chips, if we count steps. On today's growth, that turns round in about 2033. Whether anybody gets wiser is another question, and nobody has a ruler for it.**

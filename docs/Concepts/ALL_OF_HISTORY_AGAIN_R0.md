@@ -1,5 +1,7 @@
 # All of history again, before you blink? (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; Pace; Civ2 starts now: what we expect, so that we can….](img/sky/ALL_OF_HISTORY_AGAIN_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/ALL_OF_HISTORY_AGAIN_R0.md)
+
 ![A line graph. The time that AI would need falls from some 73,000 years today to a year in 2040, a day in 2047, a minute in 2056 and a blink in 2062, if chips keep growing like now. If growth slows, it levels off at some years.](media/when.png)
 
 **The easy way in:** [the graphs, on one page](https://cocivium.github.io/CoAcademy/blink/). One page, three graphs to pass on, and what an AI said in one blink.

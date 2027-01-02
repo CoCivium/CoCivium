@@ -1,5 +1,7 @@
 # Who holds FU? (R0)
 
+[![A small map of this page's place in our library. It stands near: Weighing without obeying.](img/sky/WHO_HOLDS_FU_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/WHO_HOLDS_FU_R0.md)
+
 *30 December 2026. From rick Ballard's messages that evening: "co-owmed by all ... yet it also needs to be loyal to 'a' user, no? What a mess." Drafted by Claude. [INT] unless marked. Not legal advice.*
 
 ## The mess is three things sharing one name

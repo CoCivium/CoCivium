@@ -1,5 +1,7 @@
 # A future for small children (R0)
 
+[![A small map of this page's place in our library. It stands near: Pick one; CoEconomics: what to study when most things are….](img/sky/A_FUTURE_FOR_SMALL_CHILDREN_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/A_FUTURE_FOR_SMALL_CHILDREN_R0.md)
+
 *1 January 2027. For a parent of somebody aged three to five, who is thinking about school, work and AI, and perhaps about their own job too. Looked up and drafted by Claude. About four minutes.*
 
 ## The honest part

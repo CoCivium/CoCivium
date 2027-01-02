@@ -1,5 +1,7 @@
 # The rebuild that never ends (R0)
 
+[![A small map of this page's place in our library. It stands near: More than two.](img/sky/THE_REBUILD_THAT_NEVER_ENDS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/THE_REBUILD_THAT_NEVER_ENDS_R0.md)
+
 *30 December 2026. rick Ballard, 19:52 and 19:54: refactor, forklift, or check and remake everything if need be; and perhaps rebuild all of CoAll as part of its never-ending evolution. Drafted by Claude.*
 
 **Yes, rebuild all of it. No, not all at once.**

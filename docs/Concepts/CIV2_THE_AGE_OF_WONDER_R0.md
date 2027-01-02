@@ -1,5 +1,7 @@
 # The age of wonder (R0)
 
+[![A small map of this page's place in our library. It stands near: Civ2+ toward a possible Civ3+ boundary…; CoTerm Atlas R1.1; The first night.](img/sky/CIV2_THE_AGE_OF_WONDER_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/CIV2_THE_AGE_OF_WONDER_R0.md)
+
 > **One person is enough to keep a door open. No number is enough to push somebody through it.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 

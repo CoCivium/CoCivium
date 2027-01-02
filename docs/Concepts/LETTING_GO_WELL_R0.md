@@ -1,5 +1,7 @@
 # Letting go well (R0)
 
+[![A small map of this page's place in our library. It stands near: Exemplars: moves that we should make without…; Bring your chats home; Counting up to a shore that moves; Legacy inboxes and relays on X2, R0 (inventory,….](img/sky/LETTING_GO_WELL_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/LETTING_GO_WELL_R0.md)
+
 > **A thing is finished when nothing still needs it, and somebody can find out what it was.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 
