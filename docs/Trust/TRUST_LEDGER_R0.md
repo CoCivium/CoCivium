@@ -31,6 +31,7 @@
 | 1 Jan 2027 | Told rick three times that CoCivia's mailbox couldn't be read, or that he must switch something on. It was connected already, and nobody had looked | Claude | rick, with a picture | Yes | FU now has a list of its tools that it makes by looking. Rule: look before "can't" |
 | 1 Jan 2027 | Six lines on four public pages were wrong or too strong. Two of the pages had just gone to a reader | Claude | An extra shift, also Claude | Yes, the same evening | Every fact on a page is opened at its source before the page goes to a reader |
 | 1 Jan 2027 | Wrote a page called CoTime without opening our older folder of that name | Claude | rick's question | Yes: linked, and [a tool made](../FU/DONT_DROP_WHAT_WE_KNEW_R0.md) | Open the nearest older page first |
+| 1 Jan 2027 | Links in four letters led to a Google "Redirect Notice" before the page. Claude had opened the pages, and never the letters as they were sent | Claude | rick | Partly. The letters can't be called back, and the links still work with one more click | A letter with links is sent from rick's own mail window, and is opened as the reader will see it |
 
 **So is it true that nothing serious is beyond undoing?** Nearly. Nobody has been hurt, as far as we know. But the first line can't be undone, and the second is still open. Somebody's "don't write to us again" is small, and it is permanent.
 
