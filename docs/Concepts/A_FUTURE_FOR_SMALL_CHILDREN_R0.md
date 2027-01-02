@@ -8,8 +8,8 @@
 
 ## What does seem solid
 
-- **Ages three to five matter for one thing above all:** learning to wait, to switch, to keep a plan in mind, and to cope when it goes wrong. Researchers at Harvard call this period a [window for dramatic growth](https://developingchild.harvard.edu/wp-content/uploads/2024/10/InBrief-Executive-Function-Skills-for-Life-and-Learning-2.pdf) in those skills.
-- **It's learned mostly by play, with people.** Pretending, building, songs with actions, being told a story and then telling it back.
+- **Ages three to five matter a lot for one set of skills:** waiting, switching, and keeping something in mind. Researchers at Harvard call this period a [window for dramatic growth](https://developingchild.harvard.edu/wp-content/uploads/2024/10/InBrief-Executive-Function-Skills-for-Life-and-Learning-2.pdf) in those skills.
+- **Play with people is a good way to learn it.** Pretending, puzzles, songs with actions, making up a story and telling it. Harvard has a [list of games](https://developingchild.harvard.edu/wp-content/uploads/2024/10/Executive-Function-Activities-for-3-to-5-year-olds.pdf) for this age.
 - **No AI toys under five.** The [Canadian Paediatric Society](https://healthyscreenuse.cps.ca/answers/ai-young-children) says so plainly: they bring no benefit at that age, and small children learn from faces. Ours included. No small child should use FU.
 
 So if you were worried that your child is behind on AI at four: they can't be.
@@ -28,14 +28,14 @@ Look less at whether a school "teaches AI", and more at whether the children are
 
 ## Your own work
 
-The evidence so far is mixed, and it's worth knowing that it's mixed. In the United States, hiring of people aged 22 to 25 has fallen behind in the jobs that AI can do most of. Researchers still argue about how much of that AI caused. Older workers in the same jobs have been steadier.
+The evidence so far is mixed, and it's worth knowing that it's mixed. In the United States, hiring of people aged 22 to 25 has fallen behind in the jobs that AI can do most of ([Stanford, August 2026](https://digitaleconomy.stanford.edu/news/canariesaug26/)). The researchers themselves say that they can't yet tell how much of that AI caused. Older workers in the same jobs have been steadier.
 
 What we'd do, and it's only common sense:
 
 - **Write down what people ring you about.** That's your real job, whatever the title says.
 - **Use AI for the part that you can check.** You're the one who knows when it's wrong.
 - **Keep six months of costs in hand if you can,** before any big leap. Many people can't, and that isn't a failing.
-- **Know three people in some other line of work.** Most good moves come through somebody.
+- **Know three people in some other line of work.** Between 30 and 50 in every 100 workers say that they [found their job through somebody](https://wol.iza.org/articles/how-do-social-networks-affect-labor-markets/long/).
 
 ## One page for the fridge
 

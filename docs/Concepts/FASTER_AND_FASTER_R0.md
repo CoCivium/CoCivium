@@ -11,7 +11,7 @@ From 18:25 on 31 December to 12:05 the next day, rick wrote nothing. FU, on one 
 | | |
 |---|---|
 | Jobs done | 12,120 |
-| Of them, turns of one endless contest for the best sentence | all of them |
+| Of them, spent on one endless contest for the best sentence | all of them |
 | New public work finished after the first four minutes | 0 |
 | Things that rick or anybody else could use in the morning | the same page of ten sentences, hardly changed |
 
