@@ -25,6 +25,8 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 03:40 | Asked for a fuller answer, the largest AI on rick's PC (Qwen3 30B) wins more of ten questions than any of three smaller ones, when the judge can't see who wrote what | 60% | The same night |
+| 2 Jan, 03:40 | Its usual wait is under 60 seconds | 70% | The same night |
 
 ## Settled
 
