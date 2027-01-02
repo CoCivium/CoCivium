@@ -1,4 +1,4 @@
-"""Four line graphs, one question each.   python graphs.py FONTS_FOLDER OUT_FOLDER   (needs Playwright)
+"""Six line graphs, one question each.   python graphs.py FONTS_FOLDER OUT_FOLDER   (needs Playwright)
 Rules: one question, few lines, each named where it ends, words on the axis and not powers of ten."""
 import json, math, os, sys
 import numpy as np
@@ -57,9 +57,31 @@ i = int(np.searchsorted(c, 1)); b += dot(X, Y, int(M.Y[i]), 1, BLUE, "Half of it
 print("half by", M.Y[i], " by year 1:", round(float(c[10000]), 2), " last century:", round(float(c[-1] - c[-101]), 2), round(float(c[-1]), 2))
 built = frame(("All human thinking,", "up to the end of 2026"), ["People alive, times the years, times the two", "thirds that we’re awake. We call it one Civ1."], "Rough: historians’ guesses of how many people were alive.", b)
 
+# 5. Civ2 starts on 1 January 2027. One thought = what one brain does in one blink, so N brains awake make N thoughts per blink
+import everybody as E
+PEOPLE = 8.25e9 * 2 / 3; i27 = [i for i, t in enumerate(A.T) if 2027 <= t <= 2050]
+def mid(M): return [(float(A.T[i]), float(np.median(np.log10(M[i] / A.brain)))) for i in i27]
+ai, sl, pp = mid(A.rate(False)), mid(A.rate(True)), lg(PEOPLE)
+home = [(float(A.T[i]), float(np.median(np.log10(E.home * E.lent * E.g ** (A.T[i] - 2027) / A.brain)))) for i in i27]
+X, Y = scale(2027, 2050, L, R), scale(6, 16, BOT, TOP)
+b = axes(X, Y, [(y, y) for y in (2030, 2040, 2050)], [(6, "1 million"), (9, "1 billion"), (12, "1 trillion"), (15, "1,000 trillion")], "Year") + line(X, Y, home, GREY) + line(X, Y, sl, GREY) + line(X, Y, [(2027, pp), (2050, pp)], RED) + line(X, Y, ai, BLUE)
+x0 = next(a for a, v in ai if v >= pp)
+b += f'<text x="{X(2049.8)}" y="{Y(pp + .2):.0f}" text-anchor="end" class="n">All people</text><text x="{X(2040.3)}" y="{Y(14.3):.0f}" text-anchor="end" class="n">AI chips, like now</text><text x="{X(2049.8)}" y="{Y(11.25):.0f}" text-anchor="end" class="n">If growth slows</text><text x="{X(2049.8)}" y="{Y(7.6):.0f}" text-anchor="end" class="n">Home devices only</text>' + dot(X, Y, x0, pp, BLUE, str(int(x0)), -18, -16, "end")
+at = lambda c, y: 10 ** next(v for a, v in c if a == y)
+print("thoughts per blink:", {n: {y: f"{at(c, y):.2g}" for y in (2027, 2028, 2030, 2035, 2040, 2050)} for n, c in (("like now", ai), ("slows", sl), ("homes", home))}, "people", f"{PEOPLE:.2g}", "crosses", x0)
+civ2 = frame(("Thoughts per blink:", "people, and machines"), ["One thought is what one brain does in one blink.", "Civ1 ended with 2026. These are forecasts for Civ2."], "Made on 1 January 2027, to check each year. Steps, not wisdom.", b)
+# 6. what does all that thinking bring? ideas get harder to find, so the gain is far smaller than the work (Bloom and others: power 1/3.1)
+add = np.cumsum((A.rate(False) / A.brain + PEOPLE) * A.dt, 0) / (A.life_years * 2 / 3); k0 = i27[0]
+S = [(float(A.T[i]), float(np.median(np.log10(1 + add[i] - add[k0])))) for i in i27]; I = [(a, v / 3.1) for a, v in S]
+X, Y = scale(2027, 2050, L, R), scale(0, 4, BOT, TOP)
+b = axes(X, Y, [(y, y) for y in (2030, 2040, 2050)], [(0, "as in 2026"), (1, "10 times"), (2, "100 times"), (3, "1,000 times"), (4, "10,000 times")], "Year") + line(X, Y, S, BLUE) + line(X, Y, I, RED)
+b += f'<text x="{X(2045)}" y="{Y(2.75):.0f}" text-anchor="end" class="n">Thinking, added up</text><text x="{X(2049.8)}" y="{Y(.45):.0f}" text-anchor="end" class="n">New ideas</text><text x="{X(2027.8)}" y="{Y(1.75):.0f}" class="n">Wisdom?</text><text x="{X(2027.8)}" y="{Y(1.75) + 36:.0f}" class="a">Nobody has a</text><text x="{X(2027.8)}" y="{Y(1.75) + 70:.0f}" class="a">ruler for it yet.</text>'
+print("by 2050, thinking and ideas, times 2026:", f"{10 ** S[-1][1]:.3g} {10 ** I[-1][1]:.3g}", " by 2040:", f"{10 ** S[52][1]:.3g} {10 ** I[52][1]:.3g}")
+gain = frame(("A lot more thinking.", "How much more wisdom?"), ["If AI chips grow like now, and ideas get harder to", "find, as they have for decades."], "A rough model, for one speed of ‘harder’. It could well be wrong.", b)
+
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     br = p.chromium.launch(); g = br.new_page(viewport=dict(width=W, height=HT))
-    for n, h in (("when", when), ("race", race), ("relay", relay), ("built", built)):
+    for n, h in (("when", when), ("race", race), ("relay", relay), ("built", built), ("civ2", civ2), ("gain", gain)):
         f = f"{OUT}/.{n}.html"; open(f, "w", encoding="utf-8").write(h); g.goto("file://" + f); g.wait_for_timeout(400); g.screenshot(path=f"{OUT}/{n}.png"); os.remove(f)
     br.close()
