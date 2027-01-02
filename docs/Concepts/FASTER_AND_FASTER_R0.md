@@ -47,6 +47,8 @@ One reader said what he was afraid of. FU got 28 small jobs out of it, which too
 
 **A new question beat twelve thousand answers to an old one.**
 
+**The same question about all of humanity,** with a curve: [All of history again, before you blink?](ALL_OF_HISTORY_AGAIN_R0.md)
+
 ## Rule from now on
 
 **Predict, do, count, and look at the gap.** Small gap: do less of it. Large gap: look there first.

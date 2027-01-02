@@ -408,3 +408,5 @@ This list was built from today's work. The older backlogs below hold more, and t
 375. rick, 1 Jan 21:21: links in our emails don't always work. **FOUND:** Gmail wraps every link that an AI puts in a draft, so readers meet a "Redirect Notice". Rule: rick sends letters that have links from his own mail window.
 376. From 373: the right old page, in real time. **DONE as R0:** "Near this" on the CoWall (fu/wall/echo.py). NEXT: after a hundred new notes, count how many were useful, and how many rick hid.
 377. Seen while checking rick's links as a reader would: the Santa story opened under buttons about evidence. **DONE:** a story is only a story (CoAcademy #48), and pages with no labels show no buttons about labels.
+378. rick, 1 Jan 21:41: all that humanity ever did, in less than a blink; a hypothesis, tested, with its curve. **DONE as R0:** docs/Concepts/ALL_OF_HISTORY_AGAIN_R0.md, fu/history/, three hypotheses and three guesses. NEXT: FU counts what gets used, and not only what gets done; then H3 at home, ten times the jobs against one new question.
+379. Five notes from CoCivia about the odd Google page went to five readers, with rick's yes, 21:42.
