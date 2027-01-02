@@ -25,6 +25,11 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 07:20 | Home AIs hand a note of ten points on, ten times, in about the same length. By the end at least a quarter of the points are lost or turned round | 60% | The same day |
+| 2 Jan, 07:20 | In those chains a judge calls at least 8 in 10 neighbouring notes the same, and yet calls the first and last different in more than half | 50% | The same day |
+| 2 Jan, 07:20 | In a chat of about 26,000 tokens, home AIs get at least a fifth fewer decisions right than in a short one | 55% | The same day |
+| 2 Jan, 07:20 | After the heaviest chat, a fresh session with a plain list of decisions does better than the old one carrying on | 80% | The same day |
+| 2 Jan, 07:20 | After the heaviest chat, a fresh session with the AI's own handover note does better than the old one carrying on | 45% | The same day |
 
 ## Settled
 
