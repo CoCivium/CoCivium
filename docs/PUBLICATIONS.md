@@ -83,6 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
+- [Is there any such thing as noise?](Concepts/IS_THERE_ANY_NOISE_R0.md) Three AIs read the same random letters, and saw the same things. And does Planck's constant measure the measurer?
 - [A line that bends](Concepts/A_LINE_THAT_BENDS_R0.md) Of 130 things that we had marked done, 94 had something left to do. How a line on a map could say so.
 - [Software without a body](Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md) One sum in five bodies, two of which run backwards. 450 programs, thrown away. What's left is the part that matters. With a story from 2041.
 - [Could we outthink all of history in a few years? And would we be wiser?](Concepts/FEW_YEARS_R0.md) What would have to be true, and what happened when we sent two AIs to school. With the maths at the end, for those who want it.

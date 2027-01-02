@@ -25,14 +25,14 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
-| 2 Jan, 02:30 | Three AIs from one maker, shown the same 48 strings of random letters, pick the same word of eight more often than their habits alone explain ([how](../../fu/noise/README.md)) | 55% | The same night |
-| 2 Jan, 02:30 | Even so, two different ones agree on fewer than 30% of the strings | 75% | The same night |
-| 2 Jan, 02:30 | An AI agrees with itself, asked twice, more than with the others | 65% | The same night |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 02:30 | Three AIs from one maker see the same thing in the same random letters more often than habit explains (55%) | **32% of the time. Habit alone would give 13%.** [Is there any such thing as noise?](../Concepts/IS_THERE_ANY_NOISE_R0.md) | Yes |
+| 2 Jan, 02:30 | Two different ones agree on fewer than 30% (75%) | 32% on average, and **Sonnet and Opus on more than half** | **No** |
+| 2 Jan, 02:30 | An AI agrees with itself more than with the others (65%) | 46% against 32%. But Haiku agreed with itself on only 31%, far less than Sonnet did with Opus | Yes, on average |
 | 2 Jan | After 5,000 words of other work, AIs name the right tool at least a quarter less often ([the test](../../fu/tools/hands_test.py)) | They did forget, but less: 35 of 36 straight away, 30 of 36 later. That's 14% less | **No** |
 | 2 Jan | With the whole page put beside the job, they're back to nine tenths ([the test](../../fu/tools/hands_test.py)) | 31 against 35, which is 89% | **No,** by a hair |
 | 2 Jan | With only the three nearest tools beside the job: at least 34 of 36 ([the test](../../fu/tools/hands_pick.py)) | 35 of 36 | Yes |
