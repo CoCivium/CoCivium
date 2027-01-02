@@ -1,0 +1,9 @@
+chips only, like now                   all guesses              1 Civ1 [2034.5  2040.25 2046.25]  1,000 [2042.75 2048.5  2055.  ]  a million [2050.5  2056.75 2064.  ]
+chips only, like now                   if a brain does little   1 Civ1 [2031.75 2035.   2037.25]  1,000 [2039.75 2043.25 2046.5 ]  a million [2047.5  2051.5  2055.75]
+   Civ1s added by: {2030: '0.00021', 2032: '0.0012', 2035: '0.014', 2040: '0.91'}  chance of 1 by end of 2031: 3%
+and better recipes, like now           all guesses              1 Civ1 [2030.5  2033.   2035.75]  1,000 [2034.   2036.75 2040.  ]  a million [2037.5  2040.5  2044.25]
+and better recipes, like now           if a brain does little   1 Civ1 [2029.25 2030.75 2032.  ]  1,000 [2032.75 2034.25 2036.  ]  a million [2036.   2038.   2040.25]
+   Civ1s added by: {2030: '0.0044', 2032: '0.19', 2035: '53', 2040: '6.2e+05'}  chance of 1 by end of 2031: 33%
+and recipes that improve themselves    all guesses              1 Civ1 [2029.75 2031.25 2032.75]  1,000 [2031.   2032.25 2034.25]  a million [2032.25 2035.   2040.5 ]
+and recipes that improve themselves    if a brain does little   1 Civ1 [2029. 2030. 2031.]  1,000 [2030.75 2031.75 2033.25]  a million [2031.5  2032.5  2034.25]
+   Civ1s added by: {2030: '0.017', 2032: '3.3e+02', 2035: '1.1e+06', 2040: '9.1e+07'}  chance of 1 by end of 2031: 78%

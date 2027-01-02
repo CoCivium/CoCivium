@@ -4,6 +4,8 @@
 
 **In short: today all people together still think about 200 times as much as all the AI chips, if we count steps. On today's growth, that turns round in about 2033. Whether anybody gets wiser is another question, and nobody has a ruler for it.**
 
+> **Later the same night:** this page counts steps only. If recipes keep getting better too, it all comes much sooner: [Could we outthink all of history in a few years?](FEW_YEARS_R0.md) Rulers 1 to 3 below have also had their first try there.
+
 ## Thoughts per blink
 
 **One thought,** here, is what one brain does in one blink, a third of a second. So all the people who are awake have about 5.5 billion thoughts per blink.

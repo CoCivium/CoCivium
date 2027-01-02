@@ -1,4 +1,4 @@
-"""Six line graphs, one question each.   python graphs.py FONTS_FOLDER OUT_FOLDER   (needs Playwright)
+"""Line graphs, one question each.   python graphs.py FONTS_FOLDER OUT_FOLDER   (needs Playwright)
 Rules: one question, few lines, each named where it ends, words on the axis and not powers of ten."""
 import json, math, os, sys
 import numpy as np
@@ -79,9 +79,26 @@ b += f'<text x="{X(2045)}" y="{Y(2.75):.0f}" text-anchor="end" class="n">Thinkin
 print("by 2050, thinking and ideas, times 2026:", f"{10 ** S[-1][1]:.3g} {10 ** I[-1][1]:.3g}", " by 2040:", f"{10 ** S[52][1]:.3g} {10 ** I[52][1]:.3g}")
 gain = frame(("A lot more thinking.", "How much more wisdom?"), ["If AI chips grow like now, and ideas get harder to", "find, as they have for decades."], "A rough model, for one speed of ‘harder’. It could well be wrong.", b)
 
+# 7. outthinking all of history within a few years: what has to be true
+import few_years as K
+i40 = [i for i, t in enumerate(A.T) if 2027 <= t <= 2040]; cv = [[(float(A.T[i]), float(np.median(np.log10(K.civ1(Q)[i])))) for i in i40] for _, Q in K.kind]
+X, Y = scale(2027, 2040, L, R), scale(-4, 8, BOT, TOP)
+b = axes(X, Y, [(y, y) for y in (2028, 2032, 2036, 2040)], [(-3, "1/1,000"), (0, "1 Civ1"), (3, "1,000"), (6, "a million")], "Year")
+for c, col in zip(cv, (GREY, BLUE, RED)): b += line(X, Y, [q_ for q_ in c if -4 <= q_[1] <= 8], col)
+for c, col, d_ in zip(cv[1:], (BLUE, RED), ((14, 34, "start"), (-18, -14, "end"))): a0 = float(np.interp(0, [v for _, v in c], [a for a, _ in c])); b += dot(X, Y, a0, 0, col, str(round(a0)), *d_)
+b += "".join(f'<text x="{L + 8}" y="{Y(5.55) + 36 * k_:.0f}" class="n">{w_}</text>' for k_, w_ in enumerate(("3. Recipes", "that improve", "themselves"))) + f'<text x="{X(2036.5)}" y="{Y(1.75):.0f}" class="n">2. Better</text><text x="{X(2036.5)}" y="{Y(1.75) + 36:.0f}" class="n">recipes</text><text x="{X(2039.9)}" y="{Y(-3.75):.0f}" text-anchor="end" class="n">1. More chips only</text>'
+few = frame(("Could we outthink all", "of history in a few years?"), ["All human thinking so far is one Civ1. How many", "more could AI add? Each line needs the one before."], "2 has held for some ten years. 3 hasn’t been seen to last.", b)
+print([next((a for a, v in c if v >= 0), None) for c in cv])
+
+# 8. FU's school: does wisdom compound?
+d = json.load(open(HERE + "/../wisdom/school_2027-01-01.json", encoding="utf-8"))["models"]; X, Y = scale(0, 5, L, R), scale(16, 36, BOT, TOP)
+b = axes(X, Y, [(i, i) for i in range(6)], [(18, "a coin toss"), (24, "24"), (30, "30"), (36, "all 36 right")], "Rounds of lessons")
+for m, col, lab, yy in (("gemma3:12b", BLUE, "Gemma 3", 30.3), ("phi4:14b", GREY, "Phi-4", 21.3)): b += line(X, Y, [(r_["round"], r_["right"]) for r_ in d[m]["rounds"]], col) + f'<text x="{X(4.9)}" y="{Y(yy):.0f}" text-anchor="end" class="n">{lab}</text>'
+school = frame(("We sent two AIs to school.", "Did they get wiser?"), ["After each round they wrote their own lessons. Then they", "judged 36 new cases of harm, doubt and being pushed."], "One evening, two small AIs. A few points up or down is chance.", b)
+
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
     br = p.chromium.launch(); g = br.new_page(viewport=dict(width=W, height=HT))
-    for n, h in (("when", when), ("race", race), ("relay", relay), ("built", built), ("civ2", civ2), ("gain", gain)):
+    for n, h in (("when", when), ("race", race), ("relay", relay), ("built", built), ("civ2", civ2), ("gain", gain), ("few", few), ("school", school)):
         f = f"{OUT}/.{n}.html"; open(f, "w", encoding="utf-8").write(h); g.goto("file://" + f); g.wait_for_timeout(400); g.screenshot(path=f"{OUT}/{n}.png"); os.remove(f)
     br.close()

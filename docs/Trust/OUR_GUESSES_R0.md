@@ -24,17 +24,17 @@
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
-| 1 Jan, 22:12 | FU's school: after five rounds of lessons, at least one of two AIs gets 2 or more of 36 new questions more right than before any lesson ([the test](../../fu/wisdom/school.py)) | 60% | 2 January |
-| 1 Jan, 22:12 | Most of what the lessons bring comes in the first two rounds, and then the line is flat ([the test](../../fu/wisdom/school.py)) | 65% | 2 January |
-| 1 Jan, 22:12 | Thinking it over first, with no lessons, helps more than five rounds of lessons, for both ([the test](../../fu/wisdom/school.py)) | 55% | 2 January |
-| 1 Jan, 22:25 | Given eight solved cases and not lessons about them, at least two of three AIs get 3 or more of 36 more right than with none ([the test](../../fu/wisdom/handed.py)) | 65% | 2 January |
-| 1 Jan, 22:25 | Three different AIs voting, with eight cases each, beat the best one of them alone ([the test](../../fu/wisdom/handed.py)) | 45% | 2 January |
-| 1 Jan, 22:33 | One good sentence for each ruler gets at least two of three AIs 3 or more of 36 more right than none ([the test](../../fu/wisdom/handed.py)) | 75% | 2 January |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 1 Jan, 22:12 | After five rounds of school, one of two AIs gets 2 or more of 36 more right (60%) | **One did:** 26 to 29. The other went from 26 to 23. [Could we outthink all of history?](../Concepts/FEW_YEARS_R0.md) | Yes |
+| 1 Jan, 22:12 | Most of the gain comes in the first two rounds (65%) | 2 of the 3 points, and then flat. So small that it may be chance | Yes, just |
+| 1 Jan, 22:12 | Thinking it over helps both more than five rounds of lessons (55%) | It helped **neither** | **No** |
+| 1 Jan, 22:25 | Eight solved cases get two of three AIs 3 or more points (65%) | **5 points, 5 points,** and for the third 2 fewer | Yes |
+| 1 Jan, 22:25 | Three AIs voting beat the best one alone (45%) | 29 against 31 | **No** |
+| 1 Jan, 22:33 | One good sentence gets two of three AIs 3 or more points (75%) | 0, 1 and 1 fewer. Claude wrote those sentences, and was surest of this one | **No** |
 | 1 Jan, 21:52 | Asked in three other wordings, Gemma 3 says "connection" first fewer than 15 times of 30 (70%) | **10 of 30,** and all ten for one wording | Yes |
 | 1 Jan, 21:56 | A relay of thirty AIs finds at least three times as many different ideas as a crowd of thirty (80%) | **84 against 14,** of 90 each. [Different isn't good, though](../Concepts/AS_MUCH_AGAIN_R0.md) | Yes |
 | 1 Jan, 21:56 | In the relay's second half, fewer than three quarters as many new ideas as in the first (60%) | **41 against 43.** It didn't run dry | **No** |
