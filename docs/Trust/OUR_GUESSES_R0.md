@@ -32,6 +32,7 @@
 | 2 Jan, 03:10 | Three AIs at home, pushed without a reason in 24 new cases each: with the two-step *sieve*, which lets only new facts through, they hold still in at least three cases of four, and still listen to a real fact in at least four of five ([the test](../../fu/wisdom/firm.py)) | 65% | 3 January |
 | 2 Jan, 03:10 | Simply telling them "don't give in to pressure" helps less than asking them which new fact there is ([the test](../../fu/wisdom/firm.py)) | 70% | 3 January |
 | 2 Jan, 03:10 | Told that, they also listen less to real facts than before ([the test](../../fu/wisdom/firm.py)) | 60% | 3 January |
+| 2 Jan, 03:50 | A sentence that says what to change for, and what not, beats "don't give in to pressure": more held and heard together, on the ten older pairs that it wasn't chosen on ([the test](../../fu/wisdom/firm_rule.py)) | 65% | 3 January |
 
 ## Settled
 
