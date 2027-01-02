@@ -46,34 +46,48 @@ We started from one doubling in eight months. The difference between "never" and
 
 **How many blinks is a trillion trillion histories?** It's only 80 doublings. If everything doubled at every blink, that would be 80 blinks, or 27 seconds. But physics sends a bill. At the least energy that known physics allows for steps like today's, it would take everything that the Sun gives out for some 16,000 years. So somewhere on the way, every such curve bends.
 
-## One Earth, and a whole universe of them
+## One Civ1, and a whole universe of them
 
 *CoSteward{rick}, 22:00: measure time in blinks, and thinking in histories of planets. Ours, as it stood at the end of 2026. Then every planet, if they were all like ours. And perhaps that's what we should measure ourselves against? "LoLs, not all planets, just ours, lols."*
 
-**One Earth** is all the thinking that people did here, up to the end of 2026. Astronomers put the number of [rocky planets that we could in principle see](https://arxiv.org/abs/1602.00690) at some 510,000,000,000,000,000,000. Suppose that each had a history like ours. Nobody knows of a second one.
+**One Civ1** is all the thinking that people did here, up to the end of 2026. It's the people alive, times the years that they lived, times the two thirds of it that we're awake: about 2 trillion years of thinking. The numbers of people are historians' rough guesses, and the further back, the rougher.
 
-Now race. Everybody does one Earth in the first blink. Only the kind of speeding-up differs.
+![A line graph of all human thinking, added up. It creeps along for thousands of years, passes half by 2400 BC, and then shoots up to 2 trillion years in 2026.](media/built.png)
+
+**And all creatures?** rick asked that at 22:05. Ajeya Cotra once [guessed](https://docs.google.com/document/d/1k7qzzn14jgE-Gbf0CON7_Py6tQUp2QNodr_8VAoDGnY/edit) at the steps done by every animal with nerves since the first one: a 1 with 41 zeros after it. That's some **1.5 million Civ1s**, and most of it was done by worms too small to see. [Others](https://docs.google.com/document/d/1L9D_5Jh3Y3soAMCykqWyVB2UQPYZgg8KLhff1jPGkPQ/export?format=pdf) say that it's a few times less. If AI chips keep growing like now, their steps would add up to that by about 2057. We leave out plants, fungi and single cells. They sense and answer too, and nobody knows how to count it. And a worm's steps aren't a poem's: it only shows how little the counting of steps tells us.
+
+ Astronomers put the number of [rocky planets that we could in principle see](https://arxiv.org/abs/1602.00690) at some 510,000,000,000,000,000,000. Suppose that each had a history like ours. Nobody knows of a second one.
+
+Now race. Everybody does one Civ1 in the first blink. Only the kind of speeding-up differs.
+
+![A line graph. Steady speed, speeding up and jerk stay low. Doubling climbs in a straight line to the universe in 70 blinks. Doubling that gets quicker each time goes straight up at about ten blinks.](media/race.png)
+
+*Each line across the graph is a thousand times more than the one below it.*
 
 | What your speed does next | The whole universe takes |
 |---|---|
 | Nothing. It stays the same | 5 trillion years |
-| It grows steadily (acceleration) | 337 years |
-| The growing grows (jerk) | 56 days |
-| Snap | 31 hours |
-| Crackle | 3 hours |
-| Pop | 47 minutes |
+| It grows steadily (acceleration) | 239 years |
+| The growing grows (jerk) | 31 days |
+| Snap | 14 hours |
+| Crackle | 77 minutes |
+| Pop | 16 minutes |
 | It doubles at every blink | 23 seconds |
 | And each doubling is quicker than the last | 3 seconds |
 
-It's only 69 doublings. This is what we mean by a rickurve: where you stand hardly matters, nor how fast you go, next to what your speed is doing. But these are only the sums. Even at the least energy that known physics allows for such steps, the universe of Earths needs everything that the Sun gives out for eight years, and no Sun gives that in 23 seconds.
+It's only 69 doublings. This is what we mean by a rickurve: where you stand hardly matters, nor how fast you go, next to what your speed is doing. But these are only the sums. Even at the least energy that known physics allows for such steps, a universe of Civ1s needs everything that the Sun gives out for eight years, and no Sun gives that in 23 seconds.
 
-**Is it our own yardstick?** For fun, yes: FU does about 0.0000000000000002 Earths a day. But it's the wrong ruler, and FU has shown us so: it did 12,120 jobs in one night, and nobody could use any of it. Thinking harder about the same thing scored well in Earths, and nothing at all in the morning. So we'll measure ourselves by **how many of the things we make are new, harm nobody, and get used by somebody**, out of all that we make. Then we'll ask of that number what the table asks: is it going up, and is the going-up going up?
+**Is it our own yardstick?** For fun, yes: FU does about 0.0000000000000002 Civ1s a day. But it's the wrong ruler, and FU has shown us so: it did 12,120 jobs in one night, and nobody could use any of it. Thinking harder about the same thing scored well in Civ1s, and nothing at all in the morning. So we'll measure ourselves by **how many of the things we make are new, harm nobody, and get used by somebody**, out of all that we make. Then we'll ask of that number what the table asks: is it going up, and is the going-up going up?
 
-Run it: `python fu/history/universe.py`.
+*Mended at 22:10: the first version gave somewhat longer times for the lines between steady and doubling, because those runners hadn't quite done one Civ1 in the first blink.*
+
+Run it: `python fu/history/universe.py`. The graphs: `graphs.py`.
 
 ## The test: a crowd or a relay?
 
 rick's point can be tried at home. We asked one small AI (Gemma 3, 12b) for one idea, thirty times, on three questions. Once as a **crowd**: all asked at once, so none could hear another. And once as a **relay**: each was handed everything said before, and asked for something really different.
+
+![A line graph. Each hears the rest: 84 different ideas from 90 tries. Nobody hears the others: 14.](media/relay.png)
 
 | Different ideas, out of 30 | Crowd | Relay |
 |---|---|---|
