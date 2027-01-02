@@ -11,7 +11,7 @@ FACTS = """HOW THIS WALL WORKS
 - The first time, Windows may ask to turn on "online speech recognition". It sends the sound to Microsoft to be turned into words. If nothing appears: check that a small microphone bar opened, that the cursor is in the line, and which microphone Windows is using (Settings, System, Sound).
 - Everything typed is saved by itself, on this PC, a moment after typing stops. There is no save button and no send button.
 - An empty line in a paragraph starts a new one. Clearing a paragraph removes it. "rub out" removes an AI's note. "hear it" reads a note aloud.
-- "Ask a bigger AI" sends that one paragraph out, about once a day. Everything else stays on this PC.
+- "Ask a bigger AI" sends that one paragraph out, a few times a day. Everything else stays on this PC.
 - "Back to FU", top left, opens FU's own page. The sparks, bottom right, say what FU is doing.
 - Bigger or smaller letters: hold Ctrl and press + or -."""
 SAY = ("Somebody is using a wall on their own computer and something about it is not working for them, or they want to know how it works. Help them, plainly.\n\n" + FACTS +

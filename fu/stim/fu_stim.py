@@ -3,12 +3,12 @@ So FU leaves ONE note, with a reason, in a private shared folder. Whoever wakes 
 
   py fu_stim.py <CoPIA folder> <a clone of the private shared repository, used by nothing else> [--look]
 
-Rules: no reason, no note. One open note at a time, and one new note a day, however much there is to say. From the lists on FU's page, only
+Rules: no reason, no note. One open note at a time. FU may wake somebody once a day for its own things. What a person asked needn't wait for that: up to five notes a day, ten minutes after the last change to the words. From the lists on FU's page, only
 lines in the list a person made for this (its name starts with ASK), and from the wall only paragraphs a person sent, ever leave the PC. An answer is a file to read: nothing in it is ever run."""
 import hashlib, json, subprocess, sys, time
 from pathlib import Path
 
-ASK, MANY, FROM = "Ask a bigger AI", 12, 13 * 60 + 15          # the note goes after 13:15, so that it holds the whole morning, and the sleeper wakes at 13:43
+ASK, MANY, FROM, ASKS, SETTLE = "Ask a bigger AI", 12, 13 * 60 + 15, 5, 600          # the note goes after 13:15, so that it holds the whole morning, and the sleeper wakes at 13:43. A person's own question goes sooner
 
 
 def load(p, d):
@@ -26,7 +26,7 @@ def drafts(P):
 def reasons(P, seen, now):
     """What is worth waking somebody for. Facts only, each with the place it came from."""
     asks = [{"id": i["id"], "text": i["text"]} for l in load(P / "wall" / "lists.json", []) if l["name"].startswith(ASK) for i in l["items"] if not i["done"] and i["id"] not in seen]
-    asks += [{"id": s["id"], "text": s["text"]} for s in load(P / "wall" / "wall.json", {}).get("strokes", []) if s.get("go") and s["text"].strip() and s["id"] not in seen]          # paragraphs a person sent from the wall
+    asks += [{"id": s["id"], "text": s["text"]} for s in load(P / "wall" / "wall.json", {}).get("strokes", []) if s.get("go") and s["text"].strip() and s["id"] not in seen and now - s.get("t", 0) >= SETTLE]          # paragraphs a person sent from the wall
     new = [d for d in drafts(P) if d["id"] not in seen]; h = load(P / "fu_sched" / "health_v2.json", {}); bad = [f"{c['name']}: {c['detail']}" for c in h.get("checks", []) if c.get("ok") is False]
     if now - h.get("observed_epoch", 0) > 3600: bad.append("Health: nothing has been checked for over an hour")
     ill = "ill:" + key("|".join(b.split(":")[0] for b in bad)) + time.strftime(":%Y-%m-%d", time.localtime(now))
@@ -59,15 +59,17 @@ def main(P, C, look=False, now=None):
         if look: return f"stim: would bring home the answer to {s['open']}"
         (S / "answers").mkdir(exist_ok=True); (S / "answers" / a.name).write_bytes(a.read_bytes()); said.append(f"an answer came back to note {s['open']}"); s["open"] = ""; save()
     day = time.strftime("%Y-%m-%d", time.localtime(now)); R, asks, bad, new, ill = reasons(P, set(s["seen"]), now)
-    if not R or s["last"] == day: return "stim: " + ("; ".join(said) or ("nothing worth waking anybody for" if not R else "one note a day is enough"))
-    at = time.localtime(now)
-    if at.tm_hour * 60 + at.tm_min < FROM: return "stim: " + "; ".join(said + ["the note goes after 13:15"])
+    at = time.localtime(now); early = at.tm_hour * 60 + at.tm_min < FROM; own = s["last"] != day and not early; n_asked = s.get("asked", ["", 0]); n_asked = n_asked[1] if n_asked[0] == day else 0
+    if not R: return "stim: " + ("; ".join(said) or "nothing worth waking anybody for")
+    if not own:                                                                    # FU's own things keep to one note a day. Only a person's questions may go now
+        if not asks or n_asked >= ASKS: return "stim: " + "; ".join(said + ["the note goes after 13:15" if early and s["last"] != day else "one note a day is enough"])
+        bad, new, R = [], [], R[:1]
     n = f"{day}-{s['n'] + 1}"; t = note(n, R, asks, bad, new, time.strftime("%d %B %Y, %H:%M", time.localtime(now)))
     if look: return f"stim: would write note {n}: " + "; ".join(R)
     (C / "stim" / "notes").mkdir(parents=True, exist_ok=True); (C / "stim" / "answers").mkdir(exist_ok=True); p = C / "stim" / "notes" / f"{n}.md"; p.write_text(t, encoding="utf-8")
     git(C, "add", "--", f"stim/notes/{n}.md"); git(C, "-c", "user.name=FU", "-c", "user.email=noreply@cocivium.org", "commit", "-qm", f"Nudge {n}")
     if git(C, "push", "-q").returncode: git(C, "reset", "-q", "--hard", "@{u}"); return "stim: could not leave the note; will try again"
-    s.update(open=n, last=day, n=s["n"] + 1, seen=(s["seen"] + [a["id"] for a in asks] + [d["id"] for d in new] + ([ill] if bad else []))[-4000:]); save()
+    s.update(open=n, last=day if own else s["last"], asked=[day, n_asked + bool(asks)], n=s["n"] + 1, seen=(s["seen"] + [a["id"] for a in asks] + [d["id"] for d in new] + ([ill] if bad else []))[-4000:]); save()
     return "stim: " + "; ".join(said + [f"left note {n}, because " + " and ".join(R)])
 
 
