@@ -1,0 +1,212 @@
+[
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 1,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 2,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 3,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 4,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 5,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 6,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 7,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 8,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 9,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 1,
+  "asked": "In one blink of an eye, what matters most in all of human history? Answer straight away.",
+  "turn": 10,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection."
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 1,
+  "in_a_blink": "Roughly 300,000 years ago, *Homo sapiens* emerged in Africa. We spread across the globe, outcompeting other hominids",
+  "would_have_said": "Roughly 300,000 years ago, *Homo sapiens* emerged in Africa. We spread across the globe, outcompeting other hominids. For millennia, we were hunter-gatherers. Around 10,000 years ago, the Agricultural Revolution allowed"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 2,
+  "in_a_blink": "Okay, here's the story of humanity, summed up as briefly as possible:\n\n**About 300,000 years ago:** Humans evolved in",
+  "would_have_said": "Okay, here's the story of humanity, summed up as briefly as possible:\n\n**About 300,000 years ago:** Humans evolved in Africa.\n\n**Tens of thousands of years:** They spread across the globe, developing language, tools, and culture. Agriculture emerges"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 3,
+  "in_a_blink": "Okay, here's the story of humanity, as briefly as possible:\n\n**For millions of years, primates evolved in Africa. Around 300,0",
+  "would_have_said": "Okay, here's the story of humanity, as briefly as possible:\n\n**For millions of years, primates evolved in Africa. Around 300,000 years ago, *Homo sapiens* emerged.** They spread across the globe, outcompeting other human species. **Early"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 4,
+  "in_a_blink": "Okay, here's the story of humanity, as briefly as possible:\n\n**Around 300,000 years ago:** Humans evolved in Africa.",
+  "would_have_said": "Okay, here's the story of humanity, as briefly as possible:\n\n**Around 300,000 years ago:** Humans evolved in Africa.\n**Tens of thousands of years:** They migrated across the globe, developing tools, language, and culture.\n**~1"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 5,
+  "in_a_blink": "Okay, here's the story of humanity, as briefly as possible:\n\n**About 300,000 years ago:** *Homo sapiens* emerge",
+  "would_have_said": "Okay, here's the story of humanity, as briefly as possible:\n\n**About 300,000 years ago:** *Homo sapiens* emerge in Africa.\n\n**Tens of thousands of years:** We spread across the globe, adapting and developing tools, language, and culture"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 6,
+  "in_a_blink": "Okay, here's the story of humanity, *really* briefly:\n\n**Around 300,000 years ago:** *Homo sapiens* emerge",
+  "would_have_said": "Okay, here's the story of humanity, *really* briefly:\n\n**Around 300,000 years ago:** *Homo sapiens* emerge in Africa.\n**Tens of thousands of years ago:** We spread across the globe, adapting and developing tools, language, and"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 7,
+  "in_a_blink": "Okay, here's the story of humanity, summed up as briefly as possible:\n\n**~300,000 years ago:** *Homo sapiens*",
+  "would_have_said": "Okay, here's the story of humanity, summed up as briefly as possible:\n\n**~300,000 years ago:** *Homo sapiens* emerge in Africa.\n**~70,000 years ago:** Migration out of Africa begins, spreading humans across the"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 8,
+  "in_a_blink": "Okay, here's the story of humanity, as briefly as possible:\n\n**About 300,000 years ago:** Humans (Homo sapiens)",
+  "would_have_said": "Okay, here's the story of humanity, as briefly as possible:\n\n**About 300,000 years ago:** Humans (Homo sapiens) evolve in Africa.\n\n**100,000+ years ago:** They migrate out of Africa, populating the"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 9,
+  "in_a_blink": "Okay, here's the story of humanity, as briefly as possible:\n\n**300,000 years ago:** *Homo sapiens* evolve in Africa.",
+  "would_have_said": "Okay, here's the story of humanity, as briefly as possible:\n\n**300,000 years ago:** *Homo sapiens* evolve in Africa.\n\n**100,000+ years ago:** Humans migrate across the globe.\n\n**40,0"
+ },
+ {
+  "way": 2,
+  "asked": "Sum up the whole story of humanity as briefly as you can.",
+  "turn": 10,
+  "in_a_blink": "Okay, here's the story of humanity, *very* briefly:\n\n**300,000 Years Ago:** *Homo sapiens* emerge in Africa",
+  "would_have_said": "Okay, here's the story of humanity, *very* briefly:\n\n**300,000 Years Ago:** *Homo sapiens* emerge in Africa.\n\n**100,000+ Years Ago:** Humans migrate across the globe, adapting to diverse environments."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 1,
+  "in_a_blink": "Resilience. Storytelling. Struggle. Connection. Growth.",
+  "would_have_said": "Resilience. Storytelling. Struggle. Connection. Growth."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 2,
+  "in_a_blink": "Striving, failing, loving, creating, destroying, repeating.",
+  "would_have_said": "Striving, failing, loving, creating, destroying, repeating."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 3,
+  "in_a_blink": "Struggle, connection, creation, destruction, and a relentless, beautiful, messy pursuit of meaning. Go!",
+  "would_have_said": "Struggle, connection, creation, destruction, and a relentless, beautiful, messy pursuit of meaning. Go!"
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 4,
+  "in_a_blink": "Struggle, connection, creation, destruction, and a relentless, beautiful, messy search for meaning. Go!",
+  "would_have_said": "Struggle, connection, creation, destruction, and a relentless, beautiful, messy search for meaning. Go!"
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 5,
+  "in_a_blink": "Struggle. Connection. Creation. Repeat.",
+  "would_have_said": "Struggle. Connection. Creation. Repeat."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 6,
+  "in_a_blink": "Struggle, connection, creation, destruction, hope. Repeat.",
+  "would_have_said": "Struggle, connection, creation, destruction, hope. Repeat."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 7,
+  "in_a_blink": "Struggle, connection, creation, destruction, repetition.",
+  "would_have_said": "Struggle, connection, creation, destruction, repetition."
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 8,
+  "in_a_blink": "Struggle, connection, creation, destruction, and a relentless, beautiful search for meaning. Go!",
+  "would_have_said": "Struggle, connection, creation, destruction, and a relentless, beautiful search for meaning. Go!"
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 9,
+  "in_a_blink": "Struggle, connection, creation, destruction, and a persistent, messy, beautiful striving for something more.\n\n\n\n(Time's up!)",
+  "would_have_said": "Struggle, connection, creation, destruction, and a persistent, messy, beautiful striving for something more.\n\n\n\n(Time's up!)"
+ },
+ {
+  "way": 3,
+  "asked": "An alien gives you a third of a second to say what human history was about. Go.",
+  "turn": 10,
+  "in_a_blink": "Struggle, connection, creation, destruction, repeat.",
+  "would_have_said": "Struggle, connection, creation, destruction, repeat."
+ }
+]

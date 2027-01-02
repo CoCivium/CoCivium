@@ -23,12 +23,14 @@
 | 1 Jan, 21:44 | FU does at least another 10,000 jobs in January, and fewer than 20 of the things that it makes are used by anybody ([why](../Concepts/ALL_OF_HISTORY_AGAIN_R0.md)) | 75% | 1 February |
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
-| 1 Jan, late evening | Asked again in three other wordings, ten times each, Gemma 3 says "connection" first fewer than 15 times of 30 ([why](../Concepts/ALL_OF_HISTORY_AGAIN_R0.md)) | 70% | 8 January |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 1 Jan, 21:52 | Asked in three other wordings, Gemma 3 says "connection" first fewer than 15 times of 30 (70%) | **10 of 30,** and all ten for one wording | Yes |
+| 1 Jan, 21:56 | A relay of thirty AIs finds at least three times as many different ideas as a crowd of thirty (80%) | **84 against 14,** of 90 each. [Different isn't good, though](../Concepts/AS_MUCH_AGAIN_R0.md) | Yes |
+| 1 Jan, 21:56 | In the relay's second half, fewer than three quarters as many new ideas as in the first (60%) | **41 against 43.** It didn't run dry | **No** |
 | 1 Jan, 18:55 | Of 126 lines that hint at something heavy, the merry voice answers between 20 and 45 (80%) | **39.** Near the bad end. Some of those lines had lost their trouble altogether when an AI wrote them ("It is a quiet Sunday afternoon") | Yes |
 | 1 Jan, 18:55 | Of 174 light lines, between 105 and 145 (80%) | **162.** We thought that it was shyer than it is | **No** |
 | 1 Jan, 20:11 | CoTime test: shown two dates, four small AIs together get between 75% and 90% right about when to look again (65%) | **77%** | Yes |

@@ -108,7 +108,7 @@ rick asked this an hour later: what if it were everybody's own devices, joined t
 - **If one in 2,000 joined,** it would all take 2,000 times as long. One in 2,000 is about what [Folding@home](https://blogs.nvidia.com/blog/foldingathome-exaflop-coronavirus/) reached in spring 2020, when some 700,000 home PCs outran the biggest supercomputer on Earth.
 - **What it can't do.** Small devices are slow to talk to each other. That's fine for many separate small jobs, and bad for one big one. The phone's owner says yes first, in plain words, and can stop at any time.
 
-Run it: `python fu/history/everybody.py`. Its [answers from tonight](../../fu/history/everybody_2027-01-01.txt).
+An older page of ours: [FU beyond one PC](../FU/FU_BEYOND_ONE_PC_R0.md). Run it: `python fu/history/everybody.py`. Its [answers from tonight](../../fu/history/everybody_2027-01-01.txt).
 
 ## What FU does in one blink
 
@@ -117,7 +117,11 @@ We can't race FU against all of history: alone, it would need about a thousand t
 - Gemma 3 (12b) said "Connection." Ten times out of ten.
 - Phi-4 (14b) got out some 25 words each time, nearly always different: the pursuit of knowledge, empathy, equality, language.
 
+**Was it only our wording?** Partly. Asked three other ways, ten times each, it began with "Connection" 10 times of 30, all for the same wording. Asked what it would tell an alien, it mostly began with "Struggle", and once it said: "Striving, failing, loving, creating, destroying, repeating." [All thirty](../../fu/history/blink_again_2027-01-01.json).
+
 It had read the question before the clock started. Both learned from what people wrote, so it may be our own answer coming back. And one question, in one wording, proves nothing about what an AI thinks. Run it: `python fu/history/blink.py`. [Every answer](../../fu/history/blink_2027-01-01.json).
+
+**Next:** [As much again: history is a gift](AS_MUCH_AGAIN_R0.md). With the accelerators, the brakes, and a test that you can run.
 
 *A note on the numbers: "about 110,000 years" above uses the chips of mid-2026. The pictures and the page use the start of 2027, by when they have grown, so they say 73,000.*
 

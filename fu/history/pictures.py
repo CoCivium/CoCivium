@@ -52,18 +52,28 @@ html=css+f'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width
 open(f'{OUT}/.ours.html','w').write(html)
 wide=css+'''<style>.h{font-size:104px}.s{font-size:37px}</style><svg width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#ffd23f"/><text x="60" y="150" class="h">All of history.</text><text x="60" y="255" class="h">In a blink?</text><g transform="translate(905 400) scale(1.25)">'''+'<path d="M-150 0 Q0 72 150 0" fill="none" stroke="#14213d" stroke-width="14" stroke-linecap="round"/><path d="M-95 24l-14 27M-50 35l-8 30M0 39v31M50 35l8 30M95 24l14 27" stroke="#14213d" stroke-width="14" stroke-linecap="round"/></g><text x="60" y="380" class="s">How long would AI need to do</text><text x="60" y="427" class="s">as much thinking as everyone</text><text x="60" y="474" class="s">who ever lived?</text><text x="60" y="572" class="f" style="font-weight:800">CoCivium</text></svg>'
 open(f'{OUT}/.wide.html','w').write(wide)
+def dot(x,y,c): return f'<circle cx="{x:.0f}" cy="{y:.0f}" r="17" fill="{c}"/>'
+def grid(x0,n): return ''.join(dot(x0+(k%9)*46,490+(k//9)*46,"#14213d" if k<n else "#f0b400") for k in range(90))
+relay=css+f'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#ffd23f"/>
+<text x="60" y="122" class="h">Don’t think faster.</text><text x="60" y="212" class="h">Pass it on.</text>
+<text x="60" y="272" class="s">We asked a small AI for an idea, 90 times, two ways.</text><text x="60" y="312" class="s">How many different ideas came out?</text>
+<text x="77" y="430" class="b">Nobody listens</text><text x="607" y="430" class="b">Each hears the rest</text>{grid(94,14)}{grid(624,84)}
+<text x="77" y="1075" style="font:900 130px Any">14</text><rect x="597" y="955" width="270" height="150" rx="75" fill="#ff5d3b"/><text x="732" y="1075" text-anchor="middle" style="font:900 130px Any">84</text>
+<text x="60" y="1175" class="f">Different isn’t the same as good: some of the 84 were silly, and one was wrong.</text><text x="60" y="1213" class="f">That’s why somebody has to listen, too.</text>
+<text x="60" y="1306" class="f" style="font-weight:800">CoCivium</text><text x="1020" y="1306" text-anchor="end" class="f">On a home computer, 1 January 2027</text></svg>'''
+open(f'{OUT}/.relay.html','w').write(relay)
 one=css+'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#ffd23f"/>
 <text x="60" y="130" class="s" style="font-size:46px;font-weight:600">We gave a small AI one blink</text><text x="60" y="190" class="s" style="font-size:46px;font-weight:600">to say what matters most</text><text x="60" y="250" class="s" style="font-size:46px;font-weight:600">in all of human history.</text>
 <g transform="translate(540 480) scale(2.2)"><path d="M-150 0 Q0 72 150 0" fill="none" stroke="#14213d" stroke-width="11" stroke-linecap="round"/><path d="M-95 24l-14 27M-50 35l-8 30M0 39v31M50 35l8 30M95 24l14 27" stroke="#14213d" stroke-width="11" stroke-linecap="round"/></g>
 <rect x="40" y="745" width="1000" height="240" rx="120" fill="#ff5d3b"/><text x="540" y="902" text-anchor="middle" style="font:900 124px Any;letter-spacing:-3px">Connection.</text>
 <text x="60" y="1075" style="font:800 46px Any">Ten times out of ten.</text>
 <text x="60" y="1140" class="f">It learned from what people wrote. So perhaps it’s our own answer.</text>
-<text x="60" y="1178" class="f">A bigger AI said something else each time. What would you say?</text>
+<text x="60" y="1178" class="f">Asked another way, it mostly began with “Struggle”. What would you say?</text>
 <text x="60" y="1306" class="f" style="font-weight:800">CoCivium</text><text x="1020" y="1306" text-anchor="end" class="f">On a home computer, 1 January 2027</text></svg>'''
 open(f'{OUT}/.one.html','w').write(one)
 from playwright.sync_api import sync_playwright as P
 with P() as p:
     b=p.chromium.launch()
-    for f,w,h in(('ours',1080,1350),('one',1080,1350),('wide',1200,630)):
+    for f,w,h in(('ours',1080,1350),('one',1080,1350),('relay',1080,1350),('wide',1200,630)):
         g=b.new_page(viewport=dict(width=w,height=h)); g.goto(f'file://{OUT}/.{f}.html'); g.wait_for_timeout(500); g.screenshot(path=f'{OUT}/{f}.png')
     b.close()

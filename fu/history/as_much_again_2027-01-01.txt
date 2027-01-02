@@ -1,0 +1,17 @@
+life-years since 10,000 BC 1.62e+12; before 1.4e+12
+  half of all living so far, by year -2388
+  half of all living so far, by year before 10,000 BC
+  half of all living so far, by year before 10,000 BC
+  half of all living so far, by year before 10,000 BC
+  half of all living so far, by year before 10,000 BC
+AS NOW
+  1 chips only                                         [2034.5  2040.25 2046.25]  by 2045 86%  by 2126 100%
+  2 and better recipes                                 [2030.75 2034.   2038.25]  by 2045 100%  by 2126 100%
+  3 and ideas get harder, and crowds get in the way    [2033.75 2038.75 2046.  ]  by 2045 88%  by 2126 100%
+  4 and some of it has to be lived                     [2035.5  2066.75     inf]  by 2045 36%  by 2126 62%
+GROWTH IN CHIPS SLOWS
+  1 chips only                                         [2037.5 2060.     inf]  by 2045 28%  by 2126 67%
+  2 and better recipes                                 [2031.25 2035.5  2047.  ]  by 2045 88%  by 2126 98%
+  3 and ideas get harder, and crowds get in the way    [2034.75 2044.       inf]  by 2045 53%  by 2126 88%
+  4 and some of it has to be lived                     [2037.25 2094.5      inf]  by 2045 25%  by 2126 55%
+  people alone, no machines, as much thinking again: year 2395
