@@ -30,6 +30,7 @@
 | 2 Jan, 07:20 | In a chat of about 26,000 tokens, home AIs get at least a fifth fewer decisions right than in a short one | 55% | The same day |
 | 2 Jan, 07:20 | After the heaviest chat, a fresh session with a plain list of decisions does better than the old one carrying on | 80% | The same day |
 | 2 Jan, 07:20 | After the heaviest chat, a fresh session with the AI's own handover note does better than the old one carrying on | 45% | The same day |
+| 2 Jan, 07:50 | Where four or more of ten points were lost, asking "what has gone?" finds something in at least 9 of 10 pairs, though "are they the same?" called most of them the same | 75% | The same day |
 
 ## Settled
 

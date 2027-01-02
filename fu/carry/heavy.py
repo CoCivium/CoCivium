@@ -31,8 +31,11 @@ def talk(filler, load, rnd):
 
 def quiz(model, messages, last, old, ask=call):
     K = [str(i + 1) for i in range(len(ASK))]; q = "What is the latest decision on each of these? One or two words each. Write \"unknown\" if it was never decided.\n" + "\n".join(f"{k}. {a[0]}" for k, a in zip(K, ASK))
-    t, n, wait, speed = ask(model, messages + [{"role": "user", "content": q}], {"type": "object", "properties": {k: {"type": "string"} for k in K}, "required": K}); got = json.loads(t); hit = lambda v, a: re.search(r"(?<!\w)" + re.escape(v.lower()) + r"(?!\w)", str(a).lower()) is not None
-    R = ["right" if hit(last[i], got[k]) else "old" if i in old and hit(old[i], got[k]) else "unknown" if "unknown" in str(got[k]).lower() else "wrong" for i, k in enumerate(K)]
+    t, n, wait, speed = ask(model, messages + [{"role": "user", "content": q}], {"type": "object", "properties": {k: {"type": "string", "maxLength": 60} for k in K}, "required": K})
+    try: got = json.loads(t)
+    except ValueError: got = {k: "(no answer: it ran on until it was cut off)" for k in K}
+    hit = lambda v, a: re.search(r"(?<!\w)" + re.escape(v.lower()) + r"(?!\w)", str(a).lower()) is not None
+    R = ["right" if hit(last[i], got[k]) else "old" if i in old and hit(old[i], got[k]) else "unknown" if "unknown" in str(got[k]).lower() else "none" if str(got[k]).startswith("(no answer") else "wrong" for i, k in enumerate(K)]
     return {"marks": R, "changed": sorted(old), "tokens": n, "wait": round(wait, 2), "speed": round(speed, 1)}
 
 
@@ -57,7 +60,7 @@ def tell(R):
     L = []
     for m, load, way in dict.fromkeys((r["model"], r["load"], r["way"]) for r in R):
         D = [r for r in R if (r["model"], r["load"], r["way"]) == (m, load, way)]; A = [x for r in D for x in r["marks"]]; C = [r["marks"][i] for r in D for i in r["changed"]]; mean = lambda k: sum(r[k] for r in D) / len(D)
-        L.append(f"{m:11} {load:6} {way:13} tokens {mean('tokens'):6.0f} right {100 * A.count('right') / len(A):3.0f}% unknown {A.count('unknown'):3} wrong {A.count('wrong'):3} | of {len(C)} changed: right {C.count('right')}, old {C.count('old')} | wait {mean('wait'):5.1f} s, {mean('speed'):3.0f} tokens a second")
+        L.append(f"{m:11} {load:6} {way:13} tokens {mean('tokens'):6.0f} right {100 * A.count('right') / len(A):3.0f}% unknown {A.count('unknown'):3} wrong {A.count('wrong'):3} none {A.count('none'):3} | of {len(C)} changed: right {C.count('right')}, old {C.count('old')} | wait {mean('wait'):5.1f} s, {mean('speed'):3.0f} tokens a second")
     return "\n".join(L)
 
 
@@ -67,4 +70,4 @@ def text(folder):
     return P
 
 
-if __name__ == "__main__": t = time.time(); P = text(sys.argv[2]); print(len(P), "pieces of ordinary text"); print(tell(run(sys.argv[1], P))); print(round((time.time() - t) / 60), "minutes")
+if __name__ == "__main__": t = time.time(); P = text(sys.argv[2]); print(len(P), "pieces of ordinary text"); print(tell(run(sys.argv[1], P, **({"models": [sys.argv[3]], "loads": [int(x) for x in sys.argv[4].split(",")]} if len(sys.argv) > 4 else {})))); print(round((time.time() - t) / 60), "minutes")
