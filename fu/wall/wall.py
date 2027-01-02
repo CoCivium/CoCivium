@@ -6,7 +6,7 @@ import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, 
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
-import cards, care, helper, noise
+import cards, care, echo, helper, noise
 from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
@@ -245,6 +245,8 @@ def show(url):
 def serve(wall, port=PORT, front=None):          # front: another first page, with its own few doors (fu/one)
     here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None
     talk = Voice(wall.dir.parent) if wall else None
+    near = echo.Echo(wall.dir) if wall else None
+    if wall and wall.ask is ollama and not front: threading.Thread(target=near.run, args=(lambda: [dict(x) for x in wall.d["strokes"]], lambda t: care.recent(wall.d["strokes"], time.time()) or care.hit(t) or care.other(t) or care.missed(t) or bool(care.HEAVY.search(t)) or noise.noise(t)), daemon=True).start()
     if wall: wall.home = home
     ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
 
@@ -266,7 +268,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**wall.d, "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**wall.d, "near": near.beside(wall.d["strokes"]), "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
             if self.path == "/voice":
                 with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
                 a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)
@@ -279,6 +281,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
                 if front and (f := front.post(self.path, b)) is not None: return self.out(f, b"{}")
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.here(); wall.write(b["id"], str(b["text"]), b.get("after"))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
+                elif self.path == "/notthis": near.hide(str(b["page"]))
                 elif self.path == "/list": home.change(b)
                 elif self.path == "/petal": home.petal(str(b["item"]), b["by"])
                 elif self.path == "/pause": home.pause(b["on"] is True, str(b.get("word", "")))
