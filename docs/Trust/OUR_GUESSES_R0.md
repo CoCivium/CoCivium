@@ -23,7 +23,8 @@
 | 1 Jan, 21:44 | FU does at least another 10,000 jobs in January, and fewer than 20 of the things that it makes are used by anybody ([why](../Concepts/ALL_OF_HISTORY_AGAIN_R0.md)) | 75% | 1 February |
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
-| 1 Jan, late evening | Asked again in three other wordings, ten times each, Gemma 3 says "connection" first fewer than 15 times of 30 ([why](../Concepts/ALL_OF_HISTORY_AGAIN_R0.md)) | 70% | 8 January |
+| 1 Jan, 22:20 | Thirty AIs in a row, each handed what came before, find at least three times as many different ideas as thirty asked at once ([the test](../../fu/history/relay.py)) | 80% | 2 January |
+| 1 Jan, 22:20 | In that row, the last fifteen find fewer than three quarters as many new ideas as the first fifteen | 60% | 2 January |
 
 ## Settled
 
