@@ -52,6 +52,18 @@ html=css+f'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width
 open(f'{OUT}/.ours.html','w').write(html)
 wide=css+'''<style>.h{font-size:104px}.s{font-size:37px}</style><svg width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#ffd23f"/><text x="60" y="150" class="h">All of history.</text><text x="60" y="255" class="h">In a blink?</text><g transform="translate(905 400) scale(1.25)">'''+'<path d="M-150 0 Q0 72 150 0" fill="none" stroke="#14213d" stroke-width="14" stroke-linecap="round"/><path d="M-95 24l-14 27M-50 35l-8 30M0 39v31M50 35l8 30M95 24l14 27" stroke="#14213d" stroke-width="14" stroke-linecap="round"/></g><text x="60" y="380" class="s">How long would AI need to do</text><text x="60" y="427" class="s">as much thinking as everyone</text><text x="60" y="474" class="s">who ever lived?</text><text x="60" y="572" class="f" style="font-weight:800">CoCivium</text></svg>'
 open(f'{OUT}/.wide.html','w').write(wide)
+import universe as U
+def line(k):
+    n,bl=U.rows[k]; Y=395+k*98; w=150+math.log10(bl)/math.log10(U.rows[0][1])*810; last=k==len(U.rows)-1
+    lab=["Steady speed","Speeding up","Jerk","Snap","Crackle","Pop","Doubling each blink","Doubling faster and faster"][k]; t=["5 trillion years"]+[U.say(r[1]*U.BLINK) for r in U.rows[1:]]
+    return f'<rect x="60" y="{Y-44}" width="{w:.0f}" height="80" rx="40" fill="{"#ff5d3b" if last else "#f0b400"}"/><text x="90" y="{Y+12}" class="y" style="font-size:37px">{lab}</text><text x="990" y="{Y+15}" text-anchor="end" style="font:800 46px Any">{t[k]}</text>'
+universe=css+f'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#ffd23f"/>
+<text x="60" y="118" class="h" style="font-size:80px">Think for the whole</text><text x="60" y="200" class="h" style="font-size:80px">universe. How long?</text>
+<text x="60" y="260" class="s">All human thinking so far is one Earth. Now do one for every</text><text x="60" y="300" class="s">rocky planet out there. You manage one in the first blink. Then:</text>
+{"".join(line(k) for k in range(8))}
+<text x="60" y="1190" class="f">Only the sums: the whole Sun couldn’t power the fast ones.</text><text x="60" y="1228" class="f">What matters isn’t how fast you start. It’s what your speed does next.</text>
+<text x="60" y="1306" class="f" style="font-weight:800">CoCivium</text><text x="1020" y="1306" text-anchor="end" class="f">1 January 2027</text></svg>'''
+open(f'{OUT}/.universe.html','w').write(universe)
 def dot(x,y,c): return f'<circle cx="{x:.0f}" cy="{y:.0f}" r="17" fill="{c}"/>'
 def grid(x0,n): return ''.join(dot(x0+(k%9)*46,490+(k//9)*46,"#14213d" if k<n else "#f0b400") for k in range(90))
 relay=css+f'''<svg width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#ffd23f"/>
@@ -74,6 +86,6 @@ open(f'{OUT}/.one.html','w').write(one)
 from playwright.sync_api import sync_playwright as P
 with P() as p:
     b=p.chromium.launch()
-    for f,w,h in(('ours',1080,1350),('one',1080,1350),('relay',1080,1350),('wide',1200,630)):
+    for f,w,h in(('ours',1080,1350),('one',1080,1350),('relay',1080,1350),('universe',1080,1350),('wide',1200,630)):
         g=b.new_page(viewport=dict(width=w,height=h)); g.goto(f'file://{OUT}/.{f}.html'); g.wait_for_timeout(500); g.screenshot(path=f'{OUT}/{f}.png')
     b.close()
