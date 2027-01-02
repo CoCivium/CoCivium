@@ -25,6 +25,8 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 01:22 | Three AIs at home are told once what tools they have. After some 5,000 words of other work, they name the right one at least a quarter less often than straight away ([the test](../../fu/tools/hands_test.py)) | 55% | 3 January |
+| 2 Jan, 01:22 | If FU puts the same page beside the job instead, they're back to nine tenths of what they managed straight away ([the test](../../fu/tools/hands_test.py)) | 80% | 3 January |
 
 ## Settled
 
