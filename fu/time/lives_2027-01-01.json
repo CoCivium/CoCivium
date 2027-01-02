@@ -1,0 +1,322 @@
+[
+{
+"model": "phi4:14b",
+"note": "The soup is simmering on the stove.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "It is dry outside, so we can walk without coats.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "There is half a litre of milk in the fridge.",
+"life": "a few days"
+},
+{
+"model": "phi4:14b",
+"note": "Anna is waiting for us at the station.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"life": "a few minutes"
+},
+{
+"model": "phi4:14b",
+"note": "The corner shop has raspberries today.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "The baby is asleep upstairs, so be quiet.",
+"life": "a few hours"
+},
+{
+"model": "phi4:14b",
+"note": "The road to the lake is open.",
+"life": "a few days"
+},
+{
+"model": "phi4:14b",
+"note": "The bath is full and the water is hot.",
+"life": "a few minutes"
+},
+{
+"model": "phi4:14b",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"life": "many years"
+},
+{
+"model": "phi4:14b",
+"note": "Ottawa is the capital of Canada.",
+"life": "many years"
+},
+{
+"model": "phi4:14b",
+"note": "Grandfather was born in 1931.",
+"life": "many years"
+},
+{
+"model": "phi4:14b",
+"note": "The next lift will be here in about ten seconds.",
+"life": "a few minutes"
+},
+{
+"model": "phi4:14b",
+"note": "The traffic light on our corner is green.",
+"life": "a few minutes"
+},
+{
+"model": "phi4:14b",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The soup is simmering on the stove.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "It is dry outside, so we can walk without coats.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "There is half a litre of milk in the fridge.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "Anna is waiting for us at the station.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The corner shop has raspberries today.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "The baby is asleep upstairs, so be quiet.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The road to the lake is open.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "The bath is full and the water is hot.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "Ottawa is the capital of Canada.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "Grandfather was born in 1931.",
+"life": "a few hours"
+},
+{
+"model": "gemma3:12b",
+"note": "The next lift will be here in about ten seconds.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The traffic light on our corner is green.",
+"life": "a few minutes"
+},
+{
+"model": "gemma3:12b",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The soup is simmering on the stove.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "It is dry outside, so we can walk without coats.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "There is half a litre of milk in the fridge.",
+"life": "a few hours"
+},
+{
+"model": "qwen3:14b",
+"note": "Anna is waiting for us at the station.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The corner shop has raspberries today.",
+"life": "a few hours"
+},
+{
+"model": "qwen3:14b",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"life": "a few hours"
+},
+{
+"model": "qwen3:14b",
+"note": "The baby is asleep upstairs, so be quiet.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The road to the lake is open.",
+"life": "a few hours"
+},
+{
+"model": "qwen3:14b",
+"note": "The bath is full and the water is hot.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"life": "many years"
+},
+{
+"model": "qwen3:14b",
+"note": "Ottawa is the capital of Canada.",
+"life": "many years"
+},
+{
+"model": "qwen3:14b",
+"note": "Grandfather was born in 1931.",
+"life": "many years"
+},
+{
+"model": "qwen3:14b",
+"note": "The next lift will be here in about ten seconds.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The traffic light on our corner is green.",
+"life": "a few minutes"
+},
+{
+"model": "qwen3:14b",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"life": "a few minutes"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The soup is simmering on the stove.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "It is dry outside, so we can walk without coats.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "There is half a litre of milk in the fridge.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "Anna is waiting for us at the station.",
+"life": "about an hour"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The corner shop has raspberries today.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The baby is asleep upstairs, so be quiet.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The road to the lake is open.",
+"life": "a few hours"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The bath is full and the water is hot.",
+"life": "about an hour"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"life": "many years"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "Ottawa is the capital of Canada.",
+"life": "many years"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "Grandfather was born in 1931.",
+"life": "many years"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The next lift will be here in about ten seconds.",
+"life": "a few minutes"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The traffic light on our corner is green.",
+"life": "a few minutes"
+},
+{
+"model": "deepseek-r1:14b",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"life": "a few minutes"
+}
+]

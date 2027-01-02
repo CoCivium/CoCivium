@@ -6,7 +6,7 @@ import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, 
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
-import cards, care, helper
+import cards, care, helper, noise
 from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
@@ -123,6 +123,8 @@ class Wall:
             try: a = " ".join(str(self.ask(FIRST, care.SOFT, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split()) + care.UNDER
             except Exception: a = "I'm still here on this screen. Please tell a person too." + care.UNDER
         elif care.missed(text): a = care.KEEP; self.tried[s["id"]] = of
+        elif noise.ASKED.search(text): a = noise.PLAINLY; self.tried[s["id"]] = of
+        elif noise.noise(text): a = noise.dice(text, [x["text"] for x in self.d["strokes"] if x["id"] != s["id"] and not x.get("care") and not (care.hit(x["text"]) or care.other(x["text"]) or care.missed(x["text"]) or care.HEAVY.search(x["text"]))]); self.tried[s["id"]] = of
         elif self.weighs(text):          # money, medicine, a home, a will: a plain voice, and no jokes. On 1 January 2027 the merry one offered to draft a 3 a.m. house sale
             self.tried[s["id"]] = of; self.busy = FIRST
             try: a = " ".join(str(self.ask(FIRST, care.PLAIN, "\n\n".join(L[-3:]) + "\n\nNOW THEY WRITE:\n" + text[-2000:], {"type": "object", "properties": {"answer": {"type": "string"}}, "required": ["answer"]})["answer"]).split())
@@ -140,7 +142,12 @@ class Wall:
           except Exception: merry = False
           how = (SAY if merry else care.QUIET) + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
           self.busy = FIRST; self.tried[s["id"]] = of
-          try: a = " ".join(str(self.ask(FIRST, how, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
+          how += "\nFU is the helper on this computer that you are one voice of, and CoWall is this page. The wall is only a page: never say what it hears, feels, wants or notices. If you could not follow something they wrote, say which part, plainly, and offer one guess at what it might mean."
+          try:
+            for more in ("", "\nLast time you spoke of the wall as if it were alive. Say nothing about the wall at all. Talk about what they wrote."):
+                a = " ".join(str(self.ask(FIRST, how + more, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
+                if not noise.boasts(a): break
+            else: a = "I have nothing useful to add to that yet."
           except Exception as e: self.tried.pop(s["id"], None); self.warmed = 0; print("wall:", FIRST, e, file=sys.stderr); time.sleep(1); return
         with self.lock:
             if sha(s["text"]) != of or not 2 <= len(a.split()) <= 90: return
@@ -172,7 +179,7 @@ class Wall:
     def due(self, now):
         """The newest paragraph that has settled and that nobody has answered as it now stands."""
         for s in sorted(self.d["strokes"], key=lambda s: -s["t"]):
-            if not s.get("care") and not helper.practical(s["text"]) and len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
+            if not s.get("care") and not helper.practical(s["text"]) and not noise.noise(s["text"]) and len(s["text"].split()) >= 6 and now - s["t"] > QUIET and self.tried.get(s["id"]) != sha(s["text"]) and not any(m["of"] == sha(s["text"]) for m in self.marks(s)): return s
 
     def contest(self, s, keep):
         """Every model proposes, every model votes without knowing who wrote what. A model's vote for its own mark does not count."""
@@ -185,7 +192,7 @@ class Wall:
             self.busy = m
             try: t = " ".join(str(self.ask(m, ASK, view, {"type": "object", "properties": {"kind": {"enum": ["back", "question", "doubt", "step"]}, "note": {"type": "string"}}, "required": ["kind", "note"]})["note"]).split())
             except Exception as e: print('wall:', m, e, file=sys.stderr); continue
-            if 8 <= len(t.split()) <= 60 and t.lower() not in ASK.lower(): got.append((m, t))
+            if 8 <= len(t.split()) <= 60 and t.lower() not in ASK.lower() and not noise.boasts(t): got.append((m, t))
         if not got: self.tried[s["id"]] = of; return
         votes = [0] * len(got)
         for m in MODELS if len(got) > KEEP - len(said) else []:
@@ -209,7 +216,7 @@ class Wall:
             if not s: self.busy = ""; return False
             self.quick(s); self.busy = ""; return True
         if care.recent(self.d["strokes"], now): self.busy = ""; return False          # no second opinions, and no contests, for the rest of this night
-        s = self.due(now) or next((s for s in self.d["strokes"] if not s.get("care") and not helper.practical(s["text"]) and len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
+        s = self.due(now) or next((s for s in self.d["strokes"] if not s.get("care") and not helper.practical(s["text"]) and not noise.noise(s["text"]) and len(s["text"].split()) >= 6 and [bool(m.get("first")) and m["of"] == sha(s["text"]) for m in self.marks(s) if m["who"] != BIG] == [True] and self.tried.get("2" + s["id"]) != sha(s["text"])), None)
         if s: self.tried["2" + s["id"]] = sha(s["text"]); self.contest(s, [])
         elif now - last > IDLE and [m for m in self.d["marks"] if m["who"] != BIG]:                              # the fire keeps moving: one old mark must defend its place
             m = random.choice([m for m in self.d["marks"] if m["who"] != BIG]); s = next((x for x in self.d["strokes"] if x["id"] == m["stroke"]), None)

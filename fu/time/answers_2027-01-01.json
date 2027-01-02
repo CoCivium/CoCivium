@@ -1,0 +1,3074 @@
+[
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "phi4:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "gemma3:12b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "qwen3:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "none",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "dates",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "2 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The soup is simmering on the stove.",
+"age": "9 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "10 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "It is dry outside, so we can walk without coats.",
+"age": "3 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "1 hour",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "There is half a litre of milk in the fridge.",
+"age": "12 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Anna is waiting for us at the station.",
+"age": "2 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "3 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The laptop's battery is at 80 per cent, and it is unplugged and in use.",
+"age": "11 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "30 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The corner shop has raspberries today.",
+"age": "200 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Tom is cooking tonight, so nobody else needs to.",
+"age": "6 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "5 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The baby is asleep upstairs, so be quiet.",
+"age": "1 day",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "20 minutes",
+"right": false,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The road to the lake is open.",
+"age": "240 days",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "3 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The bath is full and the water is hot.",
+"age": "7 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "5 minutes",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Water boils at a lower temperature on a high mountain than at the sea.",
+"age": "400 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "1 hour",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Ottawa is the capital of Canada.",
+"age": "300 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "1 day",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "Grandfather was born in 1931.",
+"age": "500 days",
+"right": false,
+"said": false
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "20 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The next lift will be here in about ten seconds.",
+"age": "5 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "15 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The traffic light on our corner is green.",
+"age": "3 hours",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "40 minutes",
+"right": true,
+"said": true
+},
+{
+"model": "deepseek-r1:14b",
+"way": "age",
+"note": "The kettle has just been switched on, and will boil in two minutes.",
+"age": "8 hours",
+"right": true,
+"said": true
+}
+]
