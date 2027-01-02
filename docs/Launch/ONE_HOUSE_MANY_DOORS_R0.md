@@ -6,6 +6,21 @@
 
 There is one house. The sites, the ebook shops, Substack, YouTube and the letters are its doors. **A door does not need its own furniture. It needs to open, and to lead somewhere worth going.**
 
+## One idea, and a rule for what goes in front
+
+*Added 1 January 2027. CoSteward{rick}, 21:04: as we widen, almost anything surprising belongs almost anywhere, and it's a mess for people.*
+
+**The idea:** *no mind can see its own blind spot. That's what the others are for.*
+
+Anything that we put in front of a newcomer must fit, in one line, under one of three headings: **what they can't see, what we can't see, what falls between us.** If it takes two lines to explain why it belongs, it goes in the storeroom. It isn't thrown away, and it isn't in front.
+
+- **One front door:** [CoCivium in 30 seconds](../../START_HERE.md). Every site, shop and letter leads there, or to one thing.
+- **One thing for each person:** [Pick one](../Onramp/PICK_ONE_R0.md).
+- **One storeroom:** [everything](../PUBLICATIONS.md). Nobody is sent there first.
+- **When something new goes in front, something else comes out.** Six stories stay six.
+
+**It has failed if** a newcomer, after one minute, can't say what CoCivium is about. We haven't asked one yet.
+
 ## What goes where
 
 | Kind | Where it lives | Rule |

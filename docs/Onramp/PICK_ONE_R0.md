@@ -1,6 +1,6 @@
 # Pick one (R0)
 
-*1 January 2027. For anyone who has said "I'd like to read it all". Please don't, or not at once. Find the line that sounds like you, and read one thing. Everything is free.*
+*1 January 2027. For anyone who has said "I'd like to read it all". Please don't, or not at once. Find the line that sounds like you, and read one thing. It all belongs to one idea: [no mind can see its own blind spot](SIX_SURPRISES_R0.md). Everything is free.*
 
 | If you're... | Start with | How long |
 |---|---|---|

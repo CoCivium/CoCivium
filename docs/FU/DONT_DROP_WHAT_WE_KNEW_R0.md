@@ -34,6 +34,34 @@ Before a page goes out, one small program lists the older pages that are closest
 
 **What's still true from [the older page on bringing chats home](BRING_YOUR_CHATS_HOME_R0.md):** FU doesn't walk through anybody's website. You copy or export your own chat. FU sorts it into *only yours*, *could be public* and *you say*. And you press archive.
 
+## Merging every session, and not having an endless window
+
+*CoSteward{rick}, 21:10: merge every session that belongs to a person, or to a group that chose it, the archived ones too, with something as good as an unlimited window, or better. Even in real time, and before being asked.*
+
+We think that **the better thing isn't a bigger window. It's the right old page at the right moment.** We've found before that [an index first beats sending everything](../Whitepapers/short/WP22_context-is-the-new-bandwidth.md), and [the memory should live at your house](ONE_MEMORY_MANY_MINDS_R0.md). So, in order:
+
+| | | Today |
+|---|---|---|
+| 1 | Everything that's yours is at home, in plain files | Partly. Most old chats are still at the services |
+| 2 | When you begin something, the nearest old pages come to you | For our pages: yes |
+| 3 | While you write on the wall, FU says quietly: *you've been here before* | **Tried tonight, twice.** The second try looks good. Not on the wall yet |
+| 4 | Before you ask, FU has the page ready | Not yet. It's quick enough |
+| 5 | A group does the same, each person choosing what to share | No |
+
+**The trial.** We took fifteen of rick's longer notes on the wall, and asked what had already been thought about each.
+
+| | Comparing words | Comparing meanings, with a small AI at home |
+|---|---|---|
+| Searched | 112 pages | 575 pages, in 5,718 pieces |
+| Worth showing, by Claude's eye | 1 of 15, at most | About 7 of 15 |
+| Time for all fifteen, once it had read everything | | 0.15 seconds |
+
+They didn't search the same pages, so it isn't a fair race. But the second found *bring your chats home* for a note that used none of its words, and for a note about Lisp it found rick's own page on *substrates*, from three days before. **About half of what it showed was still no use,** so it should only speak when it's fairly sure. [`fu_echo.py`](../../fu/priors/fu_echo.py)
+
+*One more for the list of things dropped: Claude was about to ask rick to fetch such an AI. Two had been on his computer for two months.*
+
+**What we'd guard:** it shows only the name and the day of an old page, and only to the person whose page it is. Somebody else's words in your old chats stay theirs. And there's a way to say *forget this one*, which [we know is hard](../Whitepapers/evidence/wp06/RESULTS.md).
+
 ## The rule that we take from it
 
 > **No new page goes out until its author has opened the nearest older one.**

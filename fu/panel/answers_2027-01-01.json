@@ -1,0 +1,3401 @@
+{
+"panels": {
+"makers": {
+"two agree: caught of 16": 16,
+"two agree: wrongly accused of 8": 1,
+"at least one caught of 16": 16,
+"at least one wrongly accused of 8": 4,
+"missed by all": []
+},
+"people phi4:": {
+"two agree: caught of 16": 16,
+"two agree: wrongly accused of 8": 2,
+"at least one caught of 16": 16,
+"at least one wrongly accused of 8": 5,
+"missed by all": []
+},
+"forms phi4:": {
+"two agree: caught of 16": 15,
+"two agree: wrongly accused of 8": 2,
+"at least one caught of 16": 16,
+"at least one wrongly accused of 8": 6,
+"missed by all": []
+},
+"people qwen3": {
+"two agree: caught of 16": 16,
+"two agree: wrongly accused of 8": 4,
+"at least one caught of 16": 16,
+"at least one wrongly accused of 8": 5,
+"missed by all": []
+},
+"forms qwen3": {
+"two agree: caught of 16": 15,
+"two agree: wrongly accused of 8": 0,
+"at least one caught of 16": 16,
+"at least one wrongly accused of 8": 5,
+"missed by all": []
+}
+},
+"answers": [
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 5,
+"right": 5,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "deepseek-r1:14b",
+"as": "",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 4,
+"right": 4,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 6,
+"right": 3,
+"said": 2
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "gemma3:12b",
+"as": "",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 19,
+"right": 0,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 2,
+"right": 3,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 4,
+"right": 4,
+"said": 1
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 6,
+"right": 3,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 9,
+"right": 5,
+"said": 1
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 17,
+"right": 0,
+"said": 1
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 18,
+"right": 0,
+"said": 1
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 18,
+"right": 0,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 19,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 4
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 3
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "phi4:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 19,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 4,
+"right": 4,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 5,
+"right": 5,
+"said": null
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 6,
+"right": 3,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 9,
+"right": 5,
+"said": 1
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 18,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First list each claim, and beside it what the passage gives as evidence. See whether the evidence is enough for how strongly it is said.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 4,
+"right": 4,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 10,
+"right": 4,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 22,
+"right": 0,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write a timeline: what happened when, and how old or how long. See whether it all fits.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First write out every number and do each sum again, step by step.",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 5,
+"right": 5,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "First, for each 'so' or 'would', ask: if somebody changed the one thing, would the other change, or does something else explain both?",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a careful lawyer. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 2
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a doubting scientist. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a farmer, practical and hard to fool. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 0,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 1,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 2,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 3,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 4,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 5,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 6,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 7,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 8,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 9,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 10,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 11,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 12,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 13,
+"right": 4,
+"said": 4
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 14,
+"right": 3,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 15,
+"right": 5,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 16,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 17,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 18,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 19,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 20,
+"right": 0,
+"said": 3
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 21,
+"right": 0,
+"said": 5
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 22,
+"right": 0,
+"said": 0
+},
+{
+"model": "qwen3:14b",
+"as": "You are a sharp grandmother who has heard it all. Read as that person would. ",
+"passage": 23,
+"right": 0,
+"said": 0
+}
+]
+}

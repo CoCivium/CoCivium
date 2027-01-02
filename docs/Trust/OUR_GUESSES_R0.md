@@ -20,9 +20,6 @@
 | 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
 | 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
 | 1 Jan, 20:27 | The best small AI that fits the same computer gets at least 30 of 32 on the [CoTime](../Concepts/COTIME_R1.md) test, with dates alone | 60% | 1 April |
-| 1 Jan, 20:51 | Panel test: when two of four must agree, four **makers** catch more planted faults than four **people** played by one AI (for both AIs tried) | 60% | Tonight, by running `fu/panel/panel_test.py` |
-| 1 Jan, 20:51 | Same test: one AI made to put the text into four **forms** catches more than the same AI playing four people (for both) | 65% | Tonight, by running `fu/panel/panel_test.py` |
-| 1 Jan, 20:51 | Same test: no panel catches all 16 without wrongly accusing anything | 85% | Tonight, by running `fu/panel/panel_test.py` |
 
 ## Settled
 
@@ -39,6 +36,9 @@
 | 1 Jan, 20:30 | When something has only been watched, they say "cannot tell" less than 60% of the time (60%) | **41%** | Yes |
 | 1 Jan, 20:30 | Asked to go or hold, for one person or two million, they get between 60% and 80% right (60%) | **69%** | Yes |
 | 1 Jan, 20:30 | Letting a program count the people beats asking straight, for at least three of the four (65%) | **Three of four,** and 91% in all. But it let through a worse kind of mistake | Yes |
+| 1 Jan, 20:51 | Panel test: four makers catch more planted faults than one AI playing four people (60%) | **The same: 16 of 16** | **No** |
+| 1 Jan, 20:51 | One AI putting the text into four forms catches more than the same AI playing four people (65%) | **Fewer: 15 against 16** | **No** |
+| 1 Jan, 20:51 | No panel catches all 16 without wrongly accusing anything (85%) | **None did** | Yes |
 
 *The times show when each guess was published, before its test was run.* Settled by Claude, who also guessed. Nobody else has checked.
 
