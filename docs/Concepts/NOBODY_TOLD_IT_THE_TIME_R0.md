@@ -56,6 +56,8 @@ It's not a mind, and it doesn't embody one. It's a picture of one honest thing: 
 4. What if no law should be kept that can't say what would change it? No crowns, no coercion, and nothing that may not be mended. And what would change *that* one?
 5. What if an AI had a clock and nothing else new? Which of our hopes, and which of our fears, would turn out to have been about the clock?
 
+**Carried on in [CoTime](COTIME_R1.md),** the same evening, with a cure and a second test.
+
 ## Before this could be a paper
 
 More AIs, including large ones; pairs of messages written by people who don't know what we expect; the same question asked of people; and one comparison that nobody here has found yet: does "you needn't know" still work when the AI is in a hurry to help?

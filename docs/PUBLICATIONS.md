@@ -83,6 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
+- [CoTime](Concepts/COTIME_R1.md): four small AIs, and when to look again. 77% right with dates, 96% when a program does the clock.
 - [Can an AI system forget when asked?](Whitepapers/evidence/wp06/RESULTS.md) Ours could not, at first.
 - [What can bend a braid](CoPriMath/BRAID_NULL_R0.md)
 - [More than two (R0)](CoPriMath/MORE_THAN_TWO_R0.md)
