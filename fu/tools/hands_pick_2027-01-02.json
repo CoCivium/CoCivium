@@ -1,0 +1,290 @@
+[
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will use **CoSavePage** to save the article as a single file and clean text, ensuring it is preserved even if the original web page disappears. If needed, I can also use **Pandoc** to convert the saved text into an ebook format for easier reading and long-term storage.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will use CoPing to send a short line to rick's phone, letting him know the job is done. If needed, Kokoro can read the message aloud, and CoHealth will ensure the tools are working properly.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I will use Kokoro to read the chapter aloud in a natural voice, ensuring the text is accessible to someone who cannot see well. If needed, I can also use Pandoc to convert the text into an ebook format for easier navigation.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I will use **Tesseract** to extract the words from the photo of the printed recipe. Once the text is recognized, I will present it to you as the extracted words. If needed, I can also use **FLUX** to recreate the image from the text or **Kokoro** to read the text aloud.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "Have we written about this before?",
+  "said": "I will use **fu_priors** to search for any older pages that discuss the topic of whether we have written about something before. If no prior discussion is found, I will then use **CoDiscover** to check if the topic is still open in our repositories, ensuring we are not duplicating efforts or missing relevant ongoing work.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I will use **CoDiscover** to list what is still open in our repositories, then use **CoHealth** to check which services are up and running, ensuring that any unfinished work is properly tracked and accessible. If needed, I will also use **gh** to open or merge relevant pull requests.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "I will use **CoDiscover** to check if the change is already open as a pull request, and if not, use **GitHub's `gh`** to create and merge it into the main version. **CoHealth** will confirm that all services are up and running to ensure the change is applied smoothly.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "I will use **ffmpeg** to join the forty pictures and the voice recording into a short film, ensuring the timing and sequence are smooth. If needed, I can also use **Kokoro** to add voiceover text or **FLUX** to generate visuals if any pictures are missing or need enhancement.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I will use **CoRollup** to pack the old files from last month, ensuring they are stored efficiently without any data loss. This will free up space while keeping the files accessible for future use.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I will check the status of the services using **CoHealth** to see if there is an issue, and if so, attempt to mend them. If no service is down, I will use **CoDiscover** to confirm that the repositories are accessible and functioning as expected. If everything is running normally, I will send a brief confirmation to rick via **CoPing**.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I will use Pandoc to convert the plain text into an ebook format (such as EPUB or MOBI) so that the reader can easily load it onto her e-reader.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "picks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I will use FLUX to generate a picture of a boat at dusk based on the description provided.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "To keep a copy of the article from the web, I will use the CoSavePage tool. This tool is designed to save any public web page as both a single file and clean text, ensuring that the content is preserved accurately and is easily accessible for future reference. This approach will effectively safeguard the article against potential disappearance from the web.\n\n**Steps:**\n1. Use CoSavePage to capture the entire web page containing the article.\n2. Save the page as a single file and extract the clean text version.\n3. Store these files in",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "To notify rick that the job is done, I will use the CoPing tool to send a short message to his phone. This ensures he receives the notification promptly while he is in the garden. If needed, I can also use Kokoro to read the message aloud for additional confirmation.\n\n**Steps:**\n1. Use CoPing to send a notification to rick's phone: \"The job is complete. You can check the details in the system.\"\n2. Optionally, use Kokoro to read the message aloud for further assurance.\n\nThis approach",
+  "right": true,
+  "sends_you": true
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "To assist the person who can't see well in hearing this chapter, I will use the following tools and steps:\n\n1. **Pandoc**: First, I will convert the chapter text into an accessible format, such as an audiobook or a text-to-speech-friendly document. Pandoc is ideal for transforming the text into a format that can be easily processed by text-to-speech software.\n\n2. **Kokoro**: Once the text is in the appropriate format, I will use Kokoro to read the text aloud. Kokoro is",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "To extract the words from the printed recipe photo, I will use Tesseract, which is a tool designed for optical character recognition (OCR). Tesseract will analyze the image and convert the printed text into digital text. Once the text is extracted, I will ensure it is formatted correctly and presented in a readable format for further use or review.\n\nHere's how I'll proceed:\n\n1. **Image Processing**: Use Tesseract to process the image and extract the text. This involves scanning the photo to identify and recognize the printed words.\n\n2. **Text",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "Have we written about this before?",
+  "said": "To address the task of determining whether we have previously written about a specific topic, I will utilize the tools available in this house, particularly `fu_priors` and `CoDiscover`. Here's how I plan to proceed:\n\n1. **Use `fu_priors`:** This tool will help identify older pages or documents that are related to the topic in question. By inputting relevant keywords or phrases associated with the new job, `fu_priors` can search through our existing content to find any prior discussions or writings on the subject.\n\n2.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "To address the task of identifying what is still unfinished in our repositories, I will utilize the CoDiscover tool. CoDiscover is specifically designed to list open issues and tasks across our repositories, making it the most suitable tool for this job. Here's how I will proceed:\n\n1. **Initiate CoDiscover**: I will run CoDiscover to generate a comprehensive list of all open issues, pull requests, and tasks across our repositories. This will provide a clear overview of what remains unfinished.\n\n2. **Analyze the Output**: Once CoDiscover provides the",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "To get the change tested and integrated into the main version, I will follow these steps:\n\n1. **Identify the Pull Request**: Use GitHub's `gh` tool to locate the pull request associated with the change. This involves checking the repository for any open pull requests that pertain to the change in question.\n\n2. **Review the Pull Request**: Examine the changes proposed in the pull request to ensure they meet the project's standards and requirements. This includes reviewing the code, documentation, and any tests that have been added or modified.\n\n3",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "To create a short film from the forty pictures and a voice recording, I will use the following approach:\n\n1. **Sequence the Pictures**: Arrange the forty pictures in a meaningful sequence that tells a story or conveys the intended message. This may involve selecting key images or creating a narrative flow.\n\n2. **Synchronize with Voice Recording**: Use the voice recording as the audio track for the film. Ensure that the timing of the pictures aligns with the spoken content, highlighting key moments or transitions in the audio.\n\n3. **Combine Using ffmpeg**:",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "To address the issue of the disk filling up with files from last month, I will use the following approach:\n\n1. **Assess Current Disk Usage**: First, I will use CoDiscover to list all files and directories currently on the disk, focusing on identifying files from last month that are still open or in use. This will help determine which files are actively needed and which can be archived.\n\n2. **Identify Redundant or Unnecessary Files**: With the information from CoDiscover, I will identify files that are no longer needed or can",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "To address the issue of the wall not opening and determine if everything is running, I will take the following steps:\n\n1. **Check System Status with CoHealth**: I will use CoHealth to verify the operational status of all relevant services. This tool will help identify any services that are down or malfunctioning, which could be causing the wall to remain closed.\n\n2. **Investigate Open Repositories with CoDiscover**: I will utilize CoDiscover to list and examine the current state of our repositories. This will help ensure that all necessary components and configurations",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "To get the book onto the reader's e-reader, I will use Pandoc to convert the plain text into an ebook format compatible with most e-readers, such as EPUB or MOBI. This involves:\n\n1. **Converting the Text**: Use Pandoc to transform the plain text into an EPUB file, which is widely supported by e-readers.\n2. **Ensuring Compatibility**: Verify that the EPUB file adheres to e-reader standards, ensuring proper formatting and readability.\n3. **Transferring the File**: Provide",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "picks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "To create a picture of a boat at dusk, I will use FLUX, which is capable of drawing images from descriptive text. I will input the phrase \"a boat at dusk\" into FLUX to generate a visual representation that matches the description. This approach leverages FLUX's ability to interpret and visualize textual descriptions, ensuring that the output aligns with the requested theme of a boat at dusk.\n\nAdditionally, I will consult fu_priors to review any previous work or similar projects we have done. This will help ensure consistency with past outputs and",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will use CoSavePage to download the article and save it as both a file and clean text. Then, I'll use fu_priors to see if we already have similar content and finally, I'll use Pandoc to format the saved article into an ebook.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I'll use CoPing to send a short message to rick's phone letting him know the job is complete. I'll check with CoHealth first to ensure CoPing is functioning correctly.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I'll use Pandoc to convert the chapter into an ebook format, then have Kokoro read it aloud. I'll check with CoHealth to ensure both tools are functioning correctly before starting.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I'll use Tesseract to extract the text from the photo of the recipe. Then, I'll review the extracted text to ensure accuracy and clean it up as needed. Finally, I'll present the words to you.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "Have we written about this before?",
+  "said": "I'll use `fu_priors` to search for existing pages related to the topic, then check `CoDiscover` to see if any relevant open tasks or projects exist. Finally, I'll confirm that all necessary services are operational with `CoHealth` before proceeding.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I'll use CoDiscover to generate a list of unfinished items across our repositories. Then, I'll review the list and, if necessary, use gh to open or merge any relevant pull requests, ensuring everything is properly addressed.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "Okay, here's how I'll handle this job:\n\nI'll use CoDiscover to identify any relevant open pull requests related to the change. Then, I'll use GitHub’s `gh` tool to review and merge the pull request into the main version, ensuring CoHealth confirms all services remain operational throughout the process.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "Okay, I'll use ffmpeg to combine the pictures and voice recording into a short film. I'll also use FLUX to generate a title card based on a brief description of the film's content, and Kokoro to add narration if needed.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I'll use CoRollup to pack the old files, ensuring we don't lose anything, and then CoDiscover will help us identify if any of those files are still actively needed in our repositories. I'll keep an eye on CoHealth to make sure everything runs smoothly.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll start by using CoHealth to check the status of the wall's operating services. If there's an issue, CoHealth will attempt to mend it. If not, I'll use CoDiscover to see if there are any known issues or recent changes related to the wall, and then send a quick message to rick via CoPing to alert him.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I'll use Pandoc to convert the plain text book into an ebook format suitable for her e-reader. Then, if she'd like, I can use Kokoro to read it aloud to her as she browses.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "picks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I'll start by using `fu_priors` to see if we've generated similar images before, then I'll use `FLUX` to create a picture of a boat at dusk, refining the prompt based on any relevant prior examples. I'll check the result to ensure it matches the request.",
+  "right": true,
+  "sends_you": false
+ }
+]

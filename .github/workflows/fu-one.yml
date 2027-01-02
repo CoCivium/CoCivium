@@ -16,7 +16,7 @@ jobs:
       - shell: bash
         run: |
           cd fu/wall
-          pyinstaller --noconfirm --onefile --noconsole --name FU --paths . --add-data "wall.html;." --add-data "bar.html;." --add-data "bar.js;." --add-data "cloud.js;." --add-data "fonts;fonts" --add-data "../one/one.html;." --add-data "../../LICENSE;." --distpath ../../out ../one/fu_one.py
+          pyinstaller --noconfirm --onefile --noconsole --name FU --paths . --add-data "wall.html;." --add-data "bar.html;." --add-data "bar.js;." --add-data "cloud.js;." --add-data "mark.svg;." --add-data "fonts;fonts" --add-data "../one/one.html;." --add-data "../../LICENSE;." --distpath ../../out ../one/fu_one.py
       - run: python fu/one/smoke.py out/FU.exe
       - shell: bash
         run: cd out && sha256sum FU.exe | tee FU.exe.sha256 && ls -l

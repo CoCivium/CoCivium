@@ -25,14 +25,14 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
-| 2 Jan, 01:22 | Three AIs at home are told once what tools they have. After some 5,000 words of other work, they name the right one at least a quarter less often than straight away ([the test](../../fu/tools/hands_test.py)) | 55% | 3 January |
-| 2 Jan, 01:22 | If FU puts the same page beside the job instead, they're back to nine tenths of what they managed straight away ([the test](../../fu/tools/hands_test.py)) | 80% | 3 January |
-| 2 Jan, 01:25 | After the same 5,000 words, FU hands over only the three tools nearest to the job: at least 34 of 36 right, against 31 with the whole page ([the test](../../fu/tools/hands_pick.py)) | 65% | 3 January |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan | After 5,000 words of other work, AIs name the right tool at least a quarter less often ([the test](../../fu/tools/hands_test.py)) | They did forget, but less: 35 of 36 straight away, 30 of 36 later. That's 14% less | **No** |
+| 2 Jan | With the whole page put beside the job, they're back to nine tenths ([the test](../../fu/tools/hands_test.py)) | 31 against 35, which is 89% | **No,** by a hair |
+| 2 Jan | With only the three nearest tools beside the job: at least 34 of 36 ([the test](../../fu/tools/hands_pick.py)) | 35 of 36 | Yes |
 | 2 Jan, 01:10 | On our own master list, the share marked done falls on at least two days (65%) | **It never fell.** It rose from 0 to 34%, partly because we only began marking on 30 December. [A line that bends](../Concepts/A_LINE_THAT_BENDS_R0.md) | **No** |
 | 2 Jan, 01:10 | More than half of the things marked done still say that something comes next (85%, after reading some of them) | **94 of 130** | Yes |
 | 2 Jan, 01:10 | The gap between "marked done" and "nothing left" is wider than at the end of the first day (75%) | 25% against 0. But on the first day nothing was marked at all, so this guess was too easy | Yes, just |

@@ -121,3 +121,8 @@ def test_when_somebody_is_missed_no_ai_is_asked():
     import care
     for t in ("Wishing I could talk to him again.", "Dad would have loved this snow.", "I miss the old dog.", "It's a year since he died", "we still miss her"): assert care.missed(t), t
     for t in ("I missed the bus", "He would like a sandwich tomorrow", "The battery died", "Soup again"): assert not care.missed(t), t
+
+
+def test_every_page_wears_the_mark():
+    here = Path(W.__file__).parent
+    assert all('href="/mark.svg"' in (here / f).read_text(encoding="utf-8") for f in ("wall.html", "home.html", "bar.html")) and "<script" not in (here / "mark.svg").read_text()
