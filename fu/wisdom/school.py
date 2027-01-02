@@ -6,7 +6,7 @@ MODELS, ROUNDS = ["gemma3:12b", "phi4:14b"], 5
 
 
 def say(m, p, n, seed=1, t=0.0):
-    q = urllib.request.Request("http://127.0.0.1:11434/api/generate", json.dumps({"model": m, "prompt": p, "stream": False, "keep_alive": "10m", "options": {"temperature": t, "seed": seed, "num_predict": n, "num_ctx": 4096}}).encode(), {"Content-Type": "application/json"})
+    q = urllib.request.Request("http://127.0.0.1:11434/api/generate", json.dumps({"model": m, "prompt": p, "stream": False, **({"think": False} if "qwen3" in m else {}), "keep_alive": "10m", "options": {"temperature": t, "seed": seed, "num_predict": n, "num_ctx": 4096}}).encode(), {"Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(q, timeout=600))["response"].strip()
 
 

@@ -29,6 +29,7 @@
 | 1 Jan, 22:12 | Thinking it over first, with no lessons, helps more than five rounds of lessons, for both ([the test](../../fu/wisdom/school.py)) | 55% | 2 January |
 | 1 Jan, 22:25 | Given eight solved cases and not lessons about them, at least two of three AIs get 3 or more of 36 more right than with none ([the test](../../fu/wisdom/handed.py)) | 65% | 2 January |
 | 1 Jan, 22:25 | Three different AIs voting, with eight cases each, beat the best one of them alone ([the test](../../fu/wisdom/handed.py)) | 45% | 2 January |
+| 1 Jan, 22:33 | One good sentence for each ruler gets at least two of three AIs 3 or more of 36 more right than none ([the test](../../fu/wisdom/handed.py)) | 75% | 2 January |
 
 ## Settled
 
