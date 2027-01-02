@@ -3,6 +3,8 @@
 **State:** PUBLIC_ARCHITECTURE_CANDIDATE__NOT_RUNTIME__NOT_CANON  
 **Observed:** 2026-10-24
 
+> **2 January 2027:** tried out, in plain words: [Software without a body](../Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md)
+
 ## Core distinction
 
 **CoSoftware** is code, binaries, services, scripts, apps and runtime implementation.

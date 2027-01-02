@@ -1,0 +1,31 @@
+all False 82 of 90 = 91%
+gemma3:12b False 27 of 30 = 90%
+lang JavaScript False 82 of 90 = 91%
+phi4:14b False 26 of 30 = 87%
+promise changed False 15 of 15 = 100%
+promise initials False 12 of 15 = 80%
+promise is_due False 15 of 15 = 100%
+promise merge_times False 15 of 15 = 100%
+promise short_title False 12 of 15 = 80%
+promise split_bill False 13 of 15 = 87%
+qwen3:14b False 29 of 30 = 97%
+never ran: 0 | kept every case, examples too: 76
+  split_bill(100, 0): {'[]': 13}   <- all agree
+  split_bill(-5, 2): {'[-3, -3]': 13}   <- all agree
+  split_bill(-10, 3): {'[-4, -4, -4]': 13}   <- all agree
+  merge_times([[1, 2], [2, 3]],): {'[[1, 3]]': 15}   <- all agree
+  merge_times([[5, 1]],): {'[[5, 1]]': 15}   <- all agree
+  merge_times([[3, 3], [1, 2]],): {'[[1, 2], [3, 3]]': 15}   <- all agree
+  changed(['a'], ['b', 'b']): {'[["b", "b"], ["a"]]': 15}   <- all agree
+  changed(['a', 'a'], ['a']): {'[[], []]': 15}   <- all agree
+  changed(['Tea'], ['tea']): {'[["tea"], ["Tea"]]': 15}   <- all agree
+  short_title('Incomprehensible', 6): {'"Incomp…"': 4, '"…"': 2} 
+  short_title('two  spaces here', 8): {'"two …"': 5, '"two…"': 1} 
+  short_title('hi there', 0): {'"…"': 6}   <- all agree
+  is_due(0.99, 0): {'false': 15}   <- all agree
+  is_due(5, -1): {'true': 15}   <- all agree
+  is_due(None, 0): {'false': 15}   <- all agree
+  initials('Jean-Luc Picard',): {'"JP"': 12}   <- all agree
+  initials("Conan O'Brien",): {'"CO"': 12}   <- all agree
+  initials('',): {'""': 12}   <- all agree
+silent cases where good programs disagree: 2 of 18
