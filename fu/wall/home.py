@@ -132,6 +132,18 @@ class Home:
         except OSError: made = ""
         n = re.search(r"^\*\*Not shown:\*\* (.+)$", t, re.M); return {"made": made, "not": n[1] if n else "", "parts": sorted((x for x in out if x["lines"]), key=lambda x: self.TODAY.index(x["head"]))}
 
+    # Where the person talks: on the wall, or in the chat programs. The wall is the normal place. The switch only decides what opens by itself.
+    def place(self): return "chats" if read(self.root / "wall" / "place.txt").strip() == "chats" else "wall"
+
+    def move(self, to):
+        if to in ("wall", "chats"): (self.root / "wall" / "place.txt").write_text(to, encoding="ascii")
+
+    def desk(self):
+        """What the wall shows under "For you": what waits, and what changed, from every AI, without opening a chat."""
+        t = self.today(); return {**t, "parts": [x for x in t["parts"] if x["head"] != "Chats"], "place": self.place()}
+
+    def due(self): return sum(len(x["lines"]) for x in self.today()["parts"] if x["head"] == "Waits for you")
+
     def score(self, now=None):
         """How the wall has done, day by day, from its own record: how many answers, how fast, and what a bigger AI was asked and answered. Slow ones count too."""
         D = OrderedDict()

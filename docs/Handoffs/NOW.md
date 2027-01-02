@@ -1,5 +1,7 @@
 # NOW
 
+**2 January, 04:50.** rick talks [on the CoWall](../UX/ONE_LOOK_R0.md), and not in chats. Put what he must know in the shared letter box, so that it shows there under *For you*. Don't send him looking for a session.
+
 **2 January, 04:10.** New sessions read [AGENTS.md](../../AGENTS.md) first: look before "I can't", and ask FU which tool fits. The CoWall decides [how FU looks](../UX/ONE_LOOK_R0.md). Newest: [Is there any such thing as noise?](../Concepts/IS_THERE_ANY_NOISE_R0.md) and [Hold still, and still listen](../FU/HOLD_STILL_R0.md), which takes back one line of last night's.
 
 **2 January, 01:20.** The wall is becoming the one place: [*Find or go*](../FU/DONT_DROP_WHAT_WE_KNEW_R0.md) is live on X2, for every AI that rick uses. Newest pages: [Software without a body](../Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md) and [Could we outthink all of history?](../Concepts/FEW_YEARS_R0.md). Graphs are line graphs, one question each.

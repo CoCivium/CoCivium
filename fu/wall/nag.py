@@ -24,7 +24,7 @@ KINDS = [
     ("tide", lambda v: "The tide is in. Five short things to judge, about five minutes." if v["tide_in"] else ""),
     ("back", lambda v: "A bigger AI has answered something you sent. It is waiting on the wall." if v["back"] else ""),
     ("chats", lambda v: v["chats"]),
-    ("here", lambda v: "You can say it here. Begin a line with \"Claude\" and a bigger AI answers, about once a day. No chat window needed." if v["sent"] < 3 else ""),
+    ("here", lambda v: "You can say it here. Begin a line with \"Claude\" and a bigger AI answers, a few times a day. No chat window needed." if v["sent"] < 3 else ""),
     ("dream", lambda v: "FU had a dream. It is on FU's page, if you like that sort of thing." if v["dream_new"] else ""),
     ("ember", lambda v: "The small fire by the clock can be spoken to. Touch it once." if not v["ember"] else ""),
 ]

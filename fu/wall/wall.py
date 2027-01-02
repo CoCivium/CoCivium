@@ -1,5 +1,5 @@
 """FU Wall: a shared surface. You write or talk; local AIs leave a few marks beside it. No send button.
-   python wall.py [folder] [--open]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
+   python wall.py [folder] [--open] [--wall] [--login]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
 What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing leaves this computer, except a paragraph that you send to a bigger AI:
 press the words under it, or write "Claude" at its start or "CoLead" anywhere in it. You can still keep it back until FU's next note goes."""
 import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, urllib.parse, urllib.request, uuid, webbrowser
@@ -273,10 +273,11 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if self.path in ("/bar", "/bar.js", "/cloud.js"): return self.out(200, (here / ("bar.html" if self.path == "/bar" else self.path[1:])).read_bytes(), "text/html" if self.path == "/bar" else "text/javascript")
             if self.path in ("/mark.svg", "/favicon.ico") and (here / "mark.svg").exists(): return self.out(200, (here / "mark.svg").read_bytes(), "image/svg+xml")
             if self.path in ("/anybody.woff2", "/atkinson.woff2"): return self.out(200, (here / "fonts" / self.path[1:]).read_bytes(), "font/woff2")
+            if self.path == "/desk": return self.out(200, json.dumps(home.desk(), ensure_ascii=False).encode())
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**fresh.look(wall.d, near.beside(wall.d["strokes"]), ask.removeprefix("since=")), "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**fresh.look(wall.d, near.beside(wall.d["strokes"]), ask.removeprefix("since=")), "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "due": home.due(), "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
             if self.path in ("/find", "/open", "/pack"):
                 q = {k: v[0] for k, v in urllib.parse.parse_qs(ask).items()}
                 with wall.lock: S, M = [dict(x) for x in wall.d["strokes"]], list(wall.d["marks"])
@@ -304,6 +305,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
                 elif self.path == "/talk": wall.here(); helper.talk()
                 elif self.path == "/carry": wall.carry(b["id"], b["go"])
                 elif self.path == "/more": home.more()
+                elif self.path == "/place": home.move(str(b["to"]))
                 elif self.path == "/tide": home.tide.say(b)
                 elif self.path == "/means": home.mean.say(str(b["text"]), b.get("means"))
                 elif self.path == "/nag": home.nag.answer(str(b["kind"]), str(b["word"]))
@@ -315,10 +317,11 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]; url = f"http://127.0.0.1:{PORT}/"
-    url += "wall" if "--wall" in sys.argv else ""
+    url += "wall" if "--wall" in sys.argv or "--login" in sys.argv else ""; root = Path(a[0]) if a else Path.home() / "Documents" / "CoPIA" / "wall"
+    if "--open" in sys.argv or "--login" in sys.argv and Home(root.parent).place() == "wall": sys.argv.append("--open")          # at sign-in the wall opens by itself, unless the person switched to the chats
     try: srv = serve(None)
     except OSError: show(url) if "--open" in sys.argv else None; sys.exit(0)      # already burning
-    srv.server_close(); w = Wall(a[0] if a else Path.home() / "Documents" / "CoPIA" / "wall"); srv = serve(w)
+    srv.server_close(); w = Wall(root); srv = serve(w)
     threading.Thread(target=w.burn, daemon=True).start()
     if "--open" in sys.argv: threading.Timer(0.5, show, (url,)).start()
     srv.serve_forever()

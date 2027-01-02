@@ -28,12 +28,23 @@ def test_whole_circle_and_privacy(tmp_path):
     assert "why?" in t and "WALLWORDS" in t and "SECRET" not in t and "Queue: stuck" in t and "q12" in t and "PRIVATE" not in t and "TRAP" not in t
     assert "waiting" in s.main(P, C, now=now); answer(tmp_path, n); assert "came back" in s.main(P, C, now=now) and (P / f"stim/answers/{n}.md").exists()
     assert "left note" not in s.main(P, C, now=now)                                      # nothing is sent twice
-    world(tmp_path, ["why?", "new"], 13); assert "one note a day" in s.main(P, C, now=now)
+    world(tmp_path, ["why?"], 26); assert "one note a day" in s.main(P, C, now=now)
     (P / "fu_sched/health_v2.json").write_text(json.dumps({"observed_epoch": now + 86400, "checks": []})); assert "left note" in s.main(P, C, now=now + 86400)
 
 def test_shared_folder_gone(tmp_path):
     assert "could not reach" in s.main(world(tmp_path, ["x"]), tmp_path)
 
 def test_waits_for_the_whole_morning(tmp_path, monkeypatch):
-    monkeypatch.setattr(s, "FROM", 13 * 60 + 15); P, C = world(tmp_path, ["x"]), shared(tmp_path); at = lambda h, m: time.mktime((2027, 1, 5, h, m, 0, 0, 0, -1))
+    monkeypatch.setattr(s, "FROM", 13 * 60 + 15); P, C = world(tmp_path, good=13), shared(tmp_path); at = lambda h, m: time.mktime((2027, 1, 5, h, m, 0, 0, 0, -1))
     assert "after 13:15" in s.main(P, C, now=at(0, 10)) and "left note" in s.main(P, C, now=at(13, 25))
+
+def test_a_person_need_not_wait_for_the_afternoon(tmp_path, monkeypatch):
+    monkeypatch.setattr(s, "FROM", 13 * 60 + 15); C = shared(tmp_path); at = lambda m: time.mktime((2027, 1, 5, 2, m, 0, 0, 0, -1)); asked = []
+    for i in range(s.ASKS + 1):
+        asked.append(f"ask{i}"); P = world(tmp_path, asked, 13, False); r = s.main(P, C, now=at(i))
+        if i == s.ASKS: assert "left note" not in r; break
+        n = r.split("left note ")[1].split(",")[0]; t = (C / f"stim/notes/{n}.md").read_text(); assert f"ask{i}" in t and "q1" not in t and "stuck" not in t; answer(tmp_path, n)
+
+def test_words_still_being_written_stay_home(tmp_path):
+    P, C, now = world(tmp_path, ["x"]), shared(tmp_path), time.time(); (P / "wall/wall.json").write_text(json.dumps({"strokes": [{"id": "s1", "text": "HALF A THOUGHT", "go": True, "t": now - 60}]}))
+    r = s.main(P, C, now=now); n = r.split("left note ")[1].split(",")[0]; assert "HALF" not in (C / f"stim/notes/{n}.md").read_text()
