@@ -44,7 +44,7 @@ We think that **the better thing isn't a bigger window. It's the right old page 
 |---|---|---|
 | 1 | Everything that's yours is at home, in plain files | Partly. Most old chats are still at the services |
 | 2 | When you begin something, the nearest old pages come to you | For our pages: yes |
-| 3 | While you write on the wall, FU says quietly: *you've been here before* | **Tried tonight, twice.** The second try looks good. Not on the wall yet |
+| 3 | While you write on the wall, FU says quietly: *you've been here before* | **Yes, since tonight, as *Near this*** |
 | 4 | Before you ask, FU has the page ready | Not yet. It's quick enough |
 | 5 | A group does the same, each person choosing what to share | No |
 
@@ -59,6 +59,15 @@ We think that **the better thing isn't a bigger window. It's the right old page 
 They didn't search the same pages, so it isn't a fair race. But the second found *bring your chats home* for a note that used none of its words, and for a note about Lisp it found rick's own page on *substrates*, from three days before. **About half of what it showed was still no use,** so it should only speak when it's fairly sure. [`fu_echo.py`](../../fu/priors/fu_echo.py)
 
 *One more for the list of things dropped: Claude was about to ask rick to fetch such an AI. Two had been on his computer for two months.*
+
+**On the wall, the same evening.** Beside a note, FU may now show one older page: its title, its day, and a way to open it. No AI writes anything. We tried it with rick's 16 longer notes, and with 12 everyday lines about soup, tyres and football:
+
+| | Showed a page | Kept quiet |
+|---|---|---|
+| His notes | 5. Three are clearly right, and two are loose | 11 |
+| Everyday lines | 0 | 12 |
+
+It takes about a tenth of a second. *Not this one* hides a page for good. It says nothing beside anything heavy. A plain list, `wall/pages.txt`, says where it may look, and if you take a line out, FU forgets those pages. **Claude chose how sure it must be after seeing these very notes,** so the next hundred will be the real test.
 
 **What we'd guard:** it shows only the name and the day of an old page, and only to the person whose page it is. Somebody else's words in your old chats stay theirs. And there's a way to say *forget this one*, which [we know is hard](../Whitepapers/evidence/wp06/RESULTS.md).
 
