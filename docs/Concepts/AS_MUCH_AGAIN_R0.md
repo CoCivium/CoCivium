@@ -1,5 +1,7 @@
 # As much again: history is a gift (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; All of history again, before you blink?; Civ2 starts now: what we expect, so that we can….](img/sky/AS_MUCH_AGAIN_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/AS_MUCH_AGAIN_R0.md)
+
 *1 January 2027. CoSteward{rick}, 21:54 to 21:57: put in the accelerators. History was built in very small steps on what came before, and synths can work in parallel. What was thought before is handed over whole, while the future is a guess that builds on it. And doublings don't begin to do it justice: what about the acceleration of the acceleration? Worked out and tested by Claude and FU. It follows [All of history again, before you blink?](ALL_OF_HISTORY_AGAIN_R0.md)*
 
 **The short of it: nobody has to do history again. It's handed to us. So ask when as much *again* is added on top. And tonight, on one home computer, handing ideas on brought six times as many different ones as working side by side.**

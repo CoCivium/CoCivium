@@ -1,5 +1,7 @@
 # Every department, its turn (R0)
 
+[![A small map of this page's place in our library. It stands near: Exemplars: moves that we should make without…; Where does every department go?; CoEconomics: what to study when most things are…; CoPolitics: when everybody can speak and nobody….](img/sky/EVERY_DEPARTMENT_ITS_TURN_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/EVERY_DEPARTMENT_ITS_TURN_R0.md)
+
 > **Ask an old field what it was hungry for when it was young.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 

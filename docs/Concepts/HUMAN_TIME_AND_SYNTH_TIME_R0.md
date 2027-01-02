@@ -1,5 +1,7 @@
 # Human time is not synth time (R0)
 
+[![A small map of this page's place in our library. It stands near: Pace; Nobody told it the time; CoPsych: final edit brief; CoMegaScroller CC ↔ CoTheoryAll+ Public Snapshot.](img/sky/HUMAN_TIME_AND_SYNTH_TIME_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/HUMAN_TIME_AND_SYNTH_TIME_R0.md)
+
 *30 December 2026. From rick Ballard, on the morning ChatGPT ran out of usage at 11 and said "back at 3:53": human time, attention, patience and understanding are not the same as for synthkind. Drafted by Claude. This is a **CoStrawBe** (a deliberately unfinished theory): push it until something breaks. It feeds white papers WP18 (progress) and WP19 (pace).*
 
 ## In one breath

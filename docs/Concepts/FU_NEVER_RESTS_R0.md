@@ -1,5 +1,7 @@
 # FU never rests, and the page never grows (R0)
 
+[![A small map of this page's place in our library. Nothing is joined to it yet.](img/sky/FU_NEVER_RESTS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/FU_NEVER_RESTS_R0.md)
+
 *31 December 2026. rick Ballard, 04:46: "FU should never rest, as it does not need to", because some lists never end. Built the same morning. Drafted by Claude.*
 
 **What happened first.** We gave FU what we thought was a night's work, and said it would be done by morning. It began at 21:23 and finished at 23:02. Then it sat still for five hours and forty minutes, because nobody had thought it would be that quick. The work was not slow. **Our sense of its time was.**

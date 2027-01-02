@@ -1,5 +1,7 @@
 # Is there any such thing as noise? (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; Three Minds, or One?; Somebody in between.](img/sky/IS_THERE_ANY_NOISE_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/IS_THERE_ANY_NOISE_R0.md)
+
 *2 January 2027. CoSteward{rick}, about 02:20: we can feed noise in and get something like wisdom out. Are there patterns in all noise? Do different AIs read the same noise the same way? Or is there no noise, only limits in what an observer can hear? And could Planck's constant be measuring the measurer? Tested in part, and drafted, by Claude. About four minutes.*
 
 **We showed random letters to AIs. Three from one maker saw the same things in them, more than twice as often as their habits could explain. Then we asked AIs from other makers, and that agreement was gone.**

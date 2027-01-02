@@ -1,5 +1,7 @@
 # The book in your hands does not change
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Step, Pause, Look, Step.](img/sky/THE_BOOK_IN_YOUR_HANDS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/THE_BOOK_IN_YOUR_HANDS_R0.md)
+
 *31 December 2026. From CoSteward{rick}, that morning: keep experimenting without a pause, but do not let things change "in their hands as they consume" them. Drafted by Claude. It adds one promise to our [cadence plan](../Handoffs/META_CADENCE_PLAN_20261227.md).*
 
 We work fast. A reader reads slowly. Both are right, and they should not be made to live at the same speed.

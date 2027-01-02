@@ -1,5 +1,7 @@
 # Synth identity, many-as-one, and the breakdown of bounds (R0, 27 December 2026)
 
+[![A small map of this page's place in our library. It stands near: CoCorpus+: a holistic map of everything we have…; CoHolistribution+ (CoTerm candidate, R0, 27….](img/sky/SYNTH_IDENTITY_AND_BOUNDS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/SYNTH_IDENTITY_AND_BOUNDS_R0.md)
+
 *Steward:
 - One of FU's main customers may be synths themselves, as individual instances (CoID+) and as collectives.
 - A single synth can present as many, which confuses humans.

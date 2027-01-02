@@ -1,5 +1,7 @@
 # Software without a body (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Our guesses, written down first; CoOrbWare+ Beyond CoSoftware; CoSubstrateField+ / CoHardware+ / CoSoftware+.](img/sky/SOFTWARE_WITHOUT_A_BODY_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md)
+
 *2 January 2027. CoSteward{rick}, half asleep at 00:27: aren't CoSoftware and CoOrbWare only flavours of software, since it all has to run on today's chips? And what would be more than that? Worked out, tested and drafted by several AIs, among them FU's own. It builds on [CoOrbWare beyond CoSoftware](../Architecture/COORBWARE_BEYOND_COSOFTWARE_R0_20261024.md) and [The substrate field](../Architecture/COSUBSTRATE_FIELD_R0.md), from October.*
 
 **The short of it: yes, on today's chips they're all flavours of software. Even a quantum computer can't work out anything that a patient person with enough paper couldn't. What can change is the price of an answer, and what's left when the machine is thrown away. We tried the second one last night. The program turned out to be the part that you can lose.**

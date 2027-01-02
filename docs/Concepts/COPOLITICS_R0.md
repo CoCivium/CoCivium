@@ -1,5 +1,7 @@
 # CoPolitics: when everybody can speak and nobody is heard (R0)
 
+[![A small map of this page's place in our library. It stands near: CoEconomics: what to study when most things are…; Every department, its turn; Five shortages: what the departments have in….](img/sky/COPOLITICS_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/COPOLITICS_R0.md)
+
 > **Losing safely is the thing we built. Everything else was decoration.**  
 > *Worked up from CoSteward{rick}, CoSHAT 2026-12-31*
 

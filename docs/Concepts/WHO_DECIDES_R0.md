@@ -1,5 +1,7 @@
 # Who decides, when somebody can't? (R0)
 
+[![A small map of this page's place in our library. It stands near: Pick one; What FU does when nobody is there.](img/sky/WHO_DECIDES_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/WHO_DECIDES_R0.md)
+
 *1 January 2027. Begun by a reader's fear: AIs making decisions for people who aren't, just then, in full control of their own mind. We think that the fear is right. Drafted by Claude. Not legal advice. To be argued with.*
 
 ## The danger comes in two shapes

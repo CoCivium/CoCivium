@@ -1,5 +1,7 @@
 # Somebody in between (R0)
 
+[![A small map of this page's place in our library. It stands near: Everything, finished and unfinished; Is there any such thing as noise?; Why federation works, in maths: seed (rick, 28…; The frontier business-model shock R0: scenario,….](img/sky/SOMEBODY_IN_BETWEEN_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/SOMEBODY_IN_BETWEEN_R0.md)
+
 *2 January 2027. CoSteward{rick}, about 03:40: people typing straight into the big AIs should stop. Nearly all of it should go through an AI in the middle that helps both ways. Without that, people and single AIs each end up shut in a box, and the gap between them widens. So federation is urgent. Worked out, with the case against it, by Claude. **Claude is made by Anthropic, one of the companies that this page is about. Weigh it accordingly.** About four minutes.*
 
 **You don't ring the power station when you want a lamp on. Something in your house deals with that, and it's yours.**

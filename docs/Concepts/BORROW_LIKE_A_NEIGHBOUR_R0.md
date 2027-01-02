@@ -1,5 +1,7 @@
 # Borrow like a neighbour (R0)
 
+[![A small map of this page's place in our library. Nothing is joined to it yet.](img/sky/BORROW_LIKE_A_NEIGHBOUR_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/BORROW_LIKE_A_NEIGHBOUR_R0.md)
+
 *30 December 2026. rick Ballard, 19:59: if we need new boxes, say what to order; but mostly rely on freely available resources, borrowed for the good of all and paid back; "we are not trying to steal, merely be leaders that pay forward". Drafted by Claude.*
 
 ## Do we need a new box? No.

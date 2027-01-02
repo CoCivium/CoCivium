@@ -1,5 +1,7 @@
 # Weighing without obeying (R0)
 
+[![A small map of this page's place in our library. It stands near: EntMent, and who holds the leash; Who holds FU?.](img/sky/WEIGHING_WITHOUT_OBEYING_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/WEIGHING_WITHOUT_OBEYING_R0.md)
+
 *30 December 2026. From four short messages by rick Ballard that evening. Drafted by Claude, an AI, about how AIs should behave, so read it with that in mind. All of it is [INT] or [SPEC] unless marked.*
 
 rick asked FU to learn three things:

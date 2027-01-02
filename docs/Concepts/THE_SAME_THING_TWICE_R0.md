@@ -1,5 +1,7 @@
 # The same thing, twice (R0)
 
+[![A small map of this page's place in our library. It stands near: Don't drop what we knew; CoBar: FU in one line; One look.](img/sky/THE_SAME_THING_TWICE_R0.svg)](https://cocivium.github.io/CoAcademy/comap/#docs/Concepts/THE_SAME_THING_TWICE_R0.md)
+
 *1 January 2027. CoSteward{rick}, on the CoWall: the living background is art; perhaps much of it can be expressed in mathematics; and that might be the best bridge between the myth and the operations, a gap that he has long asked us to keep as narrow as we can. Drafted by Claude.*
 
 **The idea in one line: whatever we say as a feeling, we can also say as a sum. And where there is no sum, we say so.**
