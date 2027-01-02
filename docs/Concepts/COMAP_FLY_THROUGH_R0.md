@@ -37,6 +37,8 @@ That is the best design rule of the day. ***People are brave when the way back i
 
 He adds that people could then leave the caution to us. Partly. We can make mistakes cheap, and undo quick. But whoever says "don't worry, we are watching for you" had better let people see the watching. That is the [tide](../Patterns/COTIDE_R0.md).
 
+*Later: could a thread bend, and mean something by it? [A line that bends](A_LINE_THAT_BENDS_R0.md).*
+
 ## Building inside it
 
 A room of one's own, made in a corner of the map or carried in as an orb, which opens in an ordinary program or on FU's own page: not begun. The first step is small. An orb is a link with a shape. Anything with an address can be one.

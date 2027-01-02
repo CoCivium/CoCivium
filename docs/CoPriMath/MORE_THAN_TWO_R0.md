@@ -64,7 +64,7 @@ They are worth having where the measuring is superb: smooth paths for drones are
 |---|---|---|---|---|---|---|
 | Error, if each reading is off by 1% | 1.4% | 2.4% | 4.5% | 8.4% | 16% | 30% |
 
-By pop, you are mostly measuring your own mistakes. **For a rickurve, use level, speed and acceleration, and stop there** unless the data is far better than ours. The rickurve's own lesson is close by: what widens the gap between "feels done" and "is done" is usually the *acceleration* of new options, not their number.
+By pop, you are mostly measuring your own mistakes. **For a rickurve, use level, speed and acceleration, and stop there** unless the data is far better than ours. The rickurve's own lesson is close by: what widens the gap between "feels done" and "is done" is usually the *acceleration* of new options, not their number. *(Tried on our own list two days later: [A line that bends](../Concepts/A_LINE_THAT_BENDS_R0.md).)*
 
 ## 5. Two fades, three holds, four explodes
 

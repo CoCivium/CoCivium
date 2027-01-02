@@ -30,6 +30,9 @@
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 01:10 | On our own master list, the share marked done falls on at least two days (65%) | **It never fell.** It rose from 0 to 34%, partly because we only began marking on 30 December. [A line that bends](../Concepts/A_LINE_THAT_BENDS_R0.md) | **No** |
+| 2 Jan, 01:10 | More than half of the things marked done still say that something comes next (85%, after reading some of them) | **94 of 130** | Yes |
+| 2 Jan, 01:10 | The gap between "marked done" and "nothing left" is wider than at the end of the first day (75%) | 25% against 0. But on the first day nothing was marked at all, so this guess was too easy | Yes, just |
 | 2 Jan, 00:29 | 70% of the programs that small AIs write from words keep all eight cases (65%) | **132 of 180, 73%.** [Software without a body](../Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md) | Yes |
 | 2 Jan, 00:29 | Three examples beside the words lift that by 10 points (55%) | 8 points | **No** |
 | 2 Jan, 00:29 | On at least half of 18 odd cases, good programs disagree (75%) | On 8. On the other 10 they all agreed, and nobody had told them what to do | **No** |
