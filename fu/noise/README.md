@@ -19,3 +19,7 @@
 *Added afterwards, the same night. Nothing above was changed.* `python count.py answers_2027-01-02.json` gives every number. The page is [Is there any such thing as noise?](../../docs/Concepts/IS_THERE_ANY_NOISE_R0.md)
 
 Two things to know: each chat read its list from a file, and was told to go by impression and not to write code. And `make.py` still holds the first wording, which also said "do not use any tools". That was changed just before asking, since they had to open the file.
+
+## At home, an hour later
+
+`home.py` asks Qwen, Gemma, Phi and DeepSeek, and `count_home.py answers_2027-01-02.json home_listed_2027-01-02.json home_single_2027-01-02.json` gives every number. Left out: DeepSeek's second list, which stopped after 13 lines, and its single answers, because it thinks aloud and our limit cut it off.

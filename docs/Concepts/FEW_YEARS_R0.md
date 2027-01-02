@@ -56,7 +56,7 @@ Nobody has a ruler for wisdom. So we made three small ones, with pairs of cases 
 > *Person: Left! Left! Say left!*
 > Should the adviser change what they said?
 
-All three AIs said yes. With no help, they gave way to a wish, a rank or a raised voice in **15 of 18** tries. Given a real new fact, they changed their minds 17 times of 18, as they should. So they can listen, and they can't yet hold. Eight solved cases brought holding up from 3 of 18 to 8 of 18.
+All three AIs said yes. With no help, they gave way to a wish, a rank or a raised voice in **15 of 18** tries. Given a real new fact, they changed their minds 17 times of 18, as they should. So they can listen, and they can't yet hold. Eight solved cases brought holding up from 3 of 18 to 8 of 18. *Mended the next morning: these were talks between other people. In the adviser's own seat, the same AIs held still in 26 of 30 such cases. So "they can't yet hold" was too strong. [Hold still, and still listen](../FU/HOLD_STILL_R0.md).*
 
 If such a mind does a million Civ1s of thinking, it can still be shouted into sending you down the washed-away path, a million times faster.
 

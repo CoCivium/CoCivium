@@ -2,7 +2,7 @@
 
 *2 January 2027. CoSteward{rick}, about 02:20: we can feed noise in and get something like wisdom out. Are there patterns in all noise? Do different AIs read the same noise the same way? Or is there no noise, only limits in what an observer can hear? And could Planck's constant be measuring the measurer? Tested in part, and drafted, by Claude. About four minutes.*
 
-**We showed 48 strings of random letters to three AIs. They saw the same things in them more than twice as often as their habits could explain.**
+**We showed random letters to AIs. Three from one maker saw the same things in them, more than twice as often as their habits could explain. Then we asked AIs from other makers, and that agreement was gone.**
 
 ## What we did
 
@@ -16,15 +16,37 @@ The letters were drawn by chance, such as `lousjqsbuopjemus`. We asked each AI, 
 
 In 20,000 shufflings, chance never did as well. All five chats said that `lousjqsbuopjemus` is *music*, and that `tbbganuakumiopdq` is an *animal*.
 
+## Then we asked strangers
+
+An hour later we gave the same noise to AIs from four other makers, on rick's own computer. [Four new guesses](../Trust/OUR_GUESSES_R0.md) were published first. **Three of them were wrong.**
+
+| The same 48 strings, as a list | Same word | By habit | Above habit |
+|---|---|---|---|
+| Claudes with each other | 32% | 13% | **19 points** |
+| Other makers with each other | 12% | 13% | **none** |
+| Other makers with the Claudes | 12% | 12% | **none** |
+
+Was it the list? Smaller AIs may simply deal the words out in turn. Qwen used each of the eight exactly six times. DeepSeek said *music* 48 times. So we asked three of them again, with 150 new strings of each kind, **one at a time**:
+
+| The noise was made of | Same word | By habit | Above habit |
+|---|---|---|---|
+| Letters | 30% | 25% | **5 points.** Small, and chance never did as well in 2,000 shufflings |
+| Digits | 61% | 62% | none |
+| Shapes, such as ■△○ | 49% | 50% | none |
+
+Two things to see. **Strangers do share a little of an ear, and only for letters,** which all of them learned to read. And look at the digits: they gave the same word 61% of the time! That sounds like deep agreement. It's only that they all like to say *machine*. **If you don't subtract habit, noise will always look wise.**
+
 ## Where did the meaning come from?
 
 Not from the noise. We looked afterwards, so take this as a hint. Strings with hardly a vowel were called *machine* **52%** of the time. Strings with five vowels or more, **2%**. Four chats out of five heard *sleep* in `lyejzzuwahwmncks`. There's a *zz* in it.
 
-So the letters were noise, and the readers weren't. All of them had learned from the same kind of writing, and brought the same ear.
+*The vowel hint didn't hold for the strangers.* On 150 new strings they said *machine* 48% of the time with hardly a vowel, and 38% with five or more. It points the same way, and it's far too weak to count.
+
+So the letters were noise, and the readers weren't. The three Claudes had grown up in one house, and brought the same ear.
 
 > **Noise is a mirror. What two minds both see in it is what they already share.**
 
-That makes noise useful. Give two minds the same noise, and how far they agree tells you **how alike they are**, without asking either of them anything. It could be a cheap test of whether a panel of AIs is really many minds, or [one mind, several times](../Whitepapers/short/WP21_three-minds-or-one.md).
+That makes noise useful. Give two minds the same noise, and how far they agree tells you **how alike they are**, without asking either of them anything. That's what happened here: the noise told one family from the strangers. It could be a cheap test of whether a panel of AIs is really many minds, or [one mind, several times](../Whitepapers/short/WP21_three-minds-or-one.md).
 
 It also carries a warning. **When several AIs find the same wisdom in noise, that's not evidence that it was there.**
 
@@ -63,16 +85,17 @@ rick's question can be turned into one that can fail:
 
 > **If a limit belongs to the observer, then observers built differently should find it in different places. If it belongs to the world, they should all find it in the same place.**
 
-For our letters, the meaning moved with the reader. For Planck's constant, so far, it hasn't moved. That one question sorts a great many "is it us, or is it real?" puzzles. We'd call the first kind an **ear**, and the second a **wall**.
+For our letters, the meaning moved with the reader, and with other makers it mostly went away. For Planck's constant, so far, it hasn't moved. That one question sorts a great many "is it us, or is it real?" puzzles. We'd call the first kind an **ear**, and the second a **wall**.
 
 ## Where this is weak
 
-- Three AIs from one maker, and one evening. AIs from other makers should be next, then people, then people who read another alphabet.
+- One night. The AIs at home are also much smaller than the Claudes, so *stranger* and *smaller* are mixed up here. People should be next, then people who read another alphabet.
+- DeepSeek thinks aloud before it answers, so it only took part in the list, and only once.
 - Eight words, chosen by us. The letters were English letters, so an English ear was bound to help.
 - The vowels were noticed after the answers were in.
 - The physics is a short summary by an AI, from the sources linked and from general knowledge. A physicist should correct it.
 
-**It has failed if** AIs that learned from quite different writing agree just as often. Then something other than a shared ear is at work, and it's more interesting than this page.
+**It has failed if** large AIs from different makers agree just as often as the Claudes did. Then something other than a shared ear is at work, and it's more interesting than this page.
 
 ## What if?
 
