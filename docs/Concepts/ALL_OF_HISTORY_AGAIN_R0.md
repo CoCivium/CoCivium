@@ -1,6 +1,8 @@
 # All of history again, before you blink? (R0)
 
-**The easy way in:** [close the eye yourself](https://cocivium.github.io/CoAcademy/blink/). One page, three pictures to pass on, and what an AI said in one blink.
+![A line graph. The time that AI would need falls from some 73,000 years today to a year in 2040, a day in 2047, a minute in 2056 and a blink in 2062, if chips keep growing like now. If growth slows, it levels off at some years.](media/when.png)
+
+**The easy way in:** [the graphs, on one page](https://cocivium.github.io/CoAcademy/blink/). One page, three graphs to pass on, and what an AI said in one blink.
 
 *1 January 2027. CoSteward{rick}, 21:41: soon synthkind should do vastly more than humanity has ever done, in far less than a second. So make it a hypothesis, test it, and draw the curve. Worked out by Claude. It goes with [Faster and faster?](FASTER_AND_FASTER_R0.md), which asked the same of one night's work.*
 
