@@ -1,3 +1,10 @@
+// What changed since this page last looked (see news.py). look() gives back the whole wall, though only the changes were sent. Kept here because the wall and the bar both load this file.
+const CoNews=()=>{let S=null,at="",by;const num=v=>+v.split("-")[1];
+function take(j){if(!j.news){if(S&&j.v&&j.v.split("-")[0]===at.split("-")[0]&&num(j.v)<num(at))return S;S=j;at=j.v||"";by=new Map();for(const m of S.marks)by.has(m.stroke)?by.get(m.stroke).push(m):by.set(m.stroke,[m]);S.by=by;return S}
+ if(!S||j.since!==at)return S;const{news,since,...rest}=j;Object.assign(S,rest);at=j.v;if(!news.length)return S; // an answer that was overtaken by a later one is dropped
+ for(const q of news){const i=S.strokes.findIndex(x=>x.id===q.s.id);if(i>=0)S.strokes[i]=q.s;else S.strokes.splice(q.after===null?0:S.strokes.findIndex(x=>x.id===q.after)+1,0,q.s);by.set(q.s.id,q.marks);if(q.near)S.near[q.s.id]=q.near;else delete S.near[q.s.id]}
+ S.marks=[...by.values()].flat();return S}
+return{take,async look(){const r=await fetch("/state"+(at?"?since="+at:""));if(!r.ok)throw 0;return take(await r.json())}}};
 // The cloud. Drawn by the graphics card at half size and 24 pictures a second, and not at all when nobody can see the page. Its colours and its beat are the fire's own: they mean what they always meant. Shared by the wall and the bar.
 const CoCloud=(win,c)=>{const g=c.getContext("webgl",{alpha:false,antialias:false,powerPreference:"low-power"});if(!g)return null;
 const V="attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}",F=`precision highp float;uniform vec2 r;uniform float t,b,f,g,o,x;uniform vec3 a,k;

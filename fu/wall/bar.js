@@ -30,7 +30,7 @@ function build(w,opt){const d=w.document,e=(t,c,x)=>{const o=d.createElement(t);
   if(my.id){const m=S.marks.filter(x=>x.stroke===my.id);if(m.length&&my.open){a.replaceChildren(...m.flatMap(x=>[e("small",null,WHO[x.who]||x.who),x.text+"\n"]));my.seen=true}}
   const nk=S.nag&&!my.quiet?S.nag.kind+S.nag.say:"";if(my.nk!==nk){my.nk=nk;ng.replaceChildren();if(nk){ng.append(e("small",null,"A reminder"),S.nag.say+" ");const N=S.nag;[["Thanks","done"],["Not now","later"],["Never this","never"]].forEach(([w1,v])=>{const x=e("button","n",w1);x.type="button";x.onclick=()=>{ng.replaceChildren();my.nk="";post("/nag",{kind:N.kind,word:v}).then(look)};ng.append(x," ")})}}
   const f=S.fu,m=S.mood||{};dl.replaceChildren(...[["Health",{GREEN:"Everything is well",AMBER:"Something small is off. It can wait",RED:"FU needs a look"}[m.health]||"Not checked lately"],["Speed",f&&f.pace?`${n(f.pace)} small jobs a minute`:"Not measured yet"],["Left to do",f?n(f.left):"Not known"]].flatMap(([k,v])=>[e("dt",null,k),e("dd",null,v)]))}
- async function look(){try{const r=await fetch("/state");if(!r.ok)throw 0;S=await r.json()}catch(_){S=null}draw()}
+ const news=CoNews();async function look(){try{S=await news.look()}catch(_){S=null}draw()}
  let last=0;const T=w.setInterval(()=>{const g=my.id&&!my.seen?700:3000;if(Date.now()-last>=g){last=Date.now();look()}},350);look();return{stop:()=>w.clearInterval(T),my}}
 const can="documentPictureInPicture"in window;
 async function top(){const w=await documentPictureInPicture.requestWindow({width:380,height:52});build(w,{pip:true,close:()=>w.close()});return w}
