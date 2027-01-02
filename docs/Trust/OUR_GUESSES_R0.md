@@ -23,6 +23,7 @@
 | 1 Jan, 21:44 | FU does at least another 10,000 jobs in January, and fewer than 20 of the things that it makes are used by anybody ([why](../Concepts/ALL_OF_HISTORY_AGAIN_R0.md)) | 75% | 1 February |
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
+| 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 
 ## Settled
 

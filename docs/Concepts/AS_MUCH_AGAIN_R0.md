@@ -124,4 +124,6 @@ Run it: `python fu/history/relay.py`. [All 180 answers](../../fu/history/relay_2
 4. What if every curve that runs to infinity is really telling us the date on which something else begins to matter?
 5. What if the thing that bends the curve is somebody who says "enough", as it was with us?
 
+**Next:** [Civ2 starts now: what we expect](CIV2_FORECAST_R0.md)
+
 **What was handed to you that you never had to think of? And who gets it next?**
