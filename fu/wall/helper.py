@@ -2,7 +2,7 @@
 On 31 December 2026 rick pressed Ctrl+H, talked, and wrote that nothing had arrived. The fire answered with a riddle about erasing. This is so that it never does that again."""
 import os, re
 
-HERE = re.compile(r"\b(ctrl|control|alt|windows? key|win(dows)? ?\+|key(board)?|press(ed)?|click(ed)?|button|mic(rophone)?|transcri\w*|dictat\w*|type[ds]?|typing|wall|page|screen|fire|ember|ticker|sav(e|ed|ing)|undo|voice|hear it|rub out|bigger ai|font|text size|scroll)\b", re.I)
+HERE = re.compile(r"\b(ctrl|control|alt|windows? key|win(dows)? ?\+|key(board)?|press(ed)?|click(ed)?|button|mic(rophone)?|transcri\w*|dictat\w*|type[ds]?|typing|wall|page|screen|fire|ember|ticker|sav(e|ed|ing)|undo|voice|hear it|rub out|bigger ai|font|text size|scroll|drag\w*|drop\w*|files?|folder|zip)\b", re.I)
 TROUBLE = re.compile(r"\b(not sure (if|that|any\w*|it|what|how|this)|(does|did|do|is|are|was|has|have|would|will|can)(n'?t| not)|can(no|')?t|cant|nothing (happen|came|appear|show|arriv)\w*|no idea|broken|stuck|lost|gone|fail(ed|s)?|wrong|why (is|does|did|isn|won|can)|how (do|can|does) (i|you|we|it)|where (do|is|are|did|can)|what does .{1,30} do|too (small|big|slow|dark))\b", re.I)
 WISH = re.compile(r"\b(this|the) (wall|page|screen|background|cloud|fire|ember)\b.{0,160}\b(needs?( to)?|should|could|wants?|must|ought|make it|would be (nice|better|good))\b", re.I | re.S)
 WISHED = "That's a wish about this wall. I can't change the wall myself. Press \"Ask a bigger AI\" under it, and it goes out with FU's next note, to one that can."
@@ -11,7 +11,9 @@ FACTS = """HOW THIS WALL WORKS
 - The first time, Windows may ask to turn on "online speech recognition". It sends the sound to Microsoft to be turned into words. If nothing appears: check that a small microphone bar opened, that the cursor is in the line, and which microphone Windows is using (Settings, System, Sound).
 - Everything typed is saved by itself, on this PC, a moment after typing stops. There is no save button and no send button.
 - An empty line in a paragraph starts a new one. Clearing a paragraph removes it. "rub out" removes an AI's note. "hear it" reads a note aloud.
-- "Ask a bigger AI" sends that one paragraph out, a few times a day. Everything else stays on this PC.
+- "Ask a bigger AI" sends that one paragraph out, a few times a day. Everything else stays on this PC, except what "Look it up" sends.
+- "Look it up" sends a few search words to Wikipedia, never the paragraph itself, and shows which words. The answer is written on this PC in about ten seconds, with links.
+- Files, folders, zips and pictures can be dropped anywhere on the wall, or pasted, or chosen with "add files". They are copied to this PC's own folder. Live cameras and sound cannot come in yet.
 - "Back to FU", top left, opens FU's own page. The sparks, bottom right, say what FU is doing.
 - Bigger or smaller letters: hold Ctrl and press + or -."""
 SAY = ("Somebody is using a wall on their own computer and something about it is not working for them, or they want to know how it works. Help them, plainly.\n\n" + FACTS +

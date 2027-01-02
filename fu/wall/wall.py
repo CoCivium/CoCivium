@@ -1,12 +1,13 @@
 """FU Wall: a shared surface. You write or talk; local AIs leave a few marks beside it. No send button.
    python wall.py [folder] [--open] [--wall] [--login]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
 What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing leaves this computer, except a paragraph that you send to a bigger AI:
-press the words under it, or write "Claude" at its start or "CoLead" anywhere in it. You can still keep it back until FU's next note goes."""
+press the words under it, or write "Claude" at its start or "CoLead" anywhere in it. You can still keep it back until FU's next note goes.
+And "Look it up" sends a few search words to Wikipedia, and shows you which."""
 import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, urllib.parse, urllib.request, uuid, webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
-import cards, care, echo, find, helper, news, noise
+import cards, care, drop, echo, find, helper, lookup, news, noise
 from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
@@ -36,7 +37,7 @@ Example, for a paragraph about moving a book club outdoors:
 {"kind": "doubt", "note": "You solve the noise, but not the rain. Four of your last six dates were wet. Who decides, and by what hour, that you stay inside?"}"""
 VOTE = "Some marks were left beside a paragraph. Which ONE would help the writer most? Distrust praise, vagueness and anything invented. Answer with its number."
 WORDS = "\nIn their writing, \"yous\" means you and the other AIs, and \"eh\" only asks whether you agree. Do not ask what those mean."
-CALLS = re.compile(r"^\W*claude\b|\bcolead\b", re.I); BIG = "bigger"
+CALLS = re.compile(r"^\W*claude\b|\bcolead\b", re.I); BIG = "bigger"; LOOKED = "Looked up"
 sha = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
 
 
@@ -44,8 +45,8 @@ def warm(model):          # loading takes seconds and answering does not, so loa
     urllib.request.urlopen(urllib.request.Request(OLLAMA + "/api/generate", json.dumps({"model": model, "keep_alive": "10m", "options": {"num_ctx": CTX}}).encode(), {"Content-Type": "application/json"}), timeout=60).read()
 
 
-def ollama(model, system, user, schema):
-    b = {"model": model, "stream": False, "keep_alive": "10m", "think": False, "format": schema, "options": {"temperature": 0.7, "num_ctx": CTX, "num_predict": 200}, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+def ollama(model, system, user, schema, most=200):
+    b = {"model": model, "stream": False, "keep_alive": "10m", "think": False, "format": schema, "options": {"temperature": 0.7, "num_ctx": CTX, "num_predict": most}, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
     if not model.startswith("qwen"): b.pop("think")
     r = urllib.request.Request(OLLAMA + "/api/chat", json.dumps(b).encode(), {"Content-Type": "application/json"})
     return json.loads(json.loads(urllib.request.urlopen(r, timeout=180).read())["message"]["content"])
@@ -62,7 +63,7 @@ class Alone(ThreadingHTTPServer):
 
 class Wall:
     def __init__(self, folder, ask=ollama):
-        self.dir = Path(folder); self.dir.mkdir(parents=True, exist_ok=True); self.f = self.dir / "wall.json"; self.ask = ask; self.lock = threading.RLock(); self.busy = ""; self.tried = {}; self.home = None; self.seen_at = 0; self.warmed = 0; self.warm = warm if ask is ollama else (lambda m: None)
+        self.dir = Path(folder); self.dir.mkdir(parents=True, exist_ok=True); self.f = self.dir / "wall.json"; self.ask = ask; self.lock = threading.RLock(); self.busy = ""; self.tried = {}; self.looking = set(); self.home = None; self.seen_at = 0; self.warmed = 0; self.warm = warm if ask is ollama else (lambda m: None)
         self.d = json.loads(self.f.read_text(encoding="utf-8")) if self.f.exists() else {"strokes": [], "marks": []}
 
     def save(self, event):
@@ -180,6 +181,29 @@ class Wall:
             next(s for s in self.d["strokes"] if s["id"] == sid)
             if text.strip(): self.d["marks"].append({"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "from": " ".join(who.split())[:40] or "Another AI", "text": text.strip()[:20000], "t": time.time(), "of": ""}); self.save({"brought": sid, "from": who[:40]})
 
+    def look(self, sid, fetch=lookup.get):
+        """The person pressed "Look it up". A few search words go out; the answer is written here."""
+        with self.lock:
+            s = next(s for s in self.d["strokes"] if s["id"] == sid); text = s["text"]
+            if sid in self.looking or not text.strip(): return
+            self.looking.add(sid); self.here()
+        try:
+            soft = s.get("care") or care.hit(text) or care.other(text) or care.missed(text)
+            if soft or self.weighs(text): said, sent = lookup.NO, []
+            else:
+                a, sent, pages = lookup.look(text, lambda m, how, what, want: self.ask(m, how, what, want, 700) if self.ask is ollama else self.ask(m, how, what, want), FIRST, fetch); said = lookup.note(a, sent, pages)
+        except Exception as e: print("wall: look", e, file=sys.stderr); said, sent = "I couldn't look it up just now. The internet or the AI on this PC didn't answer. Press it again in a minute.", []
+        with self.lock:
+            self.looking.discard(sid)
+            if s in self.d["strokes"] and s["text"].strip():
+                self.d["marks"] = [m for m in self.d["marks"] if not (m["stroke"] == sid and m.get("from") == LOOKED)] + [{"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "from": LOOKED, "text": said, "t": time.time(), "of": ""}]; self.save({"looked": sid, "sent": sent})
+
+    def dropped(self, sid, name, said, pictures):
+        """Files have come. A program says what they are, and no AI jokes about them."""
+        with self.lock:
+            s = next(s for s in self.d["strokes"] if s["id"] == sid); self.tried[sid] = self.tried["2" + sid] = sha(s["text"]); s["drop"] = name
+            self.d["marks"] = [m for m in self.d["marks"] if m["stroke"] != sid] + [{"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "from": "FU", "text": said, "t": time.time(), "of": sha(s["text"]), "pics": [f"/drop?d={name}&f=" + urllib.parse.quote(p) for p in pictures]}]; self.save({"dropped": name, "on": sid})
+
     def rub(self, mid):
         with self.lock: self.d["marks"] = [m for m in self.d["marks"] if m["id"] != mid]; self.save({"rubbed": mid})
 
@@ -254,13 +278,13 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
     near = echo.Echo(wall.dir) if wall else None; seek = find.Find(near) if wall else None
     if wall and wall.ask is ollama and not front: threading.Thread(target=near.run, args=(lambda: [dict(x) for x in wall.d["strokes"]], lambda t: care.recent(wall.d["strokes"], time.time()) or care.hit(t) or care.other(t) or care.missed(t) or bool(care.HEAVY.search(t)) or noise.noise(t)), daemon=True).start()
     if wall: wall.home = home
-    fresh = news.News()
+    fresh = news.News(); held = drop.Drop(wall.dir) if wall else None
     ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
 
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a): pass
         def out(self, code, body=b"", kind="application/json"):
-            self.send_response(code); self.send_header("Content-Type", kind + ("" if kind.startswith("audio") else "; charset=utf-8")); self.send_header("Cache-Control", "no-store"); self.send_header("Content-Security-Policy", "default-src 'self' 'unsafe-inline'; frame-ancestors 'none'"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
+            self.send_response(code); self.send_header("Content-Type", kind + ("" if kind.startswith(("audio", "image/")) and "svg" not in kind else "; charset=utf-8")); self.send_header("X-Content-Type-Options", "nosniff"); self.send_header("Cache-Control", "no-store"); self.send_header("Content-Security-Policy", "default-src 'self' 'unsafe-inline'; frame-ancestors 'none'"); self.send_header("Content-Length", str(len(body))); self.end_headers(); self.wfile.write(body)
         def mine(self, post=False):                                             # other web pages must not read or write the wall
             o = self.headers.get("Origin"); return self.headers.get("Host") in ok and (o is None and not post or o in {"http://" + h for h in ok})
         def page(self):          # when the page itself has changed, an open one fetches itself again, in a quiet moment
@@ -277,25 +301,37 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if self.path == "/home": return self.out(200, json.dumps(home.state(wall.gauge(time.time())), ensure_ascii=False).encode())
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
-                with wall.lock: return self.out(200, json.dumps({**fresh.look(wall.d, near.beside(wall.d["strokes"]), ask.removeprefix("since=")), "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "due": home.due(), "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
+                with wall.lock: return self.out(200, json.dumps({**fresh.look(wall.d, near.beside(wall.d["strokes"]), ask.removeprefix("since=")), "busy": wall.busy, "looking": sorted(wall.looking), "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "due": home.due(), "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
             if self.path in ("/find", "/open", "/pack"):
                 q = {k: v[0] for k, v in urllib.parse.parse_qs(ask).items()}
                 with wall.lock: S, M = [dict(x) for x in wall.d["strokes"]], list(wall.d["marks"])
                 try: a = seek.look(q.get("q", "")[:200], S, M) if self.path == "/find" else seek.page(q.get("page", "")) if self.path == "/open" else {"text": find.pack(S, M, q.get("id", ""), q.get("more") == "1")}
                 except StopIteration: a = None
                 return self.out(404) if a is None else self.out(200, json.dumps(a, ensure_ascii=False).encode())
+            if self.path == "/drop" and not front:
+                q = {k: v[0] for k, v in urllib.parse.parse_qs(ask).items()}
+                try: return self.out(200, *held.picture(q.get("d", ""), q.get("f", "")))
+                except (ValueError, OSError): return self.out(404)
             if self.path == "/voice":
                 with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
                 a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)
             self.out(404)
         def do_POST(self):
             n = int(self.headers.get("Content-Length") or 0)
+            if self.path.startswith("/drop?") and not front:          # a file, as it is, straight to the disk
+                if not self.mine(True): self.close_connection = True; return self.out(403)
+                q = {k: v[0] for k, v in urllib.parse.parse_qs(self.path.partition("?")[2]).items()}
+                try: wall.here(); held.put(q.get("d", ""), q.get("f", ""), self.rfile, n); return self.out(200, b"{}")
+                except (ValueError, OSError): self.close_connection = True; return self.out(400)
             if not self.mine(True) or n > 2_000_000: return self.out(403)
             try:
                 b = json.loads(self.rfile.read(n))
                 if front and (f := front.post(self.path, b)) is not None: return self.out(f, b"{}")
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.here(); wall.write(b["id"], str(b["text"]), b.get("after"))
                 elif self.path == "/bring": wall.bring(str(b["id"]), str(b["who"]), str(b["text"]))
+                elif self.path == "/look" and not front: next(x for x in wall.d["strokes"] if x["id"] == b["id"]); threading.Thread(target=wall.look, args=(b["id"],), daemon=True).start()
+                elif self.path == "/drops" and not front: return self.out(200, json.dumps({"drop": held.begin()}).encode())
+                elif self.path == "/dropped" and not front: wall.dropped(str(b["id"]), str(b["drop"]), held.tell(str(b["drop"])), held.pictures(str(b["drop"])))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
                 elif self.path == "/notthis": near.hide(str(b["page"]))
                 elif self.path == "/list": home.change(b)
