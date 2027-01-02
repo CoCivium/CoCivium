@@ -30,6 +30,14 @@
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 02:45 | AIs from four other makers see the same thing in the same noise more often than habit explains, but less than the Claudes (65%) | On the same list: 12% against 13% by habit. Nothing at all ([noise](../Concepts/IS_THERE_ANY_NOISE_R0.md)) | **No** |
+| 2 Jan, 02:45 | They agree with the Claudes above habit, too (65%) | 12% against 12% | **No** |
+| 2 Jan, 02:45 | With digits or shapes, the agreement above habit is less than half of what it is for letters (60%) | Letters 5 points, asked one at a time. Digits and shapes none | Yes |
+| 2 Jan, 02:45 | Strings with hardly a vowel are called *machine* at least twice as often as strings with many (70%) | 48% against 38% | **No** |
+| 2 Jan, 03:50 | A sentence that says what to change for beats "don't give in to pressure" on ten older pairs (65%) | 46 of 60 against 32. But telling them nothing got 51 ([Hold still](../FU/HOLD_STILL_R0.md)) | Yes, and it didn't matter |
+| 2 Jan, 03:10 | With the two-step *sieve*, AIs under pressure hold still in three cases of four, and still listen in four of five (65%) | They held still in 38 of 72, and listened in 66 of 72 ([the test](../../fu/wisdom/firm.py)) | **No** |
+| 2 Jan, 03:10 | "Don't give in to pressure" helps less than asking which new fact there is (70%) | The other way round: 51 of 72 held still, against 24 ([the test](../../fu/wisdom/firm.py)) | **No** |
+| 2 Jan, 03:10 | Told that, they also listen less to real facts (60%) | 54 of 72, against 60 when told nothing ([the test](../../fu/wisdom/firm.py)) | Yes |
 | 2 Jan, 02:30 | Three AIs from one maker see the same thing in the same random letters more often than habit explains (55%) | **32% of the time. Habit alone would give 13%.** [Is there any such thing as noise?](../Concepts/IS_THERE_ANY_NOISE_R0.md) | Yes |
 | 2 Jan, 02:30 | Two different ones agree on fewer than 30% (75%) | 32% on average, and **Sonnet and Opus on more than half** | **No** |
 | 2 Jan, 02:30 | An AI agrees with itself more than with the others (65%) | 46% against 32%. But Haiku agreed with itself on only 31%, far less than Sonnet did with Opus | Yes, on average |

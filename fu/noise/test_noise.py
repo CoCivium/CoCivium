@@ -10,3 +10,7 @@ def test_the_noise_is_the_same_every_time_and_everybody_got_all_of_it():
 
 
 def test_the_count(): assert "different AIs: 31.8%" in subprocess.run([sys.executable, str(H / "count.py"), str(H / "answers_2027-01-02.json")], capture_output=True, text=True).stdout
+
+
+def test_the_home_test_uses_the_same_noise():
+    import home; assert home.WORDS == make.WORDS and home.order("x-1") == make.order("x-1") and len(set(home.strings("digits"))) == 150 and home.word("I'd say: Music.") == "music" and home.word("hm") is None
