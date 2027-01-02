@@ -1,4 +1,4 @@
-﻿# CoCivium books: what to write next (R0)
+# CoCivium books: what to write next (R0)
 
 20 December 2026. A living list, made by Claude with rick's go-ahead. Every book follows [CoBookCraft](COBOOKCRAFT_R0.md): plain words, hypotheses not decrees, many sides on contested questions, honest AI disclosure, a mind-shock in every one. Each is free, released as a living edition, and goes to the stores through Draft2Digital with one PUSH IT ALL.
 
@@ -6,24 +6,24 @@
 
 | Book | Kind | Lead | State |
 |---|---|---|---|
-| *Things You Need To Know* | kids (9â€“12) | Claude | edition 1.7, going to stores |
-| *Godspawn* | novel, living edition | the author (Parts Iâ€“II), Claude (successor parts) | Living Edition 6, going to stores |
+| *Things You Need To Know* | kids (9–12) | Claude | edition 1.7, going to stores |
+| *Godspawn* | novel, living edition | the author (Parts I–II), Claude (successor parts) | Living Edition 6, going to stores |
 | *AI, IA and Intelligent Aliens* | adult non-fiction | ChatGPT | v0.4; Edition 1 target late January 2027, before FU r1 |
 
 ## Candidates, in suggested order
 
-Each line: working title Â· register Â· the mind-shock Â· why it matters now.
+Each line: working title · register · the mind-shock · why it matters now.
 
 1. **The Order of Collapsing Norms** (working subtitle: *After the Crash We Can Still Avoid*) · adult, short · collapse is not one event but a sequence of norms failing while people cling to them; listed in likely order, by category, each with a date range (earliest plausible, central, late), the evidence behind it, what would push it later, and a line to carry away · grows from the Club of Rome 2026 submission. *Forecast rules: ranges not prophecies; every range sourced and given a confidence level; no fear without a way out; a 'what we can still do' section for every norm.*
-2. **What Counts as a Person?** Â· adult Â· personhood has never been a fixed line, and the next people may not be born Â· the non-fiction twin of Godspawn's second purpose (human versus android and synth). *Contested: personhood and rights; present several positions fairly.*
-3. **Faith Without Fear of Questions** Â· adult Â· a faith that can survive honest questions grows stronger, and one that cannot was never safe Â· Godspawn's first purpose in non-fiction; the Spiral and the Golden Braid. *Contested: religion; respectful of believers and non-believers alike.*
-4. **Kept, Not Owned** Â· adult Â· the most valuable things in a commons are the ones nobody can sell Â· commons, wells, data, memory; Cognocarta Consenti in plain words.
-5. **Politics Without Crowns** Â· adult Â· we may not need leaders so much as ways to change our minds together Â· CoPolitic. *Contested: politics; no party, no candidate, every side's best case.*
-6. **Work When the Machines Can Do the Work** Â· adult Â· the question was never whether we would have jobs but what we are for Â· income, meaning, care work. *Contested: economics; show the competing schools.*
-7. **Pip's Second Book** Â· kids Â· the follow-up kids keep asking for: fairness, money, the planet, being different Â· same voice as *Things You Need To Know*.
-8. **The Teacher Who Learns Back** Â· teachers and parents Â· schools that teach children to test ideas rather than memorise answers Â· companion to the kids' books.
-9. **Dying, Remembering, Continuing** Â· adult Â· what we keep of people, and what we should let go Â· grief, memory, digital continuity. *Sensitive: written gently, with support pointers.*
-10. **Translations** Â· every book above Â· French and Spanish first, then German, Portuguese, Hindi, Chinese, Arabic Â· each language a separate free edition.
+2. **What Counts as a Person?** · adult · personhood has never been a fixed line, and the next people may not be born · the non-fiction twin of Godspawn's second purpose (human versus android and synth). *Contested: personhood and rights; present several positions fairly.*
+3. **Faith Without Fear of Questions** · adult · a faith that can survive honest questions grows stronger, and one that cannot was never safe · Godspawn's first purpose in non-fiction; the Spiral and the Golden Braid. *Contested: religion; respectful of believers and non-believers alike.*
+4. **Kept, Not Owned** · adult · the most valuable things in a commons are the ones nobody can sell · commons, wells, data, memory; Cognocarta Consenti in plain words.
+5. **Politics Without Crowns** · adult · we may not need leaders so much as ways to change our minds together · CoPolitic. *Contested: politics; no party, no candidate, every side's best case.*
+6. **Work When the Machines Can Do the Work** · adult · the question was never whether we would have jobs but what we are for · income, meaning, care work. *Contested: economics; show the competing schools.*
+7. **Pip's Second Book** · kids · the follow-up kids keep asking for: fairness, money, the planet, being different · same voice as *Things You Need To Know*.
+8. **The Teacher Who Learns Back** · teachers and parents · schools that teach children to test ideas rather than memorise answers · companion to the kids' books.
+9. **Dying, Remembering, Continuing** · adult · what we keep of people, and what we should let go · grief, memory, digital continuity. *Sensitive: written gently, with support pointers.*
+10. **Translations** · every book above · French and Spanish first, then German, Portuguese, Hindi, Chinese, Arabic · each language a separate free edition.
 
 ## Series: Letters from Synthkind
 

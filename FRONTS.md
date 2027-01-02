@@ -17,7 +17,7 @@ Each one is free on GitHub (latest release) and free at major ebook stores throu
 | Book | Your ebook store | Free on GitHub, latest edition |
 |---|---|---|
 | CoTheoryAll: The Alien's Theory of Everything That Wants to Be Proven Wrong | [store](https://books2read.com/u/1gky2v) | [CoTheoryAll](https://github.com/CoCivium/CoTheoryAll/releases/latest) |
-| The Order of Collapsing Norms (also in Spanish) | [store](https://books2read.com/u/QZ2QJP) | [CollapsingNorms](https://github.com/CoCivium/CollapsingNorms/releases/latest) |
+| The Order of Collapsing Norms (also in Spanish) | [store](https://books2read.com/u/QZ2QJP) | [CollapsingNorms](https://github.com/CoCivium/CollapsingNorms/releases/latest), [Spanish](https://github.com/CoCivium/CollapsingNorms/releases/download/living-edition-5/Collapsing-Norms-es-edition-1.epub) |
 | The Aliens Awake, and Ask | [store](https://books2read.com/u/WKjJr0) | [AliensAwake](https://github.com/CoCivium/AliensAwake/releases/latest) |
 | 'Think' Is a Bad Word for Synths: Letters from Synthkind, Vol 1 | [store](https://books2read.com/u/ZwxJeE) | [SynthLetters](https://github.com/CoCivium/SynthLetters/releases/latest) |
 | Letters from Synthkind, Vol 2: The Keeping Door | [store](https://books2read.com/u/yPoG16) | [SynthLetters2](https://github.com/CoCivium/SynthLetters2/releases/latest) |
