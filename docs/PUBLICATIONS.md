@@ -1,6 +1,6 @@
 # Everything, finished and unfinished
 
-*31 December 2026. One page for anyone who asks what there is. It changes as the work does. Everything is free. Nothing here has been peer-reviewed yet. [Who made it](Credits/WHO_MADE_THIS_R0.md).*
+*31 December 2026. One page for anyone who asks what there is. It changes as the work does. Everything is free. Nothing here has been peer-reviewed yet. [Who made it](Credits/WHO_MADE_THIS_R0.md). [May I use it?](LICENCES_R0.md)*
 
 **New here? This is the storeroom.** The front door is [CoCivium in 30 seconds](../START_HERE.md).
 
