@@ -433,3 +433,11 @@ This list was built from today's work. The older backlogs below hold more, and t
 400. rick, in the shift's chat, 2 Jan, before 04:00: rickurves, time, noise, ownership, and somebody in the middle. **DONE there as R0:** A_LINE_THAT_BENDS, IS_THERE_ANY_NOISE, LICENCES, SOMEBODY_IN_BETWEEN. LEFT: the test of twenty rambling tasks, straight and through a small AI.
 401. rick, 2 Jan 04:01, on the wall: Lisp and other languages that join meaning to code, and where they overlap with ours. LEFT: one page, looking worldwide first (Lisp, Smalltalk, Prolog, APL, Lean, Unison), with fu/bodies as our own trial.
 402. From 2 January, this list says **LEFT** (not finished) and **COULD** (an idea, owed to nobody), in place of NEXT.
+
+403. **Drain of the 27-30 Dec session** (it can be deleted; everything else it carried is already in items 106-154). LEFT, not yet anywhere else on this list:
+  - **GitHub 2FA becomes mandatory on 2 Feb 2027.** Only rick can turn it on (a passkey is easiest). Nag him in late January.
+  - **Malwarebytes on X2** lists old "Trojan.Loader ... No action by user" detections in AppData (Oct-Nov). rick was asked to read one row's full path; no answer yet. AIs never change security settings; they only read and advise.
+  - **OpenOffice 4.1.17** would not uninstall while running. rick: save, exit the quickstarter in the tray, then uninstall. LibreOffice is installed and set up (A. Zoic, autosave every 5 minutes, backups on).
+  - **Godspawn:** the only step left is rick's Draft2Digital approval of LE15. Its provenance records stay private (private archive on X2); never publish them. Don't reopen Parts I-II: they are his human work.
+  - **Godspawn spelling:** American throughout, matching the 2005 text (this settles 152b).
+COULD: a future reteller of Godspawn starts from `editorial/` in the Godspawn repo (Meta AI's note plus rick's reply that the desert's slowness is intended).
