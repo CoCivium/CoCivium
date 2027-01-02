@@ -82,7 +82,7 @@ class Drop:
                 L.append(f"Inside {f.name}: {kinds(N)}. " + "; ".join(Path(n).name for n in N[:12]) + ("; and more" if len(N) > 12 else "") + ".")
             except Exception: L.append(f"{f.name} can't be read as a zip.")
         w = next((t for f in F if (t := words(f, 220))), "")
-        if w: L.append("It begins: \u201c" + w.rsplit(" ", 1)[0] + " \u2026\u201d")
+        if w: L.append("It begins: \u201c" + (w.rsplit(" ", 1)[0] + " \u2026" if len(w) >= 220 else w) + "\u201d")
         return "\n".join(L) + f"\nIt's on this PC, in {d}. Nothing was sent, and nothing was run."
 
     def pictures(self, drop): d = self.folder(drop); return [f.relative_to(d).as_posix() for f in self.files(drop) if f.suffix.lower() in SHOW and f.stat().st_size < 40_000_000][:6]

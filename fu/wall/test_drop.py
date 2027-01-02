@@ -9,7 +9,7 @@ def zipped(**f):
 def test_names_cannot_climb_out(): assert [D.safe(x) for x in ("../../a.txt", "C:\\Windows\\b.txt", "a/./b", "con.txt", "..", "x:y?.md")] == ["a.txt", "C_/Windows/b.txt", "a/b", "_con.txt", "unnamed", "x_y_.md"]
 def test_a_drop_is_kept_whole_and_told_plainly(tmp_path):
     d = D.Drop(tmp_path); n = d.begin(); z = zipped(**{"Eaky.doc": "x", "Midway.doc": "y"}); d.put(n, "tales/Eaky.zip", io.BytesIO(z), len(z)); d.put(n, "hello.txt", io.BytesIO(b"Once upon a time there was a mouse"), 34); d.put(n, "hello.txt", io.BytesIO(b"two"), 3)
-    t = d.tell(n); assert len(d.files(n)) == 3 and "Inside Eaky.zip: 2 pieces of writing" in t and "Once upon a time" in t and "Nothing was sent" in t and d.files(n)[2].read_bytes() == z
+    t = d.tell(n); assert len(d.files(n)) == 3 and "Inside Eaky.zip: 2 pieces of writing" in t and "there was a mouse\u201d" in t and "Nothing was sent" in t and d.files(n)[2].read_bytes() == z
 def test_a_broken_send_leaves_nothing(tmp_path):
     d = D.Drop(tmp_path); n = d.begin()
     with pytest.raises(ValueError): d.put(n, "a.bin", io.BytesIO(b"12"), 9)
