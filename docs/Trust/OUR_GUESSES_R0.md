@@ -27,6 +27,7 @@
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
 | 2 Jan, 01:22 | Three AIs at home are told once what tools they have. After some 5,000 words of other work, they name the right one at least a quarter less often than straight away ([the test](../../fu/tools/hands_test.py)) | 55% | 3 January |
 | 2 Jan, 01:22 | If FU puts the same page beside the job instead, they're back to nine tenths of what they managed straight away ([the test](../../fu/tools/hands_test.py)) | 80% | 3 January |
+| 2 Jan, 01:25 | After the same 5,000 words, FU hands over only the three tools nearest to the job: at least 34 of 36 right, against 31 with the whole page ([the test](../../fu/tools/hands_pick.py)) | 65% | 3 January |
 
 ## Settled
 
