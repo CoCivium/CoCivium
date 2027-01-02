@@ -27,6 +27,7 @@
 | 2 Jan, 00:29 | Small AIs at home write a small program again and again from a promise in words. At least 70% of the programs keep all of it ([the test](../../fu/bodies/)) | 65% | 3 January |
 | 2 Jan, 00:29 | Three examples beside the words lift that by 10 points or more ([the test](../../fu/bodies/)) | 55% | 3 January |
 | 2 Jan, 00:29 | Where the words are silent, programs that all kept the promise still disagree on at least half of the 18 odd cases ([the test](../../fu/bodies/)) | 75% | 3 January |
+| 2 Jan, 00:40 | Without the word "promise" in the question, the JavaScript programs go from 57% right to 80% or more ([the test](../../fu/bodies/grow_again.py)) | 75% | 3 January |
 
 ## Settled
 

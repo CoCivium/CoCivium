@@ -2,11 +2,11 @@
    python wall.py [folder] [--open]      Only this computer can reach it. Needs Ollama for the marks; the wall works without it.
 What you write is never changed by an AI. Marks are theirs, few, and yours to rub out. Nothing leaves this computer, except a paragraph that you send to a bigger AI:
 press the words under it, or write "Claude" at its start or "CoLead" anywhere in it. You can still keep it back until FU's next note goes."""
-import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, urllib.request, uuid, webbrowser
+import hashlib, json, os, random, re, socket, subprocess, sys, threading, time, urllib.parse, urllib.request, uuid, webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)); from home import Home
-import cards, care, echo, helper, noise
+import cards, care, echo, find, helper, noise
 from voice import Voice
 
 CTX = int(os.environ.get("FU_CTX", 12288))     # the same as the lane: a different size makes the server load the whole model again
@@ -69,7 +69,7 @@ class Wall:
         with self.lock:
             t = self.f.with_suffix(".tmp"); t.write_text(json.dumps(self.d, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, self.f)
             by = {}          # one pass over the notes: with years of them, looking them all through for every paragraph took seconds a save
-            for m in self.d["marks"]: by.setdefault(m["stroke"], []).append(f"\n> {m['who']}: {m['text']}")
+            for m in self.d["marks"]: by.setdefault(m["stroke"], []).append(f"\n> {m.get('from') or m['who']}: {m['text']}")
             (self.dir / "WALL.md").write_text("\n\n".join([s["text"] + "".join(by.get(s["id"], [])) for s in self.d["strokes"] if s["text"].strip()]) + "\n", encoding="utf-8")
             with open(self.dir / "history.jsonl", "a", encoding="utf-8") as h: h.write(json.dumps({"t": round(time.time()), **event}, ensure_ascii=False) + "\n")
 
@@ -174,6 +174,12 @@ class Wall:
                     if words.strip() and any(s["id"] == sid for s in self.d["strokes"]): self.d["marks"].append({"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "text": words.strip()[:4000], "t": time.time(), "of": ""})
             if new or files: self.save({"came_home": [f.name for f in files]})
 
+    def bring(self, sid, who, text):
+        """An answer that the person carried home from another AI. It keeps its name, and no contest may push it out."""
+        with self.lock:
+            next(s for s in self.d["strokes"] if s["id"] == sid)
+            if text.strip(): self.d["marks"].append({"id": uuid.uuid4().hex[:12], "stroke": sid, "who": BIG, "from": " ".join(who.split())[:40] or "Another AI", "text": text.strip()[:20000], "t": time.time(), "of": ""}); self.save({"brought": sid, "from": who[:40]})
+
     def rub(self, mid):
         with self.lock: self.d["marks"] = [m for m in self.d["marks"] if m["id"] != mid]; self.save({"rubbed": mid})
 
@@ -245,7 +251,7 @@ def show(url):
 def serve(wall, port=PORT, front=None):          # front: another first page, with its own few doors (fu/one)
     here = Path(__file__).parent; home = Home(wall.dir.parent) if wall else None
     talk = Voice(wall.dir.parent) if wall else None
-    near = echo.Echo(wall.dir) if wall else None
+    near = echo.Echo(wall.dir) if wall else None; seek = find.Find(near) if wall else None
     if wall and wall.ask is ollama and not front: threading.Thread(target=near.run, args=(lambda: [dict(x) for x in wall.d["strokes"]], lambda t: care.recent(wall.d["strokes"], time.time()) or care.hit(t) or care.other(t) or care.missed(t) or bool(care.HEAVY.search(t)) or noise.noise(t)), daemon=True).start()
     if wall: wall.home = home
     ok = {f"127.0.0.1:{port}", f"localhost:{port}"}
@@ -269,6 +275,12 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
             if self.path == "/state":
                 wall.home_again(); mood = home.mood(); nag = home.nudge()
                 with wall.lock: return self.out(200, json.dumps({**wall.d, "near": near.beside(wall.d["strokes"]), "busy": wall.busy, "fu": wall.gauge(time.time()), "mood": mood, "nag": nag, "voice": talk.ready(), "first": FIRST, "page": self.page(), **(front.state() if front else {})}, ensure_ascii=False).encode())
+            if self.path in ("/find", "/open", "/pack"):
+                q = {k: v[0] for k, v in urllib.parse.parse_qs(ask).items()}
+                with wall.lock: S, M = [dict(x) for x in wall.d["strokes"]], list(wall.d["marks"])
+                try: a = seek.look(q.get("q", "")[:200], S, M) if self.path == "/find" else seek.page(q.get("page", "")) if self.path == "/open" else {"text": find.pack(S, M, q.get("id", ""), q.get("more") == "1")}
+                except StopIteration: a = None
+                return self.out(404) if a is None else self.out(200, json.dumps(a, ensure_ascii=False).encode())
             if self.path == "/voice":
                 with wall.lock: d = {"marks": list(wall.d["marks"]), "strokes": list(wall.d["strokes"])}
                 a = talk.say(d, ask.removeprefix("m=")); return self.out(200, a, "audio/wav") if a else self.out(404)
@@ -280,6 +292,7 @@ def serve(wall, port=PORT, front=None):          # front: another first page, wi
                 b = json.loads(self.rfile.read(n))
                 if front and (f := front.post(self.path, b)) is not None: return self.out(f, b"{}")
                 if self.path == "/write" and re.fullmatch(r"[\w-]{4,40}", b["id"]): wall.here(); wall.write(b["id"], str(b["text"]), b.get("after"))
+                elif self.path == "/bring": wall.bring(str(b["id"]), str(b["who"]), str(b["text"]))
                 elif self.path == "/rub": wall.rub(str(b["id"]))
                 elif self.path == "/notthis": near.hide(str(b["page"]))
                 elif self.path == "/list": home.change(b)

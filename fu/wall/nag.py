@@ -41,7 +41,7 @@ class Nag:
         r = self.root; W = load(r / "wall" / "wall.json", {"strokes": []})
         try: d = json.loads((r / "dream" / "dreams.jsonl").read_text(encoding="utf-8").splitlines()[-1])["t"]
         except (OSError, ValueError, IndexError, KeyError): d = ""
-        s = load(self.f, {}); home = max((m.get("t", 0) for m in W.get("marks", []) if m.get("who") == "bigger"), default=0)          # only what is really on the wall
+        s = load(self.f, {}); home = max((m.get("t", 0) for m in W.get("marks", []) if m.get("who") == "bigger" and not m.get("from")), default=0)          # only what is really on the wall
         return {"dream_rest": (r / "dream" / "REST").exists(), "tide_in": bool(tide_in), "back": home > s.get("back", {}).get("done", 0), "sent": len({x["id"] for x in W["strokes"] if x.get("go") or x.get("sent")}),
                 "dream_new": bool(d) and time.mktime(time.strptime(d, "%Y-%m-%dT%H:%M")) > s.get("dream", {}).get("done", 0), "ember": (r / "fu_tray" / "ember_first_seen.txt").exists(), "chats": self.chats()}
 
