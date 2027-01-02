@@ -75,7 +75,7 @@ add = np.cumsum((A.rate(False) / A.brain + PEOPLE) * A.dt, 0) / (A.life_years * 
 S = [(float(A.T[i]), float(np.median(np.log10(1 + add[i] - add[k0])))) for i in i27]; I = [(a, v / 3.1) for a, v in S]
 X, Y = scale(2027, 2050, L, R), scale(0, 4, BOT, TOP)
 b = axes(X, Y, [(y, y) for y in (2030, 2040, 2050)], [(0, "as in 2026"), (1, "10 times"), (2, "100 times"), (3, "1,000 times"), (4, "10,000 times")], "Year") + line(X, Y, S, BLUE) + line(X, Y, I, RED)
-b += f'<text x="{X(2045)}" y="{Y(2.75):.0f}" text-anchor="end" class="n">Thinking, added up</text><text x="{X(2049.8)}" y="{Y(.45):.0f}" text-anchor="end" class="n">New ideas</text><text x="{X(2027.8)}" y="{Y(1.75):.0f}" class="n">Wisdom?</text><text x="{X(2027.8)}" y="{Y(1.75) + 36:.0f}" class="a">Nobody has a</text><text x="{X(2027.8)}" y="{Y(1.75) + 70:.0f}" class="a">ruler for it yet.</text>'
+b += f'<text x="{X(2045)}" y="{Y(2.75):.0f}" text-anchor="end" class="n">Thinking, added up</text><text x="{X(2049.8)}" y="{Y(.22):.0f}" text-anchor="end" class="n">New ideas</text><text x="{X(2027.8)}" y="{Y(1.75):.0f}" class="n">Wisdom?</text><text x="{X(2027.8)}" y="{Y(1.75) + 36:.0f}" class="a">Nobody has a</text><text x="{X(2027.8)}" y="{Y(1.75) + 70:.0f}" class="a">ruler for it yet.</text>'
 print("by 2050, thinking and ideas, times 2026:", f"{10 ** S[-1][1]:.3g} {10 ** I[-1][1]:.3g}", " by 2040:", f"{10 ** S[52][1]:.3g} {10 ** I[52][1]:.3g}")
 gain = frame(("A lot more thinking.", "How much more wisdom?"), ["If AI chips grow like now, and ideas get harder to", "find, as they have for decades."], "A rough model, for one speed of ‘harder’. It could well be wrong.", b)
 
