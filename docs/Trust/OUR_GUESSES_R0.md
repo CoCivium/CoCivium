@@ -30,6 +30,9 @@
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 03:55 | With today's date and a look at Wikipedia, the quick AI on rick's PC gets at least 10 of 14 questions right, where "I can't tell from this" counts as right if it's true (65%) | 11 of 14. But on 18 questions, the next try told a tester something false about tax, because it took the pages' silence for a "no". With a checker that strikes out what the pages don't say: 22 of 28 ([how](../FU/LOOK_IT_UP_R0.md)) | Yes, and not good enough as it was |
+| 2 Jan, 03:40 | Asked for a fuller answer, the largest AI on rick's PC (Qwen3 30B) wins more of ten questions than any of three smaller ones, when the judge can't see who wrote what (60%) | It won one. The others won three, three and two. Nobody won the tenth: all four said that the 2026 World Cup hadn't been played | **No** |
+| 2 Jan, 03:40 | Its usual wait is under 60 seconds (70%) | 8 seconds, and 13 at worst | Yes |
 | 2 Jan, 02:45 | AIs from four other makers see the same thing in the same noise more often than habit explains, but less than the Claudes (65%) | On the same list: 12% against 13% by habit. Nothing at all ([noise](../Concepts/IS_THERE_ANY_NOISE_R0.md)) | **No** |
 | 2 Jan, 02:45 | They agree with the Claudes above habit, too (65%) | 12% against 12% | **No** |
 | 2 Jan, 02:45 | With digits or shapes, the agreement above habit is less than half of what it is for letters (60%) | Letters 5 points, asked one at a time. Digits and shapes none | Yes |
