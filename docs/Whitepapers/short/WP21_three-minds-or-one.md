@@ -53,6 +53,25 @@ The old version of this paper proposed that every institution ask its own people
 
 It also counts, a little, against a claim in one of our longer papers: that independence, and not number, is what drives the gain ([WP10](../WP10_coscience.md), H2).
 
+## A second look: what should a panel be made of? (1 January 2027)
+
+CoSteward{rick} asked whether our review panels should differ in more than persona: in role, in method, and in the very form that they think in, such as Lisp against Python. We planted one fault in each of 16 short passages, left 8 clean, and published three guesses before starting. [Program and answers](../../../fu/panel/).
+
+| Who read them (two must agree, in a panel) | Caught, of 16 | Wrongly accused, of 8 | Right, of 24 |
+|---|---|---|---|
+| **One AI, asked once, plainly** (Phi 4) | 16 | 1 | **23** |
+| Four makers | 16 | 1 | 23 |
+| Phi 4, playing a farmer, a lawyer, a scientist and a grandmother | 16 | 2 | 22 |
+| Phi 4, putting the text into four forms first (sums, timeline, causes, claims) | 15 | 2 | 21 |
+| Qwen 3, playing the four people | 16 | 4 | 20 |
+| Qwen 3, four forms | 15 | 0 | 23 |
+
+**No panel beat one good AI asked once.** Two of our three guesses were wrong: makers didn't catch more than played people did, and forms didn't catch more either. Playing the four people made Qwen more suspicious, and not more right. **The test was too easy** to tell them apart properly, so the next one needs faults that a good reader misses.
+
+Something else happened that evening. [One careful reader opened every source](https://github.com/CoCivium/CoCivium/pull/964) behind four of our pages, and found six things wrong. No panel in this table could have done that, whatever it was pretending to be: the faults weren't in the text. So here's what we'd try next **[INT]**:
+
+> **Choose reviewers by what they can touch, and not by what they're called.** One that runs the sum. One that opens the source. One that looks at the clock. One that [runs the same rule in another language](../../../fu/cause/). And a person who has stood in the street.
+
 ## What would prove this wrong
 
 **H1, revised [HYP].** A mixed panel beats its best member only when the members are close in ability and differ in their mistakes.

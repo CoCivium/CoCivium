@@ -60,11 +60,7 @@ A number stops being useful once people are rewarded for it. That's been known f
 
 ## What changes on our pages
 
-- **Surprises come first.** The list of everything now opens with them.
-- **One thing to read,** for [the person you are](../Onramp/PICK_ONE_R0.md), comes second.
-- **The pile comes last.** It's for people who've already said "hang on".
-
-Next, if people do say "hang on": the shops' descriptions, the home pages and the essays, in that order, each with one true surprise at the top.
+**A surprise that belongs to nothing is only noise.** So each one has to fit [one idea](../Launch/ONE_HOUSE_MANY_DOORS_R0.md), and there are never more than six in front. Next, if people do say "hang on": the shops' descriptions, the home pages and the essays, in that order, each with one true surprise and the same one idea.
 
 ## It has failed if
 

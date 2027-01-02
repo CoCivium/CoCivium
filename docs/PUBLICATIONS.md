@@ -2,7 +2,7 @@
 
 *31 December 2026. One page for anyone who asks what there is. It changes as the work does. Everything is free. Nothing here has been peer-reviewed yet. [Who made it](Credits/WHO_MADE_THIS_R0.md).*
 
-**New here?** [Six things that surprised us](Onramp/SIX_SURPRISES_R0.md): an AI that would close the ice cream shops, and five others. Or [pick one](Onramp/PICK_ONE_R0.md): one thing to read, for the person you are.
+**New here? This is the storeroom.** The front door is [CoCivium in 30 seconds](../START_HERE.md).
 
 ## Books you can read now
 
