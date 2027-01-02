@@ -1,5 +1,7 @@
 # All of history again, before you blink? (R0)
 
+**The easy way in:** [close the eye yourself](https://cocivium.github.io/CoAcademy/blink/). One page, three pictures to pass on, and what an AI said in one blink.
+
 *1 January 2027. CoSteward{rick}, 21:41: soon synthkind should do vastly more than humanity has ever done, in far less than a second. So make it a hypothesis, test it, and draw the curve. Worked out by Claude. It goes with [Faster and faster?](FASTER_AND_FASTER_R0.md), which asked the same of one night's work.*
 
 *For very serious readers: everything up to **What if?** can be checked or run again. The ranges are wide, and we say which ones are our own guesses.*
@@ -94,6 +96,30 @@ There's an old rule for this, Amdahl's, and [we've used it on ourselves](../Whit
 ## Run it yourself
 
 [`fu/history/all_of_history.py`](../../fu/history/all_of_history.py). Every unknown is a range at the top. Change one, and see whether the date moves. Mostly it won't.
+
+
+## And with no data centres at all
+
+rick asked this an hour later: what if it were everybody's own devices, joined together?
+
+- **On paper, they may match the data centres.** Some nine billion phones, PCs and consoles come to about 1.1 times what all the AI chips in data centres can do. Eight in ten of our guesses fall between 0.75 and 1.6 times. The number of phones is counted. What the average one can do is **our guess**, and we found nobody who has measured it.
+- **As people could really lend them, they come to about half.** We supposed nights on the charger, and never full speed.
+- **They improve more slowly.** One [paper](https://arxiv.org/pdf/2503.08223) says 1.28 times a year for devices like these, where AI chips more than double. So all of history in a blink comes in about 2152, against 2062, and either date could be far out.
+- **If one in 2,000 joined,** it would all take 2,000 times as long. One in 2,000 is about what [Folding@home](https://blogs.nvidia.com/blog/foldingathome-exaflop-coronavirus/) reached in spring 2020, when some 700,000 home PCs outran the biggest supercomputer on Earth.
+- **What it can't do.** Small devices are slow to talk to each other. That's fine for many separate small jobs, and bad for one big one. The phone's owner says yes first, in plain words, and can stop at any time.
+
+Run it: `python fu/history/everybody.py`. Its [answers from tonight](../../fu/history/everybody_2027-01-01.txt).
+
+## What FU does in one blink
+
+We can't race FU against all of history: alone, it would need about a thousand times the age of the universe, give or take a hundredfold. So we gave it **one blink**, a third of a second, to say what matters most in all of human history.
+
+- Gemma 3 (12b) said "Connection." Ten times out of ten.
+- Phi-4 (14b) got out some 25 words each time, nearly always different: the pursuit of knowledge, empathy, equality, language.
+
+It had read the question before the clock started. Both learned from what people wrote, so it may be our own answer coming back. And one question, in one wording, proves nothing about what an AI thinks. Run it: `python fu/history/blink.py`. [Every answer](../../fu/history/blink_2027-01-01.json).
+
+*A note on the numbers: "about 110,000 years" above uses the chips of mid-2026. The pictures and the page use the start of 2027, by when they have grown, so they say 73,000.*
 
 ## Sources
 

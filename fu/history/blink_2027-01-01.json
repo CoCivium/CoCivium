@@ -1,0 +1,142 @@
+[
+ {
+  "model": "gemma3:12b",
+  "turn": 1,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.7
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 2,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 103.3
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 3,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.7
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 4,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 101.8
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 5,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.8
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 6,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.1
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 7,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.2
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 8,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.2
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 9,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.9
+ },
+ {
+  "model": "gemma3:12b",
+  "turn": 10,
+  "in_a_blink": "Connection.",
+  "would_have_said": "Connection.",
+  "pieces_per_second": 102.7
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 1,
+  "in_a_blink": "Interconnectedness and cooperation. Throughout human history, the ability of individuals and societies to connect and work together has been crucial in shaping civilizations, advancing",
+  "would_have_said": "Interconnectedness and cooperation. Throughout human history, the ability of individuals and societies to connect and work together has been crucial in shaping civilizations, advancing technology, fostering cultural exchange, and overcoming challenges. From the formation of early communities to the complexities of modern global interactions, cooperation has driven progress, innovation,",
+  "pieces_per_second": 90.4
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 2,
+  "in_a_blink": "The essence of human history is the relentless pursuit of knowledge and the quest to understand our place in the universe. This journey has been marked by innovation",
+  "would_have_said": "The essence of human history is the relentless pursuit of knowledge and the quest to understand our place in the universe. This journey has been marked by innovation, cultural evolution, and the constant interplay between conflict and cooperation. It is through this pursuit that humans have harnessed the power of nature, developed",
+  "pieces_per_second": 90.5
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 3,
+  "in_a_blink": "The pursuit of knowledge and understanding, driving innovation, cultural development, and the interconnectedness of humanity.",
+  "would_have_said": "The pursuit of knowledge and understanding, driving innovation, cultural development, and the interconnectedness of humanity.",
+  "pieces_per_second": 88.4
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 4,
+  "in_a_blink": "**The Imperative of Empathy: A Catalyst for Human Progress**\n\nEmpathy, the ability to understand and share the feelings of another, has",
+  "would_have_said": "**The Imperative of Empathy: A Catalyst for Human Progress**\n\nEmpathy, the ability to understand and share the feelings of another, has been a driving force in human history. It is the thread that weaves through the tapestry of our past, guiding us from survival-driven societies to complex",
+  "pieces_per_second": 90.5
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 5,
+  "in_a_blink": "The pursuit of understanding and knowledge. From ancient philosophers pondering existence to modern scientists unraveling the universe's mysteries, humanity's enduring quest to comprehend",
+  "would_have_said": "The pursuit of understanding and knowledge. From ancient philosophers pondering existence to modern scientists unraveling the universe's mysteries, humanity's enduring quest to comprehend ourselves and the world around us has driven progress, innovation, and the flourishing of civilizations. This relentless curiosity has led to the development of language, the arts",
+  "pieces_per_second": 90.3
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 6,
+  "in_a_blink": "Equality: the recognition and respect for the inherent dignity and rights of all individuals, regardless of race, gender, religion, or background. It is",
+  "would_have_said": "Equality: the recognition and respect for the inherent dignity and rights of all individuals, regardless of race, gender, religion, or background. It is the foundation upon which societies can flourish through diversity, justice, and shared prosperity.\n\nHuman history is a tapestry woven with the threads of struggle and triumph over",
+  "pieces_per_second": 89.7
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 7,
+  "in_a_blink": "The most important thing about all of human history is the development of communication. From the first cave paintings to modern digital communication, the ability to share",
+  "would_have_said": "The most important thing about all of human history is the development of communication. From the first cave paintings to modern digital communication, the ability to share ideas, knowledge, and emotions has enabled societies to grow, innovate, and connect across cultures and time. This foundational advancement has driven progress in technology, culture",
+  "pieces_per_second": 90.5
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 8,
+  "in_a_blink": "The most important thing about all of human history is the development of complex language and communication, which enabled the sharing of ideas, the building of societies",
+  "would_have_said": "The most important thing about all of human history is the development of complex language and communication, which enabled the sharing of ideas, the building of societies, and the advancement of knowledge and technology. This fundamental capability allowed humans to transcend individual limitations, collaborate on a massive scale, and create cultures, civilizations,",
+  "pieces_per_second": 90.5
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 9,
+  "in_a_blink": "The most important thing about all of human history is the development of human consciousness and the capacity for symbolic thought, which led to language, culture,",
+  "would_have_said": "The most important thing about all of human history is the development of human consciousness and the capacity for symbolic thought, which led to language, culture, and the complex societies we know today. This cognitive leap enabled humans to innovate, share knowledge across generations, and build civilizations, fundamentally shaping our world and its",
+  "pieces_per_second": 90.6
+ },
+ {
+  "model": "phi4:14b",
+  "turn": 10,
+  "in_a_blink": "The most important thing about all of human history is the development of consciousness and the capacity for complex communication, which enabled the rise of culture, technology",
+  "would_have_said": "The most important thing about all of human history is the development of consciousness and the capacity for complex communication, which enabled the rise of culture, technology, and society. This allowed humans to cooperate, innovate, and create systems of knowledge that led to civilization, shaping our understanding of the world and our place",
+  "pieces_per_second": 90.6
+ }
+]
