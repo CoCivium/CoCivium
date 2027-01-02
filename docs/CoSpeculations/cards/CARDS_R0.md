@@ -28,7 +28,7 @@ Book codes: CTA *CoTheoryAll*; OCN *The Order of Collapsing Norms*; AA *The Alie
 
 **Why we suspect it.** CTA ch. 15 prints this provocation from CoCivium's December 2026 sessions: observer capability first, mathematics second. Ch. 6's CoPlanck idea (that quantum behaviour may be what a limited resolution looks like from inside) has support in toy models, but runs into real obstacles in theorems (PBR and Bell). The book's own summary is that the evidence today favours quantum all the way down.
 
-**What would prove it wrong.** As a literal claim, nothing yet: it is not stated in a form that can fail. Its nearest testable versions are disfavoured today, and the book's dated forecast F8 ("no quantum weirdness from blur alone") bets *against* it.
+**What would prove it wrong.** As a literal claim, nothing yet: it is not stated in a form that can fail. Its nearest testable versions are disfavoured today, and the book's dated forecast F8 ("no quantum weirdness from blur alone") bets *against* it. *Looked at again on 2 January 2027: [Is there any such thing as noise?](../../Concepts/IS_THERE_ANY_NOISE_R0.md)*
 
 **Review.** Every living edition, and whenever forecast F8 is settled.
 
