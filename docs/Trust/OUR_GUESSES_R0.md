@@ -25,6 +25,9 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 02:30 | Three AIs from one maker, shown the same 48 strings of random letters, pick the same word of eight more often than their habits alone explain ([how](../../fu/noise/README.md)) | 55% | The same night |
+| 2 Jan, 02:30 | Even so, two different ones agree on fewer than 30% of the strings | 75% | The same night |
+| 2 Jan, 02:30 | An AI agrees with itself, asked twice, more than with the others | 65% | The same night |
 
 ## Settled
 
