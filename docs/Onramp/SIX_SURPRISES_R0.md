@@ -16,7 +16,7 @@ That's the whole of CoCivium. People miss things. Thinking machines miss *differ
 
 ## What we can't see
 
-**What a good score is hiding.** We found a cure for over-careful AIs. Mistakes fell from 40 to 12. Hiding among the 12 was a worse kind than before: throwing away somebody's photographs for good.
+**What a good score is hiding.** We found a cure for over-careful AIs. Mistakes fell from 40 to 12. Hiding among the 12 was a worse kind than before: two of them would have let somebody's photographs be deleted for good. (It was a test. Nobody lost any.)
 *Who saw it: whoever read the 12, and not the score.* [The same chapter](https://github.com/CoCivium/IntelligentAliens/blob/main/chapters/26-fewer-fire-engines.md)
 
 **What we've stopped looking at.** Our tireless helper worked all night. Twelve thousand jobs, and not one thing that could be used.

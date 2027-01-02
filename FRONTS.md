@@ -1,13 +1,13 @@
-# All CoCivium fronts
+# Everything CoCivium has in public
 
-Everything CoCivium has in public, in one place. It is free and open, with no login needed to read. Steward: rick Ballard, CoSteward the least, CoCivium.
+All in one place. It is free and open, with no login needed to read. It is looked after by rick Ballard. **New here? Don't start with this list. [Pick one thing](docs/Onramp/PICK_ONE_R0.md).**
 
 *Living list, all links opened and working on 30 December 2026. If a link is broken or a front is missing, please [open an issue](https://github.com/CoCivium/CoCivium/issues/new).*
 
 ## Websites
-- **CoCivium.org**: https://cocivium.org
-- **InSeed**: https://inseed.com
-- **CoPolitic**: https://copolitic.org (preview source: [CoPolitic-site](https://github.com/CoCivium/CoPolitic-site))
+- **CoCivium.org**, the main site: https://cocivium.org
+- **InSeed**, paid talks and advice, our one commercial site: https://inseed.com
+- **CoPolitic**, politics as better questions, with no party: https://copolitic.org (preview source: [CoPolitic-site](https://github.com/CoCivium/CoPolitic-site))
 - **RickPublic** (essays on Substack): https://rickpublic.substack.com ([agent-readable mirror](https://github.com/CoCivium/RickPublic))
 - **CoAcademy** (browser experiences): [the living world](https://cocivium.github.io/CoAcademy/experience/), [all experiments](https://cocivium.github.io/CoAcademy/)
 
@@ -39,11 +39,11 @@ Each one is free on GitHub (latest release) and free at major ebook stores throu
 - **Temporal mismatch and meaningful agency** (open hypothesis): [GluKeyCivH0](https://github.com/CoCivium/GluKeyCivH0)
 - **EntMent** (mentor and founder learning network): [EntMent](https://github.com/CoCivium/EntMent)
 
-## FU (Ficus Unbound), CoCivium's proto-IA
-An open-source test harness for AIs and IAs (Intelligent Aliens), built in public. Follow progress in the [main repository](https://github.com/CoCivium/CoCivium).
+## FU (Ficus Unbound), a free AI helper
+It runs on your own computer. It works on ours. It isn't ready for yours yet. It's built in public, [here](fu/).
 
 ## Talk to us
 - Challenge, correct or contribute: [open an issue](https://github.com/CoCivium/CoCivium/issues/new)
-- Free talks by the steward, for schools, libraries, community groups and organisations: see the contact page at the back of any CoCivium ebook.
+- Free talks by the steward, for schools, libraries, community groups and organisations: write to **contact**, at **inseed.com**.
 
 *We owe it all to all: past, present and still to come.*
