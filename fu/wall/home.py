@@ -1,7 +1,7 @@
 """FU's home page: what FU is doing, the lists people and FU share, what it found, and the details for anyone who wants them.
 Reads FU's own files and changes nothing in them, except: the lists, the pause file, and permission for ten more waves. All three need a person's click."""
 import cards, care, meaning, nag, tide
-import hashlib, json, os, re, threading, time, uuid
+import hashlib, json, os, re, tempfile, threading, time, uuid
 from collections import OrderedDict
 from pathlib import Path
 
@@ -121,6 +121,17 @@ class Home:
             if len(x) > 5 and "calibration" not in x[1]: a = d.setdefault(x[0], [0, 0]); a[1] += 1; a[0] += x[5] == "True"
         return [{"day": k, "good": g, "all": n} for k, (g, n) in list(d.items())[-14:]]
 
+    TODAY = ("Waits for you", "What changed", "Chats")          # the page has more, such as what waits for an AI, which a person needn't see
+
+    def today(self, f=None):
+        """One view of what every AI session did, so that a person needn't follow the sessions. They write it together in the shared letter box, and FU only shows it."""
+        f = f or next((x for x in (self.root / "wall" / "TODAY.md", Path(tempfile.gettempdir()) / "CoInbox" / "work" / "TODAY.md") if x.exists()), None); t = read(f) if f else ""; out = []
+        for h, body in re.findall(r"^## (.+?)\s*\n(.*?)(?=^## |\Z)", t, re.S | re.M):
+            if h in self.TODAY: out.append({"head": h, "lines": [" ".join(x.split())[:400] for x in re.findall(r"^(?:-|\d+\.) (.+?)(?=\n(?:-|\d+\.) |\n\s*\n|\Z)", body, re.S | re.M)][:12]})
+        try: made = time.strftime("%H:%M", time.localtime(Path(f).stat().st_mtime)) if t else ""
+        except OSError: made = ""
+        n = re.search(r"^\*\*Not shown:\*\* (.+)$", t, re.M); return {"made": made, "not": n[1] if n else "", "parts": sorted((x for x in out if x["lines"]), key=lambda x: self.TODAY.index(x["head"]))}
+
     def score(self, now=None):
         """How the wall has done, day by day, from its own record: how many answers, how fast, and what a bigger AI was asked and answered. Slow ones count too."""
         D = OrderedDict()
@@ -153,7 +164,7 @@ class Home:
                 "cards": [c[1] for c in cards.CARDS], "count": load(self.root / "count" / "state.json", {}), "nag": self.nudge(), "dreams": [d for d in map(load_line, read(self.root / "dream" / "dreams.jsonl").splitlines()) if d][-14:][::-1], "dream_rest": (self.root / "dream" / "REST").exists(),
                 "tide": self.tide.look(w["waves"]),
                 "score": self.score(), "tune": {k: v for k, v in load(self.root / "tune" / "tune.json", {}).items() if k in ("tried", "found", "at_once", "trying")},
-                "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
+                "today": self.today(), "replies": [{"note": f.stem, "text": read(f)[:20000]} for f in sorted((self.root / "stim" / "answers").glob("*.md"), reverse=True)[:20]],
                 "evolve": {k: v for k, v in load(self.root / "lane" / "plan" / "evolve.json", {}).items() if k in ("n", "half", "now", "rest", "rounds")},
                 "answers": [{**{k: i[k] for k in ("q", "book", "answer", "good")}, "silent": bool(i.get("silent", i.get("votes") and set(i["votes"]) == {"admits"}))} for x in reversed(w["waves"][-15:]) for i in x["items"] if not i["trap"]]}
 
