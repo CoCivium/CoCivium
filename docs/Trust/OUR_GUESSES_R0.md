@@ -27,6 +27,8 @@
 | 1 Jan, 22:12 | FU's school: after five rounds of lessons, at least one of two AIs gets 2 or more of 36 new questions more right than before any lesson ([the test](../../fu/wisdom/school.py)) | 60% | 2 January |
 | 1 Jan, 22:12 | Most of what the lessons bring comes in the first two rounds, and then the line is flat ([the test](../../fu/wisdom/school.py)) | 65% | 2 January |
 | 1 Jan, 22:12 | Thinking it over first, with no lessons, helps more than five rounds of lessons, for both ([the test](../../fu/wisdom/school.py)) | 55% | 2 January |
+| 1 Jan, 22:25 | Given eight solved cases and not lessons about them, at least two of three AIs get 3 or more of 36 more right than with none ([the test](../../fu/wisdom/handed.py)) | 65% | 2 January |
+| 1 Jan, 22:25 | Three different AIs voting, with eight cases each, beat the best one of them alone ([the test](../../fu/wisdom/handed.py)) | 45% | 2 January |
 
 ## Settled
 
