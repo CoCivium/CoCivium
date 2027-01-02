@@ -14,3 +14,9 @@ A **rickurve** is the gap between *feels done* and *is done*, and how it widens 
 If the last version of a day is used, one day is one point. The guesses are in [Our guesses](../../docs/Trust/OUR_GUESSES_R0.md).
 
 **What this can't show:** how anybody felt. "Marked done" stands in for "feels done", and an item can be tiny or huge.
+
+---
+
+## What came out
+
+*Added afterwards, the same night. Nothing above this line was changed.* `python count.py` gives the numbers, and `python draw.py REPO OUT_FOLDER` makes the two pictures. The page is [A line that bends](../../docs/Concepts/A_LINE_THAT_BENDS_R0.md). One mistake on the way: the first count also took small words such as "next" and "hold" for signs of work left. The rules said capitals, so that was mended. It made the gap a little smaller.

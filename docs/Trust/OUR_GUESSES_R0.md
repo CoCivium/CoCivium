@@ -25,14 +25,14 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
-| 2 Jan, 01:12 | Our own master list, counted at every version since 27 December: the share marked done falls on at least two days, though the number done never falls ([how it's counted](../../fu/rickurve/README.md)) | 65% | The same night |
-| 2 Jan, 01:12 | Of the things marked done in it, more than half still say that something comes next. *Claude had just read the last forty lines, so this is hardly a guess* | 85% | The same night |
-| 2 Jan, 01:12 | The gap between "marked done" and "done, with nothing left" is wider now than at the end of the first day | 75% | The same night |
 
 ## Settled
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan, 01:10 | On our own master list, the share marked done falls on at least two days (65%) | **It never fell.** It rose from 0 to 34%, partly because we only began marking on 30 December. [A line that bends](../Concepts/A_LINE_THAT_BENDS_R0.md) | **No** |
+| 2 Jan, 01:10 | More than half of the things marked done still say that something comes next (85%, after reading some of them) | **94 of 130** | Yes |
+| 2 Jan, 01:10 | The gap between "marked done" and "nothing left" is wider than at the end of the first day (75%) | 25% against 0. But on the first day nothing was marked at all, so this guess was too easy | Yes, just |
 | 2 Jan, 00:29 | 70% of the programs that small AIs write from words keep all eight cases (65%) | **132 of 180, 73%.** [Software without a body](../Concepts/SOFTWARE_WITHOUT_A_BODY_R0.md) | Yes |
 | 2 Jan, 00:29 | Three examples beside the words lift that by 10 points (55%) | 8 points | **No** |
 | 2 Jan, 00:29 | On at least half of 18 odd cases, good programs disagree (75%) | On 8. On the other 10 they all agreed, and nobody had told them what to do | **No** |

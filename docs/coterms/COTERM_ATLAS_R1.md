@@ -949,9 +949,9 @@ Used in the books or reader-facing public texts. Keep these consistent across ed
 
 - *Variants:* rickcurve
 - *Related:* CoScendence, CoGoldenBraid+
-- *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: ?
+- *Rels:* loops: ? · evolves: ? · rests on: ? · supports: ? · inversion: work that is more finished than it feels [candidate]
 - *Where:* public: docs/Public LastPhD golden-braid R1; Chats_with_MetaAI_in_Whatsapp_261222.md
-- **R&D seed:** Can rickurves be fitted to real project histories?
+- **R&D seed:** Can rickurves be fitted to real project histories? [A first try](../Concepts/A_LINE_THAT_BENDS_R0.md), 2 January 2027: on our own list the gap grew from 6% to 24% in three days. Next: a history that isn't ours.
 
 #### Somerville's CoLaw of Confluence  ·  `core`  ·  R1 new
 
