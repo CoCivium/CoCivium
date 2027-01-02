@@ -62,6 +62,16 @@ They didn't search the same pages, so it isn't a fair race. But the second found
 
 **What we'd guard:** it shows only the name and the day of an old page, and only to the person whose page it is. Somebody else's words in your old chats stay theirs. And there's a way to say *forget this one*, which [we know is hard](../Whitepapers/evidence/wp06/RESULTS.md).
 
+## One page, and not many chats
+
+*CoSteward{rick}, 21:18: many sessions confuse people, who can't cope with them as synths can.*
+
+We can't merge the chats themselves, because each service keeps its own. But a person doesn't need the chats. They need to know **what waits for them, what changed, and what they may close.** So every session now leaves its work in one shared place, a small program with no AI in it makes one page from that, sorted by subject and never by session, and FU shows it at the top of its home page.
+
+It happened by itself, in a way. Two sessions got the same wish within a minute. One wrote down that it had taken the job, and the other saw that, and built the screen for it instead. **They never spoke. They read the same list.**
+
+What the page can't show: a chat that left nothing behind, and whether any of it is right.
+
 ## The rule that we take from it
 
 > **No new page goes out until its author has opened the nearest older one.**
