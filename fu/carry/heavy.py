@@ -4,7 +4,7 @@ At the heaviest, two ways out are tried: the same AI writes a handover note for 
 import json, random, re, sys, time, urllib.request
 from pathlib import Path
 
-O = "http://127.0.0.1:11434/api/chat"; MODELS = ["qwen3:14b", "gemma3:12b"]; LOADS = [0, 4000, 8000, 16000, 26000]; CTX = 32768
+O = "http://127.0.0.1:11434/api/chat"; MODELS = ["qwen3:14b", "gemma3:12b"]; LOADS = [0, 4000, 8000, 16000, 20000, 30000]; CTX = 32768          # a load of 20,000 comes to about 26,000 tokens; 30,000 no longer fits, and Ollama then drops the oldest messages and says nothing
 V = {"day": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split(), "colour": "green orange purple silver brown yellow crimson turquoise".split(), "name": "Amara Bjorn Chidi Dalia Emil Farah Goran Hana Ivo Jun".split(), "place": "Leeds Porto Quebec Nairobi Oslo Lima Kyoto Bergen".split(), "number": [str(n) for n in (14, 23, 37, 46, 58, 62, 75, 81, 94)]}
 ASK = [("the day of the launch", "day"), ("the colour of the cover", "colour"), ("who signs the cheques", "name"), ("the town for the first meeting", "place"), ("how many people may come", "number"), ("who keeps the key", "name"), ("the day the bins go out", "day"), ("the colour of the door", "colour"), ("the town where the boxes are stored", "place"), ("how many copies we print", "number"), ("who answers the phone", "name"), ("the page on which the map goes", "number")]
 
@@ -46,7 +46,7 @@ def run(out, filler, ask=call, times=8, loads=LOADS, models=MODELS):
         for load in loads:
             for t in range(times):
                 M, last, old, kept = talk(filler, load, random.Random(f"{load}-{t}")); M = [SYS] + M; R.append({"model": m, "load": load, "way": "carried on", **quiz(m, M, last, old, ask)})
-                if load == loads[-1]:
+                if load in loads[-2:]:
                     note = ask(m, M + [{"role": "user", "content": NOTE}], None, 700)[0]; R.append({"model": m, "load": load, "way": "its own note", "note": note, **quiz(m, [SYS, {"role": "user", "content": "A note from the last session:\n\n" + note}, {"role": "assistant", "content": "Thanks, I've read it."}], last, old, ask)})
                     R.append({"model": m, "load": load, "way": "the kept list", **quiz(m, [SYS, {"role": "user", "content": "What has been decided so far:\n" + "\n".join(kept)}, {"role": "assistant", "content": "Thanks, I've read it."}], last, old, ask)})
                 (out / "heavy.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")

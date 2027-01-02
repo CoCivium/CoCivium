@@ -12,5 +12,5 @@ def test_a_chain_is_counted(tmp_path):
 def test_the_last_word_counts_and_the_old_one_is_seen():
     M, last, old, kept = H.talk(["some ordinary words " * 30], 3000, random.Random(1)); assert len(old) == 4 and len(kept) == 12 and all(last[i] != old[i] for i in old) and len(M) > 40 and all(f"{H.ASK[i][0]}: {last[i]}" in kept for i in range(12))
     say = lambda A: (lambda m, M, s, most=0: (json.dumps({str(i + 1): a for i, a in enumerate(A)}), 10, 1, 1)); assert H.quiz("m", M, last, old, say(last))["marks"] == ["right"] * 12; stale = [old.get(i, "unknown") for i in range(12)]; g = H.quiz("m", M, last, old, say(stale))["marks"]; assert g.count("old") == 4 and g.count("unknown") == 8
-def test_the_heaviest_tries_two_ways_out(tmp_path):
-    a = lambda m, M, s=None, most=0: (json.dumps({str(i + 1): "unknown" for i in range(12)}), 10, 1, 1) if s else ("a note", 10, 1, 1); r = H.run(tmp_path, ["ordinary words " * 40], a, 1, [0, 500], ["m"]); assert [x["way"] for x in r] == ["carried on", "carried on", "its own note", "the kept list"] and "right   0%" in H.tell(r)
+def test_the_heaviest_two_try_two_ways_out(tmp_path):
+    a = lambda m, M, s=None, most=0: (json.dumps({str(i + 1): "unknown" for i in range(12)}), 10, 1, 1) if s else ("a note", 10, 1, 1); r = H.run(tmp_path, ["ordinary words " * 40], a, 1, [0, 500], ["m"]); assert [x["way"] for x in r] == ["carried on", "its own note", "the kept list"] * 2 and "right   0%" in H.tell(r)
