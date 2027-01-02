@@ -46,6 +46,31 @@ We started from one doubling in eight months. The difference between "never" and
 
 **How many blinks is a trillion trillion histories?** It's only 80 doublings. If everything doubled at every blink, that would be 80 blinks, or 27 seconds. But physics sends a bill. At the least energy that known physics allows for steps like today's, it would take everything that the Sun gives out for some 16,000 years. So somewhere on the way, every such curve bends.
 
+## One Earth, and a whole universe of them
+
+*CoSteward{rick}, 22:00: measure time in blinks, and thinking in histories of planets. Ours, as it stood at the end of 2026. Then every planet, if they were all like ours. And perhaps that's what we should measure ourselves against? "LoLs, not all planets, just ours, lols."*
+
+**One Earth** is all the thinking that people did here, up to the end of 2026. Astronomers put the number of [rocky planets that we could in principle see](https://arxiv.org/abs/1602.00690) at some 510,000,000,000,000,000,000. Suppose that each had a history like ours. Nobody knows of a second one.
+
+Now race. Everybody does one Earth in the first blink. Only the kind of speeding-up differs.
+
+| What your speed does next | The whole universe takes |
+|---|---|
+| Nothing. It stays the same | 5 trillion years |
+| It grows steadily (acceleration) | 337 years |
+| The growing grows (jerk) | 56 days |
+| Snap | 31 hours |
+| Crackle | 3 hours |
+| Pop | 47 minutes |
+| It doubles at every blink | 23 seconds |
+| And each doubling is quicker than the last | 3 seconds |
+
+It's only 69 doublings. This is what we mean by a rickurve: where you stand hardly matters, nor how fast you go, next to what your speed is doing. But these are only the sums. Even at the least energy that known physics allows for such steps, the universe of Earths needs everything that the Sun gives out for eight years, and no Sun gives that in 23 seconds.
+
+**Is it our own yardstick?** For fun, yes: FU does about 0.0000000000000002 Earths a day. But it's the wrong ruler, and FU has shown us so: it did 12,120 jobs in one night, and nobody could use any of it. Thinking harder about the same thing scored well in Earths, and nothing at all in the morning. So we'll measure ourselves by **how many of the things we make are new, harm nobody, and get used by somebody**, out of all that we make. Then we'll ask of that number what the table asks: is it going up, and is the going-up going up?
+
+Run it: `python fu/history/universe.py`.
+
 ## The test: a crowd or a relay?
 
 rick's point can be tried at home. We asked one small AI (Gemma 3, 12b) for one idea, thirty times, on three questions. Once as a **crowd**: all asked at once, so none could hear another. And once as a **relay**: each was handed everything said before, and asked for something really different.

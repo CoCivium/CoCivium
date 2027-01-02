@@ -1,0 +1,10 @@
+speed                             5.1e+20 blinks   5,386,565,272,497 years
+acceleration                     3.19e+10 blinks   337 years
+jerk                             1.45e+07 blinks   56 days
+snap                             3.33e+05 blinks   31 hours
+crackle                          3.61e+04 blinks   3 hours
+pop                              8.46e+03 blinks   47 minutes
+doubling                             68.8 blinks   23 seconds
+doublings that get shorter           9.16 blinks   3 seconds
+doublings needed: 68.8  Sunlight (all of it) at the least energy: 8.0 years
+FU in one day, in Earths: 2e-16
