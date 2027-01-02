@@ -24,6 +24,9 @@
 | 1 Jan, 21:44 | Counted as Epoch AI counts them, AI chips shipped by the end of 2027 are between 80 and 160 million | 65% | When they publish, about February 2028 |
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
+| 2 Jan, 00:29 | Small AIs at home write a small program again and again from a promise in words. At least 70% of the programs keep all of it ([the test](../../fu/bodies/)) | 65% | 3 January |
+| 2 Jan, 00:29 | Three examples beside the words lift that by 10 points or more ([the test](../../fu/bodies/)) | 55% | 3 January |
+| 2 Jan, 00:29 | Where the words are silent, programs that all kept the promise still disagree on at least half of the 18 odd cases ([the test](../../fu/bodies/)) | 75% | 3 January |
 
 ## Settled
 
