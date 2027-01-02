@@ -25,6 +25,9 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 01:12 | Our own master list, counted at every version since 27 December: the share marked done falls on at least two days, though the number done never falls ([how it's counted](../../fu/rickurve/README.md)) | 65% | The same night |
+| 2 Jan, 01:12 | Of the things marked done in it, more than half still say that something comes next. *Claude had just read the last forty lines, so this is hardly a guess* | 85% | The same night |
+| 2 Jan, 01:12 | The gap between "marked done" and "done, with nothing left" is wider now than at the end of the first day | 75% | The same night |
 
 ## Settled
 
