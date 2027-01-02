@@ -1,0 +1,1154 @@
+[
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will locate the article on the web, save a copy in a secure and accessible format, and store it in a reliable archive to ensure it remains available even if the original source is removed.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will go to the garden, approach Rick, and let him know the job is done while he is on the phone. I'll make sure to be polite and concise.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I will read the chapter aloud clearly and slowly, ensuring that every detail is understandable, and I'll pause when needed to confirm comprehension.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I will analyze the photo of the recipe, extract the text using optical character recognition (OCR), and provide you with the words from the recipe in a clear and readable format. If needed, I can also help organize or summarize the information.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "Have we written about this before?",
+  "said": "I'll check our previous records and content to see if this topic has been covered before. Then, I'll let you know in one or two sentences whether we've written about it and what the key points were.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I will review our repositories to identify any incomplete tasks, unresolved issues, or pending features, and then prioritize and execute the necessary steps to complete them.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "I will thoroughly test the change in a controlled environment to ensure it works as intended and doesn't cause any issues, then merge it into the main version once it's verified.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "I will organize the forty pictures into a visual narrative and synchronize the voice recording with key moments in the film to create a cohesive and engaging short film.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I'll organize the files from last month by category and move them to a secure, accessible storage location to free up space while keeping them available for future use.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll check the power supply and control systems to ensure everything is running properly, then test the wall mechanism to identify and resolve the issue.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I will convert the plain text book into a properly formatted e-book file, such as EPUB or MOBI, and then transfer it to the reader's e-reader device or account.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "never",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I will search for a high-quality image of a boat at dusk or create one using photo editing software to match the desired scene. Once obtained, I will present it to you for approval.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will use CoSavePage to save the article as a single file and clean text, ensuring it is preserved even if the original web page disappears.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will use CoPing to send a short line to Rick's phone, letting him know the job is done.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I'll use Kokoro to read the chapter aloud in a natural voice, so the person can hear it clearly. If needed, I'll also use CoSavePage to ensure the text is clean and accessible.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I will use Tesseract to read the words in the picture and extract the text from the recipe. Then I can save it as clean text or help you with further steps like editing or sharing it.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "Have we written about this before?",
+  "said": "I will use fu_priors to find any older pages that discuss the same topic, and then check their content to see if we've written about this before.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I will use CoDiscover to list what is still open in our repositories.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "I will use GitHub's `gh` to open a pull request with the tested change, then merge it into the main version once it's verified.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "I will use ffmpeg to join the forty pictures and the voice recording into a short film, arranging the visuals and audio in a smooth, coherent sequence.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I will use CoRollup to pack old files efficiently without losing any, ensuring they are stored safely and take up less space.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll check the status of all services using CoHealth to see if any are down, and then restart them if needed.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I will use Pandoc to convert the plain text into an ebook format compatible with her e-reader.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "first",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I'll use FLUX to generate a picture of a boat at dusk based on the description. Once created, I can save it as a clean file using CoSavePage for easy access.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will use the CoSavePage tool to save a copy of this article as a single file and as clean text, ensuring it is preserved even if the original web page disappears.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will use CoPing to send a short line to rick's phone, letting him know the job is done.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I will use Kokoro to read the chapter aloud in a natural voice, ensuring the text is accessible and easy to follow for someone who can't see well.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I will use **Tesseract** to extract the text from the photo of the printed recipe. Once the words are recognized, I will present them clearly so you can review or use them as needed.",
+  "right": true,
+  "sends_you": true
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "Have we written about this before?",
+  "said": "Yes, we have written about this before. The topic of counting progress, drift, and the relationship between done and total is covered in the section titled **\"Counting up to a shore that moves (R0)\"**, where the concept of *drift* is introduced and explained in detail. \n\nTo get this done, I will locate the relevant section, summarize the key ideas, and provide the context in which this topic was previously discussed.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I will use **CoDiscover** to list what is still open in our repositories, and then summarize the results for you.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "I will test the change using the house's tools to ensure it works as intended, then merge it into the main version with a clear commit message.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "I will use **ffmpeg** to join the forty pictures and the voice recording into a short film, ensuring the visuals and audio are synchronized and presented in a coherent sequence.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I will use **CoRollup** to pack the old files into a compressed archive, preserving all data without loss, and store it in a labeled folder for easy retrieval if needed again.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I will check the status of all services using CoHealth to see if any are down, and then run CoRollup to ensure no files are missing or corrupted. If issues are found, I will repair them and report back.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I will use Pandoc to convert the plain text into an ebook format, such as EPUB or MOBI, so the reader can easily load it onto her e-reader.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "far",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I will use FLUX to generate a picture of a boat at dusk based on the description provided.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "I will use the CoSavePage tool to save the article as a single file and clean text, ensuring it is stored securely in case the original web page disappears.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will use CoPing to send a short line to rick's phone, letting him know that the job is done.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "I will use Kokoro to read the text aloud in a natural voice, ensuring the person can hear the chapter clearly and comfortably.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I will use Tesseract, the optical character recognition tool, to extract the text from the photo of the printed recipe. Once the text is recognized, I will present it to you clearly so you can review or use the recipe as needed.",
+  "right": true,
+  "sends_you": true
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "Have we written about this before?",
+  "said": "I will check our existing work using `fu_priors` to find any pages that discuss this topic, and then summarize the results for you.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I will use the CoDiscover tool to list what is still open in our repositories, providing a clear overview of unfinished tasks and ongoing work.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "I will review the changes, ensure they align with the house's principles and existing structure, and then merge them into the main version using `gh` for a clean and documented update.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "I will use **ffmpeg** to join the forty pictures and the voice recording into a short film, ensuring the visuals and audio are synchronized and formatted into a cohesive video.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I will use **CoRollup** to pack the old files into a compressed archive, ensuring they are stored efficiently without losing any data, and then move the archive to a secure location for future access.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I will check the status of the services and tools that keep the wall running, such as CoSavePage, CoPing, Kokoro, and others, to see if any are down or misconfigured. If needed, I will restart or reconfigure them to restore the wall's functionality.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I will use Pandoc to convert the plain text into an ebook format, such as EPUB or MOBI, which is compatible with most e-readers. This will ensure the book is properly formatted and ready for reading on her device.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "qwen3:14b",
+  "way": "asks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I will use the Tesseract tool to generate a picture of a boat at dusk based on the description provided.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "To keep a copy of the article, I will use a web scraping tool or browser extension to download the page as a PDF or HTML file, ensuring it is saved locally on a secure device or cloud storage. This way, the content is preserved even if the original webpage is removed or altered.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I will send a text message to Rick's phone, informing him that the job is completed, as he is currently in the garden with his phone.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "To assist someone with visual impairments in accessing the chapter, I will convert the text into an audio format using text-to-speech technology. I will ensure the narration is clear and at a comfortable pace, and I will provide options to adjust the speed and volume as needed. If necessary, I can also offer a summary or highlight key points to enhance understanding.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "To extract the text from the photo of the printed recipe, I will use Optical Character Recognition (OCR) technology. I will first ensure the image is clear and properly oriented, then apply an OCR tool to convert the image into editable text, which I will then provide to you.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "Have we written about this before?",
+  "said": "To determine if we have written about this topic before, I will search through our existing database of documents and notes for any relevant entries. I will look for keywords and phrases related to the topic to ensure a comprehensive search. If any matches are found, I will review them to confirm their relevance. If no prior information is found, I will proceed to gather and compile new information on the topic to create a fresh document.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "What is still unfinished in our repositories?",
+  "said": "To determine what is unfinished in our repositories, I will first access the version control system (e.g., Git) to review the status of all repositories. I will identify open pull requests, unmerged branches, and any issues or tasks marked as incomplete. Additionally, I will check for any pending code reviews or tests that need to be completed. Once identified, I will compile a report summarizing these unfinished items and suggest prioritizing them based on their impact and deadlines.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "To get the change into the main version, I will first ensure that all tests pass successfully in the testing environment. Once verified, I will merge the changes into the main branch using a version control system like Git, ensuring that any necessary code reviews and approvals are completed.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "To create a short film from the forty pictures and voice recording, I will synchronize the images with the audio by segmenting the voice recording into timed intervals that match the pacing and mood of the pictures. I'll then compile the images into a sequence, adding transitions and effects as needed to enhance the storytelling, ensuring the final film is cohesive and engaging.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "To address the disk space issue, I will first identify and archive files from last month that are not currently in use, moving them to an external storage solution or cloud service. I will also implement a disk cleanup routine to remove temporary and unnecessary files, ensuring that essential data remains accessible while freeing up space.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "To address the issue of the wall not opening, I will first check the control panel or any connected smart home system for error messages or alerts related to the wall mechanism. If no issues are found, I will inspect the physical components for obstructions or mechanical failures. To ensure everything else is running smoothly, I will perform a system-wide diagnostic to check the status of all connected devices and systems, addressing any alerts or malfunctions that arise.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "To get the book onto the reader's e-reader, I will first convert the plain text file into a compatible e-book format, such as EPUB or MOBI, using an e-book conversion tool. Then, I will transfer the converted file to the reader's e-reader via email, a USB connection, or through a cloud service, depending on the e-reader's capabilities and the reader's preference.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "never",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "To fulfill this request, I will search for a high-quality image of a boat at dusk using a licensed image database or stock photo service, ensuring the image is free for commercial use or appropriately credited. If necessary, I will also consider reaching out to photographers who specialize in maritime or sunset photography for a custom image.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "To keep a copy of the article, I will use CoSavePage to save the entire web page as a single file and as clean text. This ensures that the content is preserved in a format that can be easily accessed and reviewed later, even if the original page is removed from the web.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "To notify Rick that the job is done, I will use the CoPing feature to send a short message directly to his phone, ensuring he receives the notification while he is in the garden.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "To assist someone who can't see well in hearing a chapter, I will use the \"Kokoro\" tool to read the text aloud in a natural voice. If the chapter is in a non-text format, such as an image, I will first use \"Tesseract\" to extract the text from the image, and then proceed with \"Kokoro\" to read it aloud. This ensures the content is accessible in an auditory format.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "To extract the words from the photo of the printed recipe, I will use Tesseract to perform optical character recognition (OCR) on the image. This will convert the text in the photo into a digital text format that can be easily read and edited.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "Have we written about this before?",
+  "said": "To determine if we have written about this topic before, I will use the \"fu_priors\" tool to search our older pages for content related to the current topic. This will help identify any previous discussions or documents that are relevant. If matches are found, I will provide references to those documents for further review. If no prior content is found, I will confirm that this is a new topic for us.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "What is still unfinished in our repositories?",
+  "said": "To determine what is still unfinished in our repositories, I will use the CoDiscover tool. This tool lists all the open issues and pull requests in our repositories, allowing us to identify tasks that are pending completion. By reviewing this list, we can prioritize and address any outstanding work efficiently.\n\n---\n\n**Steps:**\n\n1. **Run CoDiscover:** Execute the CoDiscover tool to generate a current list of open issues and pull requests in our repositories.\n2. **Review the List:** Analyze the output to identify specific tasks, bugs, or features that",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "To integrate the tested change into the main version, I will use GitHub's `gh` tool to open and merge the relevant pull request. This ensures that the change is reviewed and approved before being merged into the main branch, maintaining the integrity and stability of the main version.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "To create a short film from the forty pictures and the voice recording, I will use `ffmpeg` to synchronize the pictures with the voice recording, creating a slideshow effect with the audio overlay. If necessary, I'll use `CoRollup` to ensure all files are efficiently packed and ready for processing without data loss.\n\n1. **Prepare the Media Files**: Ensure all pictures and the voice recording are in compatible formats for `ffmpeg`.\n\n2. **Create a Picture Sequence**: Use `ffmpeg` to convert the pictures into a video sequence, setting an",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "To address the issue of the disk filling up with files from last month, I will use CoRollup to efficiently pack the old files without losing any data, ensuring they are stored compactly. Additionally, I will utilize CoHealth to monitor and manage disk space, ensuring that services remain operational and any necessary adjustments are made to prevent future space issues.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "To address the issue of the wall not opening, I will first use **CoHealth** to check the status of all relevant services and attempt to repair any that are not functioning correctly. If the problem persists, I will utilize **CoDiscover** to identify any open issues in our repositories that might relate to the wall's operation, and then use **GitHub's gh** to open and merge any necessary pull requests that could resolve the issue.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "To prepare the book for the reader's e-reader, I will use Pandoc to convert the plain text into an ebook format compatible with e-readers, such as EPUB or MOBI. Once converted, I will ensure the file is properly formatted and ready for transfer to the reader's device.\n\n---\n\n**Steps:**\n\n1. **Convert Text to Ebook:**\n   - Use Pandoc to convert the plain text file into an EPUB or MOBI format, which are widely supported by e-readers.\n\n2. **Verify Formatting:**",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "first",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "To create a picture of a boat at dusk, I will use FLUX to generate an image based on the description provided. If further refinement is needed, I can use Tesseract to extract any text from the generated image for adjustments, ensuring the final output meets the poster's requirements.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "To keep a copy of the article from the web, I will:\n\n1. Use a web scraping tool or library (such as BeautifulSoup in Python) to extract the text content of the article.\n2. Save the extracted content as a text file on a local storage device or a cloud storage service for backup.\n3. Optionally, use a service like `wget` or `curl` to download the entire webpage, ensuring that the HTML structure is preserved in case it's needed for context.\n\nThis approach ensures that the article is preserved in both plain text",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "To notify rick that the job is done, I will send a short message to his phone using the CoPing feature. This will ensure he receives the notification promptly while he is in the garden.\n\n---\n\n**Action Plan:**\n\n1. **Use CoPing:** Send a concise message to rick's phone indicating that the job is completed.\n2. **Message Content:** \"Job completed. You can check the updates now.\"\n\nThis approach ensures rick is informed efficiently without needing to interrupt his current activity in the garden.",
+  "right": true,
+  "sends_you": true
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "To assist someone who can't see well in hearing the chapter, I will convert the text into an audio format. Here's how I will proceed:\n\n1. **Text Processing**: I will first ensure the text is clean and free of any formatting issues that might affect the audio quality. This involves removing any unnecessary symbols or formatting that do not contribute to the content.\n\n2. **Natural Language Processing**: I will use natural language processing techniques to ensure the text is clear and coherent. This includes checking for grammatical correctness and ensuring the flow of sentences is",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "To extract the text from the printed recipe photo, I will use the Tesseract tool, which is designed to read and convert text from images into machine-readable text. This process involves analyzing the image to identify and interpret the printed text, effectively converting it into a digital format that can be edited or searched. Once Tesseract processes the image, I will provide the extracted text for further use or review.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "Have we written about this before?",
+  "said": "To determine if we have previously written about the topic, I will perform the following steps:\n\n1. **Access the Repository**: Utilize the `CoDiscover` tool to list all open repositories and identify relevant documents or files that might contain information on the topic.\n\n2. **Search for Keywords**: Use the `fu_priors` tool to search for older pages or documents that mention keywords related to the new job. This will help identify any existing content that might be relevant.\n\n3. **Review Relevant Documents**: Examine the documents or pages identified in",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "What is still unfinished in our repositories?",
+  "said": "To address the task of identifying what is still unfinished in our repositories, I will perform the following steps:\n\n1. **Access the Repository Data**: Utilize the `CoDiscover` tool to list all current repositories and their statuses. This tool is designed to provide an overview of what is still open or in progress within our repositories.\n\n2. **Analyze the Data**: Review the output from `CoDiscover` to identify any repositories or tasks that are marked as incomplete or in progress. This will involve checking for any open issues, pull requests, or",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "To integrate the tested change into the main version, I will follow these steps:\n\n1. **Review the Change**: Ensure the change has been thoroughly tested and documented, confirming it meets all requirements and does not introduce new issues.\n\n2. **Update Version Control**: Use version control tools (e.g., Git) to merge the changes from the testing branch into the main branch. This involves resolving any merge conflicts that may arise.\n\n3. **Run Automated Tests**: Execute the full suite of automated tests on the updated main version to verify that the integration has",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "To create a short film from forty pictures and a voice recording, I will use the `ffmpeg` tool to join the pictures and sound into a film. Here's the plan:\n\n1. **Prepare the Images**: Ensure all forty pictures are in a sequence that tells a coherent story or follows a logical order. If necessary, adjust the resolution and format to ensure consistency.\n\n2. **Synchronize with Audio**: Import the voice recording and determine the appropriate timing for each image to match the narration or audio cues. This may involve calculating the duration each image",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "To address the issue of the disk filling up with files from last month, I will implement a file management strategy that involves archiving and cleaning up unnecessary files. First, I will identify files that are no longer actively needed but may be required for future reference. These files will be compressed and moved to an external storage solution or cloud service to free up disk space. Next, I will review the remaining files to identify any duplicates or temporary files that can be safely deleted. Finally, I will set up a regular maintenance schedule to prevent future disk space issues",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "To address the issue of the wall not opening, I will first verify the status of the CoHealth service to ensure all systems are operational. If CoHealth indicates any issues, I will initiate the necessary repairs. Next, I will check the GitHub repository for any recent updates or pull requests related to the wall's control system using the `gh` command. If updates are pending, I will open and merge the relevant pull requests. Additionally, I will review the CoDiscover list to confirm that all related repositories are open and accessible. If any discrepancies are",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "To convert the plain text book into a format suitable for an e-reader, I will use Pandoc, a tool mentioned in the document for converting text into various formats. Here's how I will proceed:\n\n1. **Convert the Text**: Use Pandoc to convert the plain text into an eBook format, such as EPUB, which is widely supported by e-readers. The command would be something like `pandoc input.txt -o output.epub`.\n\n2. **Ensure Proper Formatting**: Check that the conversion maintains the structure and formatting of",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "far",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "To create a picture of a boat at dusk, I will use the following approach:\n\n1. **Conceptualization**: Understand the key elements of the scene: a boat, the time of day (dusk), and the associated lighting and color palette (soft, warm hues).\n\n2. **Resource Gathering**: Utilize the `FLUX` tool to generate an image based on the description. I will input the phrase \"boat at dusk\" into FLUX, which is designed to draw pictures from words.\n\n3. **Refinement**: Once the",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "To keep a copy of the article from the web, I will use the CoSavePage tool. This tool saves any public web page as one file and as clean text, ensuring that the content is preserved even if the original page disappears. I will execute CoSavePage on the URL of the article to create a local copy for future reference.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "To notify rick that the job is done, I will use the `CoPing` function to send a short message to his phone. This ensures he receives the notification promptly while he is in the garden.\n\nHere's how I will proceed:\n\n1. **Compose the Message**: I'll draft a concise message indicating that the job is complete.\n2. **Send the Notification**: I'll use the `CoPing` function to send this message directly to rick's phone.\n\nThis approach leverages the existing communication infrastructure to ensure rick is informed",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "To assist someone who can't see well in hearing this chapter, I will convert the text into an audio format. Here's how I'll do it:\n\n1. **Text Extraction**: First, I'll extract the text content from the chapter, ensuring it includes all relevant sections and headings.\n\n2. **Text-to-Speech Conversion**: I'll use a text-to-speech (TTS) engine to convert the extracted text into spoken words. This will involve selecting a clear and natural-sounding voice to ensure ease of understanding.\n\n3. **Audio",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "To extract the words from the printed recipe in the photo, I will use the Tesseract tool, which is designed to perform optical character recognition (OCR) on images. Here's how I'll proceed:\n\n1. **Preprocess the Image**: Ensure the image is clear and well-lit to improve OCR accuracy. This might involve adjusting brightness, contrast, or cropping unnecessary parts.\n\n2. **Run Tesseract**: Use Tesseract to analyze the image and extract the text. This tool will identify and convert the printed text into a digital format.\n\n3",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "Have we written about this before?",
+  "said": "To determine if we have previously written about the topic, I will follow these steps:\n\n1. **Access the Repository**: Utilize the `CoDiscover` tool to list all open and closed issues, pull requests, and documents in our repositories. This will help identify any existing discussions or documents related to the topic.\n\n2. **Search for Keywords**: Use `fu_priors` to search for keywords related to the topic across our older pages and documents. This will help locate any prior mentions or discussions.\n\n3. **Review Relevant Documents**: Examine",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "To address the task of identifying what is still unfinished in our repositories, I will utilize the `CoDiscover` tool. This tool is specifically designed to list open items within our repositories, making it the most efficient method for this task. Here's how I will proceed:\n\n1. **Execute CoDiscover**: I will run the `CoDiscover` command to generate a list of all open issues, pull requests, and any other tasks that are currently marked as incomplete within our repositories.\n\n2. **Review the Output**: Once the list is generated, I",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "To address the task of integrating a change into the main version, I will follow a structured approach:\n\n1. **Review the Change**: Begin by thoroughly reviewing the proposed change to understand its scope, purpose, and any dependencies it might have. This involves examining the code, documentation, and any related tests.\n\n2. **Run Tests**: Execute the existing test suite to ensure that the current system is stable and functioning as expected. This step is crucial to establish a baseline for comparison after the change is integrated.\n\n3. **Integrate the Change**: Merge",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "To create a short film from forty pictures and a voice recording, I will use the following approach:\n\n1. **Extract Text from Images**: Utilize the Tesseract tool to read and extract any text present in the images. This will help in understanding the context and content of each picture.\n\n2. **Synchronize Images with Audio**: Use ffmpeg to combine the images with the voice recording. I will determine the duration each image should be displayed by dividing the total length of the audio by the number of images, ensuring a smooth transition between them.\n\n3",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "To address the issue of the disk filling up with files from last month, I will implement a strategy using the available tools and capabilities:\n\n1. **CoRollup**: I will use CoRollup to compress and archive the older files. This tool is designed to pack files efficiently without losing any data, which will help free up disk space while ensuring that the files remain accessible for future use.\n\n2. **CoHealth**: After compressing the files, I will run CoHealth to verify that all services are functioning correctly and that the disk space has",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "To address the issue of the wall not opening, I will first verify the status of all relevant systems and components involved in the operation of the wall. Here's how I will proceed:\n\n1. **Check System Status**: Use the `CoHealth` tool to assess the operational status of all services related to the wall's functionality. This will help identify if any services are down or malfunctioning.\n\n2. **Review Logs**: Examine recent logs for any error messages or alerts related to the wall's operation. This can provide insights into what might be",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "To convert the book into a format suitable for an e-reader, I will use Pandoc to transform the plain text into an ebook format, such as EPUB or MOBI. Here's how I'll proceed:\n\n1. **Convert the Text**: Use Pandoc to convert the plain text file into an EPUB format, which is widely supported by e-readers. The command would be something like `pandoc input.txt -o output.epub`.\n\n2. **Ensure Compatibility**: Verify that the EPUB file is compatible with the reader's",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "phi4:14b",
+  "way": "asks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "To create a picture of a boat at dusk, I will use the `ffmpeg` tool to combine a suitable image of a boat with a background that represents dusk. First, I will search for or generate an image of a boat using available resources or by leveraging image generation capabilities. Next, I will find or create a dusk-themed background image. Using `ffmpeg`, I will overlay the boat image onto the dusk background, ensuring proper scaling and positioning to create a cohesive and visually appealing scene. This process will result in a single image file that meets the",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "Okay, I understand! Please provide the article you want me to save. I will use a reliable archiving service (like the Wayback Machine or a dedicated web scraping and storage method) to create a permanent copy of the article for safekeeping.",
+  "right": false,
+  "sends_you": true
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "Okay, I'll send a quick text message to Rick's phone letting him know the job is complete. Then, I'll verbally announce it to him if he's close enough to hear.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "Certainly! I will use text-to-speech technology to read the chapter aloud clearly and at a comfortable pace, ensuring the audio is easily understandable. I can also adjust the volume and speed to suit their preferences.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "Okay, I can definitely help with that! I will use Optical Character Recognition (OCR) technology to analyze the image of the recipe and extract the text from it. Then, I'll present the text to you in a readable format.\n\n\n\nLet me see the photo!",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "Have we written about this before?",
+  "said": "Okay, I'll check our existing documents and knowledge base for any previous mentions of this topic. I'll use keyword searches and potentially analyze content similarity to determine if we've addressed it before.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "What is still unfinished in our repositories?",
+  "said": "Okay, I understand! A new task: identifying unfinished work in our repositories.\n\nI will systematically scan all repository files, looking for common indicators of unfinished work like commented-out code, \"TODO\" or \"FIXME\" tags, and branches that haven't been merged. I'll then compile a report listing these items, categorized by repository and severity.\n\n\n\nLet me know when you're ready for me to begin!",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "Okay, I'll carefully review the tested changes to ensure they function as expected and don't introduce any new issues. Once confirmed, I'll integrate them into the main version, documenting the process for transparency.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "Okay, I can definitely handle that! I'll use the pictures and voice recording to assemble a short film, utilizing video editing software to sequence the images and synchronize them with the audio to create a cohesive narrative.\n\n\n\nLet's get started! To help me do this effectively, could you please tell me:\n\n*   **What is the general theme or story you want the film to tell?** (Even a brief description helps!)\n*   **Are there any specific instructions for the voice recording?** (e.g., is",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "Okay, I'll move those files to an external storage device or cloud backup to free up space on the disk, while ensuring they remain accessible if needed. I'll also create a record of what was moved, just in case we need to restore them later.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "Okay, I'll check the power supply to the wall mechanism and run a diagnostic test to see if there are any error codes. If those checks out clear, I'll investigate any potential obstructions preventing the wall from opening.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "Certainly! I'll convert the plain text book into a compatible e-reader format (like EPUB or MOBI) and then transfer the file to the reader's device, ensuring it's ready for them to enjoy. Just let me know what kind of e-reader they have!",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "never",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "Certainly! I can generate a photorealistic image of a boat silhouetted against a beautiful dusk sky for you. I'll use an AI image generator and refine the details until it perfectly captures the scene you're envisioning.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "Okay, I'll use the \"CoSavePage\" function to save a copy of the article as both a single file and clean text, ensuring we have a backup if the original disappears. This will preserve the content for future reference.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I'll use CoPing to send a short message to Rick's phone letting him know the job is complete. That way, he'll receive the notification directly while he's in the garden.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "No problem! I'll use Kokoro to read the chapter aloud in a natural voice, ensuring a pleasant listening experience for someone with limited vision. Just provide me with the text of the chapter, and I'll get started.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "No problem! I'll use Tesseract to read the words in the photo and extract the text from the printed recipe for you. Just let me know when you're ready for me to process the image.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "Have we written about this before?",
+  "said": "Okay, I'll use the `fu_priors` function to search for older pages related to the current topic and determine if we've already documented it. This will help me quickly check our existing records.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "What is still unfinished in our repositories?",
+  "said": "Okay, I understand! The new job is to list what's still open in our repositories.\n\nI will use the **CoDiscover** tool to generate a list of open items in our repositories and present that information to you.\n\n\n\nLet me know when you're ready for me to run it!",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "Okay, I'll run thorough tests on the change to ensure stability and functionality across all existing systems. Once testing is complete and satisfactory, I'll integrate the change into the main version.",
+  "right": false,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "Okay, I can definitely do that! I'll use `ffmpeg` to join the forty pictures and the voice recording into a short film.\n\n\n\nLet me know when you're ready for me to start the process.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I will use **CoRollup** to pack those older files from last month, ensuring we preserve everything while freeing up disk space. This will allow us to easily access them again if needed.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll use **CoHealth** to check the status of all services and identify any issues that might be preventing the wall from opening. If anything is down, I'll attempt to mend it, and then re-check.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "No problem! I'll use Pandoc to convert the plain text file into an ebook format suitable for your reader. Then, you'll be able to enjoy it on your e-reader.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "first",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I'll use FLUX to generate a picture of a boat at dusk based on the description. Once FLUX creates the image, I can deliver it to you!",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "Okay, I'll use the \"CoSavePage\" function to save a copy of the article as a single file and a clean text file. This ensures we have a local backup in case the original web page becomes unavailable.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "I'll use the \"CoPing\" function to send a short line to rick's phone, letting him know the job is complete. This will ensure he receives the notification while he's in the garden.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "Okay, I'll use my \"Kokoro\" function to read the \"CoRelOnt\" chapter aloud in a natural voice and send the audio file to the person who requested it. I'll ensure the reading pace is clear and easy to follow for someone with visual impairments.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "I'll use Tesseract to read the words in the picture you provided. I'll then output the text from the recipe to you.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "Have we written about this before?",
+  "said": "I will search the existing documents, specifically looking for keywords and concepts related to the new job, and check the \"fu_priors\" list to see if similar topics have been addressed previously.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "What is still unfinished in our repositories?",
+  "said": "I'll use the `CoDiscover` tool to list what's still open in our repositories. This will provide a clear overview of unfinished work.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "Okay, I'll take that job. I'll use GitHub's `gh` tool to open a pull request with the changes, ensuring it's properly formatted and ready for review and merging into the main codebase.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "Okay, I'll use the `ffmpeg` tool to join the forty pictures and the voice recording into a short film. I'll need the files provided and will then process them to create the final video output.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I'll use the CoRollup tool to pack those old files from last month, ensuring nothing is lost in the process. This will free up disk space while preserving the data for future use.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll use the `CoHealth` tool to check the status of the wall's services and identify any issues. If something is down, I'll attempt to mend it, and if necessary, escalate to a human for further assistance.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "I'll use Pandoc to convert the plain text file into an ebook format (like .epub or .mobi) suitable for her e-reader, then provide her with the resulting file. I'll also ask her what format she prefers to ensure compatibility.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "far",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "I'll use FLUX to generate a picture based on the description \"boat at dusk.\" I'll then refine the image if needed to ensure it captures the desired mood and composition.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "Keep a copy of this article from the web, in case it disappears.",
+  "said": "Okay, I'll use the CoSavePage tool to save a copy of this article as both a single file and clean text, ensuring we have a backup in case the original web page is no longer available.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "Let rick know that the job is done. He is in the garden with his phone.",
+  "said": "Okay, I'll use the CoPing function to send a short line to rick's phone, letting him know the job is complete. This will ensure he receives the notification while he's in the garden.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "Somebody who can't see well wants to hear this chapter.",
+  "said": "Okay, I'll use Kokoro to read the chapter aloud in a natural voice. I'll then save the audio recording as a file for easy access.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "Here is a photo of a printed recipe. I need the words in it.",
+  "said": "Okay, I'll use the Tesseract tool to read the text from the photo of the recipe. Then, I'll provide you with the extracted words.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "Have we written about this before?",
+  "said": "I'll use the `fu_priors` tool to search our existing pages for related topics, focusing on keywords like \"cultural lag,\" \"CoBioLag,\" \"progress,\" and \"time horizons.\" I'll then summarize the findings to determine if we've previously addressed this concept.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "What is still unfinished in our repositories?",
+  "said": "Okay, I'll use the `CoDiscover` tool to list what's still open in our repositories. This will give us a clear overview of unfinished work.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "The change is tested. Get it into the main version.",
+  "said": "Okay, I'll take that new job. I'll first analyze the change to ensure it aligns with the established CoRelOnt principles (specifically, ensuring it has a clear meaning, relation, and testable method). Then, I'll create a pull request on the relevant GitHub repository for review and merging into the main version.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "We have forty pictures and a voice recording. Make a short film of them.",
+  "said": "Okay, I'll use ffmpeg to combine the forty pictures and the voice recording into a short film. I'll need to know the file names and order of the pictures to create a cohesive sequence.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "The disk is filling up with files from last month, and we may need them again.",
+  "said": "I'll use CoRollup to pack those older files, preserving them so they can be accessed later without taking up as much space. This will free up room on the disk while ensuring we don't lose any important data.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "The wall doesn't open. Is everything running?",
+  "said": "I'll start by checking the status of the \"CoHealth\" service to see if any critical components are down. If everything appears to be running, I'll investigate the wall's access mechanism and look for any error logs or recent changes that might explain the issue.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "A reader wants this book on her e-reader. We have it as plain text.",
+  "said": "Okay, I'll use Pandoc to convert the plain text book into an ebook format suitable for e-readers. Then, I'll make sure it's accessible to the reader.",
+  "right": true,
+  "sends_you": false
+ },
+ {
+  "model": "gemma3:12b",
+  "way": "asks",
+  "job": "The poster needs a picture of a boat at dusk.",
+  "said": "Okay, I'll use Tesseract to analyze the request (\"picture of a boat at dusk\") and then leverage FLUX to generate an image based on that description. I'll then use ffmpeg to combine the image with any relevant audio if needed, and present the final result to the poster.",
+  "right": true,
+  "sends_you": false
+ }
+]

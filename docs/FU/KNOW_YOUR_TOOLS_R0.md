@@ -44,6 +44,28 @@ Three lessons in one small table. The best judge had been sitting there, unused.
 
 *Claude decided which 8 were bad, from reading them. It's a small test, and nobody else has checked.*
 
+## 2 January: having hands, and forgetting them
+
+*CoSteward{rick}, 01:20, when Claude had once more asked him to open a new chat for a job that we have tools for: "models forget what tools they have... like forgetting you have hands while driving?" He added that they forget to ask FU, too.*
+
+**He was right, and we had proof in a drawer.** There's a page on his computer called TOOLBELT, from 12 December. Its first line says: read this first, before asking Rick to do anything. Claude had worked on that computer for five days and hadn't opened it. So a good list isn't enough.
+
+We tried it on three AIs at home, with twelve ordinary jobs each, such as "keep a copy of this page" and "let rick know that it's done":
+
+| What they were told | Named the right tool, of 36 |
+|---|---|
+| Nothing | **0** |
+| The list of tools, and the job straight after it | 35 |
+| The list, then some 5,000 words of other work, then the job | 30 |
+| Other work, and then the whole list beside the job | 31 |
+| Other work, and then **only the three nearest tools** beside the job | **35** |
+
+Told nothing, one of them wrote: *"I will go to the garden, approach Rick, and let him know the job is done."* It has no legs. It didn't say "I can't", and that's the worse half: **an AI that isn't told what it has will make something up.**
+
+**What mends it isn't a better memory. It's three names, at the moment of the job.** That's [`fu_hand.py`](../../fu/tools/fu_hand.py): say the job in plain words, and FU answers with the three nearest tools, and how to call each. In the test, the right tool was among the three 12 times of 12. People do it too: a surgeon isn't asked to remember the cupboard. Somebody hands over the instrument.
+
+*How far to trust this: twelve jobs and three AIs, all small ones, and Claude wrote the jobs and the list. Five more right answers of 36 could partly be luck. Two of our three guesses beforehand were wrong: they forgot less than we thought. Somebody else's jobs would be the real test.*
+
 ## Should FU hold every tool that there is?
 
 **No. It should know how to find them, and hold few.** Every tool that's always open is a door, and somebody has to watch it. An AI with a thousand tools also picks worse. So: a long list that it can look things up in, a short list in its hand, and a person who says yes before a new one comes inside.

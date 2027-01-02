@@ -30,6 +30,9 @@
 
 | Guessed | What we expected | What happened | Right? |
 |---|---|---|---|
+| 2 Jan | After 5,000 words of other work, AIs name the right tool at least a quarter less often ([the test](../../fu/tools/hands_test.py)) | They did forget, but less: 35 of 36 straight away, 30 of 36 later. That's 14% less | **No** |
+| 2 Jan | With the whole page put beside the job, they're back to nine tenths ([the test](../../fu/tools/hands_test.py)) | 31 against 35, which is 89% | **No,** by a hair |
+| 2 Jan | With only the three nearest tools beside the job: at least 34 of 36 ([the test](../../fu/tools/hands_pick.py)) | 35 of 36 | Yes |
 | 2 Jan, 01:10 | On our own master list, the share marked done falls on at least two days (65%) | **It never fell.** It rose from 0 to 34%, partly because we only began marking on 30 December. [A line that bends](../Concepts/A_LINE_THAT_BENDS_R0.md) | **No** |
 | 2 Jan, 01:10 | More than half of the things marked done still say that something comes next (85%, after reading some of them) | **94 of 130** | Yes |
 | 2 Jan, 01:10 | The gap between "marked done" and "nothing left" is wider than at the end of the first day (75%) | 25% against 0. But on the first day nothing was marked at all, so this guess was too easy | Yes, just |
