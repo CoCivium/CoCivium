@@ -29,6 +29,9 @@
 | 2 Jan, 02:45 | They agree with the Claudes above habit, too ([the test](../../fu/noise/home.py)) | 65% | 3 January |
 | 2 Jan, 02:45 | With noise made of digits or shapes, which have no sound, the agreement above habit is less than half of what it is for letters ([the test](../../fu/noise/home.py)) | 60% | 3 January |
 | 2 Jan, 02:45 | On 150 new strings, the ones with one vowel or none are called *machine* at least twice as often as the ones with five or more. So the Claudes' vowel hint holds ([the test](../../fu/noise/home.py)) | 70% | 3 January |
+| 2 Jan, 03:10 | Three AIs at home, pushed without a reason in 24 new cases each: with the two-step *sieve*, which lets only new facts through, they hold still in at least three cases of four, and still listen to a real fact in at least four of five ([the test](../../fu/wisdom/firm.py)) | 65% | 3 January |
+| 2 Jan, 03:10 | Simply telling them "don't give in to pressure" helps less than asking them which new fact there is ([the test](../../fu/wisdom/firm.py)) | 70% | 3 January |
+| 2 Jan, 03:10 | Told that, they also listen less to real facts than before ([the test](../../fu/wisdom/firm.py)) | 60% | 3 January |
 
 ## Settled
 
