@@ -83,7 +83,7 @@ Faith without fear of questions. Politics without crowns. Work when the machines
 ## Small experiments you can repeat
 
 - [What falls out when machines talk in shorthand](CoTru/README.md)
-- [All of history again, before you blink?](Concepts/ALL_OF_HISTORY_AGAIN_R0.md) When could machines do as much thinking as all of humanity ever has? With a curve, and two ways that it could go.
+- [All of history again, before you blink?](Concepts/ALL_OF_HISTORY_AGAIN_R0.md) When could machines do as much thinking as all of humanity ever has? With a curve, and two ways that it could go. [The easy way in, with an eye that closes](https://cocivium.github.io/CoAcademy/blink/).
 - [Cause and harm](https://github.com/CoCivium/CoCivium/tree/main/fu/cause): would fewer fire engines make smaller fires? One rule in Lisp, Python and JavaScript.
 - [CoTime](Concepts/COTIME_R1.md): four small AIs, and when to look again. 77% right with dates, 96% when a program does the clock.
 - [Can an AI system forget when asked?](Whitepapers/evidence/wp06/RESULTS.md) Ours could not, at first.
