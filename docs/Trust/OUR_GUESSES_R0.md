@@ -25,6 +25,10 @@
 | 1 Jan, 21:44 | The world's AI chips will have done as many steps as all human brains ever have, before 2045 | 55% | 2045, by whoever is here |
 | 1 Jan, 22:10 | On a test for "stop what would hurt", a mixed relay with one objector catches more than the largest single AI on our PC ([why](../Concepts/CIV2_FORECAST_R0.md)) | 65% | 31 January |
 | 2 Jan, 00:45 | By the end of January, at least three answers from other AIs stand on rick's wall, brought home with *Take it to another AI* | 45% | 31 January |
+| 2 Jan, 02:45 | Four AIs from four makers, shown the same 48 random strings that three Claudes had, pick the same word as each other more often than habit explains, but less than the Claudes did with each other (32%) ([the test](../../fu/noise/home.py)) | 65% | 3 January |
+| 2 Jan, 02:45 | They agree with the Claudes above habit, too ([the test](../../fu/noise/home.py)) | 65% | 3 January |
+| 2 Jan, 02:45 | With noise made of digits or shapes, which have no sound, the agreement above habit is less than half of what it is for letters ([the test](../../fu/noise/home.py)) | 60% | 3 January |
+| 2 Jan, 02:45 | On 150 new strings, the ones with one vowel or none are called *machine* at least twice as often as the ones with five or more. So the Claudes' vowel hint holds ([the test](../../fu/noise/home.py)) | 70% | 3 January |
 
 ## Settled
 
