@@ -19,10 +19,11 @@
 | 1 Jan, 18:55 | At least two of four new readers write back within two weeks of their letters | 70% | 31 January |
 | 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
 | 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
-| 1 Jan, 20:20 | CoTime test: shown two dates, four small AIs together get between 75% and 90% of 32 right about when to look again | 65% | Tonight, by running `fu/time/cotime_test.py` |
-| 1 Jan, 20:20 | Same test: telling the age in words ("3 days ago") beats two dates, for at least three of the four | 60% | Tonight |
-| 1 Jan, 20:20 | Same test: given no time at all, they say "check again" more than half the time | 60% | Tonight |
-| 1 Jan, 20:20 | Same test: DeepSeek is the best of the four when shown dates, alone or tied | 55% | Tonight |
+| 1 Jan, 20:11 | CoTime test: shown two dates, four small AIs together get between 75% and 90% of 32 right about when to look again | 65% | Tonight, by running `fu/time/cotime_test.py` |
+| 1 Jan, 20:11 | Same test: telling the age in words ("3 days ago") beats two dates, for at least three of the four | 60% | Tonight |
+| 1 Jan, 20:11 | Same test: given no time at all, they say "check again" more than half the time | 60% | Tonight |
+| 1 Jan, 20:11 | Same test: DeepSeek is the best of the four when shown dates, alone or tied | 55% | Tonight |
+| 1 Jan, 20:14 | The cure: an AI says only how long such a thing stays true, and a program does the clock. The same four AIs together get more than 85% of the same 32 right | 65% | Tonight, by running `fu/time/shelf_life.py` |
 
 ## Settled
 
