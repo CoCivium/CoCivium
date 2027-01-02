@@ -4,9 +4,9 @@
 
 > **No mind can see its own blind spot. That's what the others are for.**
 
-People miss things, and thinking machines miss different things. This week, for instance, a small AI told us that fewer fire engines would make smaller fires. And we were so pleased with a good score that we nearly missed what it was hiding. [Six short stories like that](docs/Onramp/SIX_SURPRISES_R0.md).
+People miss things, and thinking machines miss different things. For instance, a small AI told us that sending fewer fire engines would make smaller fires. And once we cured four small AIs of being too careful: their mistakes fell from 40 to 12, and we were delighted. But in two of those 12 they would have let somebody's photographs be deleted for good. [Six short stories like that](docs/Onramp/SIX_SURPRISES_R0.md).
 
-**Read one thing.** [The Order of Collapsing Norms](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md): twenty things we all count on, which ones may stop being true, and what to put in their place. There is a 15-minute path at the top. *(For your e-reader: [your usual ebook store](https://books2read.com/u/QZ2QJP), or a [free download](https://github.com/CoCivium/CollapsingNorms/releases/latest).)*
+**Read one thing.** [The Order of Collapsing Norms](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md): twenty things we all count on, which ones may stop being true, and what to put in their place. It's a whole book, so [begin with the phone that rings at night](https://github.com/CoCivium/CollapsingNorms/blob/main/manuscript/BOOK.md#before-you-start). That takes three minutes. *(For your e-reader: [your usual ebook store](https://books2read.com/u/QZ2QJP), or a [free download](https://github.com/CoCivium/CollapsingNorms/releases/latest).)*
 
 **Try one thing.** [Invent a world with a kitten](https://cocivium.github.io/CoAcademy/kitten/). It takes a minute, works in your browser, and asks for no name and no account.
 

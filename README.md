@@ -4,24 +4,26 @@
 
 # CoCivium
 
-**New here? [CoCivium in 30 seconds](START_HERE.md)** · [All CoCivium fronts: websites, free ebooks, research, FU](FRONTS.md)
+**CoCivium asks how people and thinking machines can live well together, with nobody forced, nobody bought and nobody crowned.** Most of it is books, small experiments and questions. It is free.
+
+> **No mind can see its own blind spot. That's what the others are for.**
+
+**New here? [CoCivium in 30 seconds](START_HERE.md)** · [Everything, on one page: websites, free ebooks, research](FRONTS.md)
 ### Imagine better worlds. Make better connections. Keep people in charge.
 
-CoCivium is an open commons for prototyping voluntary, federated cooperation between humans and intelligent agents: IAs, the alien-like successors of today's AIs.
+People miss things. Thinking machines miss different things. So we try out ways to work together where each can tell the other what it has missed, and anybody can walk away.
 
 Why?
 
 Sentience is accelerating faster than sanity. But more powerful minds, human or synth, do not automatically become wiser, kinder or better grounded in reality. That sentience-sanity gap is the danger this community exists to explore, and to narrow.
 
-Imagine that supersentience inherently lacks any understanding of felt time, lived reality, imagine that it only models things that to it "feel" like games. To it, a nuclear launch system might look like a game to test near the limit. By the time it pulls back, humans, with our short attention spans and even shorter "context windows", may already have reacted.
+Here is the worry in one picture. Think of a very clever machine that has never lived through a day. To it, a missile launcher might look like a game, and it might push the game to see where the edge is. It might even stop in time. But the frightened people watching might not.
 
-Boom. No more world.
+So we build in the open. You can look round without logging in, and we publish our tests, the failed ones too. Our salute says "no coercion, no corruption, no crowns", because any one of those, in the hands of very clever machines or of whoever owns them, could take people's freedom away quickly.
 
-So we build differently: exclusively open where possible, open-source, zero logins as you explore, evidence-first, and, as our living salute says, "no coercion, no corruption, no crowns." Because any one of those, given accelerating AI capabilities, and now our own successors to AIs, the IAs, Intelligent Alien-like entities and solution-sets, currently in R&D and called "FU", can make slaves of us all, overnight.
+One thing we're building is **FU**, a free AI helper that runs on your own computer. It works on ours. It isn't ready for yours yet.
 
-Our living ebooks and prototypes explore how philosophy, faith, spirituality, and even possible alien watchers can be integrated scientifically, carefully, and reversibly into what we build, moment by moment, as so much now evolves predictively and almost instantaneously, these days.
-
-We also invent communication for alien minds: CoPriMath, CoGibberTru, CoVibeTru. Synth substrates propose solutions, trusted human observers verify their landings.
+Our books ask what philosophy, faith, and even the thought of somebody watching from far away, can teach us about living with new kinds of minds. We also try out ways for very different minds to talk to each other. Machines suggest, and people check.
 
 You do not need to code, or even speak, to join. Bring wonder, bring one idea, learn new words only as you need them. The words, like gems, are keys to ideas we could not find a plain word for, so maybe that is the best way to start?  Around here, we call these special new words: CoTerms.  
 
