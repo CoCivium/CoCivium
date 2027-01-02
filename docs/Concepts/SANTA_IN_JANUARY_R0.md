@@ -15,7 +15,7 @@ The second one is the new part. A toy arrives with a note: *push it from the rig
 
 ## Who already does this
 
-Most of it isn't new, and we shouldn't build it again. [Freecycle](https://www.freecycle.org) began in 2003, and [Buy Nothing](https://buynothingproject.org) in 2013. Each has millions of members, giving to neighbours with nothing owed. There are toy libraries, tool libraries and repair cafés. And Saint Nicholas himself, in the best-known old story about him, gave by night, and asked the father who caught him to tell nobody.
+Most of it isn't new, and we shouldn't build it again. [Freecycle](https://www.freecycle.org) began in 2003, and [Buy Nothing](https://buynothingproject.org) in 2013. Each has millions of members, giving to neighbours with nothing owed. There are toy libraries, tool libraries and repair cafés. And Saint Nicholas himself, in the best-known old story about him, gave by night, and made the father who caught him [swear to tell nobody](https://www.stnicholascenter.org/who-is-st-nicholas/stories-legends/classic-sources/symeon-the-metaphrast).
 
 We looked for a little while, and didn't find one that makes *the note with the know-how* the heart of it. Somebody may well be doing it. If so, tell us, and we'll join them.
 
@@ -37,7 +37,7 @@ The quickest way to begin is inside a local group that already exists.
 - **No pity.** Everybody gives and everybody takes, at the same shelf. Nobody has to say that they're poor.
 - **No photos of children being grateful.**
 - **Nothing broken, unless the note says so.** Giving isn't a way to avoid the dump.
-- **Check it before you pass it on.** In Canada, something that you give away has to be as safe as something that you sell. Look up [recalls](https://recalls-rappels.canada.ca/en). **Leave off the shelf altogether:** cots, car seats, helmets, loose or strong magnets, and toys whose button batteries a child could reach. [Health Canada explains](https://www.canada.ca/en/health-canada/services/buying-second-hand-products.html). Other countries have their own rules.
+- **Check it before you pass it on.** In Canada, something that you give away has to be as safe as something that you sell. Look up [recalls](https://recalls-rappels.canada.ca/en). **Leave off the shelf altogether:** cots, car seats, helmets, loose or strong magnets, and toys whose button batteries a child could reach. That list is our own caution. Health Canada explains [second-hand things](https://www.canada.ca/en/health-canada/services/buying-second-hand-products.html), [magnets](https://www.canada.ca/en/health-canada/services/toy-safety/magnets.html) and [button batteries](https://www.canada.ca/en/health-canada/services/toy-safety/battery-safety/button.html). Other countries have their own rules.
 
 Not everyone has Santa, and some children didn't get a visit. The shelf works just as well without him.
 

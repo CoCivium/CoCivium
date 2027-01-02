@@ -18,7 +18,7 @@ We don't need to invent it. England and Wales, for one, have a [law](https://www
 - A choice that seems unwise doesn't prove that they can't choose.
 - If somebody must decide for them, it's for their good, and it takes away as little freedom as possible.
 
-It's also about *this* decision, *today*. Somebody may be able to choose lunch and not a mortgage, or to choose on Tuesday and not on Friday.
+It's also about *this* decision, *today* ([the official notes](https://www.legislation.gov.uk/ukpga/2005/9/section/2/notes) say so). Somebody may be able to choose lunch and not a mortgage, or to choose on Tuesday and not on Friday.
 
 ## What we'd ask of any AI, ours first
 
