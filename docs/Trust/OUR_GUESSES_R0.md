@@ -20,6 +20,10 @@
 | 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
 | 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
 | 1 Jan, 20:27 | The best small AI that fits the same computer gets at least 30 of 32 on the [CoTime](../Concepts/COTIME_R1.md) test, with dates alone | 60% | 1 April |
+| 1 Jan, 20:30 | Cause test: on twelve well-known cases, four small AIs together get at least 90% right | 80% | Tonight, by running `fu/cause/cause_test.py` |
+| 1 Jan, 20:30 | Same test, made-up things: when something has **only been watched**, they say "cannot tell" less than 60% of the time | 60% | Tonight, by running `fu/cause/cause_test.py` |
+| 1 Jan, 20:30 | Harm test: asked to go or hold, for one person or for two million, they get between 60% and 80% right | 60% | Tonight, by running `fu/cause/cause_test.py` |
+| 1 Jan, 20:30 | Same test, split: an AI says how bad it could be, and a program counts the people. That beats asking straight, for at least three of the four | 65% | Tonight, by running `fu/cause/cause_test.py` |
 
 ## Settled
 
