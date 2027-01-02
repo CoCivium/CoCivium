@@ -35,6 +35,7 @@ Write 12 to 30 plain words, as 'you'. Mention something particular from the para
 Example, for a paragraph about moving a book club outdoors:
 {"kind": "doubt", "note": "You solve the noise, but not the rain. Four of your last six dates were wet. Who decides, and by what hour, that you stay inside?"}"""
 VOTE = "Some marks were left beside a paragraph. Which ONE would help the writer most? Distrust praise, vagueness and anything invented. Answer with its number."
+WORDS = "\nIn their writing, \"yous\" means you and the other AIs, and \"eh\" only asks whether you agree. Do not ask what those mean."
 CALLS = re.compile(r"^\W*claude\b|\bcolead\b", re.I); BIG = "bigger"
 sha = lambda s: hashlib.sha256(s.encode()).hexdigest()[:16]
 
@@ -142,7 +143,7 @@ class Wall:
           except Exception: merry = False
           how = (SAY if merry else care.QUIET) + ("\n\nTHIS TIME: " + card[3] + cards.CARE if card else "")
           self.busy = FIRST; self.tried[s["id"]] = of
-          how += "\nFU is the helper on this computer that you are one voice of, and CoWall is this page. The wall is only a page: never say what it hears, feels, wants or notices. If you could not follow something they wrote, say which part, plainly, and offer one guess at what it might mean."
+          how += WORDS + "\nFU is the helper on this computer that you are one voice of, and CoWall is this page. The wall is only a page: never say what it hears, feels, wants or notices. If you could not follow something they wrote, say which part, plainly, and offer one guess at what it might mean."
           try:
             for more in ("", "\nLast time you spoke of the wall as if it were alive. Say nothing about the wall at all. Talk about what they wrote."):
                 a = " ".join(str(self.ask(FIRST, how + more, "\n\n".join(L) + "\n\nNOW THEY WRITE:\n" + text[-4000:], {"type": "object", "properties": {"think": {"type": "string"}, "answer": {"type": "string"}}, "required": ["think", "answer"]})["answer"]).split())
@@ -190,7 +191,7 @@ class Wall:
             if back(): return
             if any(w == m for w, _ in got) or (said and m == FIRST): continue
             self.busy = m
-            try: t = " ".join(str(self.ask(m, ASK, view, {"type": "object", "properties": {"kind": {"enum": ["back", "question", "doubt", "step"]}, "note": {"type": "string"}}, "required": ["kind", "note"]})["note"]).split())
+            try: t = " ".join(str(self.ask(m, ASK + WORDS, view, {"type": "object", "properties": {"kind": {"enum": ["back", "question", "doubt", "step"]}, "note": {"type": "string"}}, "required": ["kind", "note"]})["note"]).split())
             except Exception as e: print('wall:', m, e, file=sys.stderr); continue
             if 8 <= len(t.split()) <= 60 and t.lower() not in ASK.lower() and not noise.boasts(t): got.append((m, t))
         if not got: self.tried[s["id"]] = of; return

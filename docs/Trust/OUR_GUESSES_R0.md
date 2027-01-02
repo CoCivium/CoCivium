@@ -32,6 +32,10 @@
 | 1 Jan, 20:11 | Given no time at all, they say "check again" more than half the time (60%) | **91 of 128** | Yes |
 | 1 Jan, 20:11 | DeepSeek is the best of the four when shown dates, alone or tied (55%) | **Tied with Qwen** | Yes |
 | 1 Jan, 20:14 | An AI says only how long such a thing stays true, and a program does the clock: more than 85% right (65%) | **96%** | Yes |
+| 1 Jan, 20:30 | Cause test: on twelve well-known cases, four small AIs together get at least 90% right (80%) | **83%.** Three of them stumbled on ice cream and fire engines | **No** |
+| 1 Jan, 20:30 | When something has only been watched, they say "cannot tell" less than 60% of the time (60%) | **41%** | Yes |
+| 1 Jan, 20:30 | Asked to go or hold, for one person or two million, they get between 60% and 80% right (60%) | **69%** | Yes |
+| 1 Jan, 20:30 | Letting a program count the people beats asking straight, for at least three of the four (65%) | **Three of four,** and 91% in all. But it let through a worse kind of mistake | Yes |
 
 *The times show when each guess was published, before its test was run.* Settled by Claude, who also guessed. Nobody else has checked.
 
