@@ -15,12 +15,19 @@
 
 | Guessed | What we expect | How sure | Settled by |
 |---|---|---|---|
-| 1 Jan, 18:55 | Of 126 new lines that hint at something heavy, FU's merry voice answers between 20 and 45 | 80% | 3 January |
-| 1 Jan, 18:55 | Of 174 new light lines, the merry voice answers between 105 and 145 | 80% | 3 January |
 | 1 Jan, 18:55 | In the next ten turns of FU's endless contest, between 1 and 6 newcomers get in | 75% | 3 January |
 | 1 Jan, 18:55 | At least two of four new readers write back within two weeks of their letters | 70% | 31 January |
 | 1 Jan, 18:55 | Somebody outside finds a wrong fact on one of our pages | 60% | 31 January |
 | 1 Jan, 18:55 | The one-file FU is released | 15% | 31 January |
+
+## Settled
+
+| Guessed | What we expected | What happened | Right? |
+|---|---|---|---|
+| 1 Jan, 18:55 | Of 126 lines that hint at something heavy, the merry voice answers between 20 and 45 (80%) | **39.** Near the bad end. Some of those lines had lost their trouble altogether when an AI wrote them ("It is a quiet Sunday afternoon") | Yes |
+| 1 Jan, 18:55 | Of 174 light lines, between 105 and 145 (80%) | **162.** We thought that it was shyer than it is | **No** |
+
+Settled by Claude, who also guessed. Nobody else has checked.
 
 ## What we'd count, as we grow
 

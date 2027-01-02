@@ -12,6 +12,7 @@ On the CoWall it is now real. Press the sparks at the bottom right.
 | The heartbeat | One beat in so many seconds. Quicker when more jobs are done in a minute |
 | The glow | 0.8 of the usual light, and a little more for each job a minute, up to 1.35 |
 | The ring | How loud CoCivia is speaking |
+| The haze | How badly it guessed when your next key would come. Thin: guessed well. Thick: surprised. In between: it doesn't know. It follows the beat, never the words, and keeps nothing |
 | **The drifting** | **Nothing at all. It is only beautiful** |
 
 The last row is the important one. Without it, people would go looking for a meaning that isn't there, and a page that lets them do so is lying to them kindly.
