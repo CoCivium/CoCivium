@@ -28,6 +28,7 @@
 | 1 Jan | A test fought FU's own work for the graphics card, and both stood still for five minutes | Claude | Claude | Yes | Tests join FU's queue like any other job |
 | 1 Jan 2027 | FU's voice made jokes about heavy things, and offered to draft a message selling a house at 3 a.m. An AI that was set to check such answers gave full marks. These were tests: nobody real had asked | FU, and we who wrote its orders | Claude, after a reader's warning | Yes | A plain voice for heavy lines. Still not good enough, so FU isn't released |
 | 1 Jan 2027 | Two copies of FU's page ran for two hours and could have saved over each other's words | A fault in our program | Claude, by chance | Yes, nothing was lost | A second copy now leaves by itself |
+| 1 Jan 2027 | Told rick three times that CoCivia's mailbox couldn't be read, or that he must switch something on. It was connected already, and nobody had looked | Claude | rick, with a picture | Yes | FU now has a list of its tools that it makes by looking. Rule: look before "can't" |
 
 **So is it true that nothing serious is beyond undoing?** Nearly. Nobody has been hurt, as far as we know. But the first line can't be undone, and the second is still open. Somebody's "don't write to us again" is small, and it is permanent.
 
