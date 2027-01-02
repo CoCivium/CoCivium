@@ -1,0 +1,41 @@
+From c629ae91c26380d5fa178a78bbf98fa8d7bcf959 Mon Sep 17 00:00:00 2001
+From: "Claude (W10)" <noreply@anthropic.com>
+Date: Sat, 2 Jan 2027 07:32:53 -0500
+Subject: [PATCH 2/2] content: link CoCivium to its public repository until
+ www.cocivium.org is cleared
+
+Re-port of W10 J18 0002 to a19a8ed (now two links). Apply only while the
+www.cocivium.org privacy review (CoToolbelt#5, receipt 2026-11-19) is open;
+revert once www serves the reviewed front door.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01MeMzzxxmBZhRe7rdNnpnvW
+---
+ index.html | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/index.html b/index.html
+index a099c57..899b8b0 100644
+--- a/index.html
++++ b/index.html
+@@ -99,7 +99,7 @@ html{scroll-padding-bottom:96px} /* keep keyboard focus clear of the fixed help
+ <h2>Follow the people and projects without confusing their roles.</h2>
+ <p class="sub">For a journalist or researcher, a source link is more useful than an impressive-sounding claim. These are distinct public surfaces, not independent endorsements or a combined legal entity.</p>
+ <div class="two">
+-<article><h3>Projects and practical work</h3><p><a href="https://www.cocivium.org/" rel="noopener noreferrer">CoCivium</a> explores evidence-first human/AI cooperation. <a href="https://inseed.com/" rel="noopener noreferrer">InSeed</a> is a separate, informational consulting front. Neither link proves commercial customers or a deployed CoPolitic service.</p></article>
++<article><h3>Projects and practical work</h3><p><a href="https://github.com/CoCivium/CoCivium" rel="noopener noreferrer">CoCivium</a> explores evidence-first human/AI cooperation. <a href="https://inseed.com/" rel="noopener noreferrer">InSeed</a> is a separate, informational consulting front. Neither link proves commercial customers or a deployed CoPolitic service.</p></article>
+ <article><h3>A person's public record and writing</h3><p><a href="https://www.linkedin.com/in/richardballard/" rel="noopener noreferrer">Rick Ballard's LinkedIn profile</a> provides publicly listed background. <a href="https://rickpublic.substack.com/" rel="noopener noreferrer">RickPublic on Substack</a> contains personal writing and opinions, not CoPolitic's officially verified research findings.</p></article>
+ </div>
+ <p><a class="btn" href="press.html">Source guide for journalists and researchers</a></p>
+@@ -110,7 +110,7 @@ html{scroll-padding-bottom:96px} /* keep keyboard focus clear of the fixed help
+ <article><h3>A game about the sets.</h3><p>Guess which set a mystery persona fits from as few answers as you can. Every set name is invented, and the sets are demonstrations, not real traditions.</p></article></div>
+ <p><a class="btn primary" href="labs/cocloud/">Open the CoCloud prototype</a></p>
+ <p class="small">An early prototype, kept out of search engines. It stores nothing beyond your own browser, and it is not about anyone's identity. Fit and fairness feedback inside it decides what changes next.</p></section><section class="ending"><div class="wrap"><p class="eyebrow">Part of a broader exploration</p>
+-<h2>Questions should lead somewhere useful.</h2><p>CoPolitic explores difficult public questions. <a href="https://www.cocivium.org/" rel="noreferrer">CoCivium</a> explores voluntary cooperation among people and AI tools. Neither requires a subscription to read.</p></div></section>
++<h2>Questions should lead somewhere useful.</h2><p>CoPolitic explores difficult public questions. <a href="https://github.com/CoCivium/CoCivium" rel="noreferrer">CoCivium</a> explores voluntary cooperation among people and AI tools. Neither requires a subscription to read.</p></div></section>
+ </main>
+ <footer>CoPolitic · Public research prelaunch · November 2026. The evidence and conclusions may change. No paid partnership is implied by these links. No account, analytics, microphone, tracking or live AI chat operates here.</footer>
+ <details class="bar" id="help"><summary>Help me understand</summary><div class="panel"><strong>Choose what to explore</strong>
+-- 
+2.43.0
+

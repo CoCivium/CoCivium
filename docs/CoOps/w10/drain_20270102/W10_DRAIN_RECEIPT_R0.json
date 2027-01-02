@@ -1,0 +1,46 @@
+{
+  "disposition": "DRAINED. CLOSE-OK-PROVISIONAL once a second worker reads back 5b77e323 and this branch's head; the chat holds nothing that is not on GitHub",
+  "durable_objects": [
+    {
+      "sha": "5b77e32355d1336caac8abe9751b3d30b9170fdb",
+      "state": "VERIFIED on GitHub 2027-01-02 (unchanged since landing 2026-11-28)",
+      "where": "CoCivium:claude/w10-fanin-20261118"
+    },
+    {
+      "sha": "cadd2a0b16ea870b223ccae8b6e0233075281d09",
+      "state": "VERIFIED on GitHub 2027-01-02",
+      "where": "CoShareHub:claude/w10-head-r1-20261129"
+    },
+    {
+      "sha": "this branch",
+      "state": "this commit",
+      "where": "CoCivium:claude/w10-drain-20270102"
+    }
+  ],
+  "files": {
+    "docs/CoOps/w10/drain_20270102/W10_SUCCESSOR_JOBS_R0.md": "aa30c81466c237a13cd9c4f45ea26685f24d827b7c086c7d80191f4d43e78ebf",
+    "docs/CoOps/w10/drain_20270102/patches/CoPolitic-site-a19a8ed/0001-a11y-keep-keyboard-focus-clear-of-the-fixed-help-pil.patch": "c27b903dce36366ea44adc82a22bd65d98be3dc75c6f4b13886390b014e95aa7",
+    "docs/CoOps/w10/drain_20270102/patches/CoPolitic-site-a19a8ed/0002-content-link-CoCivium-to-its-public-repository-until.patch": "3c2ac65d7b012cd60c7e727d30310fd5d20d77777713e7de29f933d0ee13f4b9",
+    "tools/w10_fanin/x2/CoX2_ReadOnly_Inventory_W10.ps1": "9a3c46b2ae2c8c18a3dfa5c07e2070316b2dfa865173e9ca1f820fc7477dab82"
+  },
+  "lost_local_state": "W10 container workspace was reset during the Dec pause (src/repo, vr, out gone); nothing of value was lost because all of it was landed; the X2 inventory script was recovered from the owner's re-attachment and landed here",
+  "measured_2027_01_02": {
+    "CoPolitic cosites/copolitic-minimal-public a19a8ed": "axe 0/0; obscured focus: 0 at 390px (fixed upstream), 3 partly at 1365px; 2 links to www.cocivium.org; re-ported patches verified: obscured 0, axe 0/0",
+    "CoPolitic main 346154d": "one-file placeholder",
+    "InSeed main f397a0f": "axe 0 violations (9 contrast undecided, pixel-verified PASS on 2026-11-23 version); no forced-colors outline; no robots.txt; W10 InSeed patches 0001/0002 apply cleanly"
+  },
+  "nonclaims": [
+    "NO_SITE_PATCHES_APPLIED",
+    "NO_LIVE_SITE_OBSERVATION",
+    "NO_INDEPENDENT_VERIFICATION",
+    "NO_PHANTOM_ACK",
+    "NO_MERGE_NO_PUBLISH"
+  ],
+  "observed_utc": "2027-01-02T12:34:00Z",
+  "purpose": "empty the W10 chat so its owner can delete it; everything durable is on GitHub",
+  "schema": "CoSites.W10.DrainReceipt.R0",
+  "session_instance_id": "w10-ccr-01MeMzzx",
+  "successor_jobs": "docs/CoOps/w10/drain_20270102/W10_SUCCESSOR_JOBS_R0.md",
+  "work_id": "W10-J19-drain-20270102",
+  "worker_id": "W10"
+}

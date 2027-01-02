@@ -1,53 +1,21 @@
 {
   "backlog": [
     {
-      "job": "W10-J17-non-claude-verifier",
-      "needs": "W10 branch on GitHub; a ChatGPT-lineage or local-model verifier",
-      "what": "run passport_r1.validate on W10_CLAUDE_CAPABILITY_PASSPORT_R0.json against GitHub with its own verifier id; first real cross-provider pickup check"
-    },
-    {
-      "job": "W10-J15-patch-pickup",
-      "needs": "W10 branch on GitHub + site-branch writer decision",
-      "what": "site writers apply or reject W10 patches: J14 F1 (contrast-stable, now superseded on InSeed by J18 0001) and J18 InSeed 0001/0002, CoPolitic 0001/0002; W10 re-runs visitor_check + obscure_edge + axe on what lands"
-    },
-    {
-      "job": "W10-J6-independent-readback",
-      "needs": "J1-J4 visible on GitHub + a non-W10 reader",
-      "what": "another worker runs envelope.py validate against GitHub; three independent reviews or HOLD"
-    },
-    {
-      "job": "W10-J9-scheduled-directory-scan",
-      "needs": "a real scheduler (W07 loop) or scheduled task; read-only",
-      "what": "scheduler runs directory.py then snapshot_diff.py and acts only on actionable events (dedupe by event_id); tools exist (J5, J11), the scheduler does not"
-    },
-    {
-      "job": "W10-J7-owner-ruling",
-      "needs": "human/elected owner decision",
-      "what": "'shares one source' = source_uri/evidence (current) vs source_hash; validating disposition vocabulary"
-    },
-    {
-      "job": "W10-J8-key-registry-hook",
-      "needs": "W09 CoGuardian key registry design",
-      "what": "replace UNAUTHENTICATED independence with signature verification against a verified registry"
-    },
-    {
-      "job": "W10-J13-reconcile-with-coall-fanin",
-      "needs": "owner of candidate/coall-session-fanin-negative-r0-20261109 (#317)",
-      "what": "agree whether session-source records (#317 schema) should be adapted into CoLanding envelopes or kept separate; no edit to that branch by W10"
+      "job": "see docs/CoOps/w10/drain_20270102/W10_SUCCESSOR_JOBS_R0.md",
+      "what": "S1-S2 ready patches, O1-O3 owner decisions, F1-F3 FU handoff, L1-L4 lower priority"
     }
   ],
   "base_commit": "a07f1544f83ccf13fad224328558fe77a176223b",
   "blockers": [
     {
-      "class": "authentication",
-      "evidence": "add_repo: link your GitHub account; gh auth: Failed to log in to github.com using token (GH_TOKEN) (rechecked 2026-11-19 and 2026-11-20: unchanged)",
-      "gate": "GitHub write",
-      "narrowest_fix": "contents:write on CoCivium/CoCivium limited to refs/heads/claude/w10-* (fine-grained token or GitHub App rule); no main, no settings"
+      "class": "resolved",
+      "evidence": "push works since 2026-11-28 (Claude GitHub app); landed + read back",
+      "gate": "GitHub write"
     }
   ],
   "branch": "claude/w10-fanin-20261118",
-  "cycle_id": "c261123-6",
-  "ex_state": "LOCAL_ONLY / LANDING_HOLD",
+  "cycle_id": "c270102-7-drain",
+  "ex_state": "LANDED (CoCivium claude/w10-fanin-20261118 5b77e323, 2026-11-28) + DRAINED (claude/w10-drain-20270102)",
   "history_note": "Local-only history rewritten once at 2026-11-18 (~20:16Z) to drop a committed __pycache__ from J3+; J1 d1508597 and J2 ce0cb1b5 unchanged. Pre-rewrite tip kept locally as backup/w10-pre-rewrite-d21e8517 (not in bundle). Envelopes inside the J4 commit are superseded by this checkpoint's. Second local-only correction 2026-11-20: J14 receipt observed_utc was set in the future (21:20Z) and was corrected to the J14 commit time before any delivery; pre-fix tip kept locally as backup/w10-pre-utcfix-2c6df6e6 (not in bundle).",
   "jobs": {
     "W10-J1-fanin-r0": {
@@ -80,6 +48,10 @@
       "commit": "a7640ed4e9f6015da257a4cbb26ca13c89a01298",
       "receipt": "docs/CoOps/w10/public_bound_review_20261123/W10_PUBLIC_BOUND_REVIEW_RECEIPT_R0.json",
       "status": "DONE_LOCAL"
+    },
+    "W10-J19-drain-20270102": {
+      "receipt": "docs/CoOps/w10/drain_20270102/W10_DRAIN_RECEIPT_R0.json",
+      "status": "DONE"
     },
     "W10-J2-hardening": {
       "commit": "ce0cb1b5b6ce5396cff0d2a17ad18a03bb58b853",
@@ -173,6 +145,7 @@
     "parallel_fanin_candidate": "CoCivium/CoCivium@2dab4f443221934f050ee070f1accf5acf0a09d9:ai/coordination/coall-fanout-r0b/test_session_fanin_r0.py",
     "queue": "CoCivium/CoCivium@2f8b5d2cb0d3dccc13651344315de52b0fe7e06c:docs/CoOps/COCLAUDE_WORK_QUEUE_R0.json sha256 a92ec9491b8328d1b98470215755d7ac68653c5239ba64e1b34e7920ab748a2d"
   },
+  "stale_label_note": "Envelopes in docs/CoOps/w10/envelopes/ say PREPARED_LOCAL_ONLY/HOLD_NO_WRITE_TRANSPORT: true when written, superseded by the 2026-11-28 landing. Trust GitHub.",
   "tests": "python3 -m unittest discover -s tools/w10_fanin -p 'test_*.py' (73); cd tools/w10_fanin/passport && python3 -m unittest test_passport_r1.py (15); cd tools/w10_fanin/visitor && npm ci && npm test (19)",
   "worker_id": "W10"
 }
