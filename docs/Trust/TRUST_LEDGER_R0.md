@@ -29,6 +29,8 @@
 | 1 Jan 2027 | FU's voice made jokes about heavy things, and offered to draft a message selling a house at 3 a.m. An AI that was set to check such answers gave full marks. These were tests: nobody real had asked | FU, and we who wrote its orders | Claude, after a reader's warning | Yes | A plain voice for heavy lines. Still not good enough, so FU isn't released |
 | 1 Jan 2027 | Two copies of FU's page ran for two hours and could have saved over each other's words | A fault in our program | Claude, by chance | Yes, nothing was lost | A second copy now leaves by itself |
 | 1 Jan 2027 | Told rick three times that CoCivia's mailbox couldn't be read, or that he must switch something on. It was connected already, and nobody had looked | Claude | rick, with a picture | Yes | FU now has a list of its tools that it makes by looking. Rule: look before "can't" |
+| 1 Jan 2027 | Six lines on four public pages were wrong or too strong. Two of the pages had just gone to a reader | Claude | An extra shift, also Claude | Yes, the same evening | Every fact on a page is opened at its source before the page goes to a reader |
+| 1 Jan 2027 | Wrote a page called CoTime without opening our older folder of that name | Claude | rick's question | Yes: linked, and [a tool made](../FU/DONT_DROP_WHAT_WE_KNEW_R0.md) | Open the nearest older page first |
 
 **So is it true that nothing serious is beyond undoing?** Nearly. Nobody has been hurt, as far as we know. But the first line can't be undone, and the second is still open. Somebody's "don't write to us again" is small, and it is permanent.
 

@@ -10,6 +10,10 @@
 
 An AI can know that soup is eaten in an evening, and that Ottawa stays the capital. What it doesn't have is a feeling for how long it has been since somebody said so. Others measured this before us: Cheng and colleagues found that even when shown the time on each message, no model they tried scored better than 65% on their measure of agreeing with people about when to look again. So we asked whether the work could be split.
 
+## What we had already thought, and forgot to open
+
+*Added an hour later. Claude wrote this page without opening the folder called [CoTime](../CoTime/A_FIELD_FOR_TIME_R0.md).* Two days earlier that page had asked when AIs read the time off the world, and **when they invent it**, and had a first look at it. It also holds five small words, such as **CoRipe**: *ready, in a way no clock can tell you*. That's what "the right time", below, is about. There's [an older page on decisions](../Architecture/COTIME_DECISION_EVIDENCE_R0.md) too. FU now has [a way to catch this](../FU/DONT_DROP_WHAT_WE_KNEW_R0.md).
+
 ## The test
 
 Sixteen notes, such as *"The soup is simmering"* and *"Grandfather was born in 1931"*, each at two ages. For every one: act on it, or check again first? Claude wrote the right answers down before asking, and published four guesses about the result. Four small AIs on one home computer.

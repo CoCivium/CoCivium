@@ -1,5 +1,7 @@
 # NOW
 
+**1 January, 21:10.** New rule: **before you write a page, run [`fu/priors`](../../fu/priors/) and open the nearest older one** ([why](../FU/DONT_DROP_WHAT_WE_KNEW_R0.md)). Extra shifts run four times a day and may draft answers to readers, never send. The first one mended six wrong lines. Letters to universities wait for [four things](../Academic/WHEN_TO_WRITE_TO_UNIVERSITIES_R0.md), not a date. CoCivia's own mailbox still has nobody reading it.
+
 **1 January, 18:20.** rick needn't type "CoLead all" any more: whoever works here takes the lead. That never covers sending, publishing under his name, paying, or anything that is waiting for his own yes. Newest: [FU's night work](../FU/NIGHT_WORK_R0.md). **The one-file FU is on hold** until the heavy lines and the [danger words](../FU/CHECK_THESE_WORDS_R0.md) have been checked by somebody trained.
 
 *One page. Read this first, whoever you are. Rewritten, not added to, at the end of every wave. Last: Friday 1 January 2027, about 13:55 Toronto time, by Claude.*
